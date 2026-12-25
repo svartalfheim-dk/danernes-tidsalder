@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Danernes Tidsalder",
+  "short_name": "Danerne",
+  "lang": "da",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#071521",
+  "theme_color": "#12272e",
+  "icons": [
+    { "src": "192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -4,7 +4,6 @@ const menu = find('#menu');
 const hav = find('#hav');
 const boelger = find('#boelger');
 const vindue = find('#fremviser');
-const film = find('video');
 const scene = find('#scene');
 const billede = find('#forstoer-billede');
 const stort = find('dialog img');
@@ -41,7 +40,10 @@ boelger.addEventListener('play', lydstatus);
 boelger.addEventListener('pause', lydstatus);
 hav.addEventListener('click', () => {
   if (!boelger.paused) boelger.pause();
-  else boelger.play().catch(() => { hav.hidden = true; });
+  else
+    boelger.play().catch(() => {
+      hav.hidden = true;
+    });
 });
 
 const scener = [
@@ -60,40 +62,98 @@ ordrer.forEach((valg) => {
   });
 });
 
-let genoptag = false;
-function vis(e) {
-  if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !vindue.showModal) return;
-  e.preventDefault();
-  const intro = e.currentTarget === find('#intro');
-  film.hidden = find('dialog a').hidden = !intro;
-  stort.hidden = intro;
-  vindue.setAttribute('aria-label', intro ? 'Introfilm' : scene.alt);
-  if (!intro) {
-    stort.src = scene.src;
-    stort.alt = scene.alt;
-  }
+// Den samme afspiller som i spillet. Først et tryk på Se intro henter kort, bro og lyd.
+const billeder = {};
+const venter = find('#venter');
+const indstillinger = {
+  get ro() {
+    return this.valg.ro;
+  },
+};
+let genoptag = false,
+  bro,
+  visning = 0,
+  ramme;
+async function hent(sti) {
+  const svar = await fetch(sti);
+  if (!svar.ok) throw new Error(sti);
+  return svar.arrayBuffer();
+}
+async function billedeTil(navn, sti) {
+  const img = new Image();
+  img.src = sti;
+  await img.decode();
+  billeder[navn] = img;
+}
+const intro = afspiller86({
+  billeder,
+  kanSpille: () => vindue.open,
+  indstillinger,
+  hentLyd: (id) => hent(id === 'tale' ? 'fortaeller.mp3' : id + '.mp3'),
+  hentBro: () => bro,
+});
+function tegn(t) {
+  intro.ramme(t);
+  if (intro.aktiv) ramme = requestAnimationFrame(tegn);
+}
+async function visIntro() {
+  const nr = ++visning;
+  genoptag = !boelger.paused;
+  boelger.pause();
+  stort.hidden = true;
+  venter.textContent = 'Gør Lillebælt klar …';
+  venter.hidden = false;
+  vindue.setAttribute('aria-label', 'Vejen til kronen');
   vindue.showModal();
-  if (intro) {
-    genoptag = !boelger.paused;
-    boelger.pause();
-    film.currentTime = 0;
-    film.play().catch(() => film.focus());
+  indstillinger.valg = laesLydvalg().valg;
+  intro.forberedLyd();
+  try {
+    await Promise.all([
+      billedeTil('kyst', 'baeltet.webp'),
+      billedeTil('kort', 'billeder/kort.webp'),
+      billedeTil('steder', 'billeder/steder.webp'),
+      indstillinger.ro ||
+        bro ||
+        hent('bro.bin')
+          .then((data) => {
+            bro = data;
+          })
+          .catch(() => {}),
+    ]);
+    if (!vindue.open || nr !== visning) return;
+    venter.hidden = true;
+    intro.start(() => vindue.close());
+    if (document.hidden) intro.pause();
+    ramme = requestAnimationFrame(tegn);
+  } catch {
+    if (!vindue.open || nr !== visning) return;
+    venter.textContent = 'Kunne ikke hente introen. Luk og prøv igen.';
   }
 }
-find('#intro').addEventListener('click', vis);
-billede.addEventListener('click', vis);
+find('#intro').addEventListener('click', visIntro);
+billede.addEventListener('click', (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !vindue.showModal) return;
+  e.preventDefault();
+  stort.hidden = false;
+  stort.src = scene.src;
+  stort.alt = scene.alt;
+  vindue.setAttribute('aria-label', scene.alt);
+  vindue.showModal();
+});
 find('dialog button').addEventListener('click', () => vindue.close());
 vindue.addEventListener('click', (e) => {
   if (e.target === vindue) vindue.close();
 });
 vindue.addEventListener('close', () => {
-  film.pause();
+  ++visning;
+  cancelAnimationFrame(ramme);
+  intro.slut();
+  venter.hidden = true;
   if (genoptag && !document.hidden) boelger.play().catch(lydstatus);
   genoptag = false;
 });
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) {
-    film.pause();
     boelger.pause();
     genoptag = false;
   }

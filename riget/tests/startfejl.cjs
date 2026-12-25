@@ -47,7 +47,7 @@ async function kanAabne(b, valg) {
         window.AudioContext = undefined;
       });
     if (valg === 'uden bro og tale')
-      kopi(/const kaj86 = \[[^\]]+\], stemme86 = '[^']+';/, "const kaj86 = [], stemme86 = '';");
+      kopi(/const kaj86 = '[^']+', stemme86 = '[^']+';/, "const kaj86 = '', stemme86 = '';");
     if (valg === 'beskadiget tale') kopi(/stemme86 = '[^']+';/, "stemme86 = 'AA==';");
     if (valg === 'uden lager')
       await p.addInitScript(() => {

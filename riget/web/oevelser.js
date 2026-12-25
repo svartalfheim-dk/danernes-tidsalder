@@ -66,7 +66,7 @@ const oevelse86 = (() => {
   function menu() {
     vis(
       'Øvelse ' + nr + ' · ' + titler[nr],
-      plan85.menu + '<p>Din øvelse gemmes ikke.</p>',
+      plan85.menu + skaerm86.knap() + '<p>Din øvelse gemmes ikke.</p>',
       [
         ['Tilbage'],
         ['Lyd og bevægelse', () => liv85.indstil()],

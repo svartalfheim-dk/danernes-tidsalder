@@ -49,6 +49,7 @@ const start86 = (() => {
       <div class="par86">${knap('andre86', 'skjold', 'Andre spil')}${knap('fil86', 'returikon', 'Åbn spilfil')}</div>`;
     side.innerHTML = `<div class="startvalg86">${krone}${menu}</div>
       <div class="titelvalg86">
+        ${skaerm86.knap()}
         <button id="sprog86" aria-pressed="${film86.tekster}" aria-label="Undertekster" title="Undertekster">CC</button>
         <button id="indstil86"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7m4 0h7M3 12h1m4 0h13M3 18h11m4 0h3"/><circle cx="12" cy="6" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg>Lyd og bevægelse</button>
       </div>
@@ -77,7 +78,10 @@ const start86 = (() => {
         { once: true },
       );
     });
-    bind('filmvalg86', () => film86.start(() => oevelse86.begynd(1)));
+    bind('filmvalg86', () => {
+      side.hidden = true;
+      film86.start(() => oevelse86.begynd(1));
+    });
     if (laer) {
       for (const n of [1, 2, 3]) bind('oev' + n, () => oevelse86.begynd(n));
       bind('hjem86', () => vis());

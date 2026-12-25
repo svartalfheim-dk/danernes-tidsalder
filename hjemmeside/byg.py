@@ -8,36 +8,46 @@ from zipfile import ZipFile
 SIDE = Path(__file__).resolve().parent
 ROD = SIDE.parent
 SPIL = "Danernes-Tidsalder-M86-spil.zip"
-FILM = "Vejen-til-kronen.mp4"
-SUMMER = {
-    SPIL: "f26e951feceef8800943a2bc06b19e316508cd66b0582d3ca0f5c3547fc993a4",
-    FILM: "dfce76550e197f80891073f63f3ca71001cd311b674c70948008f173c9d9961d",
-}
+KONTROLSUM = "15c87295051ac13a7d2f8f6b4e2239443c3b0fc1c340653f8fd8353ffd232235"
 
 
 def byg(filer, ud):
-    for navn, kontrolsum in SUMMER.items():
-        if sha256((filer / navn).read_bytes()).hexdigest() != kontrolsum:
-            raise SystemExit(f"Forkert SHA-256 for {navn}. Tjek versionen inden udgivelse.")
+    if sha256((filer / SPIL).read_bytes()).hexdigest() != KONTROLSUM:
+        raise SystemExit(f"Forkert SHA-256 for {SPIL}. Tjek versionen inden udgivelse.")
 
+    intro = ROD / "riget/intro"
+    ikoner = ROD / "grafik/spilikon"
     ud.mkdir(parents=True)
-    for navn in ("index.html", "side.css", "side.js", "intro.webm"):
+    html = (SIDE / "index.html").read_text()
+    (ud / "index.html").write_text(html.replace("@@afspiller@@", (intro / "afspiller.html").read_text()))
+    for navn in ("side.css", "side.js"):
         copyfile(SIDE / navn, ud / navn)
     copytree(SIDE / "billeder", ud / "billeder")
-    for navn in ("baeltet.webp", "cinzel.woff2", "OFL.md"):
-        copyfile(ROD / "riget/intro" / navn, ud / navn)
+    for navn in ("baeltet.webp", "cinzel.woff2", "OFL.md", "bro.bin", "bro.js", "scene.js", "fortaeller.mp3"):
+        copyfile(intro / navn, ud / navn)
+    for navn in ("film.js", "lydvalg.js"):
+        copyfile(ROD / "riget/web" / navn, ud / navn)
+    for navn in ("kyst.mp3", "aarer.mp3"):
+        copyfile(ROD / "riget/assets/lyd" / navn, ud / navn)
     for navn in ("32.png", "180.png", "Danernes-Tidsalder.png"):
-        copyfile(ROD / "grafik/spilikon" / navn, ud / navn)
-    copyfile(ROD / "riget/assets/lyd/kyst.mp3", ud / "kyst.mp3")
-    copyfile(filer / FILM, ud / FILM)
-    (ud / "spil").mkdir()
+        copyfile(ikoner / navn, ud / navn)
+    spil = ud / "spil"
+    spil.mkdir()
+    copyfile(SIDE / "manifest.webmanifest", spil / "manifest.webmanifest")
+    for navn in ("180.png", "192.png", "Danernes-Tidsalder.png"):
+        copyfile(ikoner / navn, spil / ("512.png" if navn == "Danernes-Tidsalder.png" else navn))
     with ZipFile(filer / SPIL) as pakke:
-        (ud / "spil/index.html").write_bytes(pakke.read("Danernes-Tidsalder.html"))
+        spilfil = pakke.read("Danernes-Tidsalder.html")
+        for navn in ("film.js", "lydvalg.js", "scene.js", "bro.js", "afspiller.html"):
+            sti = intro / navn if navn == "afspiller.html" else ud / navn
+            if sti.read_bytes() not in spilfil:
+                raise SystemExit(f"{navn} afviger fra spilpakken.")
+        (spil / "index.html").write_bytes(spilfil)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("filer", type=Path, help="Mappe med udgivelsens spilpakke og film.")
+    parser.add_argument("filer", type=Path, help="Mappe med udgivelsens spilpakke.")
     parser.add_argument("ud", type=Path, help="Ny mappe til det færdige websted.")
     args = parser.parse_args()
     byg(args.filer, args.ud)

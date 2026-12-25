@@ -508,7 +508,7 @@ const fyn7 = (() => {
       v.m8 ? rival8.titel : 'Felttoget om Fyn',
       rad(sted, v.m8 ? v.m8.antal + ' af 4 byer' : v.fyn + ' af 3 byer') +
         '<p>Uret står stille. Gemmer du nu, følger kun udførte ordrer med. Du har én lokal gemmeplads.</p><div class="starter">' +
-        plan85.menu +
+        plan85.menu + skaerm86.knap() +
         (v.m8 ? knap('lyd', 'Lyd og bevægelse', 'Styr lyde og animationer') : '') +
         (v.m8 && !plan85.antal && !v.slut && !v.rapport
           ? knap('oev', 'Lær at spille', 'Dit felttog venter her') : '') +

@@ -552,7 +552,7 @@ function menu() {
   if (dyst) return dystMenu();
   vis(
     'Danernes Tidsalder',
-    '<p>Du er i gang med Saml Danmark. Kortet venter, mens du spiller Hold Helsingør. Slaget slutter, når du går tilbage til Danmarkskortet. Lukker du filen, forsvinder den igangværende kamp.</p>',
+    '<p>Du er i gang med Saml Danmark. Kortet venter, mens du spiller Hold Helsingør. Slaget slutter, når du går tilbage til Danmarkskortet. Lukker du filen, forsvinder den igangværende kamp.</p>' + skaerm86.knap(),
     [
       ['Fortsæt på Danmarkskortet', null, visning.antal + '/18 byer', 'guld'],
       ['Ny kamp · Vælg hersker', vaelgStart, '10 hjemsteder'],

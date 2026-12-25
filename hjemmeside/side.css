@@ -195,7 +195,7 @@ h1 span { display: block }
   color: var(--guld);
 }
 .udgave { padding: .8em 0; font-size: .72rem; color: #edd7b0 }
-#hav, #menu, dialog button {
+#hav, #menu, dialog button[autofocus] {
   border: 1px solid #dcb5779c;
   border-radius: 50%;
   color: var(--guld);
@@ -204,8 +204,8 @@ h1 span { display: block }
   background: #07151eca;
   place-items: center;
 }
-#hav, dialog button { display: grid }
-#hav:hover, #hav[aria-pressed=true], #menu:hover, dialog button:hover { color: #fff6d7; background: #29444f }
+#hav, dialog button[autofocus] { display: grid }
+#hav:hover, #hav[aria-pressed=true], #menu:hover, dialog button[autofocus]:hover { color: #fff6d7; background: #29444f }
 .deling {
   position: relative;
   height: 1px;
@@ -341,14 +341,56 @@ figcaption { margin-top: 26px; text-align: center }
 dialog { background: transparent; padding: 0; border: 0; overflow: visible; max-width: 94%; max-height: 100% }
 dialog::backdrop { background: #010a10f0 }
 .indhold { width: fit-content; display: grid; justify-items: end; gap: 10px; padding-block: 6px }
-.indhold img, video {
+.indhold img {
   display: block;
   max-width: 92vw;
   max-height: calc(100dvh - 112px);
   border: 1px solid var(--rand);
   box-shadow: 0 0 55px #0009;
 }
-video { width: min(1160px, 92vw); aspect-ratio: 16/9; background: #03101b }
+#film86 {
+  position: relative;
+  width: min(1160px, 92vw, (100dvh - 118px) * 16 / 9);
+  color: var(--elfenben);
+  box-shadow: 0 0 55px #0009;
+  background: #03101b;
+}
+#rejse86 { width: 100%; height: auto; display: block }
+#tekst86 {
+  position: absolute;
+  bottom: 58px;
+  inset-inline: 3%;
+  text-align: center;
+  font: 600 clamp(14px, min(2.7vw, 3.9dvh), 32px)/1.5 Georgia, serif;
+  text-shadow: 0 2px 4px #000;
+}
+#tekst86 span {
+  padding: .2em .5em;
+  background: #061423e0;
+  box-decoration-break: clone;
+}
+#afspil86 {
+  display: flex;
+  gap: 5px;
+  padding: 5px 0;
+  font-size: clamp(12px, 2.8vw, 15px);
+}
+#afspil86 button {
+  min-height: 36px;
+  padding: .3em clamp(6px, 2vw, 15px);
+  color: var(--elfenben);
+  border: 1px solid var(--rand);
+  background: #122734;
+  border-radius: 3px;
+}
+#afspil86 button:is(:hover, [aria-pressed=true]) { color: var(--guld); border-color: var(--guld) }
+#spring86 { margin-left: auto }
+#forloeb86 { height: 4px; width: 100%; display: block; accent-color: var(--guld) }
+#venter { padding: 1em; color: var(--guld) }
+@media (orientation: landscape) and (max-height: 500px) {
+  #film86 { width: min(100vw - 120px, (100dvh - 62px) * 16 / 9) }
+  .indhold:has(#film86:not([hidden])) button[autofocus] { position: absolute; right: -52px; top: 6px }
+}
 body:has(dialog[open]) { overflow: hidden }
 @media (max-width: 1160px) {
   :root { --bred: 92% }

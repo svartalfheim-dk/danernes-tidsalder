@@ -5,7 +5,7 @@ const path = require('node:path');
 const original = path.join(__dirname, '../../kilder/grafik/DT-Spilikon.png');
 const gem = (navn, data) => writeFileSync(path.join(__dirname, navn), data);
 const png = new Map();
-for (const n of [16, 24, 32, 48, 64, 128, 180, 256, 512, 1024]) {
+for (const n of [16, 24, 32, 48, 64, 128, 180, 192, 256, 512, 1024]) {
   const data = execFileSync('ffmpeg', [
     '-v', 'error', '-i', original, '-vf', 'scale=' + n + ':' + n + ':flags=lanczos,format=rgba',
     '-frames:v', '1', '-c:v', 'png', '-f', 'image2pipe', 'pipe:1',
@@ -14,6 +14,7 @@ for (const n of [16, 24, 32, 48, 64, 128, 180, 256, 512, 1024]) {
 }
 gem('32.png', png.get(32));
 gem('180.png', png.get(180));
+gem('192.png', png.get(192));
 gem('Danernes-Tidsalder.png', png.get(512));
 
 // Hver ICNS-post har et firetegnsnavn og en længde inklusive de otte hovedbytes.

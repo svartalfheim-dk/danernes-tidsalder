@@ -128,12 +128,7 @@ const baelt86 = (() => {
     }
     if (t < 6.45) {
       kyst(c, a.kyst, t);
-      const n = Math.floor(20 * t),
-        flise = a.bro[Math.floor(n / 9)];
-      if (flise?.naturalWidth) {
-        const j = n % 9;
-        g.drawImage(flise, (j % 3) * 960, Math.floor(j / 3) * 324, 960, 324, 0, 360, 1600, 540);
-      }
+      if (t <= 4) a.bro?.(g, t);
     }
     g.save();
     g.scale(c.width / 1600, c.height / 900);

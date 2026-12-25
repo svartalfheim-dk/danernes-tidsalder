@@ -480,7 +480,7 @@ const vad6 = (() => {
     opslag(
       'Slaget ved vadet',
       '<p>Klokken er standset. Kun udførte ordrer gemmes.</p><div class="starter">' +
-        plan85.menu +
+        plan85.menu + skaerm86.knap() +
         knap('gem', 'Gem slag', 'På denne enhed', 'guld') +
         knap('download', 'Hent kopi', 'Gem som fil') +
         (gemt() ? knap('hent', 'Fortsæt gemt slag') : '') +

@@ -38,7 +38,7 @@
   position: fixed;
   inset: 0;
   width: 100%;
-  height: 100%;
+  height: 100dvh;
   max-width: none;
   max-height: none;
   overflow: hidden;
@@ -205,7 +205,7 @@
 .titelvalg86 {
   position: absolute;
   right: max(3.2vw, var(--side));
-  top: 4.7vh;
+  top: max(4.7dvh, var(--top));
   display: flex;
   gap: 0.45em;
 }
@@ -292,7 +292,7 @@
   left: max(3vw, var(--side));
   right: max(3vw, var(--side));
   gap: 0.5em;
-  bottom: 3.2vh;
+  bottom: max(3.2dvh, var(--bund));
 }
 #spring86 {
   margin-left: auto;
@@ -322,14 +322,14 @@
 }
 @media (max-height: 550px) {
   #port86 {
-    --bouton: clamp(34px, 9.5vh, 47px);
+    --bouton: clamp(34px, 9.5dvh, 47px);
     --gap: 6px;
-    --titre: 600 min(5.8vw, 9.5vh) / 0.99 Cinzel, Georgia, serif;
+    --titre: 600 min(5.8vw, 9.5dvh) / 0.99 Cinzel, Georgia, serif;
   }
   .startvalg86 {
     left: max(5vw, var(--side));
     width: 40vw;
-    top: 47.5%;
+    top: calc(47.5% + (var(--top) - var(--bund)) / 2);
   }
   #port86 .segl86 {
     height: 6.3vh;
@@ -351,7 +351,7 @@
     gap: 0.29em;
   }
   .felttekst86 {
-    bottom: 4.5vh;
+    bottom: max(4.5dvh, var(--bund));
     max-width: 46vw;
     right: max(4vw, var(--side));
   }
@@ -386,10 +386,10 @@
       linear-gradient(0deg, #03101af5 0%, #030f199b 25%, transparent 47%);
   }
   .titelvalg86 {
-    top: 4vh;
+    top: max(4dvh, var(--top));
   }
   #tekst86 {
-    bottom: 18%;
+    bottom: max(18%, calc(38px + var(--bund)));
   }
 }
 @media (max-height: 365px) {
@@ -397,9 +397,17 @@
     display: none;
   }
   .startvalg86 {
-    top: 50%;
+    top: calc(50% + (var(--top) - var(--bund)) / 2);
   }
   #port86:has(#fortsaet8) .segl86 {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  #port86 .titelvalg86 button {
+    padding-inline: 0.55em;
+  }
+  #indstil86 svg {
     display: none;
   }
 }
@@ -419,14 +427,14 @@
   padding-top: var(--guide);
 }
 .traener86 main {
-  height: calc(100dvh - var(--h) - var(--guide));
+  height: calc(100dvh - var(--top) - var(--h) - var(--guide));
 }
 .traener86 #vad6 {
-  top: var(--guide);
+  top: calc(var(--top) + var(--guide));
 }
 #guide86 {
   position: fixed;
-  top: 0;
+  top: var(--top);
   left: 0;
   right: 0;
   z-index: 6;

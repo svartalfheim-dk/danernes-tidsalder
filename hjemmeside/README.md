@@ -2,11 +2,9 @@
 
 ## Krav og afgrænsning
 
-Fra forsiden skal spilleren kunne åbne den udgivne M8.6 i browseren, se introfilmen og hente de to spilpakker eller ikonet. Siden må gerne læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil skal følge med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
+Fra forsiden kan spilleren åbne M8.6 i browseren, se introen og hente spilpakkerne eller ikonet. Siden kan læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil følger med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
 
-## Prøver og modprøver
-
-Kontrollér en frisk hentning af udgivelsen mod kontrolsummerne, og sammenlign den udpakkede spilfil med `spil/index.html`. En forkert pakke eller film skal standse bygningen. Prøv forsiden fra undermappen `/danernes-tidsalder/` for at opdage links, der fejlagtigt regner med domænets rod. Afprøv menuen, film med lyd og lukning, tre øvelsesbilleder, download og spilstart. Vend telefonen til højformat midt i spillet og kontrollér, at den beder om bredformat.
+[Ønsket fra mobilprøven](../kilder/mobil-og-intro.md) beskriver, hvornår browseren behøver et tryk. Det er **spillets adresse** under `spil/`, man føjer til hjemmeskærmen. [Manifestet](manifest.webmanifest) åbner direkte i spillet og beder om fuldskærm og bredformat. Der er ingen tjeneste i baggrunden, som gemmer hele siden til offlinebrug. Brug den selvstændige HTML-fil til spil uden net.
 
 ## Byg fra projektroden
 
@@ -14,19 +12,26 @@ Hent M8.6 med GitHub CLI. Byg i en ny mappe, så tidligere filer ikke kan komme 
 
 ```sh
 mappe=$(mktemp -d)
-gh release download m8.6 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M86-spil.zip' --pattern 'Vejen-til-kronen.mp4'
+gh release download m8.6 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M86-spil.zip'
 python3 hjemmeside/byg.py "$mappe/filer" "$mappe/web/danernes-tidsalder"
-python3 -m http.server 8080 --bind 127.0.0.1 --directory "$mappe/web"
+python3 -m http.server 8786 --bind 127.0.0.1 --directory "$mappe/web"
 ```
 
-Åbn [den lokale forside](http://127.0.0.1:8080/danernes-tidsalder/). [Arbejdsgangen](../.github/workflows/hjemmeside.yml) bruger kun offentliggjorte spilfiler. Ved en ny udgivelse skal version, kontrolsummer, links og filstørrelser i siden, byggefilen og arbejdsgangen følges ad.
+Åbn [den lokale forside](http://127.0.0.1:8786/danernes-tidsalder/). [Arbejdsgangen](../.github/workflows/hjemmeside.yml) henter kun den udgivne spilpakke. Ved en ny udgivelse skal version, kontrolsum, links og filstørrelser i siden, byggefilen og arbejdsgangen følges ad. Forkert SHA-256 eller forskellig kode til introen i spil og på forside skal standse bygningen.
+
+## Afprøvning
+
+Kør i en ny terminal med Node, Playwright Core og tilhørende browsere. [Prøven](proeve.cjs) åbner spillet fra undermappen og kontrollerer blandt andet billeder, intro, lydstop, undertekster, reduceret bevægelse, skærmskift, ikoner og første levering. Kald efter videofiler tæller som fejl. [Mobilprøven](../riget/tests/mobil.cjs) bruger Chromium med emuleret skærm. Kør også den [fysiske prøve](../kilder/mobil-og-intro.md#på-en-telefon) ved adgang til en telefon.
+
+```sh
+node hjemmeside/proeve.cjs
+BROWSER=firefox node hjemmeside/proeve.cjs
+BROWSER=webkit node hjemmeside/proeve.cjs
+node riget/tests/mobil.cjs http://127.0.0.1:8786/danernes-tidsalder/spil/
+```
 
 ## Billedkilder
 
-Browseren kan afspille enten WebM eller MP4. Begge har dansk tale og undertekster. Lav webudgaven af en ny film fra den kontrollerede original.
+**Se intro** åbner spillets [afspiller](../riget/web/film.js) og [scene](../riget/intro/scene.js). Kun dette valg henter model, kort og tale. Den oprindelige MP4 kan stadig hentes i udgivelsen. Ingen videofil indgår i webstedet.
 
-```sh
-ffmpeg -i "$mappe/filer/Vejen-til-kronen.mp4" -c:v libvpx-vp9 -b:v 0 -crf 31 -row-mt 1 -cpu-used 3 -threads 10 -tile-columns 2 -c:a libopus -b:a 112k -map_metadata -1 hjemmeside/intro.webm
-```
-
-Spillets [startscene](../riget/intro/README.md), [ikon](../kilder/grafik/spilikon.md) og lyden fra kysten genbruges. Bygninger og skibe er brikker fra `riget/assets/steder.png` og `helsingoer/assets/skibe.png`. Skærmbillederne i guiden er fra [spilstartprøven](../riget/tests/spilstart.cjs) i Chromium ved 1440 × 900. Motiverne viser Fredericia, planen ved vagtstuen og varslet fra Kolding.
+Kortet i `billeder/kort.webp` kommer fra spillets eget terræn uden hære og felttogsdata. Når terrænet ændres, kan du gendanne det med `node hjemmeside/kort.cjs` efter et lokalt spilbyg. Bygninger og skibe er brikker fra `riget/assets/steder.png` og `helsingoer/assets/skibe.png`. Skærmbillederne i guiden er fra [spilstartprøven](../riget/tests/spilstart.cjs) i Chromium ved 1440 × 900. Motiverne viser Fredericia, planen ved vagtstuen og varslet fra Kolding. [Ikonet](../kilder/grafik/spilikon.md) følger med i størrelser til fanen og hjemmeskærmen.

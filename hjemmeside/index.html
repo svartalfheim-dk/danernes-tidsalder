@@ -16,8 +16,12 @@
   <link rel="apple-touch-icon" sizes="180x180" href="180.png">
   <link rel="preload" href="cinzel.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="baeltet.webp" as="image">
-  <link rel="stylesheet" href="side.css">
-  <script defer src="side.js"></script>
+  <link rel="stylesheet" href="side.css?v=86b">
+  <script defer src="bro.js"></script>
+  <script defer src="scene.js"></script>
+  <script defer src="lydvalg.js"></script>
+  <script defer src="film.js"></script>
+  <script defer src="side.js?v=86b"></script>
 </head>
 <body>
   <svg aria-hidden="true" width="0" height="0" class="symboler" xmlns="http://www.w3.org/2000/svg">
@@ -65,9 +69,9 @@
           <p class="motto">Ét land. Mange herskere. Én krone.</p>
           <div class="valg">
             <a class="knap roed" href="spil/"><svg aria-hidden="true"><use href="#svaerd"/></svg>Spil i browseren</a>
-            <a class="knap film" id="intro" href="Vejen-til-kronen.mp4">
-              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="m10 7.5 7 4.5-7 4.5z"/></svg>Se introfilm
-            </a>
+            <button class="knap film" id="intro" aria-haspopup="dialog">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="m10 7.5 7 4.5-7 4.5z"/></svg>Se intro
+            </button>
           </div>
         </div>
         <div class="vandlinje">
@@ -141,17 +145,18 @@
         <div class="filer">
           <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip">
             <svg aria-hidden="true"><use href="#hent"/></svg>
-            <span>Spillet <small>Dansk intro, tre øvelser og spilikon</small></span><b>ZIP · 26 MB</b>
+            <span>Spillet <small>Dansk intro, tre øvelser og spilikon</small></span><b>ZIP · 25 MB</b>
           </a>
           <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip">
             <svg aria-hidden="true"><use href="#hent"/></svg>
-            <span>Hele pakken <small>Også to selvstændige baner, syv gemte stillinger og filmen</small></span><b>ZIP · 62 MB</b>
+            <span>Hele pakken <small>Også to selvstændige baner, syv gemte stillinger og den oprindelige film</small></span><b>ZIP · 62 MB</b>
           </a>
           <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-spilikon.zip">
             <svg aria-hidden="true"><use href="#hent"/></svg>
             <span>Spilikonet <small>Mac, Windows og PNG i original størrelse</small></span><b>ZIP · 6,7 MB</b>
           </a>
         </div>
+        <p class="gem">På telefonen kan du dreje skærmen og trykke på <strong>Fuldskærm</strong> i spillet. På iPhone kan du åbne <a href="spil/"><strong>spillet</strong></a> i Safari og vælge <strong>Del → Føj til hjemmeskærm → Åbn som webapp</strong>.</p>
         <p class="gem">Vil du flytte en kamp fra browseren? Vælg <strong>Menu → Hent kopi</strong> i spillet og brug <strong>Åbn spilfil</strong> i den nye udgave.</p>
       </div>
     </section>
@@ -165,15 +170,12 @@
     </div>
   </footer>
 
-  <dialog id="fremviser" aria-label="Introfilm">
+  <dialog id="fremviser" aria-label="Vejen til kronen">
     <div class="indhold">
       <button aria-label="Luk" autofocus><svg aria-hidden="true"><use href="#kryds"/></svg></button>
-      <video hidden preload="none" playsinline controls aria-label="Vejen til kronen. 18 sekunder med dansk tale og indbrændte undertekster.">
-        <source src="intro.webm" type="video/webm">
-        <source src="Vejen-til-kronen.mp4" type="video/mp4">
-      </video>
+      <p hidden id="venter" role="status">Gør Lillebælt klar …</p>
+      @@afspiller@@
       <img hidden alt="">
-      <a class="mere" href="Vejen-til-kronen.mp4" download>Hent introfilm · MP4 <svg aria-hidden="true"><use href="#hent"/></svg></a>
     </div>
   </dialog>
 </body>

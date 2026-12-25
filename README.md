@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/spil/"><img src=".github/spil.svg" alt="Spil i browseren" width="221" height="50"></a>
   &nbsp;
-  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip"><img src=".github/hent.svg" alt="Hent spillet som ZIP på 26 MB" width="221" height="50"></a>
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip"><img src=".github/hent.svg" alt="Hent spillet som ZIP på 25 MB" width="221" height="50"></a>
 </p>
 
 <p align="center">
@@ -30,13 +30,19 @@ Du har Fredericia og Kolding. På den anden side af Lillebælt ligger Middelfart
 | :---: | :---: | :---: |
 | ![En bonde går til skoven](hjemmeside/billeder/bonde.webp) | ![En kriger bestilles på pause](hjemmeside/billeder/plan.webp) | ![Et angreb truer Kolding](hjemmeside/billeder/kolding.webp) |
 
+### På telefonen
+
+Drej skærmen på langs. Hvis bjælkerne bliver stående, kan du trykke på **Fuldskærm**. På iPhone kan du åbne [spillet](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/) i Safari og vælge **Del → Føj til hjemmeskærm → Åbn som webapp**. [Læs om fuldskærm og gemte spil](riget/vejen-til-kronen.md#spil-i-fuldskærm-på-telefonen).
+
+Spillet og hjemmesiden tegner nu [introen i kode](riget/intro/README.md) med dansk tale, undertekster og anløbsbroen i 3D.
+
 ### Spil offline på Mac, pc, tablet eller telefon
 
-Pak [spillet med ikoner (26 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren i bredformat. På Mac kan du bruge **Åbn med → Safari** i Finder. [Hele pakken (62 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip) indeholder også syv gemte stillinger, to selvstændige baner og introfilmen.
+Pak [spillet med ikoner (25 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren i bredformat. På Mac kan du bruge **Åbn med → Safari** i Finder. [Hele pakken (62 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip) indeholder også syv gemte stillinger, to selvstændige baner og introfilmen.
 
 Gem et felttog i browseren, eller vælg **Menu → Hent kopi** for at flytte en kamp. Brug **Åbn spilfil** på den nye enhed.
 
-[Introfilm med dansk tale](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Vejen-til-kronen.mp4) · [Spilikon til Mac, Windows og Linux](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-spilikon.zip) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
+[Den oprindelige intro som MP4](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Vejen-til-kronen.mp4) · [Spilikon til Mac, Windows og Linux](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-spilikon.zip) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
 
 ### Udforsk spillet
 

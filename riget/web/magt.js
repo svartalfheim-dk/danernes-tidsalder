@@ -969,6 +969,7 @@ function dystMenu() {
     '<p>Du kan gemme én kamp i browseren. Hent en kopi, hvis du vil flytte den til en anden enhed.</p>' +
       '<div class="starter">' +
       valgknap('tilkort', 'Fortsæt', ur(dyst.tid), 'play', 'guld') +
+      skaerm86.knap() +
       valgknap('gem', 'Gem kamp', 'På denne enhed', 'book', '', 'gem') +
       (gem ? valgknap('hent', 'Indlæs kamp', 'Seneste gemte spil', 'returikon', '', 'hent') : '') +
       valgknap('download', 'Hent kopi', 'Gem som fil', 'flag', '', 'download') +

@@ -1,6 +1,6 @@
 # Hvem vogter Kolding?
 
-Introduktionen til Vejen til kronen er en fiktiv situation fra spillet. Den bruger ét forløb til filmen og den valgfrie scene i browseren. Titelskærmens skib og lys over vandet er en ny illustration skabt med OpenAI ImageGen til M8.6. Ingen historisk begivenhed dateres ud fra illustrationen.
+Introduktionen til Vejen til kronen er en fiktiv situation fra spillet. Spillet og hjemmesiden bruger samme afspiller, JavaScript og tidslinje. Browseren tegner hvert billede undervejs. Den valgfrie MP4 i udgivelsen bevarer den oprindelige film. Titelskærmens skib og lys over vandet er en ny illustration skabt med OpenAI ImageGen til M8.6. Ingen historisk begivenhed dateres ud fra illustrationen.
 
 ## Billeder og tale
 
@@ -18,7 +18,7 @@ Lydene [kyst](../assets/lyd/kyst.mp3) og [årer](../assets/lyd/aarer.mp3) kommer
 
 ## Fra kilde til levering
 
-1. [Anløbsbroen](../../grafik/proever/bro/Anloebsbro.glb) er en eksport fra [SolidCraft](../../grafik/proever/bro/Anloebsbro.sc). Ved en ny billedserie renderer `bash riget/intro/bro.sh` den uændrede model i Blender med [kameraet](kamera.py) og spillets eksisterende lys. 81 billeder pakket i ni gennemsigtige WebP-ark afspilles med 20 billeder i sekundet. Kameraet er forbi broen, før kortet toner frem.
+1. Kør `python3 riget/intro/bro.py` ved ændring af [SolidCraft-modellen](../../grafik/proever/bro/Anloebsbro.sc). [Eksporten](bro.py) bruger SolidCraft CLI og pakker modellens 7.072 trekanter i [bro.bin](bro.bin). De første fire bytes er antallet af hjørner. Hvert hjørne består af tre mm-koordinater (16 bit), tre normalkomponenter og tre farvekanaler (8 bit). Derefter følger trekantindeks på 16 bit. [WebGL](bro.js) beregner perspektiv og lys ved afspilning. Uden 3D ses kysten med fugle og lys. De ni WebP-ark med de 81 oprindelige billeder hører til arkivet og [kontrolsummerne](../../udvikling/m86/intro.json). De indgår hverken i spilbygningen, på hjemmesiden eller i nye eksporter.
 2. [Kystillustrationen](baeltet.webp), spillets egne bybrikker og allerede byggede kort genbruges. [Cinzel](cinzel.woff2) kommer fra Fontsource under [SIL Open Font License](OFL.md). Spillets [bygger](../byg.py) indlejrer også licensen. Et almindeligt spilbyg kræver hverken Blender, HyperFrames eller ElevenLabs.
 3. [Eksporten](film.cjs) læser det færdige kort fra den lokale spilfil med Playwright. Den lægger scenen, seks lydklip, skrifttype og billedfiler i en selvstændig HyperFrames-mappe. FFmpeg klipper først i optagelsen og sætter hvert klips tid til nul før lydens korte ind- og udtoning. Brug Node med Playwright Core, Chromium, GSAP 3.14.2, FFmpeg og HyperFrames 0.10.71.
 4. Afprøv en hel afspilning med tale. Kontrollér bynavne ved alle tre kamerastop og lyt til hver replik i eksporten. I spillet kan undertekster og bevægelse ændres, og scenen kan afbrydes. MP4-filen har faste danske undertekster.

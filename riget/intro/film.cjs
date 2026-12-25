@@ -11,7 +11,7 @@ const fil = (navn) => path.join(ud, navn);
 async function klargoer() {
   fs.mkdirSync(fil('assets'), { recursive: true });
   fs.copyFileSync(require.resolve('gsap/dist/gsap.min.js'), fil('assets/gsap.min.js'));
-  for (const navn of fs.readdirSync(__dirname).filter((n) => /\.(webp|woff2|mp3|md|txt|json|js)$/.test(n)))
+  for (const navn of fs.readdirSync(__dirname).filter((n) => !/^bro\d/.test(n) && /\.(webp|woff2|mp3|md|txt|json|js)$/.test(n)))
     fs.copyFileSync(path.join(__dirname, navn), fil('assets/' + navn));
   fs.copyFileSync(path.join(riget, 'assets', 'steder.png'), fil('assets/steder.png'));
   const browser = await chromium.launch();
@@ -73,12 +73,13 @@ body{margin:0;background:#06151a}
 ${klip.join('\n')}
 </main>
 <script src="assets/gsap.min.js"></script>
+<script src="assets/bro.js"></script>
 <script src="assets/scene.js"></script>
 <script>
 const c=document.getElementById('billede'),lag=document.createElement('canvas');
 lag.width=1600;lag.height=900;
 const hent=(navn)=>{const a=new Image();a.src='assets/'+navn;return a;};
-const a={lag,kyst:hent('baeltet.webp'),steder:hent('steder.png'),kort:hent('kort.png'),bro:Array.from({length:9},(_,i)=>hent('bro'+i+'.webp'))};
+const a={lag,kyst:hent('baeltet.webp'),steder:hent('steder.png'),kort:hent('kort.png'),bro:anloebsbro(Uint8Array.from(atob('${fs.readFileSync(path.join(__dirname, 'bro.bin')).toString('base64')}'),c=>c.charCodeAt(0)).buffer)};
 let tidspunkt=0;
 function tegn(t) {
   baelt86.tegn(c,t,a);
@@ -91,7 +92,7 @@ function tegn(t) {
   g.fillStyle='#fff7e2';g.fillText(linje[2],800,823);g.restore();
 }
 window.__hf??={};window.__hf.buildReady??={};
-const klar=window.__hf.buildReady.kort=Promise.all([document.fonts.load('600 53px Cinzel'),...[a.kyst,a.steder,a.kort,...a.bro].map(i=>i.decode())]).then(()=>tegn(tidspunkt));
+const klar=window.__hf.buildReady.kort=Promise.all([document.fonts.load('600 53px Cinzel'),...[a.kyst,a.steder,a.kort].map(i=>i.decode())]).then(()=>tegn(tidspunkt));
 window.__timelines??={};
 klar.then(()=>{
   const scene={tid:0};

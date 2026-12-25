@@ -82,10 +82,12 @@ def byg(maal, offline, bindgen):
         html = html.replace("@@licens@@", (intro / "OFL.md").read_text())
         html = html.replace("@@scene@@", (intro / "scene.js").read_text())
         html = html.replace("@@stemme@@", kod(intro / "fortaeller.mp3"))
-        html = html.replace("@@kaj@@", ",".join("'" + kod(intro / f"bro{i}.webp") + "'" for i in range(9)))
+        html = html.replace("@@afspiller@@", (intro / "afspiller.html").read_text())
+        html = html.replace("@@bro@@", (intro / "bro.js").read_text())
+        html = html.replace("@@kaj@@", kod(intro / "bro.bin"))
         html = html.replace("@@BINDGEN@@", (d / "danmarkskort.js").read_text(encoding="utf-8"))
         html = html.replace("@@WASM@@", kod(d / "danmarkskort_bg.wasm"))
-        for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler", "liv", "figurer", "start", "film", "oevelser"):
+        for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler", "lydvalg", "liv", "figurer", "skaerm", "start", "film", "oevelser"):
             html = html.replace("@@" + modul + "@@", (WEB / (modul + ".js")).read_text(encoding="utf-8"))
         lyd = ROD / "assets" / "lyd"
         klip = ["kyst", "aarer", "horn", "hug1", "hug2", "ja", "nej", "jern", "pil"]

@@ -2,6 +2,14 @@
 
 Åbn **Danernes-Tidsalder.html** i en browser. Brug bredformat på pc, tablet og telefon. Vælg **Se intro og begynd** for at tage turen fra anløbsbroen over Lillebælt til din første ordre i Fredericia. Du kan spille uden internet. Hvis din filapp kun viser en forhåndsvisning, så åbn filen i en browser med JavaScript og WebAssembly.
 
+## Spil i fuldskærm på telefonen
+
+Drej telefonen på langs. Hvis browserens bjælker bliver stående, så tryk på **Fuldskærm** på titelskærmen eller i **Menu**. Du kan også trykke på **Fuldskærm** inden du drejer. Du kommer tilbage med **Forlad fuldskærm**. Viser spillet **Mere plads**, kan browseren ikke skifte til fuldskærm direkte.
+
+På iPhone kan du åbne [selve spillet](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/) i Safari og vælge **Del → Føj til hjemmeskærm → Åbn som webapp**. Start derefter fra langskibet på hjemmeskærmen. [Apple viser trinnene](https://support.apple.com/da-dk/guide/iphone/iph42ab2f3a7/ios). På Android kan du vælge **Installer app** eller **Føj til startskærm**, hvis browseren tilbyder det. Brug **Menu → Hent kopi** inden skift, da appen kan have sin egen gemmeplads.
+
+**Se intro og begynd** tegner turen over Lillebælt direkte i browseren med spillets egne billeder og lyde. Har enheden slået 3D fra, begynder rejsen ved kysten. Du kommer til samme øvelse i Fredericia.
+
 ## Dit første besøg
 
 | Dit valg | Det sker |
@@ -47,6 +55,7 @@ Brug værktøjerne i [byggevejledningen](striden-om-lillebaelt.md). Fra projektr
 python3 riget/byg.py
 node riget/tests/spilstart.cjs
 node riget/tests/startfejl.cjs
+node riget/tests/mobil.cjs
 BROWSER=firefox node riget/tests/spilstart.cjs
 BROWSER=webkit node riget/tests/spilstart.cjs
 ```

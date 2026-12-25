@@ -16,7 +16,7 @@
   --streg: 1px solid #bc9159;
   --str: clamp(38px, 3vw, 54px);
   position: fixed;
-  inset: 0;
+  inset: var(--top) 0 0;
   z-index: 5;
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(282px, 22.5vw, 392px);
@@ -136,7 +136,7 @@
   left: 50%;
   transform: translateX(-50%);
   text-align: center;
-  bottom: var(--afstand);
+  bottom: max(var(--bund), var(--afstand));
   width: max-content;
   max-width: 65%;
   border-radius: 4px;
@@ -145,7 +145,7 @@
 }
 #svar6 {
   pointer-events: none;
-  bottom: calc(var(--afstand) + var(--str) + 0.55em);
+  bottom: calc(max(var(--bund), var(--afstand)) + var(--str) + 0.55em);
 }
 #fort6 {
   left: auto;
@@ -154,6 +154,7 @@
 }
 #side6 {
   min-height: 0;
+  padding-bottom: var(--bund);
   display: flex;
   flex-direction: column;
   border-left: var(--streg);
@@ -436,16 +437,16 @@ button[data-vad].guld small {
     font-size: 10px;
   }
   #fort6 {
-    bottom: 42px;
+    bottom: calc(37px + max(5px, var(--bund)));
   }
   #svar6 {
-    bottom: 78px;
+    bottom: calc(73px + max(5px, var(--bund)));
   }
 }
 
 #mini6 {
   position: absolute;
-  bottom: var(--afstand);
+  bottom: max(var(--bund), var(--afstand));
   right: var(--afstand);
   width: clamp(95px, 16%, 205px);
   height: auto;
@@ -456,7 +457,7 @@ button[data-vad].guld small {
   touch-action: none;
 }
 #mark6:has(#fort6:not([hidden])) #mini6 {
-  bottom: calc(var(--afstand) + var(--str) + 0.75em);
+  bottom: calc(max(var(--bund), var(--afstand)) + var(--str) + 0.75em);
 }
 @media (max-width: 710px) {
   #mini6 {
