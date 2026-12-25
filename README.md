@@ -1,8 +1,14 @@
+<img src="grafik/spilikon/180.png" alt="" width="80" align="right">
+
 # Danernes Tidsalder
 
 **[Hent spillet til Mac og pc (ZIP, 21 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip)** · [Hele spilpakken med syv gemte stillinger](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip) · [Hent introfilmen](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Vejen-til-kronen.mp4)
 
 **[M8.6 · Vejen til kronen](riget/vejen-til-kronen.md)** kan spilles offline. Pak ZIP-filen ud, og åbn `Danernes-Tidsalder.html` i en browser i bredformat. Vælg **Se intro og begynd** for at give din første ordre i Fredericia, eller **Spil nu** for at gå direkte til felttoget.
+
+**[Spilikon til Mac](grafik/spilikon/Danernes-Tidsalder.icns)** · [Windows](grafik/spilikon/Danernes-Tidsalder.ico) · [PNG](grafik/spilikon/Danernes-Tidsalder.png) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
+
+Ikonet er tilføjet efter udgivelsen af M8.6. [Byg fra kildekoden](riget/README.md#byg-fra-projektroden) for at få den samlede ZIP med ikonet i browserfanen, på indlæsningsskærmen og som separate filer.
 
 ![Startskærmen med skibet på Lillebælt og valgene Lær at spille og Spil nu](.github/spilstart.png)
 

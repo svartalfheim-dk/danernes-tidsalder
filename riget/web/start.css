@@ -10,6 +10,14 @@
   z-index: 7;
   color: #e3c18a;
 }
+#venter img {
+  display: block;
+  width: min(112px, 22vmin);
+  height: auto;
+  margin: 0 auto min(3vh, 20px);
+  border-radius: 22%;
+  box-shadow: 0 0 0 1px #e3c18a65, 0 8px 24px #020e1870;
+}
 #venter em {
   font:
     600 min(6vw, 44px) Cinzel,

@@ -49,6 +49,8 @@ python3 riget/byg.py
 
 Byggeren lægger den selvstændige fil i `riget/dist/Danernes-Tidsalder.html`. Med fyldt Cargo-cache kan du bruge `--offline`. Med `--bindgen` kan du angive en anden sti til samme værktøjsversion. Den bygger også Hold Helsingør direkte fra kildekoden.
 
+`riget/dist/Danernes-Tidsalder.zip` indeholder samme spilfil og [ikoner til Mac, Windows og Linux](../grafik/spilikon/Brug-ikonet.md). Ikonerne til fanen og indlæsningen ligger inde i HTML-filen. Med `--ud FIL` får du kun den selvstændige spilfil. [Motiv og eksport](../kilder/grafik/spilikon.md) beskriver, hvordan billedfilerne er lavet.
+
 ## Gentag prøverne
 
 [Afgrænsning](proeve.md) · [Spilkontrol](../kontrol/danmarkskort.md) · [Spilleregler](../regler/spilleregler.md)
@@ -57,6 +59,7 @@ Byggeren lægger den selvstændige fil i `riget/dist/Danernes-Tidsalder.html`. M
 cargo fmt --manifest-path riget/Cargo.toml --check
 cargo clippy --locked --all-targets --manifest-path riget/Cargo.toml -- -D warnings
 cargo test --locked --manifest-path riget/Cargo.toml
+python3 riget/tests/spilikon.py
 npm install --prefix sydhavn/target/klienttest playwright-core@1.62.1
 sydhavn/target/klienttest/node_modules/.bin/playwright-core install chromium
 NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/browser.cjs

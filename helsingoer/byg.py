@@ -54,6 +54,8 @@ def byg(maal, offline, bindgen):
         for modul in ("kort", "spil"):
             html = html.replace("@@" + modul + "@@", (WEB / (modul + ".js")).read_text(encoding="utf-8"))
         billeder = {
+            "fane": ROD.parent / "grafik/spilikon/32.png",
+            "beroring": ROD.parent / "grafik/spilikon/180.png",
             "kort": ROD / "assets/sundet.png",
             "skibe": ROD / "assets/skibe.png",
             "ikon": ROD / "assets/udstyr.png",

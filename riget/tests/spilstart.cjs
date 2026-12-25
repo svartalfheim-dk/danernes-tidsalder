@@ -83,6 +83,14 @@ async function proeve(b, w, h) {
     await p.clock.pauseAt(new Date('2026-01-03T02:00:02Z'));
     await p.goto(url);
     await p.waitForSelector('#venter', { state: 'hidden' });
+    const ikoner = await p.evaluate(async () => {
+      const fane = new Image();
+      fane.src = document.querySelector('link[rel="icon"]').href;
+      const maerke = document.querySelector('#venter img');
+      await Promise.all([fane.decode(), maerke.decode()]);
+      return [fane.naturalWidth, fane.naturalHeight, maerke.naturalWidth, maerke.naturalHeight];
+    });
+    assert.deepEqual(ikoner, [32, 32, 180, 180]);
     assert.ok(await p.isVisible('#vend'));
     await vend();
     await vend(false);

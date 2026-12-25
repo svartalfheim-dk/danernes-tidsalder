@@ -7,14 +7,32 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from zipfile import ZIP_DEFLATED, ZipFile
 
 ROD = Path(__file__).resolve().parent
 WEB = ROD / "web"
 SPIL = "Danernes-Tidsalder.html"
+IKON = ROD.parent / "grafik/spilikon"
 
 
 def kod(fil):
     return b64encode(fil.read_bytes()).decode("ascii")
+
+
+def pak_spil(spilfil):
+    """Pak kun spillet og de navngivne ikoner, aldrig gemninger fra dist."""
+    arkiv = spilfil.with_suffix(".zip")
+    filer = {spilfil.name: spilfil}
+    for navn in ("Danernes-Tidsalder.icns", "Danernes-Tidsalder.ico",
+                 "Danernes-Tidsalder.png", "Brug-ikonet.md"):
+        filer["Spilikon/" + navn] = IKON / navn
+    with TemporaryDirectory(dir=arkiv.parent) as mappe:
+        ny = Path(mappe) / arkiv.name
+        with ZipFile(ny, "w", compression=ZIP_DEFLATED) as pakke:
+            for navn, sti in filer.items():
+                pakke.write(sti, navn)
+        ny.replace(arkiv)
+    print(arkiv)
 
 
 def indlejret(kode):
@@ -89,6 +107,8 @@ def byg(maal, offline, bindgen):
                 tekst = tekst.replace(data, "BILLEDE-" + id_)
             html = html.replace("@@KAMP@@", b64encode(tekst.encode()).decode())
         billeder = {
+            "fane": IKON / "32.png",
+            "beroring": IKON / "180.png",
             "jord": ROD / "assets/jord.png",
             "kystland": kamp / "assets/sundet.png",
             "steder": ROD / "assets/steder.png",
@@ -108,9 +128,12 @@ def byg(maal, offline, bindgen):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ud", type=Path, default=ROD / "dist" / SPIL)
+    parser.add_argument("--ud", type=Path, help="Skriv kun HTML-filen på den angivne sti.")
     parser.add_argument("--offline", action="store_true")
     lokal = ROD.parent / "sydhavn" / "target/vaerktoej/bin/wasm-bindgen"
     parser.add_argument("--bindgen", default=str(lokal) if lokal.is_file() else "wasm-bindgen")
     args = parser.parse_args()
-    byg(args.ud.resolve(), args.offline, args.bindgen)
+    spilfil = args.ud.resolve() if args.ud else ROD / "dist" / SPIL
+    byg(spilfil, args.offline, args.bindgen)
+    if not args.ud:
+        pak_spil(spilfil)

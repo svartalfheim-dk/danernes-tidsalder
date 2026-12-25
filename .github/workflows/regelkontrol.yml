@@ -62,6 +62,7 @@ jobs:
           cargo clippy --locked --all-targets --manifest-path riget/Cargo.toml -- -D warnings
           cargo test --locked --manifest-path riget/Cargo.toml
           python3 riget/byg.py
+          python3 riget/tests/spilikon.py
           NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/browser.cjs
       - name: Afgør begge kyster og Rivaliserende kongeriger, og genindlæs en kamp
         run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/magt.cjs
