@@ -1,10 +1,10 @@
 # Danernes Tidsalder
 
-**M8.6 · [Vejen til kronen](riget/vejen-til-kronen.md)** er den aktuelle spilbare udgave. Åbn `Danernes-Tidsalder.html` i bredformat. **Se intro og begynd** fører fra Lillebælt til din første ordre. **Lær at spille** åbner tre øvelser. **Spil nu** begynder et frit felttog.
+**[Hent spillet til Mac og pc (ZIP, 21 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip)** · [Hele spilpakken med syv gemte stillinger](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip) · [Hent introfilmen](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Vejen-til-kronen.mp4)
 
-[Mål og PDD](udvikling/m86/README.md) · [Krav](regler/vejen-til-kronen.md) · [Film og ElevenLabs v4](riget/intro/README.md) · [Afprøvning](kontrol/vejen-til-kronen.md)
+**[M8.6 · Vejen til kronen](riget/vejen-til-kronen.md)** kan spilles offline. Pak ZIP-filen ud, og åbn `Danernes-Tidsalder.html` i en browser i bredformat. Vælg **Se intro og begynd** for at give din første ordre i Fredericia, eller **Spil nu** for at gå direkte til felttoget.
 
-**M8.5 · [Et levende Danmark](riget/et-levende-danmark.md)** gav felttoget lyd, pauseplaner og animationer. [Audio Bible](regler/audio-bible.md) · [Mål og modprøver](riget/maal-m85.md) · [GDD 2.5.0 og PDD](udvikling/m85/README.md) · [Prøveresultater](kontrol/et-levende-danmark.md)
+![Startskærmen med skibet på Lillebælt og valgene Lær at spille og Spil nu](.github/spilstart.png)
 
 [Spil Striden om Lillebælt](riget/striden-om-lillebaelt.md) · [Spil Felttoget om Fyn](riget/felttoget-om-fyn.md) · [Spil Slaget ved vadet](riget/slaget-ved-vadet.md) · [Spil Kampen om kronen](riget/kampen-om-kronen.md) · [Spil Viden på kysten og Rivaliserende kongeriger](riget/viden-og-magt.md) · [Spil Saml Danmark](riget/README.md) · [Spil Hold Helsingør](helsingoer/README.md) · [Spil Fra skov til skib](sydhavn/README.md) · [Udvikling](#begynd-udviklingen-i-sydhavn) · [Læs spilleregler 1](regler/spilleregler.md) · [Slå en handling og dens modprøve op](regler/handlinger.md) · [Åbn OpenWiki](openwiki/quickstart.md) · [Se beslutningerne](openwiki/projekt/beslutninger.md) · [Udforsk GDD-grafen](gdd-graph.md)
 
@@ -143,3 +143,13 @@ Vælg **Felttoget om Fyn** i `Danernes-Tidsalder.html`. Åbn Fredericia, hverv s
 Vælg **Spil nu** i `Danernes-Tidsalder.html`. Asger i Jelling og Sigrid i Middelfart bygger gårde, træner soldater og angriber over land og vand. Følg dem i krigsrådet. Flyt hæren mellem dine byer, forsvar ved langhuset eller generobr en mistet by. Saml Jelling, Kolding, Fredericia og Middelfart under din fane inden for en spiltime. Gem undervejs i M8's egen gemmeplads.
 
 [Spil, byg og test](riget/striden-om-lillebaelt.md) · [Mål og modprøver](riget/maal-m8.md) · [Arbejdsplan i GDD 2.5.0](udvikling/m8/README.md) · [Spilkontrol](kontrol/striden-om-lillebaelt.md) · [Rivalerne i OpenWiki](openwiki/arbejdsgange/striden-om-lillebaelt.md)
+
+## M8.5 · Et levende Danmark
+
+**M8.5 · [Et levende Danmark](riget/et-levende-danmark.md)** gav felttoget lyd, pauseplaner og animationer. [Audio Bible](regler/audio-bible.md) · [Mål og modprøver](riget/maal-m85.md) · [GDD 2.5.0 og PDD](udvikling/m85/README.md) · [Prøveresultater](kontrol/et-levende-danmark.md)
+
+## M8.6 · Vejen til kronen
+
+På startskærmen kan du vælge **Lær at spille** og øve dig i at hente træ, hverve en øksekriger eller forsvare Kolding. Brug **Åbn spilfil** til de syv gemte stillinger i [spilpakken](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.6).
+
+[Spillevejledning](riget/vejen-til-kronen.md) · [Mål og PDD](udvikling/m86/README.md) · [Krav](regler/vejen-til-kronen.md) · [Film og ElevenLabs v4](riget/intro/README.md) · [Afprøvning](kontrol/vejen-til-kronen.md)
