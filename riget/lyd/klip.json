@@ -1,0 +1,347 @@
+{
+  "udbyder": "ElevenLabs",
+  "stemmedesign": "eleven_ttv_v4",
+  "tale": "eleven_v4",
+  "effekter": "eleven_text_to_sound_v3",
+  "sprog": "da",
+  "fortaeller": {
+    "rolle": "Krønikeskriveren",
+    "design": "Danish. Native speaker from Denmark, male 70, very low basso profondo, a grave and powerful voice way down in his chest, with an old man's craggy, smoky rasp. A master actor in a Danish historical film. He leans close to the microphone, murmuring an ominous warning to his king. His low register carries the weight of an army. Let the guttural consonants and dark, prolonged vowels ring out. There is real danger in the question, then a firm, deliberate command. Lifelike, unhurried. Close, perfectly clean dry studio dialogue, no effects or music."
+  },
+  "raadgiver": {
+    "rolle": "Marsken",
+    "design": "Native Danish male speaking fluent, idiomatic Danish from Denmark. A veteran royal marshal, about 55, addressing his king in a historical Danish drama. Very deep, dark bass-baritone with a weathered edge, rich chest resonance and natural breath. Old-fashioned dignity. His first words are low, tense and close. A real man raises his voice into an urgent, sharply articulated command, then lets the weight of the news settle. Natural Danish stød, clear consonants. Intimate, dry, pristine studio recording. No parody, no radio announcer, no music."
+  },
+  "intro": [
+    [
+      3.1,
+      5.25,
+      "tale",
+      0,
+      1.08
+    ],
+    [
+      6.45,
+      8.85,
+      "tale",
+      2.24,
+      1.64
+    ],
+    [
+      9.6,
+      11.67,
+      "tale",
+      4.6,
+      1.14
+    ],
+    [
+      13.35,
+      15.87,
+      "tale",
+      6.6,
+      0.69
+    ]
+  ],
+  "klip": {
+    "fortaeller": {
+      "sha256": "3adaa6f3f990a2f9f138bb02a40f2669bc8860ffad235a4a39735b8031ce2a1f",
+      "sekunder": 9.12,
+      "rolle": "fortaeller",
+      "manuskript": "[grave] Der er ikke langt til Fyn.\n\n[quietly] Men sejler hæren mod Middelfart ... [tense] hvem vogter så Kolding?\n\n[resolute] Din første ordre venter i Fredericia.",
+      "ord": [
+        [
+          "Der",
+          0.08,
+          0.16
+        ],
+        [
+          "er",
+          0.24,
+          0.32
+        ],
+        [
+          "ikke",
+          0.4,
+          0.64
+        ],
+        [
+          "langt",
+          0.76,
+          0.96
+        ],
+        [
+          "til",
+          1.12,
+          1.28
+        ],
+        [
+          "Fyn.",
+          1.36,
+          1.76
+        ],
+        [
+          "Men",
+          2.48,
+          2.64
+        ],
+        [
+          "sejler",
+          2.72,
+          3.04
+        ],
+        [
+          "hæren",
+          3.08,
+          3.36
+        ],
+        [
+          "mod",
+          3.48,
+          3.6
+        ],
+        [
+          "Middelfart",
+          3.64,
+          4.24
+        ],
+        [
+          "...",
+          4.8,
+          4.84
+        ],
+        [
+          "hvem",
+          4.944,
+          5.12
+        ],
+        [
+          "vogter",
+          5.2,
+          5.6
+        ],
+        [
+          "så",
+          5.64,
+          5.76
+        ],
+        [
+          "Kolding?",
+          5.84,
+          6.52
+        ],
+        [
+          "Din",
+          6.864,
+          6.96
+        ],
+        [
+          "første",
+          7.04,
+          7.36
+        ],
+        [
+          "ordre",
+          7.44,
+          7.76
+        ],
+        [
+          "venter",
+          7.84,
+          8.08
+        ],
+        [
+          "i",
+          8.16,
+          8.24
+        ],
+        [
+          "Fredericia.",
+          8.32,
+          9.12
+        ]
+      ]
+    },
+    "raad": {
+      "sha256": "b6b9045329c942641719144291992480daf8ce8508190c89334ea6b165bed8d6",
+      "sekunder": 3.55,
+      "rolle": "raadgiver",
+      "manuskript": "[tense] Fjenden nærmer sig. [shouts] Gør klar til forsvar!",
+      "ord": [
+        [
+          "Fjenden",
+          0.16,
+          0.48
+        ],
+        [
+          "nærmer",
+          0.56,
+          0.88
+        ],
+        [
+          "sig.",
+          1.0,
+          1.2
+        ],
+        [
+          "Gør",
+          1.667,
+          1.76
+        ],
+        [
+          "klar",
+          1.84,
+          2.0
+        ],
+        [
+          "til",
+          2.08,
+          2.24
+        ],
+        [
+          "forsvar!",
+          2.28,
+          2.88
+        ]
+      ]
+    },
+    "holdt": {
+      "sha256": "05cd56a0bf220c1a43ebb89d7d117671811604bda0616548a4096e4a0b95e91f",
+      "sekunder": 3.92,
+      "rolle": "raadgiver",
+      "manuskript": "[out of breath] Vi holdt stand. [short pause] [with relief] Fjenden trækker sig.",
+      "ord": [
+        [
+          "Vi",
+          0.83,
+          0.87
+        ],
+        [
+          "holdt",
+          0.91,
+          1.11
+        ],
+        [
+          "stand.",
+          1.15,
+          1.71
+        ],
+        [
+          "Fjenden",
+          2.66,
+          2.91
+        ],
+        [
+          "trækker",
+          2.99,
+          3.23
+        ],
+        [
+          "sig.",
+          3.31,
+          3.92
+        ]
+      ]
+    },
+    "tabt": {
+      "sha256": "2f69c6ecd898bece5cd5b1b94c1bd630e9868137d6cbd6a337bf5387375e2831",
+      "sekunder": 2.45,
+      "rolle": "raadgiver",
+      "manuskript": "[low, grief-stricken] Vi har mistet byen.",
+      "ord": [
+        [
+          "Vi",
+          0.24,
+          0.32
+        ],
+        [
+          "har",
+          0.4,
+          0.48
+        ],
+        [
+          "mistet",
+          0.56,
+          0.96
+        ],
+        [
+          "byen.",
+          1.08,
+          1.76
+        ]
+      ]
+    },
+    "kyst": {
+      "sha256": "01037d330da30c69f9d60ee7fb229adfa31459ef7a6fae2d552be7f7364e3c7f",
+      "sekunder": 15.0,
+      "kilder": [
+        "Very gentle small ripples lapping rhythmically over pebbles on a sheltered Danish strait. Light breeze in reeds, a very distant seagull, lots of space, natural quiet morning, seamless atmospheric field recording. No big breaking waves, no ocean roar, no voices, no music."
+      ]
+    },
+    "gaard": {
+      "sha256": "de0e5b7a82c9b04305e5474b84b2273f0e4ec0cd85eebcc4018961673bbfc87f",
+      "sekunder": 25.00025,
+      "kilder": [
+        "Quiet inland farmstead in rural Denmark early on a summer morning. Delicate rustling in leafy branches, sparse authentic blackbird song in the distance, a few soft hen clucks further back, gentle steady air between. Quiet, spacious natural location recording. No water of any kind, no sea, no traffic, no voices or music.",
+        "Sounds of the hens of an old Danish farm on a still morning. Quiet sporadic clucking in the middle distance, hens gently pecking and moving in dry straw. Two small sparrows chirp softly overhead. Clean detailed and very quiet between. No wind, no traffic, no water, no voices."
+      ]
+    },
+    "aarer": {
+      "sha256": "531af59e7f41e360df011d5e978f3568f0a6c9c0208aed06f19589b5d34de3e8",
+      "sekunder": 2.92,
+      "kilder": [
+        "One full stroke of a wooden rowboat oar. A small splash of water, wooden rowlock creak and soft trickle of droplets as the paddle lifts. Clean intimate foley, no motor, no voices, no music."
+      ]
+    },
+    "horn": {
+      "sha256": "aad84060f277699f3fd3a5e51ad5c7e19319fb67dd999066c08609bbacab4f50",
+      "sekunder": 1.32,
+      "kilder": [
+        "Medieval watchman on the castle tower blows his deep war horn once, alerting the garrison to a surprise attack. Powerful harsh cracked timbre, organic lip vibration, subtle natural pitch rise, brief outdoor decay. One short war cry on a Norse bukkehorn, no voices or music."
+      ]
+    },
+    "ja": {
+      "sha256": "295fef57cc4c95f7b14922ace16d44918bbd2f227954910c6eac0241b031d469",
+      "sekunder": 0.25,
+      "kilder": [
+        "Single tiny crisp high wooden tap, chess pawn set on a wooden board. Brief pleasing dry click. One impact only, isolated, no background."
+      ]
+    },
+    "nej": {
+      "sha256": "51d2c8dbbe68a917668555c02049f5d0be20c998acba9d34acf189ecf0175348",
+      "sekunder": 0.49,
+      "kilder": [
+        "Two short, low, closely spaced hollow wooden knocks on a heavy oak door. A discrete double thud. Dry, muted, close up, no ambience."
+      ]
+    },
+    "jern": {
+      "sha256": "b85213451d300ce3b1f502a4d197ab39da1026f291b1791a3ea018fd2130c79e",
+      "sekunder": 0.46,
+      "kilder": [
+        "A single short clash of two heavy forged steel swords in battle, clear sharp metallic strike and a very short low ringing tail. Isolated dry foley. No other sounds."
+      ]
+    },
+    "pil": {
+      "sha256": "a6e9a87baf4655d5b15a7b4f8658b4f950ccd918f71d33464e7b6efb4469faa6",
+      "sekunder": 0.47,
+      "kilder": [
+        "Archery foley: a single taut longbow string is released and snaps into a brief, low fluttering twang. Immediately followed by the swish of an arrow passing very quickly. String slap very present. Dry and isolated.",
+        "One taut longbow string releases a single arrow. Immediate tight organic twang with a quick soft feathered whoosh trailing away, dry close-up game foley, no impact."
+      ]
+    },
+    "hug1": {
+      "sha256": "d15a39546d878c6d6aacb0160d7fe391c4a7c58d49bf7ac36839b86cbab1d0da",
+      "sekunder": 0.39,
+      "kilder": [
+        "Isolated single very loud dry sharp wood crack. Real freshly split wood log splitting, a quick hard impact, tiny pieces of wood hitting other wood, crisp splintering foley sound. Silent background, no metal."
+      ]
+    },
+    "hug2": {
+      "sha256": "9ee8d4d1b3fc6ebb01918fe53cacf4d03b6c0e6d2b7e83769730eaa48af0758c",
+      "sekunder": 0.43501,
+      "kilder": [
+        "A single sharp axe hit biting into solid oak, deep resonant wooden thunk and a brief split of wood. One isolated impact in silence.",
+        "One crisp foley axe chop into a wooden stump. A sharp snappy crack of bark on a very short and solid resonant woodblock attack. Axe bites into wet timber, no ringing or other sounds."
+      ]
+    }
+  }
+}

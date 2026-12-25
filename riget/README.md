@@ -49,6 +49,8 @@ python3 riget/byg.py
 
 Byggeren lægger den selvstændige fil i `riget/dist/Danernes-Tidsalder.html`. Med fyldt Cargo-cache kan du bruge `--offline`. Med `--bindgen` kan du angive en anden sti til samme værktøjsversion. Den bygger også Hold Helsingør direkte fra kildekoden.
 
+[Krønikeskriveren, Marsken og alle ti lydeffekter](lyd/README.md) følger med i spilfilen fra M8.7.1. Brug **Se intro og begynd** og **Lær at spille → 3. Forsvar Kolding** for at høre begge stemmer.
+
 `riget/dist/Danernes-Tidsalder.zip` indeholder samme spilfil og [ikoner til Mac, Windows og Linux](../grafik/spilikon/Brug-ikonet.md). Ikonerne til fanen og indlæsningen ligger inde i HTML-filen. Med `--ud FIL` får du kun den selvstændige spilfil. [Motiv og eksport](../kilder/grafik/spilikon.md) beskriver, hvordan billedfilerne er lavet.
 
 ## Gentag prøverne

@@ -1,6 +1,6 @@
 # Hvem vogter Kolding?
 
-Introduktionen til Vejen til kronen er en fiktiv situation fra spillet. Spillet og hjemmesiden bruger samme afspiller, JavaScript og tidslinje. Browseren tegner hvert billede undervejs. Den valgfrie MP4 i udgivelsen bevarer den oprindelige film. Titelskærmens skib og lys over vandet er en ny illustration skabt med OpenAI ImageGen til M8.6. Ingen historisk begivenhed dateres ud fra illustrationen.
+Introduktionen til Vejen til kronen er en fiktiv situation fra spillet. Spillet og hjemmesiden bruger samme afspiller, JavaScript og tidslinje. Browseren tegner hvert billede undervejs. Den valgfrie MP4 i M8.7.1 bevarer billedsporet og har fået den nye danske indtaling. Titelskærmens skib og lys over vandet er en ny illustration skabt med OpenAI ImageGen til M8.6. Ingen historisk begivenhed dateres ud fra illustrationen.
 
 ## Billeder og tale
 
@@ -12,9 +12,11 @@ Introduktionen til Vejen til kronen er en fiktiv situation fra spillet. Spillet 
 | 9,6–13,35 | »hvem vogter så Kolding?« Kameraet fører blikket mod vest. |
 | 13,35–18 | »Din første ordre venter i Fredericia.« På skærmen bliver Fredericia det næste valg. |
 
-ElevenLabs v4 (`eleven_v4`) har leveret dansk tale med katalogstemmen **Leif – Warm Nordic Storyteller**. [Manuskriptet](fortaelling.txt) bruger Audio Tags `[quietly]`, `[curious]` og `[confidently]`. [Ord og tider](ord.json) er renset for instruktioner. Tiderne gælder [originaloptagelsen](fortaeller.mp3) på knap 7,81 sekunder. [Scenen](scene.js) angiver de fire udsnit, pauserne og underteksterne i det samlede 18-sekunders forløb. [Kontrolsummer](../../udvikling/m86/intro.json) binder modellen til de anvendte filer. Ingen konto, privat stemmeprofil eller nøgle følger med.
+Fra M8.7.1 fortæller [Krønikeskriveren](../lyd/klip/fortaeller.mp3) om Lillebælt. Den danske optagelse på 9,12 sekunder er indtalt med ElevenLabs v4 og Audio Tags. [Manuskript og ordtider](../lyd/klip.json) angiver de fire udsnit, som [scenen](scene.js) fordeler over 18 sekunder.
 
-Lydene [kyst](../assets/lyd/kyst.mp3) og [årer](../assets/lyd/aarer.mp3) kommer fra spillets Sound-optagelser. Der er ingen musik. Rådgiver og alarmhorn hører til rigtige varsler i spillet. [Audio Bible](../../regler/audio-bible.md) gælder fortsat for felttoget. [Afspiller](../web/film.js) og [indstillinger](../web/liv.js) deler tale og miljø. Lydsporet i eksporten følger standardstyrkerne. Den første replik er bevidst dæmpet.
+[Lyden af kysten](../lyd/klip/kyst.mp3) og [årerne](../lyd/klip/aarer.mp3) er fra ElevenLabs. Der er ingen musik. [Marsken og alarmhornet](../lyd/README.md) hører til varsler i spillet. [Afspiller](../web/film.js) og [indstillinger](../web/liv.js) deler styrker for tale og miljø.
+
+[Den tidligere optagelse](fortaeller.mp3), [manuskriptet](fortaelling.txt) og [ordtiderne](ord.json) med Leif er bevaret til [den historiske kontrol af M8.6](../../udvikling/m86/intro.json). De bliver ikke medtaget i nye spilpakker eller på hjemmesiden.
 
 ## Fra kilde til levering
 

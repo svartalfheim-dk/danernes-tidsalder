@@ -1,5 +1,6 @@
 """Byg det offentlige websted med samme spilfil som i den testede ZIP."""
 import argparse
+from base64 import b64encode
 from hashlib import sha256
 from pathlib import Path
 from shutil import copyfile, copytree
@@ -7,8 +8,8 @@ from zipfile import ZipFile
 
 SIDE = Path(__file__).resolve().parent
 ROD = SIDE.parent
-SPIL = "Danernes-Tidsalder-M87-spil.zip"
-KONTROLSUM = "1e81f3f1e28414fde57e209d7bd532c0617e0b962557e2eada8bd165c04da685"
+SPIL = "Danernes-Tidsalder-M871-spil.zip"
+KONTROLSUM = "1a1585d60db21c91b7b6e3a3a21e979a3d26ba83b8875a67365359d493a26742"
 
 
 def byg(filer, ud):
@@ -23,12 +24,10 @@ def byg(filer, ud):
     for navn in ("side.css", "side.js"):
         copyfile(SIDE / navn, ud / navn)
     copytree(SIDE / "billeder", ud / "billeder")
-    for navn in ("baeltet.webp", "cinzel.woff2", "OFL.md", "bro.bin", "bro.js", "scene.js", "fortaeller.mp3"):
+    for navn in ("baeltet.webp", "cinzel.woff2", "OFL.md", "bro.bin", "bro.js", "scene.js"):
         copyfile(intro / navn, ud / navn)
     for navn in ("film.js", "lydvalg.js"):
         copyfile(ROD / "riget/web" / navn, ud / navn)
-    for navn in ("kyst.mp3", "aarer.mp3"):
-        copyfile(ROD / "riget/assets/lyd" / navn, ud / navn)
     for navn in ("32.png", "180.png", "Danernes-Tidsalder.png"):
         copyfile(ikoner / navn, ud / navn)
     spil = ud / "spil"
@@ -42,6 +41,11 @@ def byg(filer, ud):
             sti = intro / navn if navn == "afspiller.html" else ud / navn
             if sti.read_bytes() not in spilfil:
                 raise SystemExit(f"{navn} afviger fra spilpakken.")
+        for navn in ("fortaeller.mp3", "kyst.mp3", "aarer.mp3"):
+            optagelse = (ROD / "riget/lyd/klip" / navn).read_bytes()
+            if b64encode(optagelse) not in spilfil:
+                raise SystemExit(f"{navn} afviger fra spilpakken.")
+            (ud / navn).write_bytes(optagelse)
         (spil / "index.html").write_bytes(spilfil)
 
 

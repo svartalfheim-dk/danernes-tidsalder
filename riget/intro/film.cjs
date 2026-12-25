@@ -11,9 +11,11 @@ const fil = (navn) => path.join(ud, navn);
 async function klargoer() {
   fs.mkdirSync(fil('assets'), { recursive: true });
   fs.copyFileSync(require.resolve('gsap/dist/gsap.min.js'), fil('assets/gsap.min.js'));
-  for (const navn of fs.readdirSync(__dirname).filter((n) => !/^bro\d/.test(n) && /\.(webp|woff2|mp3|md|txt|json|js)$/.test(n)))
+  for (const navn of fs.readdirSync(__dirname).filter((n) => !/^bro\d/.test(n) && /\.(webp|woff2|md|js)$/.test(n)))
     fs.copyFileSync(path.join(__dirname, navn), fil('assets/' + navn));
   fs.copyFileSync(path.join(riget, 'assets', 'steder.png'), fil('assets/steder.png'));
+  const optagelser = path.join(riget, 'lyd', 'klip');
+  fs.copyFileSync(path.join(optagelser, 'fortaeller.mp3'), fil('assets/fortaeller.mp3'));
   const browser = await chromium.launch();
   let spor;
   try {
@@ -29,7 +31,7 @@ async function klargoer() {
 
   const klip = spor.map(([fra, til, id, start, gain], i) => {
     const kilde =
-      id === 'tale' ? fil('assets/fortaeller.mp3') : path.join(riget, 'assets', 'lyd', id + '.mp3');
+      id === 'tale' ? fil('assets/fortaeller.mp3') : path.join(optagelser, id + '.mp3');
     const lyd = 'assets/' + id + i + '.wav',
       varighed = (til - fra).toFixed(3);
     const niveau = gain * (id === 'tale' ? 0.8 : 0.36);

@@ -77,6 +77,8 @@ jobs:
       - name: Kontrollér M8.5 med og uden lyd og bevægelse
         run: |
           python3 -m pdd.levende
+          python3 -m unittest discover -s tests -p test_lyd.py -v
+          NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/lyd.cjs
           NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/levende.cjs
       - name: Vejen til kronen og øvelser
         run: |

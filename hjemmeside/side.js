@@ -89,7 +89,7 @@ const intro = afspiller86({
   billeder,
   kanSpille: () => vindue.open,
   indstillinger,
-  hentLyd: (id) => hent(id === 'tale' ? 'fortaeller.mp3' : id + '.mp3'),
+  hentLyd: (id) => hent((id === 'tale' ? 'fortaeller' : id) + '.mp3?v=871'),
   hentBro: () => bro,
 });
 function tegn(t) {

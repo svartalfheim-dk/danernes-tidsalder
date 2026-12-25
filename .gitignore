@@ -1,5 +1,6 @@
 # OpenWiki opretter en planlagt GitHub-handling ved lokal opstart.
 /.github/workflows/openwiki-update.yml
+/.codex-attachments/
 __pycache__/
 /pdd/bevy/target/
 .env

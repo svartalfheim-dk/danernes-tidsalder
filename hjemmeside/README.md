@@ -2,11 +2,20 @@
 
 ## Krav og afgrænsning
 
-Fra forsiden kan spilleren åbne M8.7 i browseren, se introen og hente spilpakkerne eller ikonet. Siden kan læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil følger med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
+Fra forsiden kan spilleren åbne M8.7.1 i browseren, se introen og hente spilpakkerne eller ikonet. Siden kan læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil følger med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
 
 [Ønsket fra mobilprøven](../kilder/mobil-og-intro.md) beskriver, hvornår browseren behøver et tryk. Det er **spillets adresse** under `spil/`, man føjer til hjemmeskærmen. [Manifestet](manifest.webmanifest) åbner direkte i spillet og beder om fuldskærm og bredformat. Der er ingen tjeneste i baggrunden, som gemmer hele siden til offlinebrug. Brug den selvstændige HTML-fil til spil uden net.
 
-## Udgivelse af M8.7
+## M8.7.1 · Stemmer fra Lillebælt
+
+Efter lytning godkendte Mikkel begge roller og de ti effekter og bad om at få dem på GitHub, i udgivelsen og på telefonen. Det er en opdatering af lyden i M8.7. Den gamle udgivelse skal fortsat kunne hentes.
+
+- **Krav** gælder `action.boot`, `action.intro`, `action.alerts`, `action.tutorial` og `action.replay` ved den uændrede [GDD- og PDD-version](../pdd/version.json). Brug den godkendte danske indtaling af Krønikeskriveren og Marsken samt de ti effekter fra ElevenLabs i standardbygningen. Spil, forside og MP4 deler introens fire replikker, kyst og årer.
+- **På telefonen** skal den nye udgave kunne åbnes direkte med `?v=m8.7.1`. Versionsmærk også introens lyd og tidslinje, så en gammel fil fra browserens lager ikke flytter ordene. Bevar manifestets identitet, spillets gemninger, lydvalg og fuldskærm.
+- **Modprøver** skal afsløre et forkert arkiv, gamle stemmer eller effekter, afkortede replikker og gentaget tale ved et gammelt varsel. Lydløs skal stadig kunne gennemføre øvelserne. Sammenlign HTML i begge arkiver og på Pages. Afprøv intro og Kolding med berøring i bredformat.
+- **Afgrænsning** er de nye optagelser og distributionen. Ingen nye spilregler, ændrede facit eller private stemmeprofiler i udgivelsen. En browser med emuleret skærm dokumenterer ikke, hvordan lyden høres på fysiske telefoner.
+
+## Tidligere udgivelse af M8.7
 
 Efter den lokale milepæl bad Mikkel om at få M8.7 på GitHub og hjemmesiden til afprøvning på Android. [De lokale målinger](../kontrol/m87/README.md) er fra før offentliggørelsen. [Prøver med mennesker](../udvikling/m87/android.md) står stadig åbne.
 
@@ -17,11 +26,11 @@ Efter den lokale milepæl bad Mikkel om at få M8.7 på GitHub og hjemmesiden ti
 
 ## Byg fra projektroden
 
-Hent M8.7 med GitHub CLI. Byg i en ny mappe, så tidligere filer ikke kan komme med ved en fejl.
+Hent M8.7.1 med GitHub CLI. Byg i en ny mappe, så tidligere filer ikke kan komme med ved en fejl.
 
 ```sh
 mappe=$(mktemp -d)
-gh release download m8.7 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M87-spil.zip'
+gh release download m8.7.1 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M871-spil.zip'
 python3 hjemmeside/byg.py "$mappe/filer" "$mappe/web/danernes-tidsalder"
 python3 -m http.server 8786 --bind 127.0.0.1 --directory "$mappe/web"
 ```
@@ -36,11 +45,11 @@ Kør i en ny terminal med Node, Playwright Core og tilhørende browsere. [Prøve
 node hjemmeside/proeve.cjs
 BROWSER=firefox node hjemmeside/proeve.cjs
 BROWSER=webkit node hjemmeside/proeve.cjs
-node riget/tests/mobil.cjs http://127.0.0.1:8786/danernes-tidsalder/spil/?v=m8.7
+node riget/tests/mobil.cjs http://127.0.0.1:8786/danernes-tidsalder/spil/?v=m8.7.1
 ```
 
 ## Billedkilder
 
-**Se intro** åbner spillets [afspiller](../riget/web/film.js) og [scene](../riget/intro/scene.js). Kun dette valg henter model, kort og tale. Den oprindelige MP4 kan stadig hentes i udgivelsen. Ingen videofil indgår i webstedet.
+**Se intro** åbner spillets [afspiller](../riget/web/film.js) og [scene](../riget/intro/scene.js). Kun dette valg henter model, kort og tale. En MP4 med Krønikeskriverens stemme kan hentes i udgivelsen. Ingen videofil indgår i webstedet.
 
 Kortet i `billeder/kort.webp` kommer fra spillets eget terræn uden hære og felttogsdata. Når terrænet ændres, kan du gendanne det med `node hjemmeside/kort.cjs` efter et lokalt spilbyg. Bygninger og skibe er brikker fra `riget/assets/steder.png` og `helsingoer/assets/skibe.png`. Skærmbillederne i guiden er fra [spilstartprøven](../riget/tests/spilstart.cjs) i Chromium ved 1440 × 900. Motiverne viser Fredericia, planen ved vagtstuen og varslet fra Kolding. [Ikonet](../kilder/grafik/spilikon.md) følger med i størrelser til fanen og hjemmeskærmen.

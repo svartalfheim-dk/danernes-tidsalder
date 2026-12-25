@@ -26,15 +26,26 @@ async function proeve(b, w, h) {
   await p.addInitScript(() => {
     window.tale86 = [];
     if (!window.AudioBufferSourceNode) return;
+    // Genkend fortælleren på selve filen. Forskellige indlæsninger varer forskelligt.
+    const tale = new WeakSet();
+    const decode = AudioContext.prototype.decodeAudioData;
+    AudioContext.prototype.decodeAudioData = function (data, ...args) {
+      const bytes = new Uint8Array(data);
+      const stemme = typeof stemme86 === 'string' && !args.length ? atob(stemme86) : '';
+      const erTale = bytes.length === stemme.length && bytes.every((v, i) => v === stemme.charCodeAt(i));
+      const svar = decode.call(this, data, ...args);
+      if (erTale) svar.then((buffer) => tale.add(buffer), () => {});
+      return svar;
+    };
     const proto = AudioBufferSourceNode.prototype,
       start = proto.start,
       stop = proto.stop;
     proto.start = function (...args) {
-      if (this.buffer?.duration > 7 && this.buffer.duration < 8) window.tale86.push(['start', args[1]]);
+      if (tale.has(this.buffer)) window.tale86.push(['start', args[1]]);
       return start.apply(this, args);
     };
     proto.stop = function (...args) {
-      if (this.buffer?.duration > 7 && this.buffer.duration < 8) window.tale86.push(['slut']);
+      if (tale.has(this.buffer)) window.tale86.push(['slut']);
       return stop.apply(this, args);
     };
   });

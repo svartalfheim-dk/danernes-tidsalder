@@ -6,23 +6,25 @@
 <p align="center"><em>Ét land. Mange herskere. Én krone.</em></p>
 
 <p align="center">
-  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7"><img src=".github/spil.svg" alt="Spil i browseren" width="221" height="50"></a>
+  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7.1"><img src=".github/spil.svg" alt="Spil i browseren" width="221" height="50"></a>
   &nbsp;
-  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87-spil.zip"><img src=".github/hent.svg" alt="Hent spillet som ZIP på 26 MB" width="221" height="50"></a>
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Danernes-Tidsalder-M871-spil.zip"><img src=".github/hent.svg" alt="Hent spillet som ZIP på 26 MB" width="221" height="50"></a>
 </p>
 
 <p align="center">
   <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/">Spillets hjemmeside</a> ·
   <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/#spilguide">Spilguide</a> ·
-  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.7">Alle downloads</a> ·
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.7.1">Alle downloads</a> ·
   <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/issues/new">Meld en fejl</a>
 </p>
 
-[![Startskærm med langskibet på Lillebælt. Tryk for at spille.](.github/spilstart.png)](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7)
+[![Startskærm med langskibet på Lillebælt. Tryk for at spille.](.github/spilstart.png)](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7.1)
 
-## M8.7 · Fra første ordre til frit spil
+## M8.7.1 · Stemmer fra Lillebælt
 
-På Android kan du [åbne spillet direkte](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7) og dreje telefonen på langs. Vælg **Lær at spille → 2. Hverv en kriger**. Vælg huset ved åen, og prøv både at hverve straks og at planlægge under pause. I landsbyen hører du nu løv og fugle. På slagmarken kan du se krigerne løfte øksen og bueskytterne spænde buen.
+[Spil direkte på Android](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7.1) med telefonen på langs. Vælg **Se intro og begynd** for at høre Krønikeskriveren. I **Lær at spille → 3. Forsvar Kolding** lyder hornet, før Marsken giver ordre til forsvar. Lad varslet stå åbent, mens han taler.
+
+[Hør stemmer og lydeffekter på 42 sekunder](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Stemmer-fra-Lillebaelt.mp3) · [Sådan blev lyden til](riget/lyd/README.md) · [Tidligere udgave M8.7](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.7)
 
 [Spillevejledning](riget/fra-foerste-ordre.md) · [Mål og PDD](udvikling/m87/README.md) · [Animation Bible](regler/animation-bible.md) · [Prøver og billeder](kontrol/m87/README.md) · [Prøve med nye spillere](udvikling/m87/android.md)
 
@@ -38,17 +40,17 @@ Du har Fredericia og Kolding. På den anden side af Lillebælt ligger Middelfart
 
 ### På telefonen
 
-Hvis browserens bjælker bliver stående i bredformat, kan du trykke på **Fuldskærm** på titelskærmen eller i menuen. På iPhone kan du åbne [spillet](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7) i Safari og vælge **Del → Føj til hjemmeskærm → Åbn som webapp**. [Læs om fuldskærm og gemte spil](riget/vejen-til-kronen.md#spil-i-fuldskærm-på-telefonen).
+Hvis browserens bjælker bliver stående i bredformat, kan du trykke på **Fuldskærm** på titelskærmen eller i menuen. På iPhone kan du åbne [spillet](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7.1) i Safari og vælge **Del → Føj til hjemmeskærm → Åbn som webapp**. [Læs om fuldskærm og gemte spil](riget/vejen-til-kronen.md#spil-i-fuldskærm-på-telefonen).
 
 Spillet og hjemmesiden tegner nu [introen i kode](riget/intro/README.md) med dansk tale, undertekster og anløbsbroen i 3D.
 
 ### Spil offline på Mac, pc, tablet eller telefon
 
-Pak [spillet med ikoner (26 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren i bredformat. På Mac kan du bruge **Åbn med → Safari** i Finder. [Hele pakken (70 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87.zip) indeholder også syv gemte stillinger, to selvstændige baner, introfilmen og rapporten om de lokale prøver.
+Pak [spillet med ikoner (26 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Danernes-Tidsalder-M871-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren i bredformat. På Mac kan du bruge **Åbn med → Safari** i Finder. [Hele pakken (72 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Danernes-Tidsalder-M871.zip) indeholder også syv gemte stillinger, to selvstændige baner, introfilmen og rapporten om de lokale prøver.
 
 Gem et felttog i browseren, eller vælg **Menu → Hent kopi** for at flytte en kamp. Brug **Åbn spilfil** på den nye enhed.
 
-[Den oprindelige intro som MP4](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Vejen-til-kronen.mp4) · [Spilikon til Mac, Windows og Linux](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-spilikon.zip) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
+[Intro med ny dansk tale som MP4](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Vejen-til-kronen.mp4) · [Spilikon til Mac, Windows og Linux](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Danernes-Tidsalder-spilikon.zip) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
 
 ### Udforsk spillet
 

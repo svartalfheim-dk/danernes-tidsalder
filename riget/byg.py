@@ -1,6 +1,8 @@
 """Byg den selvstændige lokale spilfil uden server eller eksterne billedkald."""
 import argparse
 from base64 import b64encode
+import hashlib
+import json
 import os
 from pathlib import Path
 import shutil
@@ -13,6 +15,8 @@ ROD = Path(__file__).resolve().parent
 WEB = ROD / "web"
 SPIL = "Danernes-Tidsalder.html"
 IKON = ROD.parent / "grafik/spilikon"
+LYDKLIP = ("kyst", "gaard", "aarer", "horn", "hug1", "hug2", "ja", "nej",
+           "jern", "pil", "raad", "holdt", "tabt")
 
 
 def kod(fil):
@@ -63,7 +67,36 @@ def webkerne(d, offline):
     return target / "wasm32-unknown-unknown/release/danmarkskort.wasm"
 
 
+def kontroller_lyd(mappe):
+    """Kontrollér alle stemmer og effekter før spillet pakkes."""
+    ark = json.loads((mappe / "klip.json").read_text(encoding="utf-8"))
+    if (ark["udbyder"], ark["stemmedesign"], ark["tale"], ark["effekter"], ark["sprog"]) != (
+            "ElevenLabs", "eleven_ttv_v4", "eleven_v4", "eleven_text_to_sound_v3", "da"):
+        raise ValueError("Spillet kræver dansk tale og effekter fra ElevenLabs")
+    for navn in (*LYDKLIP, "fortaeller"):
+        data = (mappe / "klip" / (navn + ".mp3")).read_bytes()
+        if hashlib.sha256(data).hexdigest() != ark["klip"][navn]["sha256"]:
+            raise ValueError(f"Forkert indhold i {navn}.mp3")
+    tale = ark["klip"]["fortaeller"]
+    spor = ark["intro"]
+    if len(spor) != 4:
+        raise ValueError("Introen skal have fire replikker")
+    slut = 0
+    for fra, til, kilde, start, styrke in spor:
+        if not (kilde == "tale" and slut <= fra < til <= 18 and styrke > 0
+                and 0 <= start and start + til - fra <= tale["sekunder"] + 0.001):
+            raise ValueError("Ugyldigt talespor i introen")
+        slut = til
+    for ordet, a, b in tale["ord"]:
+        if sum(start <= a and b <= start + til - fra + 0.001
+               for fra, til, _, start, _ in spor) != 1:
+            raise ValueError(f"Afskåret eller gentaget ord i introen · {ordet}")
+
+
 def byg(maal, offline, bindgen):
+    intro = ROD / "intro"
+    lyd = ROD / "lyd" / "klip"
+    kontroller_lyd(lyd.parent)
     if not shutil.which(bindgen):
         raise SystemExit("Installér wasm-bindgen-cli 0.2.130 eller angiv stien med --bindgen.")
     if subprocess.check_output([bindgen, "--version"], text=True).strip() != "wasm-bindgen 0.2.130":
@@ -76,12 +109,11 @@ def byg(maal, offline, bindgen):
         html = (WEB / "spil.html").read_text(encoding="utf-8")
         html = html.replace("@@CSS@@", "\n".join((WEB / sti).read_text(encoding="utf-8")
                                                  for sti in ("spil.css", "magt.css", "krone.css", "vad.css", "fyn.css", "rivaler.css", "liv.css", "start.css", "oplevelse.css")))
-        intro = ROD / "intro"
         html = html.replace("@@baelte@@", kod(intro / "baeltet.webp"))
         html = html.replace("@@cinzel@@", kod(intro / "cinzel.woff2"))
         html = html.replace("@@licens@@", (intro / "OFL.md").read_text())
         html = html.replace("@@scene@@", (intro / "scene.js").read_text())
-        html = html.replace("@@stemme@@", kod(intro / "fortaeller.mp3"))
+        html = html.replace("@@stemme@@", kod(lyd / "fortaeller.mp3"))
         html = html.replace("@@afspiller@@", (intro / "afspiller.html").read_text())
         html = html.replace("@@bro@@", (intro / "bro.js").read_text())
         html = html.replace("@@kaj@@", kod(intro / "bro.bin"))
@@ -89,10 +121,7 @@ def byg(maal, offline, bindgen):
         html = html.replace("@@WASM@@", kod(d / "danmarkskort_bg.wasm"))
         for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler", "lydvalg", "liv", "figurer", "skaerm", "start", "film", "oevelser"):
             html = html.replace("@@" + modul + "@@", (WEB / (modul + ".js")).read_text(encoding="utf-8"))
-        lyd = ROD / "assets" / "lyd"
-        klip = ["kyst", "gaard", "aarer", "horn", "hug1", "hug2", "ja", "nej", "jern", "pil"]
-        klip.extend(["raad", "holdt", "tabt"])
-        html = html.replace("@@lyd@@", ",".join(f"{n}:'{kod(lyd / (n + '.mp3'))}'" for n in klip))
+        html = html.replace("@@lyd@@", ",".join(f"{n}:'{kod(lyd / (n + '.mp3'))}'" for n in LYDKLIP))
         for navn in ("kyst", "byer", "kurver"):
             html = html.replace("@@" + navn + "@@", (ROD / "assets" / (navn + ".json")).read_text())
         kamp = ROD.parent / "helsingoer"
