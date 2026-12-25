@@ -1,0 +1,1 @@
+../../../kilder/regelgrundlag.md

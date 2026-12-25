@@ -5,8 +5,10 @@ description: Spil Fra skov til skib i bredformat, gentag kontrollerne, og læs h
 tags: [udvikling, gdd, pdd, bevy, focus]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T22:54:01.905Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
+  - id: openwiki-source-cd3209a93a43cf59d2b537ed
+    resource: repo://gdd.json
   - id: openwiki-source-1c6643e6bc0dc2ea8ec9e104
     resource: repo://kilder/bredformat.md
   - id: openwiki-source-592e70357f637aadf0198b20
@@ -17,6 +19,10 @@ sources:
     resource: repo://pdd/README.md
   - id: openwiki-source-7230d49ce42caabd51db90b7
     resource: repo://pdd/sydhavn.py
+  - id: openwiki-source-83680312d54ab5f31aeecf12
+    resource: repo://records.json
+  - id: openwiki-source-f737864619ed013427608e65
+    resource: repo://regler/vejen-til-kronen.md
   - id: openwiki-source-d1de425bb86cc00546a718da
     resource: repo://sydhavn/README.md
   - id: openwiki-source-f76c1ce4ef8306261f200f08
@@ -27,7 +33,7 @@ sources:
     resource: repo://udvikling/m1/anmodning.json
   - id: openwiki-source-9a3f4f9d659e8a416e997f98
     resource: repo://udvikling/README.md
-generated: { by: "codex", at: "2026-12-24T22:54:01.905Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Udvikling i Sydhavn
@@ -84,4 +90,4 @@ Klargøringen tester, om motor og kontrol kan udveksle inddata og svar. Mangler 
 
 ## Vejen til en spilbar færge
 
-Første runde dækkede de to beregninger i en Bevy-verden uden vindue. [Spilprøven](../../kontrol/sydhavn.md) når hele vejen til søsætning. Med én skovarbejder tog det 64 sekunder. Med tre tog det 36. Prøven følger [Art Biblens tidsforløb](../grafik/art-bible.md#fra-skov-til-skib). [Den første spillerordre](../projekt/beslutninger.md#første-spillerhandling) er stadig et åbent valg for det samlede spil.
+Første runde dækkede de to beregninger i en Bevy-verden uden vindue. [Spilprøven](../../kontrol/sydhavn.md) når hele vejen til søsætning. Med én skovarbejder tog det 64 sekunder. Med tre tog det 36. Prøven følger [Art Biblens tidsforløb](../grafik/art-bible.md#fra-skov-til-skib). [Den første spillerordre](../projekt/beslutninger.md#første-spillerhandling) i [Vejen til kronen](vejen-til-kronen.md) er siden fastlagt til træindsamling i Fredericia. Her stiger lageret fra 36 til 38 efter fire felter og fem sekunders arbejde. I Sydhavn stiger det fra 3 til 5.

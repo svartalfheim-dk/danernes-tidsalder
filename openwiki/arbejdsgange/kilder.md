@@ -5,7 +5,7 @@ description: Gem præcise kildehenvisninger, sammenhold uenige kilder og skeln m
 tags: [sources, research, game-design, knowledge]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T17:17:58.121Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-cd3209a93a43cf59d2b537ed
     resource: repo://gdd.json

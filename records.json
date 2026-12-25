@@ -2,7 +2,7 @@
   "format": "gdd-records/0.2",
   "project_id": "project.danernes-tidsalder",
   "records": {
-    "check.wiki-heading-vision-v1-bevy-kroenike-art": {
+    "check.wiki-heading-vision-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Find afsnittet om projektnavnet. Udskift derefter kun henvisningen i en kopi og kontrollér, at den markeres som brudt.",
       "scope": [
@@ -18,9 +18,9 @@
       "negative_controls": [
         "missing-heading"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.map-v1-bevy-kroenike-art": {
+    "check.map-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Kontrollér kun rutens endepunkter, så åbent vand kan springes over. Sammenlign desuden med map.1 til map.2 i de faste eksempler.",
       "scope": [
@@ -37,9 +37,9 @@
       "negative_controls": [
         "defect-map"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.choose-ruler-v1-bevy-kroenike-art": {
+    "check.choose-ruler-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Slå op i alle ti profiler, eller hent bonus fra den tidligere listeplads. Sammenlign desuden med choose-ruler.1 til choose-ruler.2 i de faste eksempler.",
       "scope": [
@@ -56,9 +56,9 @@
       "negative_controls": [
         "defect-choose-ruler"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.first-action-v1-bevy-kroenike-art": {
+    "check.first-action-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad ordre til en fremmed landsbyboer, eller giv træ allerede ved klik. Sammenlign desuden med first-action.1 til first-action.3 i de faste eksempler.",
       "scope": [
@@ -75,9 +75,9 @@
       "negative_controls": [
         "defect-first-action"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.gather-v1-bevy-kroenike-art": {
+    "check.gather-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tilskriv fuld kapacitet ved en næsten tom kilde, eller gentag sidste udbytte efter udtømning. Sammenlign desuden med gather.1 til gather.4 i de faste eksempler.",
       "scope": [
@@ -94,9 +94,9 @@
       "negative_controls": [
         "defect-gather"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.production-v1-bevy-kroenike-art": {
+    "check.production-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Træk fødevarer før kontrollen af sølv, eller godkend en delvist betalt opgave. Sammenlign desuden med production.1 til production.3 i de faste eksempler.",
       "scope": [
@@ -113,9 +113,9 @@
       "negative_controls": [
         "defect-production"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.fleet-v1-bevy-kroenike-art": {
+    "check.fleet-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad en soldat ud over kapaciteten eller behandl alle skibe som transportskibe. Sammenlign desuden med fleet.1 til fleet.4 i de faste eksempler.",
       "scope": [
@@ -132,9 +132,9 @@
       "negative_controls": [
         "defect-fleet"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.ai-order-v1-bevy-kroenike-art": {
+    "check.ai-order-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Giv computeren adgang til alle fjendens enheder gennem det fælles verdenskort. Sammenlign desuden med ai-order.1 til ai-order.3 i de faste eksempler.",
       "scope": [
@@ -151,9 +151,9 @@
       "negative_controls": [
         "defect-ai-order"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.visibility-v1-bevy-kroenike-art": {
+    "check.visibility-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Genbrug sidste trins eller en anden spillers synlige enheder. Sammenlign desuden med visibility.1 til visibility.2 i de faste eksempler.",
       "scope": [
@@ -170,9 +170,9 @@
       "negative_controls": [
         "defect-visibility"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.camera-v1-bevy-kroenike-art": {
+    "check.camera-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Flyt byernes verdenskoordinater sammen med kameraet. Sammenlign desuden med camera.1 til camera.2 i de faste eksempler.",
       "scope": [
@@ -189,9 +189,9 @@
       "negative_controls": [
         "defect-camera"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.capture-v1-bevy-kroenike-art": {
+    "check.capture-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Skift ejer ved første kontakt selv om kravet ikke er opfyldt. Sammenlign desuden med capture.1 til capture.3 i de faste eksempler.",
       "scope": [
@@ -208,9 +208,9 @@
       "negative_controls": [
         "defect-capture"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.toll-v1-bevy-kroenike-art": {
+    "check.toll-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Afregn to gange for samme passage eller vælg den tidligere ejer. Sammenlign desuden med toll.1 til toll.3 i de faste eksempler.",
       "scope": [
@@ -227,9 +227,9 @@
       "negative_controls": [
         "defect-toll"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.levy-v1-bevy-kroenike-art": {
+    "check.levy-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tilføj soldater uden at fjerne deres arbejdskraft fra markerne. Sammenlign desuden med levy.1 til levy.3 i de faste eksempler.",
       "scope": [
@@ -246,9 +246,9 @@
       "negative_controls": [
         "defect-levy"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.ice-v1-bevy-kroenike-art": {
+    "check.ice-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Åbn alt vand om vinteren, eller behold en isvej efter tøbrud. Sammenlign desuden med ice.1 til ice.3 i de faste eksempler.",
       "scope": [
@@ -265,9 +265,9 @@
       "negative_controls": [
         "defect-ice"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.raid-v1-bevy-kroenike-art": {
+    "check.raid-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Kreditér byttet allerede ved afrejse. Sammenlign desuden med raid.1 til raid.3 i de faste eksempler.",
       "scope": [
@@ -284,9 +284,9 @@
       "negative_controls": [
         "defect-raid"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.revolt-v1-bevy-kroenike-art": {
+    "check.revolt-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Udløs altid oprør ved høj skat. Sammenlign desuden med revolt.1 til revolt.3 i de faste eksempler.",
       "scope": [
@@ -303,9 +303,9 @@
       "negative_controls": [
         "defect-revolt"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.election-v1-bevy-kroenike-art": {
+    "check.election-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad valg med én stemme for lidt, eller forkast præcist opfyldt krav. Sammenlign desuden med election.1 til election.3 i de faste eksempler.",
       "scope": [
@@ -322,9 +322,9 @@
       "negative_controls": [
         "defect-election"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.dannebrog-v1-bevy-kroenike-art": {
+    "check.dannebrog-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Læg bonussen til for hvert trin eller lad den overleve begivenheden. Sammenlign desuden med dannebrog.1 til dannebrog.2 i de faste eksempler.",
       "scope": [
@@ -341,9 +341,9 @@
       "negative_controls": [
         "defect-dannebrog"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.age-v1-bevy-kroenike-art": {
+    "check.age-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Spring over en periode baseret på herskerens navn eller begynd forfra efter sidste periode. Sammenlign desuden med age.1 til age.3 i de faste eksempler.",
       "scope": [
@@ -360,9 +360,9 @@
       "negative_controls": [
         "defect-age"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.wonder-v1-bevy-kroenike-art": {
+    "check.wonder-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Giv alle profiler uden tildeling det første vidunder i kataloget. Sammenlign desuden med wonder.1 til wonder.2 i de faste eksempler.",
       "scope": [
@@ -379,9 +379,9 @@
       "negative_controls": [
         "defect-wonder"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.victory-v1-bevy-kroenike-art": {
+    "check.victory-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Brug alle spiltilstandes mål på én gang eller kræv alle tre veje i Kampen om kronen. Sammenlign desuden med victory.1 til victory.2 i de faste eksempler.",
       "scope": [
@@ -398,9 +398,9 @@
       "negative_controls": [
         "defect-victory"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.research-v1-bevy-kroenike-art": {
+    "check.research-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Se kun på gennemført forskning og ignorér opgaver i andre køer. Sammenlign desuden med research.1 til research.4 i de faste eksempler.",
       "scope": [
@@ -417,9 +417,9 @@
       "negative_controls": [
         "defect-research"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.upgrade-v1-bevy-kroenike-art": {
+    "check.upgrade-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Ændr grundskabelonen for alle spillere eller kun nyproducerede enheder. Sammenlign desuden med upgrade.1 til upgrade.4 i de faste eksempler.",
       "scope": [
@@ -436,9 +436,9 @@
       "negative_controls": [
         "defect-upgrade"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.progress-v1-bevy-kroenike-art": {
+    "check.progress-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Lad militærscore alene udløse et aldersskift. Sammenlign desuden med progress.1 til progress.4 i de faste eksempler.",
       "scope": [
@@ -455,9 +455,9 @@
       "negative_controls": [
         "defect-progress"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.tick-v1-bevy-kroenike-art": {
+    "check.tick-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for ét sekund og pause med hvert scenarie. Modprøven skal opdage følgende ændring. Lad nedtællingen køre under pause. Sammenlign desuden med tick.1 til tick.3 i de faste eksempler.",
       "scope": [
@@ -474,9 +474,9 @@
       "negative_controls": [
         "defect-tick"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.order-v1-bevy-kroenike-art": {
+    "check.order-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for afsender og gengangere med hvert scenarie. Modprøven skal opdage følgende ændring. Lad samme pakke købe skibet to gange. Sammenlign desuden med order.1 til order.5 i de faste eksempler.",
       "scope": [
@@ -493,9 +493,9 @@
       "negative_controls": [
         "defect-order"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.priority-v1-bevy-kroenike-art": {
+    "check.priority-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for konkurrence om sidste plads med hvert scenarie. Modprøven skal opdage følgende ændring. Brug netværkets ankomstrækkefølge. Sammenlign desuden med priority.1 til priority.3 i de faste eksempler.",
       "scope": [
@@ -513,9 +513,9 @@
       "negative_controls": [
         "defect-priority"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.setup-v1-bevy-kroenike-art": {
+    "check.setup-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for valg og låsning af kamp med hvert scenarie. Modprøven skal opdage følgende ændring. Tildel samme by til begge. Sammenlign desuden med setup.1 til setup.3 i de faste eksempler.",
       "scope": [
@@ -532,9 +532,9 @@
       "negative_controls": [
         "defect-setup"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.mission-v1-bevy-kroenike-art": {
+    "check.mission-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for prøvekampens afslutning med hvert scenarie. Modprøven skal opdage følgende ændring. Afslut først ved 599 eller før afregningen. Sammenlign desuden med mission.1 til mission.3 i de faste eksempler.",
       "scope": [
@@ -551,9 +551,9 @@
       "negative_controls": [
         "defect-mission"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.waypoint-v1-bevy-kroenike-art": {
+    "check.waypoint-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for ruter og fart med hvert scenarie. Modprøven skal opdage følgende ændring. Flyt alligevel gennem den lukkede kant. Sammenlign desuden med waypoint.1 til waypoint.2 i de faste eksempler.",
       "scope": [
@@ -570,9 +570,9 @@
       "negative_controls": [
         "defect-waypoint"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.commands-v1-bevy-kroenike-art": {
+    "check.commands-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for markering og ordrekø med hvert scenarie. Modprøven skal opdage følgende ændring. Tilføj kun til den første. Sammenlign desuden med commands.1 til commands.3 i de faste eksempler.",
       "scope": [
@@ -589,9 +589,9 @@
       "negative_controls": [
         "defect-commands"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.sight-v1-bevy-kroenike-art": {
+    "check.sight-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for aktuelt syn og gammel markør med hvert scenarie. Modprøven skal opdage følgende ændring. Flyt en skjult fjendes markør med skibet. Sammenlign desuden med sight.1 til sight.3 i de faste eksempler.",
       "scope": [
@@ -608,9 +608,9 @@
       "negative_controls": [
         "defect-sight"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.alerts-v1-bevy-kroenike-art": {
+    "check.alerts-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for varsling og kortfokus med hvert scenarie. Modprøven skal opdage følgende ændring. Røbe fjendens koordinater ved dobbeltklik. Sammenlign desuden med alerts.1 til alerts.3 i de faste eksempler.",
       "scope": [
@@ -627,9 +627,9 @@
       "negative_controls": [
         "defect-alerts"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.work-v1-bevy-kroenike-art": {
+    "check.work-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for arbejdsplads og leverance med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl vandring som færdigt arbejde. Sammenlign desuden med work.1 til work.3 i de faste eksempler.",
       "scope": [
@@ -647,9 +647,9 @@
       "negative_controls": [
         "defect-work"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.harvest-v1-bevy-kroenike-art": {
+    "check.harvest-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for høst og indkaldelse med hvert scenarie. Modprøven skal opdage følgende ændring. Giv høst til indkaldte eller rejsende. Sammenlign desuden med harvest.1 til harvest.4 i de faste eksempler.",
       "scope": [
@@ -667,9 +667,9 @@
       "negative_controls": [
         "defect-harvest"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.upkeep-v1-bevy-kroenike-art": {
+    "check.upkeep-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for forsørgelse med hvert scenarie. Modprøven skal opdage følgende ændring. Rund behovet for fem ned til en. Sammenlign desuden med upkeep.1 til upkeep.3 i de faste eksempler.",
       "scope": [
@@ -686,9 +686,9 @@
       "negative_controls": [
         "defect-upkeep"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.population-v1-bevy-kroenike-art": {
+    "check.population-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for levende og reserverede pladser med hvert scenarie. Modprøven skal opdage følgende ændring. Glem dem der står i kø. Sammenlign desuden med population.1 til population.3 i de faste eksempler.",
       "scope": [
@@ -705,9 +705,9 @@
       "negative_controls": [
         "defect-population"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.site-v1-bevy-kroenike-art": {
+    "check.site-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for byggegrund og fundament med hvert scenarie. Modprøven skal opdage følgende ændring. Godkend to havne på samme grund. Sammenlign desuden med site.1 til site.4 i de faste eksempler.",
       "scope": [
@@ -725,9 +725,9 @@
       "negative_controls": [
         "defect-site"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.queue-v1-bevy-kroenike-art": {
+    "check.queue-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for kø, afbrydelse og tab med hvert scenarie. Modprøven skal opdage følgende ændring. Godskriv den fulde pris efter start. Sammenlign desuden med queue.1 til queue.3 i de faste eksempler.",
       "scope": [
@@ -744,9 +744,9 @@
       "negative_controls": [
         "defect-queue"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.train-v1-bevy-kroenike-art": {
+    "check.train-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for opførsel og uddannelse med hvert scenarie. Modprøven skal opdage følgende ændring. Træk træ før køprøven. Sammenlign desuden med train.1 til train.3 i de faste eksempler.",
       "scope": [
@@ -763,9 +763,9 @@
       "negative_controls": [
         "defect-train"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.quay-v1-bevy-kroenike-art": {
+    "check.quay-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for havnens specialisering med hvert scenarie. Modprøven skal opdage følgende ændring. Rund 9,6 ned til ni. Sammenlign desuden med quay.1 til quay.2 i de faste eksempler.",
       "scope": [
@@ -782,9 +782,9 @@
       "negative_controls": [
         "defect-quay"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.exchange-v1-bevy-kroenike-art": {
+    "check.exchange-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for bytte og brygning med hvert scenarie. Modprøven skal opdage følgende ændring. Genbrug de reserverede madvarer til handel. Sammenlign desuden med exchange.1 til exchange.2 i de faste eksempler.",
       "scope": [
@@ -801,9 +801,9 @@
       "negative_controls": [
         "defect-exchange"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.target-v1-bevy-kroenike-art": {
+    "check.target-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for rækkevidde og måltype med hvert scenarie. Modprøven skal opdage følgende ændring. Tillad affyring på ethvert nært mål. Sammenlign desuden med target.1 til target.4 i de faste eksempler.",
       "scope": [
@@ -820,9 +820,9 @@
       "negative_controls": [
         "defect-target"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.damage-v1-bevy-kroenike-art": {
+    "check.damage-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for skade pr. træffer med hvert scenarie. Modprøven skal opdage følgende ændring. Træk tillæg fra to gange eller giv negativ skade. Sammenlign desuden med damage.1 til damage.4 i de faste eksempler.",
       "scope": [
@@ -839,9 +839,9 @@
       "negative_controls": [
         "defect-damage"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.volley-v1-bevy-kroenike-art": {
+    "check.volley-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for samtidig skade og dødsfald med hvert scenarie. Modprøven skal opdage følgende ændring. Fjern den langsomste før dens besluttede angreb. Sammenlign desuden med volley.1 til volley.3 i de faste eksempler.",
       "scope": [
@@ -859,9 +859,9 @@
       "negative_controls": [
         "defect-volley"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.repair-v1-bevy-kroenike-art": {
+    "check.repair-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for heling og reparation med hvert scenarie. Modprøven skal opdage følgende ændring. Overskrid skibets grundliv. Sammenlign desuden med repair.1 til repair.4 i de faste eksempler.",
       "scope": [
@@ -878,9 +878,9 @@
       "negative_controls": [
         "defect-repair"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.return-home-v1-bevy-kroenike-art": {
+    "check.return-home-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for hjemsendelse med hvert scenarie. Modprøven skal opdage følgende ændring. Skab en ny bonde som erstatning for en falden. Sammenlign desuden med return-home.1 til return-home.2 i de faste eksempler.",
       "scope": [
@@ -897,9 +897,9 @@
       "negative_controls": [
         "defect-return-home"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.tax-v1-bevy-kroenike-art": {
+    "check.tax-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for skat og uro med hvert scenarie. Modprøven skal opdage følgende ændring. Tildel otte sølv under oprøret. Sammenlign desuden med tax.1 til tax.4 i de faste eksempler.",
       "scope": [
@@ -916,9 +916,9 @@
       "negative_controls": [
         "defect-tax"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.festival-v1-bevy-kroenike-art": {
+    "check.festival-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for fest og moral med hvert scenarie. Modprøven skal opdage følgende ændring. Lad effekten vare til næste mulige fest. Sammenlign desuden med festival.1 til festival.2 i de faste eksempler.",
       "scope": [
@@ -935,9 +935,9 @@
       "negative_controls": [
         "defect-festival"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.rebels-v1-bevy-kroenike-art": {
+    "check.rebels-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for oprørsvarsel med hvert scenarie. Modprøven skal opdage følgende ændring. Udløs oprør på et forældet varsel. Sammenlign desuden med rebels.1 til rebels.3 i de faste eksempler.",
       "scope": [
@@ -954,9 +954,9 @@
       "negative_controls": [
         "defect-rebels"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.season-v1-bevy-kroenike-art": {
+    "check.season-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for frost og redning med hvert scenarie. Modprøven skal opdage følgende ændring. Behold en skjult isvej indtil vinterens sidste sekund. Sammenlign desuden med season.1 til season.3 i de faste eksempler.",
       "scope": [
@@ -973,9 +973,9 @@
       "negative_controls": [
         "defect-season"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.expedition-v1-bevy-kroenike-art": {
+    "check.expedition-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for udrejse og hjemkomst med hvert scenarie. Modprøven skal opdage følgende ændring. Betal trods tab af alle havne. Sammenlign desuden med expedition.1 til expedition.4 i de faste eksempler.",
       "scope": [
@@ -992,9 +992,9 @@
       "negative_controls": [
         "defect-expedition"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.banner-v1-bevy-kroenike-art": {
+    "check.banner-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for dannebrogs udløsning med hvert scenarie. Modprøven skal opdage følgende ændring. Forny perioden ved hvert ejerskifte. Sammenlign desuden med banner.1 til banner.3 i de faste eksempler.",
       "scope": [
@@ -1011,9 +1011,9 @@
       "negative_controls": [
         "defect-banner"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.load-v1-bevy-kroenike-art": {
+    "check.load-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for pladser og last med hvert scenarie. Modprøven skal opdage følgende ændring. Træk mad før pladskontrol. Sammenlign desuden med load.1 til load.6 i de faste eksempler.",
       "scope": [
@@ -1031,9 +1031,9 @@
       "negative_controls": [
         "defect-load"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.blockade-v1-bevy-kroenike-art": {
+    "check.blockade-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for åben eller spærret kyst med hvert scenarie. Modprøven skal opdage følgende ændring. Medtag et fjendtligt skib på afstand fire. Sammenlign desuden med blockade.1 til blockade.3 i de faste eksempler.",
       "scope": [
@@ -1051,9 +1051,9 @@
       "negative_controls": [
         "defect-blockade"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.voyage-v1-bevy-kroenike-art": {
+    "check.voyage-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for afgang, ventetid og skibstab med hvert scenarie. Modprøven skal opdage følgende ændring. Lad passagererne gå fra borde efter skibets tab. Sammenlign desuden med voyage.1 til voyage.3 i de faste eksempler.",
       "scope": [
@@ -1071,9 +1071,9 @@
       "negative_controls": [
         "defect-voyage"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.delivery-v1-bevy-kroenike-art": {
+    "check.delivery-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for én virkelig levering med hvert scenarie. Modprøven skal opdage følgende ændring. Brug beskednummer som ny tur. Sammenlign desuden med delivery.1 til delivery.5 i de faste eksempler.",
       "scope": [
@@ -1090,9 +1090,9 @@
       "negative_controls": [
         "defect-delivery"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.export-v1-bevy-kroenike-art": {
+    "check.export-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for køberens betaling med hvert scenarie. Modprøven skal opdage følgende ændring. Godskriv seks efter tidligere betaling af to. Sammenlign desuden med export.1 til export.4 i de faste eksempler.",
       "scope": [
@@ -1109,9 +1109,9 @@
       "negative_controls": [
         "defect-export"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.settle-v1-bevy-kroenike-art": {
+    "check.settle-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for fordeling ved toldstedet med hvert scenarie. Modprøven skal opdage følgende ændring. Fordel efter gårsdagens ejer eller betal to gange. Sammenlign desuden med settle.1 til settle.5 i de faste eksempler.",
       "scope": [
@@ -1129,9 +1129,9 @@
       "negative_controls": [
         "defect-settle"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.supply-v1-bevy-kroenike-art": {
+    "check.supply-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for mad ved torvet med hvert scenarie. Modprøven skal opdage følgende ændring. Fjern lasten ved delvis plads. Sammenlign desuden med supply.1 til supply.3 i de faste eksempler.",
       "scope": [
@@ -1148,9 +1148,9 @@
       "negative_controls": [
         "defect-supply"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.majority-v1-bevy-kroenike-art": {
+    "check.majority-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for flertal af fodfolk med hvert scenarie. Modprøven skal opdage følgende ændring. Regn lighed for nok eller medtag skibe. Sammenlign desuden med majority.1 til majority.4 i de faste eksempler.",
       "scope": [
@@ -1167,9 +1167,9 @@
       "negative_controls": [
         "defect-majority"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.siege-v1-bevy-kroenike-art": {
+    "check.siege-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for besættelsesuret med hvert scenarie. Modprøven skal opdage følgende ændring. Behandl tab af overtal som pause. Sammenlign desuden med siege.1 til siege.5 i de faste eksempler.",
       "scope": [
@@ -1187,9 +1187,9 @@
       "negative_controls": [
         "defect-siege"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.pause-siege-v1-bevy-kroenike-art": {
+    "check.pause-siege-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for standsning og genforsyning med hvert scenarie. Modprøven skal opdage følgende ændring. Lad belejringen fortsætte uden mad. Sammenlign desuden med pause-siege.1 til pause-siege.4 i de faste eksempler.",
       "scope": [
@@ -1206,9 +1206,9 @@
       "negative_controls": [
         "defect-pause-siege"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.transfer-v1-bevy-kroenike-art": {
+    "check.transfer-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for overtagelse af anlæg med hvert scenarie. Modprøven skal opdage følgende ændring. Overfør en automatisk stemme. Sammenlign desuden med transfer.1 til transfer.2 i de faste eksempler.",
       "scope": [
@@ -1225,9 +1225,9 @@
       "negative_controls": [
         "defect-transfer"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.study-v1-bevy-kroenike-art": {
+    "check.study-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for lærd og forskningskø med hvert scenarie. Modprøven skal opdage følgende ændring. Kontrollér kun den lokale kø. Sammenlign desuden med study.1 til study.4 i de faste eksempler.",
       "scope": [
@@ -1245,9 +1245,9 @@
       "negative_controls": [
         "defect-study"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.breakthrough-v1-bevy-kroenike-art": {
+    "check.breakthrough-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for første sikre levering med hvert scenarie. Modprøven skal opdage følgende ændring. Giv en bonus pr. tur i stedet for pr. rige. Sammenlign desuden med breakthrough.1 til breakthrough.6 i de faste eksempler.",
       "scope": [
@@ -1265,9 +1265,9 @@
       "negative_controls": [
         "defect-breakthrough"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.scholar-v1-bevy-kroenike-art": {
+    "check.scholar-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for pause og genoptagelse med hvert scenarie. Modprøven skal opdage følgende ændring. Nulstil ved tab af bygning eller overfør de ti overskydende. Sammenlign desuden med scholar.1 til scholar.4 i de faste eksempler.",
       "scope": [
@@ -1284,9 +1284,9 @@
       "negative_controls": [
         "defect-scholar"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.advance-v1-bevy-kroenike-art": {
+    "check.advance-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for to grene og betaling med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl gentagne eller gamle projekter. Sammenlign desuden med advance.1 til advance.6 i de faste eksempler.",
       "scope": [
@@ -1303,9 +1303,9 @@
       "negative_controls": [
         "defect-advance"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.council-v1-bevy-kroenike-art": {
+    "check.council-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for rådets tidskrav med hvert scenarie. Modprøven skal opdage følgende ændring. Skift ved bestilling frem for færdiggørelse. Sammenlign desuden med council.1 til council.3 i de faste eksempler.",
       "scope": [
@@ -1322,9 +1322,9 @@
       "negative_controls": [
         "defect-council"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.treaty-v1-bevy-kroenike-art": {
+    "check.treaty-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for tilbud, fred og alliance med hvert scenarie. Modprøven skal opdage følgende ændring. Accepter et udløbet tilbud. Sammenlign desuden med treaty.1 til treaty.3 i de faste eksempler.",
       "scope": [
@@ -1341,9 +1341,9 @@
       "negative_controls": [
         "defect-treaty"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.mandate-v1-bevy-kroenike-art": {
+    "check.mandate-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for opgave og eksklusiv stemme med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl leverancer i stedet for unikke mandater. Sammenlign desuden med mandate.1 til mandate.4 i de faste eksempler.",
       "scope": [
@@ -1361,9 +1361,9 @@
       "negative_controls": [
         "defect-mandate"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.promise-v1-bevy-kroenike-art": {
+    "check.promise-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for brud, udløb og stemmetal med hvert scenarie. Modprøven skal opdage følgende ændring. Lås stemmerne ved indkaldelse. Sammenlign desuden med promise.1 til promise.4 i de faste eksempler.",
       "scope": [
@@ -1381,9 +1381,9 @@
       "negative_controls": [
         "defect-promise"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.spy-v1-bevy-kroenike-art": {
+    "check.spy-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for undersøgelse og modspion med hvert scenarie. Modprøven skal opdage følgende ændring. Giv fuldt udsyn eller overse et tilkommet forsvar. Sammenlign desuden med spy.1 til spy.3 i de faste eksempler.",
       "scope": [
@@ -1400,9 +1400,9 @@
       "negative_controls": [
         "defect-spy"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.perk-v1-bevy-kroenike-art": {
+    "check.perk-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for herskerens præcise fordel med hvert scenarie. Modprøven skal opdage følgende ændring. Giv rabatten til alle bygninger. Sammenlign desuden med perk.1 til perk.3 i de faste eksempler.",
       "scope": [
@@ -1419,9 +1419,9 @@
       "negative_controls": [
         "defect-perk"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.monument-v1-bevy-kroenike-art": {
+    "check.monument-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for bygge og genvinde vidunder med hvert scenarie. Modprøven skal opdage følgende ændring. Ryd byggehistorikken ved ødelæggelse. Sammenlign desuden med monument.1 til monument.3 i de faste eksempler.",
       "scope": [
@@ -1438,9 +1438,9 @@
       "negative_controls": [
         "defect-monument"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.wonder-effect-v1-bevy-kroenike-art": {
+    "check.wonder-effect-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for varig eller enkeltstående virkning med hvert scenarie. Modprøven skal opdage følgende ændring. Giv ubegrænset uroreduktion ved genindtagelse. Sammenlign desuden med wonder-effect.1 til wonder-effect.3 i de faste eksempler.",
       "scope": [
@@ -1457,9 +1457,9 @@
       "negative_controls": [
         "defect-wonder-effect"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.unite-v1-bevy-kroenike-art": {
+    "check.unite-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for hele landet med hvert scenarie. Modprøven skal opdage følgende ændring. Sammenlign kun listens længde. Sammenlign desuden med unite.1 til unite.3 i de faste eksempler.",
       "scope": [
@@ -1476,9 +1476,9 @@
       "negative_controls": [
         "defect-unite"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.military-win-v1-bevy-kroenike-art": {
+    "check.military-win-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for militært varsel med hvert scenarie. Modprøven skal opdage følgende ændring. Brug antallet fra før ejerskiftet. Sammenlign desuden med military-win.1 til military-win.4 i de faste eksempler.",
       "scope": [
@@ -1495,9 +1495,9 @@
       "negative_controls": [
         "defect-military-win"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.pledge-v1-bevy-kroenike-art": {
+    "check.pledge-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for pant og adgang til handelssejr med hvert scenarie. Modprøven skal opdage følgende ændring. Lad tre ens ruter starte varslet. Sammenlign desuden med pledge.1 til pledge.4 i de faste eksempler.",
       "scope": [
@@ -1514,9 +1514,9 @@
       "negative_controls": [
         "defect-pledge"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.trade-win-v1-bevy-kroenike-art": {
+    "check.trade-win-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for nye ruter under handelsvarslet med hvert scenarie. Modprøven skal opdage følgende ændring. Genbrug tidligere ruter eller afvis sidste sekund. Sammenlign desuden med trade-win.1 til trade-win.5 i de faste eksempler.",
       "scope": [
@@ -1534,9 +1534,9 @@
       "negative_controls": [
         "defect-trade-win"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.vote-win-v1-bevy-kroenike-art": {
+    "check.vote-win-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for kongevalg ved fristen med hvert scenarie. Modprøven skal opdage følgende ændring. Lad oprindeligt flertal eller et udløbet tilsagn tælle. Sammenlign desuden med vote-win.1 til vote-win.4 i de faste eksempler.",
       "scope": [
@@ -1553,9 +1553,9 @@
       "negative_controls": [
         "defect-vote-win"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.result-v1-bevy-kroenike-art": {
+    "check.result-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for fælles afgørelse og slutlås med hvert scenarie. Modprøven skal opdage følgende ændring. Lad første kontrollerede vej vinde alene. Sammenlign desuden med result.1 til result.3 i de faste eksempler.",
       "scope": [
@@ -1573,9 +1573,9 @@
       "negative_controls": [
         "defect-result"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.exit-v1-bevy-kroenike-art": {
+    "check.exit-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for udtræden og tilbageværende hold med hvert scenarie. Modprøven skal opdage følgende ændring. Glem overlevende passagerer. Sammenlign desuden med exit.1 til exit.3 i de faste eksempler.",
       "scope": [
@@ -1592,9 +1592,9 @@
       "negative_controls": [
         "defect-exit"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.campaign-v1-bevy-kroenike-art": {
+    "check.campaign-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for særlige kampagnemål med hvert scenarie. Modprøven skal opdage følgende ændring. Giv sejr blot for at holde Aalborg. Sammenlign desuden med campaign.1 til campaign.3 i de faste eksempler.",
       "scope": [
@@ -1611,9 +1611,9 @@
       "negative_controls": [
         "defect-campaign"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.ai-plan-v1-bevy-kroenike-art": {
+    "check.ai-plan-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for maskinens beslutning med hvert scenarie. Modprøven skal opdage følgende ændring. Giv frie ordrer mellem to beslutninger. Sammenlign desuden med ai-plan.1 til ai-plan.2 i de faste eksempler.",
       "scope": [
@@ -1630,9 +1630,9 @@
       "negative_controls": [
         "defect-ai-plan"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.session-v1-bevy-kroenike-art": {
+    "check.session-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for genforbindelse og overtagelse med hvert scenarie. Modprøven skal opdage følgende ændring. Brug større end i stedet for mindst 60. Sammenlign desuden med session.1 til session.2 i de faste eksempler.",
       "scope": [
@@ -1649,9 +1649,9 @@
       "negative_controls": [
         "defect-session"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.replay-v1-bevy-kroenike-art": {
+    "check.replay-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for genafspilning og versionskontrol med hvert scenarie. Modprøven skal opdage følgende ændring. Genstart med tomt register for ture. Sammenlign desuden med replay.1 til replay.3 i de faste eksempler.",
       "scope": [
@@ -1668,9 +1668,9 @@
       "negative_controls": [
         "defect-replay"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.stats-v1-bevy-kroenike-art": {
+    "check.stats-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for efterkampens regnskab med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl en dublet eller ændr vinderen ved højere indtægt. Sammenlign desuden med stats.1 til stats.2 i de faste eksempler.",
       "scope": [
@@ -1687,9 +1687,9 @@
       "negative_controls": [
         "defect-stats"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.guard-v1-bevy-kroenike-art": {
+    "check.guard-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for hold stilling og patrulje med hvert scenarie. Modprøven skal opdage følgende ændring. Forfølg en lokkende spejder. Sammenlign desuden med guard.1 til guard.2 i de faste eksempler.",
       "scope": [
@@ -1706,9 +1706,9 @@
       "negative_controls": [
         "defect-guard"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.upgrade-buy-v1-bevy-kroenike-art": {
+    "check.upgrade-buy-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for køb af enhedsforbedring med hvert scenarie. Modprøven skal opdage følgende ændring. Påfør virkningen ved bestilling. Sammenlign desuden med upgrade-buy.1 til upgrade-buy.3 i de faste eksempler.",
       "scope": [
@@ -1725,9 +1725,9 @@
       "negative_controls": [
         "defect-upgrade-buy"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.cooldown-v1-bevy-kroenike-art": {
+    "check.cooldown-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for nedkøling og første slag med hvert scenarie. Modprøven skal opdage følgende ændring. Nulstil nedkøling ved målopdatering. Sammenlign desuden med cooldown.1 til cooldown.2 i de faste eksempler.",
       "scope": [
@@ -1744,9 +1744,9 @@
       "negative_controls": [
         "defect-cooldown"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.port-lease-v1-bevy-kroenike-art": {
+    "check.port-lease-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for lejet afsenderleje med hvert scenarie. Modprøven skal opdage følgende ændring. Betal leje ved et afvist forsøg. Sammenlign desuden med port-lease.1 til port-lease.3 i de faste eksempler.",
       "scope": [
@@ -1763,9 +1763,9 @@
       "negative_controls": [
         "defect-port-lease"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.courier-v1-bevy-kroenike-art": {
+    "check.courier-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for forsyning ad land med hvert scenarie. Modprøven skal opdage følgende ændring. Giv samme mad til hæren og byen. Sammenlign desuden med courier.1 til courier.2 i de faste eksempler.",
       "scope": [
@@ -1782,9 +1782,9 @@
       "negative_controls": [
         "defect-courier"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.power-v1-bevy-kroenike-art": {
+    "check.power-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for faktisk militær rækkevidde med hvert scenarie. Modprøven skal opdage følgende ændring. Antag alle ni kan forsvare torvet. Sammenlign desuden med power.1 til power.2 i de faste eksempler.",
       "scope": [
@@ -1801,9 +1801,9 @@
       "negative_controls": [
         "defect-power"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.economy-view-v1-bevy-kroenike-art": {
+    "check.economy-view-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for disponibelt og bundet med hvert scenarie. Modprøven skal opdage følgende ændring. Træk pantet endnu en gang ved visning. Sammenlign desuden med economy-view.1 til economy-view.2 i de faste eksempler.",
       "scope": [
@@ -1820,9 +1820,9 @@
       "negative_controls": [
         "defect-economy-view"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.carry-v1-bevy-kroenike-art": {
+    "check.carry-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for overgang mellem scenarier med hvert scenarie. Modprøven skal opdage følgende ændring. Kopier hele rigets tidligere beholdning. Sammenlign desuden med carry.1 til carry.3 i de faste eksempler.",
       "scope": [
@@ -1839,9 +1839,9 @@
       "negative_controls": [
         "defect-carry"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-k1-v1-bevy-kroenike-art": {
+    "check.project-k1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for k1 · bavner med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K1. Sammenlign desuden med project-k1.1 til project-k1.3 i de faste eksempler.",
       "scope": [
@@ -1859,9 +1859,9 @@
       "negative_controls": [
         "defect-project-k1"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-t1-v1-bevy-kroenike-art": {
+    "check.project-t1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for t1 · ledingsliste med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T1. Sammenlign desuden med project-t1.1 til project-t1.3 i de faste eksempler.",
       "scope": [
@@ -1879,9 +1879,9 @@
       "negative_controls": [
         "defect-project-t1"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-s1-v1-bevy-kroenike-art": {
+    "check.project-s1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for s1 · færgeleje med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S1. Sammenlign desuden med project-s1.1 til project-s1.3 i de faste eksempler.",
       "scope": [
@@ -1899,9 +1899,9 @@
       "negative_controls": [
         "defect-project-s1"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-l1-v1-bevy-kroenike-art": {
+    "check.project-l1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for l1 · søkort med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L1. Sammenlign desuden med project-l1.1 til project-l1.3 i de faste eksempler.",
       "scope": [
@@ -1919,9 +1919,9 @@
       "negative_controls": [
         "defect-project-l1"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-k2-v1-bevy-kroenike-art": {
+    "check.project-k2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for k2 · vagtplan med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K2. Sammenlign desuden med project-k2.1 til project-k2.3 i de faste eksempler.",
       "scope": [
@@ -1939,9 +1939,9 @@
       "negative_controls": [
         "defect-project-k2"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-t2-v1-bevy-kroenike-art": {
+    "check.project-t2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for t2 · tingfred med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T2. Sammenlign desuden med project-t2.1 til project-t2.3 i de faste eksempler.",
       "scope": [
@@ -1959,9 +1959,9 @@
       "negative_controls": [
         "defect-project-t2"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-s2-v1-bevy-kroenike-art": {
+    "check.project-s2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for s2 · sildemarked med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S2. Sammenlign desuden med project-s2.1 til project-s2.3 i de faste eksempler.",
       "scope": [
@@ -1979,9 +1979,9 @@
       "negative_controls": [
         "defect-project-s2"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-l2-v1-bevy-kroenike-art": {
+    "check.project-l2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for l2 · årbog med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L2. Sammenlign desuden med project-l2.1 til project-l2.3 i de faste eksempler.",
       "scope": [
@@ -1999,9 +1999,9 @@
       "negative_controls": [
         "defect-project-l2"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-k3-v1-bevy-kroenike-art": {
+    "check.project-k3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for k3 · borgtjeneste med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K3. Sammenlign desuden med project-k3.1 til project-k3.3 i de faste eksempler.",
       "scope": [
@@ -2019,9 +2019,9 @@
       "negative_controls": [
         "defect-project-k3"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-t3-v1-bevy-kroenike-art": {
+    "check.project-t3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for t3 · købstadsbrev med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T3. Sammenlign desuden med project-t3.1 til project-t3.3 i de faste eksempler.",
       "scope": [
@@ -2039,9 +2039,9 @@
       "negative_controls": [
         "defect-project-t3"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-s3-v1-bevy-kroenike-art": {
+    "check.project-s3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for s3 · konvoj med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S3. Sammenlign desuden med project-s3.1 til project-s3.3 i de faste eksempler.",
       "scope": [
@@ -2059,9 +2059,9 @@
       "negative_controls": [
         "defect-project-s3"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-l3-v1-bevy-kroenike-art": {
+    "check.project-l3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for l3 · landmåling med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L3. Sammenlign desuden med project-l3.1 til project-l3.3 i de faste eksempler.",
       "scope": [
@@ -2079,9 +2079,9 @@
       "negative_controls": [
         "defect-project-l3"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-k4-v1-bevy-kroenike-art": {
+    "check.project-k4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for k4 · kystbatteri med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K4. Sammenlign desuden med project-k4.1 til project-k4.3 i de faste eksempler.",
       "scope": [
@@ -2099,9 +2099,9 @@
       "negative_controls": [
         "defect-project-k4"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-t4-v1-bevy-kroenike-art": {
+    "check.project-t4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for t4 · håndfæstning med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T4. Sammenlign desuden med project-t4.1 til project-t4.3 i de faste eksempler.",
       "scope": [
@@ -2119,9 +2119,9 @@
       "negative_controls": [
         "defect-project-t4"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-s4-v1-bevy-kroenike-art": {
+    "check.project-s4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for s4 · toldbod med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S4. Sammenlign desuden med project-s4.1 til project-s4.3 i de faste eksempler.",
       "scope": [
@@ -2139,9 +2139,9 @@
       "negative_controls": [
         "defect-project-s4"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.project-l4-v1-bevy-kroenike-art": {
+    "check.project-l4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
       "description": "Sammenhold resultatet for l4 · søopmåling med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L4. Sammenlign desuden med project-l4.1 til project-l4.3 i de faste eksempler.",
       "scope": [
@@ -2159,9 +2159,9 @@
       "negative_controls": [
         "defect-project-l4"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.bevy-core-v1-kroenike-art": {
+    "check.bevy-core-v1-kroenike-art-m86": {
       "kind": "check",
       "description": "Efterse at spillet bruger Rust og Bevy ECS. Kør alle 353 facitprøver samt de sammenhængende forløb med grafik, uden grafik og efter genindlæsning. Afvis forkert toldmodtager, ekstra kampsekund, gentaget betaling og manglende svar.",
       "scope": [
@@ -2186,15 +2186,15 @@
         "replay-double-payment",
         "missing-result"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "decision.platform-bevy-kroenike-art": {
+    "decision.platform-bevy-kroenike-art-m86": {
       "kind": "decision",
       "topic": "model_change",
       "scope": [
         "component.game"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24",
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd",
       "policy_revision": "sha256:816b3ebf75fcd178543611adcf291033c2e65496abfcb5c51eca074acddc2498",
       "actor": {
         "id": "mikkel",
@@ -2204,7 +2204,7 @@
       "description": "Den 24. december 2026 valgte Mikkel Rust og Bevy som fundament for Danernes Tidsalder.",
       "rationale": "Mikkels udtrykkelige valg i kilder/teknologivalg.md afgør question.platform. Beslutningen vedrører sprog og motor. Udgivelsesplatform, Rune og accept af implementering ligger uden for valget."
     },
-    "decision.chronicle-v1-art": {
+    "decision.chronicle-v1-art-m86": {
       "kind": "decision",
       "topic": "model_change",
       "scope": [
@@ -2218,9 +2218,9 @@
       "outcome": "accepted",
       "description": "Den 24. december 2026 valgte Mikkel Danernes Krønike.",
       "rationale": "Valget gælder den frivillige historiebog og arbejdet med de seks emner. Teknisk udformning, læsealder, faglig godkendelse og klientens udførelse er ikke accepteret hermed.",
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.chronicle-frame-v1-art": {
+    "check.chronicle-frame-v1-art-m86": {
       "kind": "check",
       "description": "Sammenhold visningen med de angivne scenarier. Indfør denne fejl i en kopi og forvent afvisning. Navngiv Christian 4. som den historiske modstander i 1534. Sammenlign desuden chronicle-frame.1 til chronicle-frame.5 med de faste svar.",
       "scope": [
@@ -2239,9 +2239,9 @@
       "negative_controls": [
         "defect-chronicle-frame"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.chronicle-discover-v1-art": {
+    "check.chronicle-discover-v1-art-m86": {
       "kind": "check",
       "description": "Sammenhold visningen med de angivne scenarier. Indfør denne fejl i en kopi og forvent afvisning. Vis en markering ved skjult aktivitet eller giv en ny besked efter indlæsning. Sammenlign desuden chronicle-discover.1 til chronicle-discover.34 med de faste svar.",
       "scope": [
@@ -2262,9 +2262,9 @@
       "negative_controls": [
         "defect-chronicle-discover"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.chronicle-index-v1-art": {
+    "check.chronicle-index-v1-art-m86": {
       "kind": "check",
       "description": "Sammenhold visningen med de angivne scenarier. Indfør denne fejl i en kopi og forvent afvisning. Vis A02 i listen for søfart, eller læg H09 i en anden spillers fund. Sammenlign desuden chronicle-index.1 til chronicle-index.9 med de faste svar.",
       "scope": [
@@ -2283,9 +2283,9 @@
       "negative_controls": [
         "defect-chronicle-index"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.chronicle-read-v1-art": {
+    "check.chronicle-read-v1-art-m86": {
       "kind": "check",
       "description": "Sammenhold visningen med de angivne scenarier. Indfør denne fejl i en kopi og forvent afvisning. Lad genåbning arve et svar eller låse et opslag til en bestemt kamp. Sammenlign desuden chronicle-read.1 til chronicle-read.4 med de faste svar.",
       "scope": [
@@ -2304,9 +2304,9 @@
       "negative_controls": [
         "defect-chronicle-read"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.chronicle-source-v1-art": {
+    "check.chronicle-source-v1-art-m86": {
       "kind": "check",
       "description": "Sammenhold visningen med de angivne scenarier. Indfør denne fejl i en kopi og forvent afvisning. Åbn automatisk en artikel eller fjern kildenoten uden net. Sammenlign desuden chronicle-source.1 til chronicle-source.5 med de faste svar.",
       "scope": [
@@ -2325,9 +2325,9 @@
       "negative_controls": [
         "defect-chronicle-source"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.chronicle-report-v1-art": {
+    "check.chronicle-report-v1-art-m86": {
       "kind": "check",
       "description": "Sammenhold visningen med de angivne scenarier. Indfør denne fejl i en kopi og forvent afvisning. Omskriv stormen i 1534 efter sejr eller røb et foreløbigt nederlag. Sammenlign desuden chronicle-report.1 til chronicle-report.7 med de faste svar.",
       "scope": [
@@ -2346,9 +2346,9 @@
       "negative_controls": [
         "defect-chronicle-report"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-catalog-v1": {
+    "check.art-catalog-v1-m86": {
       "kind": "check",
       "description": "Vis kun tilladte kombinationer af type, tidsalder og hersker. Enhver variant skal kunne føres til sin bestilling, sit belæg og sit ophav.",
       "scope": [
@@ -2366,9 +2366,9 @@
       "negative_controls": [
         "scenario.art-catalog.kilde"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-camera-v1": {
+    "check.art-camera-v1-m86": {
       "kind": "check",
       "description": "Det samme synlige mål skal kunne vælges efter zoom og panorering. Tegnerækkefølgen må aldrig flytte mål eller skabe en vej.",
       "scope": [
@@ -2386,9 +2386,9 @@
       "negative_controls": [
         "scenario.art-camera.vej"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-orders-v1": {
+    "check.art-orders-v1-m86": {
       "kind": "check",
       "description": "Vis tid, lager, betaling og arbejdsfase fra samme afsluttede tilstand. Et afslag skal bevare lager, kø og grund og forklare årsagen.",
       "scope": [
@@ -2406,9 +2406,9 @@
       "negative_controls": [
         "scenario.art-orders.tidlig"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-motion-v1": {
+    "check.art-motion-v1-m86": {
       "kind": "check",
       "description": "Et billedskift kan vise et udført slag, et hug eller en standsning. Kun simulationens resultat må ændre spillets tilstand.",
       "scope": [
@@ -2426,9 +2426,9 @@
       "negative_controls": [
         "scenario.art-motion.rest"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-sight-v1": {
+    "check.art-sight-v1-m86": {
       "kind": "check",
       "description": "Alle lag og valgmuligheder skal bygge på det samme tilladte udsnit. Et skjult mål må ikke genkendes på sine følgevirkninger.",
       "scope": [
@@ -2446,9 +2446,9 @@
       "negative_controls": [
         "scenario.art-sight.skum"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-interface-v1": {
+    "check.art-interface-v1-m86": {
       "kind": "check",
       "description": "Spilleren skal kunne skelne formål, ejer, tilstand og næste lovlige valg med og uden farver. Varetype og beløb skal følges ad i alle paneler.",
       "scope": [
@@ -2466,9 +2466,9 @@
       "negative_controls": [
         "scenario.art-interface.last"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-history-v1": {
+    "check.art-history-v1-m86": {
       "kind": "check",
       "description": "Skeln mellem spillerens udfald og den historiske forklaring. Et opslag må først afsløre svaret efter aktivt valg. Alle nødvendige forklaringer skal kunne læses lokalt.",
       "scope": [
@@ -2486,9 +2486,9 @@
       "negative_controls": [
         "scenario.art-history.tekst"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "check.art-delivery-v1": {
+    "check.art-delivery-v1-m86": {
       "kind": "check",
       "description": "En model skal have en sporbar SolidCraft-kilde og kontrolleret eksport. Klienten skal bevare simulationens resultat ved ventetid, manglende billeder og genafspilning.",
       "scope": [
@@ -2506,9 +2506,9 @@
       "negative_controls": [
         "scenario.art-delivery.mangel"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "decision.art-v1": {
+    "decision.art-v1-m86": {
       "kind": "decision",
       "topic": "model_change",
       "scope": [
@@ -2522,25 +2522,152 @@
       "outcome": "accepted",
       "description": "Den 24. december 2026 bad Mikkel om en fælles Art Bible, et aktivkatalog og en beskrivelse af arbejdsgangen i OpenWiki og GDD med PDD.",
       "rationale": "Valget gælder håndbogen og dens sammenhæng med spillet. Billedstil, produktionstal, eksportvej og faktiske klientresultater kræver særskilt afprøvning.",
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24"
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     },
-    "decision.sydhavn-m1a": {
+    "decision.first-action-m86": {
       "kind": "decision",
-      "topic": "approval",
-      "activity": "implementation",
-      "implementation": "implementation.sydhavn",
+      "topic": "model_change",
       "scope": [
-        "action.gather",
-        "action.work"
+        "action.first-action"
       ],
-      "spec_revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24",
-      "policy_revision": "sha256:280177fef04a84ae91d1356f026349ef83d82a47f4dbe866b089d388f28ef27e",
+      "policy_revision": "sha256:fe6c077d0a1dcf316a3117da690103cc9c1d50390f11e53cb0665015002256b8",
       "actor": {
-        "id": "mikkel",
-        "kind": "human"
+        "kind": "human",
+        "id": "mikkel"
       },
       "outcome": "accepted",
-      "rationale": "Mikkel bad i projektsamtalen om at fortsætte udviklingen til næste spilbare milepæl. Første afgrænsede runde gælder kun træ og skovarbejde."
+      "description": "Mikkel valgte M8.6 med første øvelse i træindsamling.",
+      "rationale": "Vælg en ledig egen bonde og en skov i introduktionen. Kvittering og levering kan skelnes. Den frie kamp beholder sin åbning.",
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+    },
+    "check.audio-m85-m86": {
+      "kind": "check",
+      "description": "Kør riget med cargo test og den selvstændige HTML-fil med riget/tests/levende.cjs. Udelad synsfilter eller indlæsningsmærke i en kopi og forvent afvist prøve.",
+      "scope": [
+        "rule.audio",
+        "scenario.audio.alarm",
+        "scenario.audio.pause",
+        "scenario.audio.slag",
+        "scenario.audio.stop",
+        "scenario.audio.skjult",
+        "scenario.audio.gem",
+        "scenario.audio.tempo"
+      ],
+      "method": "audio_timing",
+      "required_environment": [
+        "rust",
+        "bevy_ecs",
+        "client"
+      ],
+      "negative_controls": [
+        "scenario.audio.stop",
+        "scenario.audio.skjult",
+        "scenario.audio.gem"
+      ],
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+    },
+    "check.boot-m86": {
+      "kind": "check",
+      "description": "Kør riget/tests/spilstart.cjs. En indlæsningsfejl skal give en vej tilbage uden at starte tid.",
+      "scope": [
+        "rule.boot",
+        "scenario.boot.normal",
+        "scenario.boot.control",
+        "scenario.boot.turn"
+      ],
+      "method": "client_boot",
+      "required_environment": [
+        "client",
+        "rust",
+        "bevy_ecs"
+      ],
+      "negative_controls": [
+        "scenario.boot.control"
+      ],
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+    },
+    "check.start-menu-m86": {
+      "kind": "check",
+      "description": "Kør riget/tests/spilstart.cjs. Luk, en ugyldig fil og gentagne valg må ikke kassere den gamle kamp.",
+      "scope": [
+        "rule.start-menu",
+        "scenario.start-menu.normal",
+        "scenario.start-menu.control",
+        "scenario.start-menu.touch",
+        "scenario.start-menu.file"
+      ],
+      "method": "client_start_menu",
+      "required_environment": [
+        "client",
+        "rust",
+        "bevy_ecs"
+      ],
+      "negative_controls": [
+        "scenario.start-menu.control"
+      ],
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+    },
+    "check.intro-m86": {
+      "kind": "check",
+      "description": "Kør riget/tests/spilstart.cjs. En stoppet film må hverken afgive lyd eller flytte hæren.",
+      "scope": [
+        "rule.intro",
+        "scenario.intro.normal",
+        "scenario.intro.control",
+        "scenario.intro.pause",
+        "scenario.intro.silent"
+      ],
+      "method": "client_intro",
+      "required_environment": [
+        "client",
+        "rust",
+        "bevy_ecs"
+      ],
+      "negative_controls": [
+        "scenario.intro.control"
+      ],
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+    },
+    "check.tutorial-m86": {
+      "kind": "check",
+      "description": "Kør riget/tests/spilstart.cjs. Stop før første levering eller ryd planen. Ingen fremrykning på kladde, tid eller klik alene.",
+      "scope": [
+        "rule.tutorial",
+        "scenario.tutorial.normal",
+        "scenario.tutorial.control",
+        "scenario.tutorial.plan",
+        "scenario.tutorial.battle"
+      ],
+      "method": "client_tutorial",
+      "required_environment": [
+        "client",
+        "rust",
+        "bevy_ecs"
+      ],
+      "negative_controls": [
+        "scenario.tutorial.control"
+      ],
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+    },
+    "check.tutorial-return-m86": {
+      "kind": "check",
+      "description": "Kør riget/tests/spilstart.cjs. En afbrudt øvelse må aldrig skrives i kampens log eller gentage et gammelt signal.",
+      "scope": [
+        "rule.tutorial-return",
+        "scenario.tutorial-return.normal",
+        "scenario.tutorial-return.control",
+        "scenario.tutorial-return.again"
+      ],
+      "method": "client_tutorial_return",
+      "required_environment": [
+        "client",
+        "rust",
+        "bevy_ecs"
+      ],
+      "negative_controls": [
+        "scenario.tutorial-return.control"
+      ],
+      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
     }
   }
 }

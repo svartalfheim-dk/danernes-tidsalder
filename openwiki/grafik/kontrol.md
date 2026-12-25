@@ -5,15 +5,21 @@ description: Fra filprøver til billedsammenligning i Bevy med otte regler og 24
 tags: [grafik, pdd, bevy, kontrol]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T19:12:10.525Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-129e6280c8a175e6eea47118
     resource: repo://kontrol/grafik.md
   - id: openwiki-source-39f366230be95332fd332983
     resource: repo://pdd/grafik.py
+  - id: openwiki-source-23775c3de52f3ab95a13cb8b
+    resource: repo://README.md
   - id: openwiki-source-f25a27bb8fbde163d5b55473
     resource: repo://tests/test_grafik.py
-generated: { by: "codex", at: "2026-12-24T19:12:10.525Z" }
+  - id: openwiki-source-96f27016689ce745c02f7fb8
+    resource: repo://tests/test_spilstart.py
+  - id: openwiki-source-5614d36ed3019266af55b5ea
+    resource: repo://tests/test_vision.py
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Afprøvning af spilgrafik
@@ -42,7 +48,7 @@ python3 -m unittest discover -s tests -p test_grafik.py -v
 
 **Nu.** Kør `python3 -m pdd.grafik` og `python3 -m unittest discover -s tests -p test_grafik.py -v` i projektroden. Kontrollerne læser motivkoder, opdelingen i fire trin, spillets tabeller, henvisninger til de 36 opslag, sammenhængen med handlingerne, filerne i lagerprøven og planerne i GDD. Der indgår bevidste fejl i kontrolkopier. Prøverne kan opdage en glemt havn eller et ødelagt billedark. De kan ikke afgøre, om en havn ligner en havn.
 
-**I klienten.** De otte [regler i GDD](../../gdd/grafik.json) har hver to forløb og en modprøve. Gennemgå alle tre for at bedømme en regel. De 18 udvalgte handlinger har disse særlige prøver. For alle 117 handlinger bruges desuden den tilsvarende række i handlingsoversigten. En kode på den liste er et motiv, ikke en ny ordre. Prøveplanerne i [registrene](../../records.json) hedder `check.art-<navn>-v1`. De giver ingen godkendelse af en kørende klient.
+**I klienten.** De otte [regler i GDD](../../gdd/grafik.json) har hver to forløb og en modprøve. Gennemgå alle tre for at bedømme en regel. De 18 udvalgte handlinger har disse særlige prøver. For alle 122 handlinger bruges desuden den tilsvarende række i handlingsoversigten. En kode på den liste er et motiv, ikke en ny ordre. Prøveplanerne i [registrene](../../records.json) hedder `check.art-<navn>-v1-m86`. De giver ingen godkendelse af en kørende klient.
 
 ## Målepunkter i Sydhavn
 
@@ -111,7 +117,7 @@ Vis tid, lager, betaling og arbejdsfase fra samme afsluttede tilstand. Et afslag
 | [Havnen får en færge][scenario.art-orders.faerge] | Arbejdet fortsætter uden afbrydelser til 54. | Bestil havnen ved 29 og færgen ved 54. Se også ved 41 og 64. | Lageret viser 1, 5, 1 og 1. Havn klar ved 41. Kun én færdig færge ved 64 og 40 træ tilbage i skoven. |
 | [Modprøve · Køb før dækning][scenario.art-orders.tidlig] | Gentag forløbet i to separate forsøg. | Bestil havn ved 28 i første forsøg og færge ved 53 efter korrekt havn i andet. | Lageret beholder henholdsvis 11 og 9 træ. Vis mangel på ét træ. Ingen byggeplads eller køplads til den afviste ordre. |
 
-**Afgrænsning.** Forløbet er en arbejdsprøve. Det fastlægger ikke, hvilken første handling spilleren skal møde i det udgivne spil.
+**Afgrænsning.** Forløbet viser Sydhavn. [Den guidede begyndelse](../arbejdsgange/vejen-til-kronen.md) bruger Fredericia med 36 træ fra start.
 
 ## Animation og virkning
 
@@ -181,7 +187,7 @@ En model skal have en sporbar SolidCraft-kilde og kontrolleret eksport. Klienten
 | [Et forsinket billede][scenario.art-delivery.tid] | En ordrelog og en gemt, afsluttet tilstand er låst. | Afspil uden vindue og med forsinket indlæsning. Genoptag også fra den gemte tilstand. | Hvert afsluttet kampsekund har samme tilstand og id’er. Ingen ekstra betaling eller forsvundet ordre ved indlæsning. |
 | [Modprøve · En manglende fil][scenario.art-delivery.mangel] | En kendt synlig færge mangler sit billede. En anden færge er hemmelig. | Fremtving manglen og prøv valg, genindlæsning og endnu et kampsekund. | Synlig færge får et typeikon og kan vælges. Den skjulte giver hverken opslag eller reserveikon. Kørsel fortsætter. Manglen spærrer udgivelsen. |
 
-**Afgrænsning.** Uden en fungerende spilklient er der kun grundlag for dokument- og filkontrol. Endelig platform og ydelsesbudget afventer målinger.
+**Afgrænsning.** Se [M8.6-prøven](../../kontrol/vejen-til-kronen.md) for de gennemspillede forløb i klienten. Endelig platform og ydelsesbudget afventer målinger.
 
 
 [rule.art-catalog]: ../../gdd-graph.md#gdd-node-rule.art-catalog

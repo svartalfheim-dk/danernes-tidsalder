@@ -16,7 +16,7 @@ BOG = "regler/audio-bible.md"
 
 
 def udvidelse():
-    model = read("gdd.json")
+    model = read("kontrol/foer-m86/gdd.json")
     model["includes"].append(LYD)
     model["record_files"] = ["records.json"]
     model["sources"]["source.audio"] = {
@@ -32,7 +32,7 @@ def udvidelse():
         s["uri"] for s in model["sources"].values() if s["normative"]
     ]
     par = [["gdd.json", sha256(tekst.encode()).hexdigest()]]
-    par.extend([navn, digest(navn)] for navn in filer)
+    par.extend([navn, digest(navn if navn in (BOG, LYD) else "kontrol/foer-m86/" + navn)] for navn in filer)
     revision = "sha256:" + sha256(canonical(sorted(par)).encode()).hexdigest()
     return model, tekst, revision
 
@@ -46,13 +46,14 @@ def kontroller_gdd(model, tekst, revision):
         for sti in stier:
             maal = rod / sti
             maal.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(ROOT / sti, maal)
+            arkiv = ROOT / "kontrol/foer-m86" / sti
+            shutil.copyfile(arkiv if arkiv.is_file() else ROOT / sti, maal)
         fil = rod / "gdd.json"
         fil.write_text(tekst, encoding="utf-8")
         # Bevar de tre historiske beslutninger, som spørgsmålene henviser til,
         # med deres oprindelige revision. Ingen af grundmodellens checks ombindes.
         regler = read(f"{MAPPE}/kontrol.json")
-        gamle = read("records.json")["records"]
+        gamle = read("kontrol/foer-m86/records.json")["records"]
         for valgpunkt in model["questions"].values():
             tidligere = valgpunkt.get("resolution", {}).get("decision")
             if tidligere:
@@ -61,7 +62,7 @@ def kontroller_gdd(model, tekst, revision):
         graf = read(LYD)
         valg = [x for e in graf["edges"] if e["relation"] == "constrains"
                 for x in ("--scope", e["to"])]
-        subprocess.run(["gdd", "diff", ROOT / "gdd.json", fil, "--format", "text"], check=True)
+        subprocess.run(["gdd", "diff", ROOT / "kontrol/foer-m86/gdd.json", fil, "--format", "text"], check=True)
         for kommando in (["validate", fil, "--profile", "model"],
                          ["wiki", fil, "--check"],
                          ["validate", fil, "--profile", "readiness", *valg],
@@ -107,8 +108,9 @@ def main():
     aktiver = read(f"{MAPPE}/lydfiler.json")
     if len(aktiver) != 12 or any(digest("riget/assets/lyd/" + fil) != h for fil, h in aktiver.items()):
         raise SystemExit("Lydfil afviger fra det vurderede klip.")
-    print("Grundlag", grundlag)
-    print("Lydkrav", revision)
+    print("Aktiv model", grundlag)
+    print("Arkiveret grundlag", read("kontrol/foer-m86/snapshot.json")["revision"])
+    print("Isoleret lydprøve M8.5", revision)
     print("12 lydfiler og 7 scenarier med fast revision. Kør også Rust og browserprøverne.")
     if args.gdd:
         kontroller_gdd(model, tekst, revision)

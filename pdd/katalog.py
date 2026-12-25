@@ -21,7 +21,7 @@ def catalogue():
     actions = [(key, node) for key, node in nodes.items()
                if key.startswith("action.") and key != "action.check-reference"]
     titles = re.findall(r"^## (.+)$", (ROOT / "regler/spilleregler.md").read_text(), re.M)
-    titles.append("17 · Danernes Krønike")
+    titles.extend(["17 · Danernes Krønike", "18 · Vejen til kronen"])
     owners = {e["from"]: e["to"] for e in edges if e["relation"] == "owned_by"}
     by_chapter = {}
     for key, node in actions:
@@ -36,7 +36,7 @@ def catalogue():
     for chapter in sorted(by_chapter):
         title = titles[chapter - 1]
         slug = anchor(title)
-        rule_path = "kroenike.md" if chapter == 17 else f"spilleregler.md#{slug}"
+        rule_path = "vejen-til-kronen.md" if chapter == 18 else "kroenike.md" if chapter == 17 else f"spilleregler.md#{slug}"
         parts.append(f"| [{title}](#{slug}) | {len(by_chapter[chapter])} | [Læs kapitlet]({rule_path}) |")
     for chapter in sorted(by_chapter):
         parts.extend(["", "## " + titles[chapter - 1]])

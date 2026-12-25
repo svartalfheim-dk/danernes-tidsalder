@@ -5,7 +5,7 @@ description: Nå tidlig middelalder fra Sydhavn, eller før to hære mod tre and
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-5b614f54db952f39f1d75d9d
     resource: repo://kontrol/kampen-om-kronen.md
@@ -27,18 +27,20 @@ sources:
     resource: repo://riget/src/magt/valg.rs
   - id: openwiki-source-a3eba8888c2d7e30536d23df
     resource: repo://riget/tests/magt.cjs
+  - id: openwiki-source-3b6996f10860654620ae20e7
+    resource: repo://riget/vejen-til-kronen.md
   - id: openwiki-source-6111479a03fbbfe8d32d6aa5
     resource: repo://riget/viden-og-magt.md
   - id: openwiki-source-30bb9c1231b9d51437b47f2e
     resource: repo://riget/web/magt.js
-generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Viden og magt
 
 [Spillevejledning](../../riget/viden-og-magt.md) · [Mål og modprøver](../../riget/maal.md) · [Resultater og målinger](../../kontrol/viden-og-magt.md)
 
-Åbn **Danernes-Tidsalder.html** på pc, tablet eller telefon i bredformat. Fra startskærmen kan du vælge M3, M4, [Striden om Lillebælt](striden-om-lillebaelt.md) med [Et levende Danmark](et-levende-danmark.md), [Felttoget om Fyn](felttoget-om-fyn.md), [Slaget ved vadet](slaget-ved-vadet.md), [Kampen om kronen](kampen-om-kronen.md), [Saml Danmark](danmarkskortet.md) eller [Hold Helsingør](helsingoer.md). Hvis du vender skærmen på højkant, standser spillet.
+Åbn **Danernes-Tidsalder.html** på pc, tablet eller telefon i bredformat. Under **Andre spil** på [startskærmen](vejen-til-kronen.md) kan du vælge M3, M4, [Striden om Lillebælt](striden-om-lillebaelt.md) med [Et levende Danmark](et-levende-danmark.md), [Felttoget om Fyn](felttoget-om-fyn.md), [Slaget ved vadet](slaget-ved-vadet.md), [Kampen om kronen](kampen-om-kronen.md), [Saml Danmark](danmarkskortet.md) eller [Hold Helsingør](helsingoer.md). Hvis du vender skærmen på højkant, standser spillet.
 
 ## M3 · Hvad vil du vide først?
 
@@ -68,7 +70,7 @@ Under **Rivaliserende kongeriger** vælger du Harald i Jelling, Svend i Roskilde
 
 ## Gem eller flyt en kamp
 
-Vælg **Menu → Gem kamp** før du lukker M3 eller M4. M3, M4 og M5 deler én plads i browseren. Tag en kopi, før du overskriver den. M6 har sin egen gemmeplads. M7 gemmer felttoget for sig. Vælg **Fortsæt gemt kamp** ved næste åbning. Brug **Hent kopi** og **Åbn spilfil** for at flytte en kamp til samme spilversion på en anden enhed. Spillet genskaber kampen ud fra startvalget, den forløbne tid og dine gyldige ordrer.
+Vælg **Menu → Gem kamp** før du lukker M3 eller M4. M3, M4 og M5 deler én plads i browseren. Tag en kopi, før du overskriver den. M6 har sin egen gemmeplads. M7 gemmer felttoget for sig. Vælg **Andre spil → Fortsæt gemt kamp** ved næste åbning. Brug **Hent kopi** og **Åbn spilfil** for at flytte en kamp til samme spilversion på en anden enhed. Spillet genskaber kampen ud fra startvalget, den forløbne tid og dine gyldige ordrer.
 
 ## Hvad er kontrolleret?
 

@@ -36,6 +36,7 @@ async function aabn(b, width, height, tryk = false) {
   await p.clock.pauseAt(new Date('2026-01-02T03:04:05Z'));
   await p.goto(url);
   await p.waitForSelector('#venter', { state: 'hidden' });
+  await p.click('#andre86');
   assert.deepEqual(fejl, []);
 }
 

@@ -1,11 +1,11 @@
 ---
 type: decisions
 title: Projektets beslutninger
-description: Find valget af Rust og Bevy, Danernes Krønike, Art Bible og de ti åbne spørgsmål om implementering og godkendelse.
+description: Find valget af Rust og Bevy, Danernes Krønike, Art Bible, den første ordre i introduktionen og de ni åbne spørgsmål.
 tags: [decisions, scope, game-design, gdd, pdd]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T22:54:01.905Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-cd3209a93a43cf59d2b537ed
     resource: repo://gdd.json
@@ -23,12 +23,12 @@ sources:
     resource: repo://kilder/projektstart.md
   - id: openwiki-source-ab48d76ca5dd5cf874ea6b00
     resource: repo://kilder/regelgrundlag.md
+  - id: openwiki-source-c9bf0161a2fcd913d987e5fe
+    resource: repo://kilder/spilstart.md
   - id: openwiki-source-307e5a9dcfa84391ffccc83b
     resource: repo://kilder/teknologivalg.md
   - id: openwiki-source-5d59a3e6321c75b5b4ba25b2
     resource: repo://kontrol/kroenike.md
-  - id: openwiki-source-98b487cde145639f9f2601a9
-    resource: repo://kontrol/rust-og-bevy.md
   - id: openwiki-source-7b7d0d441383d47f3ca27c71
     resource: repo://kontrol/spilleregler-1.md
   - id: openwiki-source-446a9a2c5dd63d1912373d1f
@@ -43,9 +43,11 @@ sources:
     resource: repo://regler/rust-og-bevy.md
   - id: openwiki-source-1bc3253f5f89690904ad6468
     resource: repo://regler/spilleregler.md
+  - id: openwiki-source-f737864619ed013427608e65
+    resource: repo://regler/vejen-til-kronen.md
   - id: openwiki-source-7222d564eafd1b8ad662e60b
     resource: repo://sydhavn/proeve.md
-generated: { by: "codex", at: "2026-12-24T22:54:01.905Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Projektets beslutninger
@@ -80,11 +82,11 @@ Den 24. december 2026 bad Mikkel om [grundig research i dansk historie](../../ki
 
 [De ti personer](../historie/personer.md) og [de syv danske mekanikker](../historie/riget.md) har nu kildenoter, der skelner mellem historiske oplysninger, fortolkninger, sagn og spillets egne valg. I [Danernes Krønike](../historie/kroenike.md) hører [de tolv opgaver](../historie/laering.md) til sammen med 24 nye opslag i seks emner.
 
-Mikkel valgte [bogens navn og idé](../../kilder/kroenike/opdrag.md) den 24. december 2026. Afgørelsen er registreret som `decision.chronicle-v1-art`. I [arbejdsversionen](../../regler/kroenike.md) kan man læse hele bogen fra start og se, hvilke opslag man selv har mødt i kampen. [Kampreglerne er uændrede](../../kontrol/kroenike.md). Valget omfatter hverken en bestemt læsealder, den grafiske udformning eller en faglig godkendelse.
+Mikkel valgte [bogens navn og idé](../../kilder/kroenike/opdrag.md) den 24. december 2026. Afgørelsen er registreret som `decision.chronicle-v1-art-m86`. I [arbejdsversionen](../../regler/kroenike.md) kan man læse hele bogen fra start og se, hvilke opslag man selv har mødt i kampen. [Kampreglerne er uændrede](../../kontrol/kroenike.md). Valget omfatter hverken en bestemt læsealder, den grafiske udformning eller en faglig godkendelse.
 
 ## Grafik og Art Bible
 
-[Mikkels opdrag](../../kilder/grafik/opdrag.md) er registreret som `decision.art-v1`. [Art Biblen](../grafik/art-bible.md) samler det visuelle udtryk, [alle motiver](../grafik/katalog.md), [fremstilling](../grafik/produktion.md) og [prøver](../grafik/kontrol.md). Det er besluttet at have en fælles håndbog. Palet, kameramål og valget mellem billedark og direkte visning af modeller skal afprøves. En grafisk fortolkning af et bestemt sted er ikke i sig selv historisk dokumentation.
+[Mikkels opdrag](../../kilder/grafik/opdrag.md) er registreret som `decision.art-v1-m86`. [Art Biblen](../grafik/art-bible.md) samler det visuelle udtryk, [alle motiver](../grafik/katalog.md), [fremstilling](../grafik/produktion.md) og [prøver](../grafik/kontrol.md). Det er besluttet at have en fælles håndbog. Palet, kameramål og valget mellem billedark og direkte visning af modeller skal afprøves. En grafisk fortolkning af et bestemt sted er ikke i sig selv historisk dokumentation.
 
 ## Skærmformat
 
@@ -92,12 +94,9 @@ Mikkel valgte [bogens navn og idé](../../kilder/kroenike/opdrag.md) den 24. dec
 
 ## Første spillerhandling
 
-**Åbent spørgsmål**  
-Hvad skal spilleren kunne gøre først i Danernes Tidsalder, og hvilken forskel skal spilleren kunne se bagefter?
+**Afgjort for introduktionen.** [Mikkel valgte M8.6](../../kilder/spilstart.md) den 25. december 2026. [Spørgsmålet i grafen][spørgsmål] er besvaret med `decision.first-action-m86`. I [Vejen til kronen](../arbejdsgange/vejen-til-kronen.md) er [den første handling][handling] at sende en ledig egen bonde i skoven. Åbn Fredericia, og tryk **Hug træ**. Bonden henter træ med det samme. Først efter fire felter og fem sekunders arbejde går lageret fra 36 til 38.
 
-[Spørgsmålet i grafen][spørgsmål] vedrører [den første handling][handling]. Den afventer et svar, før den kan implementeres og godkendes. [Forslaget](../spil/prototype.md#første-ordre) har et konkret udfald i [arbejdsversion 1](../../regler/spilleregler.md#03--ordrer-bevægelse-og-oplysninger). Vælg en bonde og en skov. »Henter træ« vises straks, mens lageret står på 3. Bonden går fire afstandsenheder og arbejder i fem sekunder. Ved sekund 9 går de første to træ direkte på lageret, som nu viser 5. Se [forløbet frem til den færdige færge](../../kontrol/spilleregler-1.md#et-forløb-fra-første-klik-til-færdig-færge).
-
-[Sydhavn](../../kontrol/sydhavn.md) afprøver træordren i en lokal spilprøve. Den permanente introduktion afventer fortsat en beslutning.
+[Sydhavn](../../kontrol/sydhavn.md) har sin egen opstilling med 3 træ ved start og 5 ved første levering. Se [forløbet frem til den færdige færge](../../kontrol/spilleregler-1.md#et-forløb-fra-første-klik-til-færdig-færge). Du kan stadig selv vælge din første ordre i en fri kamp. Den formelle accept af den samlede implementering står åben.
 
 ## Andre åbne valg
 

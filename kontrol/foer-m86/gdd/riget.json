@@ -1,0 +1,1075 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.realm": {
+      "kind": "community",
+      "label": "Den bredere vision",
+      "description": "Syv danske mekanikker, udvikling gennem tidsaldre, vidundere og veje til sejr.",
+      "source_refs": [
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🎮 Spiltilstande"}},
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Fra by til kongemagt"}}
+      ],
+      "maturity": "specified"
+    },
+    "action.toll": {
+      "kind": "action",
+      "label": "Øresundstold",
+      "description": "Find modtageren af told ved en handelspassage i Øresund.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Øresundstolden"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/148"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/149"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/150"}}
+      ],
+      "contract": {
+        "input": {"merchant":{"type":"boolean"},"crossed":{"type":"boolean"},"settled":{"type":"boolean"}},
+        "context": {"helsingor_owner":{"type":"string","min_length":1,"nullable":true}},
+        "output": {"type":"string","min_length":1,"nullable":true},
+        "errors": {},
+        "preconditions": [
+          "Ejeren af Helsingør er kendt på passagetidspunktet. En registreret passage har sit eget id og afregningsstatus.",
+          "Ejeren er den aktuelle efter action.capture. Kun relevante handelspassager indgår. action.settle afgør fritagelse og beløb."
+        ],
+        "postconditions": [
+          "Kun den aktuelle ejer af Helsingør kan få told for en ny, fuldført handelspassage.",
+          "En allerede afregnet passage eller en ejerløs by giver ingen modtager."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":true,"rationale":"Gentagelse af samme hændelse må ikke give et ekstra resultat.","scenarios":["scenario.toll.control"]},
+          "boundaries": {"relevant":true,"rationale":"Den samme passage er registreret som afregnet.","scenarios":["scenario.toll.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Returnér ejeren, hvis et handelsskib har passeret og denne passage endnu ikke er afregnet. Returnér ellers ingen modtager.",
+      "annotations": {"danernes.version":{"chapter":9,"origin":"grundmodel","cases":["toll.1","toll.2","toll.3"]}}
+    },
+    "rule.toll": {
+      "kind": "rule",
+      "description": "Kun den aktuelle ejer af Helsingør kan få told for en ny, fuldført handelspassage.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Øresundstolden"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun den aktuelle ejer af Helsingør kan få told for en ny, fuldført handelspassage. En allerede afregnet passage eller en ejerløs by giver ingen modtager.",
+        "blocking": true,
+        "verification": ["test_toll"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_toll": {
+            "kind": "test",
+            "claims": {"action.toll":[0,1]},
+            "assumptions": [
+              "Ejeren af Helsingør er kendt på passagetidspunktet. En registreret passage har sit eget id og afregningsstatus.",
+              "Ejeren er den aktuelle efter action.capture. Kun relevante handelspassager indgår. action.settle afgør fritagelse og beløb."
+            ],
+            "outside": ["Beholdningsfordelingen kontrolleres i action.settle og action.export."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.toll.normal": {
+      "kind": "scenario",
+      "description": "B har netop overtaget Helsingør fra A. Et handelsskib krydser toldstedet for første gang. B får retten til tolden.",
+      "scenario": {
+        "category": "normal",
+        "given": "B har netop overtaget Helsingør fra A.",
+        "when": "Et handelsskib krydser toldstedet for første gang.",
+        "then": "B får retten til tolden."
+      },
+      "maturity": "specified"
+    },
+    "scenario.toll.control": {
+      "kind": "scenario",
+      "description": "Den samme passage er registreret som afregnet. Modtag passagen igen. Ingen opkræves eller tildeles ny told.",
+      "scenario": {
+        "category": "negative",
+        "given": "Den samme passage er registreret som afregnet.",
+        "when": "Modtag passagen igen.",
+        "then": "Ingen opkræves eller tildeles ny told."
+      },
+      "maturity": "specified"
+    },
+    "action.levy": {
+      "kind": "action",
+      "label": "Ledingen",
+      "description": "Vis hvad en mobilisering koster i arbejdskraft og fødevareproduktion.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Ledingen"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Hvad gjorde spillet godt?"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/97"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/98"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/99"}}
+      ],
+      "contract": {
+        "input": {"called":{"type":"integer","minimum":0}},
+        "context": {"farmers":{"type":"integer","minimum":0},"soldiers":{"type":"integer","minimum":0},"yield_per_farmer":{"type":"integer","minimum":1}},
+        "output": {
+          "type": "object",
+          "properties": {"farmers":{"type":"integer","minimum":0},"soldiers":{"type":"integer","minimum":0},"food":{"type":"integer","minimum":0}},
+          "required": ["farmers","soldiers","food"]
+        },
+        "errors": {},
+        "preconditions": [
+          "Prøven bruger ens bønder med positivt udbytte, én soldat pr. indkaldt og samme tidsrum før og efter. Fødevareproduktionen kommer her kun fra disse bønder."
+        ],
+        "postconditions": ["Antallet af personer bevares. En umulig indkaldelse ændrer ingen tildelinger.","Indkaldte bønder bidrager ikke til periodens høst."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Samme udgangspunkt med fire bønder.","scenarios":["scenario.levy.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Afvis flere indkaldelser end der er bønder til. Flyt ellers det valgte antal fra marker til hær. Beregn periodens føde som tilbageværende bønder gange udbytte.",
+      "annotations": {"danernes.version":{"chapter":7,"origin":"grundmodel","cases":["levy.1","levy.2","levy.3"]}}
+    },
+    "rule.levy": {
+      "kind": "rule",
+      "description": "Antallet af personer bevares. En umulig indkaldelse ændrer ingen tildelinger.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Ledingen"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Antallet af personer bevares. En umulig indkaldelse ændrer ingen tildelinger. Indkaldte bønder bidrager ikke til periodens høst.",
+        "blocking": true,
+        "verification": ["test_levy"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_levy": {
+            "kind": "test",
+            "claims": {"action.levy":[0,1]},
+            "assumptions": [
+              "Prøven bruger ens bønder med positivt udbytte, én soldat pr. indkaldt og samme tidsrum før og efter. Fødevareproduktionen kommer her kun fra disse bønder."
+            ],
+            "outside": ["Tjenestetid, hjemsendelse, tab, forbrug og faktiske udbytter."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.levy.normal": {
+      "kind": "scenario",
+      "description": "Fire bønder leverer hver 2 fødevarer. Der er én soldat. Indkald to bønder. To bønder og tre soldater er tilbage. Høsten falder fra 8 til 4.",
+      "scenario": {
+        "category": "normal",
+        "given": "Fire bønder leverer hver 2 fødevarer. Der er én soldat.",
+        "when": "Indkald to bønder.",
+        "then": "To bønder og tre soldater er tilbage. Høsten falder fra 8 til 4."
+      },
+      "maturity": "specified"
+    },
+    "scenario.levy.control": {
+      "kind": "scenario",
+      "description": "Samme udgangspunkt med fire bønder. Indkald alle fire. Prøv separat at indkalde fem fra samme udgangspunkt. Alle fire giver nul høst. Forsøget med fem afvises uden ændring.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Samme udgangspunkt med fire bønder.",
+        "when": "Indkald alle fire. Prøv separat at indkalde fem fra samme udgangspunkt.",
+        "then": "Alle fire giver nul høst. Forsøget med fem afvises uden ændring."
+      },
+      "maturity": "specified"
+    },
+    "action.ice": {
+      "kind": "action",
+      "label": "Vinterveje",
+      "description": "Vurder, om is gør en bestemt vandstrækning farbar til fods.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Vinter"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/100"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/101"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/102"}}
+      ],
+      "contract": {
+        "input": {"winter":{"type":"boolean"},"frozen":{"type":"boolean"}},
+        "context": {"eligible_water":{"type":"boolean"}},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Scenariet afgør hvilke fjorde og bælter der kan fryse. Isens bæreevne er allerede vurderet for strækningen."],
+        "postconditions": ["En ny isvej kræver vinter, egnet farvand og bærende is samtidigt."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Isen er væk på samme strækning, mens årstiden stadig er vinter.","scenarios":["scenario.ice.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Åbn kun en midlertidig forbindelse på en egnet, tilfrosset strækning om vinteren. Vurdér den igen efter et vejrskift.",
+      "annotations": {"danernes.version":{"chapter":7,"origin":"grundmodel","cases":["ice.1","ice.2","ice.3"]}}
+    },
+    "rule.ice": {
+      "kind": "rule",
+      "description": "En ny isvej kræver vinter, egnet farvand og bærende is samtidigt.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Vinter"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En ny isvej kræver vinter, egnet farvand og bærende is samtidigt.",
+        "blocking": true,
+        "verification": ["test_ice"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_ice": {
+            "kind": "test",
+            "claims": {"action.ice":[0]},
+            "assumptions": ["Scenariet afgør hvilke fjorde og bælter der kan fryse. Isens bæreevne er allerede vurderet for strækningen."],
+            "outside": ["Vejrsimulering, skibe i is og skæbnen for enheder under tøbrud."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.ice.normal": {
+      "kind": "scenario",
+      "description": "Et udpeget bælte er frosset til om vinteren. Prøv at krydse isen til fods. Isvejen er tilgængelig.",
+      "scenario": {"category":"normal","given":"Et udpeget bælte er frosset til om vinteren.","when":"Prøv at krydse isen til fods.","then":"Isvejen er tilgængelig."},
+      "maturity": "specified"
+    },
+    "scenario.ice.control": {
+      "kind": "scenario",
+      "description": "Isen er væk på samme strækning, mens årstiden stadig er vinter. Vurder ruten igen. Isvejen er lukket.",
+      "scenario": {"category":"negative","given":"Isen er væk på samme strækning, mens årstiden stadig er vinter.","when":"Vurder ruten igen.","then":"Isvejen er lukket."},
+      "maturity": "specified"
+    },
+    "action.raid": {
+      "kind": "action",
+      "label": "Vikingetogter",
+      "description": "Vurder hvornår et togts udbytte må tælles med.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Vikingetogter"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/103"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/104"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/105"}}
+      ],
+      "contract": {
+        "input": {"home":{"type":"boolean"},"reward":{"type":"integer","minimum":0},"settled":{"type":"boolean"}},
+        "context": {"stock":{"type":"integer","minimum":0}},
+        "output": {"type":"integer","minimum":0},
+        "errors": {},
+        "preconditions": ["Udbyttet er opgjort for ét identificeret togt uden for kortet."],
+        "postconditions": ["Kun et hjemvendt, uafregnet togt kan hæve beholdningen med sit udbytte."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Togtet er stadig væk.","scenarios":["scenario.raid.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Læg udbyttet til beholdningen ved første uafregnede hjemkomst. Bevar ellers beholdningen.",
+      "annotations": {"danernes.version":{"chapter":7,"origin":"grundmodel","cases":["raid.1","raid.2","raid.3"]}}
+    },
+    "rule.raid": {
+      "kind": "rule",
+      "description": "Kun et hjemvendt, uafregnet togt kan hæve beholdningen med sit udbytte.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Vikingetogter"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun et hjemvendt, uafregnet togt kan hæve beholdningen med sit udbytte.",
+        "blocking": true,
+        "verification": ["test_raid"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_raid": {
+            "kind": "test",
+            "claims": {"action.raid":[0]},
+            "assumptions": ["Udbyttet er opgjort for ét identificeret togt uden for kortet."],
+            "outside": ["Togtmål, varighed, tab og typen af udbytte."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.raid.normal": {
+      "kind": "scenario",
+      "description": "Et togt giver 3 enheder i udbytte og lageret har 2. Registrér første hjemkomst. Lageret går til 5.",
+      "scenario": {"category":"normal","given":"Et togt giver 3 enheder i udbytte og lageret har 2.","when":"Registrér første hjemkomst.","then":"Lageret går til 5."},
+      "maturity": "specified"
+    },
+    "scenario.raid.control": {
+      "kind": "scenario",
+      "description": "Togtet er stadig væk. Beregn beholdningen ved afrejse. Lageret har fortsat 2.",
+      "scenario": {"category":"negative","given":"Togtet er stadig væk.","when":"Beregn beholdningen ved afrejse.","then":"Lageret har fortsat 2."},
+      "maturity": "specified"
+    },
+    "action.revolt": {
+      "kind": "action",
+      "label": "Bondeoprør",
+      "description": "Skeln mellem risiko ved høj skat og en faktisk oprørsbegivenhed.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Bondeoprør"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/106"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/107"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/108"}}
+      ],
+      "contract": {
+        "input": {"excess_tax":{"type":"boolean"},"trigger":{"type":"boolean"}},
+        "context": {},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Prøven handler kun om skatteudløste oprør. Scenariet vurderer både skattetrykket og en særskilt udløser."],
+        "postconditions": ["Høj skat kan udløse et oprør, men giver ikke automatisk et oprør i hvert trin."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Skatten er stadig høj, men udløseren er inaktiv.","scenarios":["scenario.revolt.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Udløs kun denne type oprør, når skatten er for høj og begivenhedens øvrige vilkår er opfyldt.",
+      "annotations": {"danernes.version":{"chapter":7,"origin":"grundmodel","cases":["revolt.1","revolt.2","revolt.3"]}}
+    },
+    "rule.revolt": {
+      "kind": "rule",
+      "description": "Høj skat kan udløse et oprør, men giver ikke automatisk et oprør i hvert trin.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Bondeoprør"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Høj skat kan udløse et oprør, men giver ikke automatisk et oprør i hvert trin.",
+        "blocking": true,
+        "verification": ["test_revolt"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_revolt": {
+            "kind": "test",
+            "claims": {"action.revolt":[0]},
+            "assumptions": ["Prøven handler kun om skatteudløste oprør. Scenariet vurderer både skattetrykket og en særskilt udløser."],
+            "outside": ["Skattegrænse, sandsynlighed, omfang og mulige modtræk."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.revolt.normal": {
+      "kind": "scenario",
+      "description": "Skattetrykket er for højt og udløseren er aktiv. Afgør oprøret. Et skatteoprør starter.",
+      "scenario": {"category":"normal","given":"Skattetrykket er for højt og udløseren er aktiv.","when":"Afgør oprøret.","then":"Et skatteoprør starter."},
+      "maturity": "specified"
+    },
+    "scenario.revolt.control": {
+      "kind": "scenario",
+      "description": "Skatten er stadig høj, men udløseren er inaktiv. Afgør oprøret. Der starter intet skatteoprør.",
+      "scenario": {"category":"negative","given":"Skatten er stadig høj, men udløseren er inaktiv.","when":"Afgør oprøret.","then":"Der starter intet skatteoprør."},
+      "maturity": "specified"
+    },
+    "action.election": {
+      "kind": "action",
+      "label": "Valgkongedømme",
+      "description": "Afprøv opbakning fra adelen ved et kongevalg.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 14 · Sejr, nederlag og samtidighed"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Valgkongedømme"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/300"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/301"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/302"}}
+      ],
+      "contract": {
+        "input": {"support":{"type":"integer","minimum":0}},
+        "context": {"required":{"type":"integer","minimum":1},"election_open":{"type":"boolean"}},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Scenariet stiller et positivt krav til støtte, og prøven omfatter én kandidat."],
+        "postconditions": ["Valget kræver et åbent valg og støtte mindst svarende til scenariets krav."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Den samme kandidat mangler én støtteerklæring.","scenarios":["scenario.election.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Sammenlign støtten med kravet ved et åbent valg. Ved lukket valg vælges ingen.",
+      "annotations": {"danernes.version":{"chapter":14,"origin":"grundmodel","cases":["election.1","election.2","election.3"]}}
+    },
+    "rule.election": {
+      "kind": "rule",
+      "description": "Valget kræver et åbent valg og støtte mindst svarende til scenariets krav.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 14 · Sejr, nederlag og samtidighed"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Valgkongedømme"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Valget kræver et åbent valg og støtte mindst svarende til scenariets krav.",
+        "blocking": true,
+        "verification": ["test_election"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_election": {
+            "kind": "test",
+            "claims": {"action.election":[0]},
+            "assumptions": ["Scenariet stiller et positivt krav til støtte, og prøven omfatter én kandidat."],
+            "outside": ["Valgprocedure, uafgjorte valg og forholdet mellem krone og sejr."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.election.normal": {
+      "kind": "scenario",
+      "description": "Valget er åbent. Kandidaten opfylder støttekravet præcist. Optæl støtten. Kandidaten vælges.",
+      "scenario": {"category":"normal","given":"Valget er åbent. Kandidaten opfylder støttekravet præcist.","when":"Optæl støtten.","then":"Kandidaten vælges."},
+      "maturity": "specified"
+    },
+    "scenario.election.control": {
+      "kind": "scenario",
+      "description": "Den samme kandidat mangler én støtteerklæring. Optæl støtten. Kandidaten vælges ikke.",
+      "scenario": {"category":"boundary","given":"Den samme kandidat mangler én støtteerklæring.","when":"Optæl støtten.","then":"Kandidaten vælges ikke."},
+      "maturity": "specified"
+    },
+    "action.dannebrog": {
+      "kind": "action",
+      "label": "Dannebrog",
+      "description": "Tildel tropperne et midlertidigt tillæg til kampmoralen under begivenheden.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Dannebrog"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⚔️ Særlige danske spilmekanikker"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/109"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/110"}}
+      ],
+      "contract": {
+        "input": {"active":{"type":"boolean"}},
+        "context": {"base":{"type":"integer","minimum":0},"bonus":{"type":"integer","minimum":1}},
+        "output": {"type":"integer","minimum":0},
+        "errors": {},
+        "preconditions": ["Et særskilt scenarie afgør, om begivenheden er aktiv. Grundmoralen er uden tillæg."],
+        "postconditions": ["En aktiv begivenhed giver ét tillæg. Når begivenheden ophører, gælder grundmoralen igen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Begivenheden er afsluttet.","scenarios":["scenario.dannebrog.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Beregn moralen fra grundværdien hver gang. Tilføj kun tillægget ved en aktiv begivenhed.",
+      "annotations": {"danernes.version":{"chapter":7,"origin":"grundmodel","cases":["dannebrog.1","dannebrog.2"]}}
+    },
+    "rule.dannebrog": {
+      "kind": "rule",
+      "description": "En aktiv begivenhed giver ét tillæg. Når begivenheden ophører, gælder grundmoralen igen.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Dannebrog"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En aktiv begivenhed giver ét tillæg. Når begivenheden ophører, gælder grundmoralen igen.",
+        "blocking": true,
+        "verification": ["test_dannebrog"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_dannebrog": {
+            "kind": "test",
+            "claims": {"action.dannebrog":[0]},
+            "assumptions": ["Et særskilt scenarie afgør, om begivenheden er aktiv. Grundmoralen er uden tillæg."],
+            "outside": ["Sjældenhed, varighed, berørte tropper og historisk fremstilling."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.dannebrog.normal": {
+      "kind": "scenario",
+      "description": "Grundmoralen er 5 og tillægget er 2. Læs moralen to gange under begivenheden. Begge aflæsninger giver 7.",
+      "scenario": {
+        "category": "normal",
+        "given": "Grundmoralen er 5 og tillægget er 2.",
+        "when": "Læs moralen to gange under begivenheden.",
+        "then": "Begge aflæsninger giver 7."
+      },
+      "maturity": "specified"
+    },
+    "scenario.dannebrog.control": {
+      "kind": "scenario",
+      "description": "Begivenheden er afsluttet. Aflæs moralen. Moralen er igen 5.",
+      "scenario": {"category":"negative","given":"Begivenheden er afsluttet.","when":"Aflæs moralen.","then":"Moralen er igen 5."},
+      "maturity": "specified"
+    },
+    "action.age": {
+      "kind": "action",
+      "label": "Teknologisk udvikling",
+      "description": "Find den næste af de fire tidsaldre uafhængigt af herskerens levetid.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Tidsaldre"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⏳ Fire tidsaldre"}},
+        {
+          "source": "source.ideas",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Udvikling og magt / Hvad kan man udvikle? / Fire tidsaldre"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/191"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/192"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/193"}}
+      ],
+      "contract": {
+        "input": {"advance":{"type":"boolean"}},
+        "context": {"age":{"type":"enum","values":["vikingetid","tidlig middelalder","højmiddelalder","renæssance"]},"ruler":{"type":"string","min_length":1}},
+        "output": {"type":"enum","values":["vikingetid","tidlig middelalder","højmiddelalder","renæssance"]},
+        "errors": {},
+        "preconditions": ["Prøven bruger oplæggets fire tidsaldre i den angivne rækkefølge og højst ét fremskridt pr. trin."],
+        "postconditions": ["Et godkendt fremskridt går én tidsalder frem indtil renæssancen. Herskerens identitet ændrer ikke rækkefølgen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Renæssancen er nået.","scenarios":["scenario.age.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Bliv i perioden uden et godkendt fremskridt. Gå ellers én plads frem, dog aldrig forbi renæssancen. Ignorér herskerens historiske periode.",
+      "annotations": {"danernes.version":{"chapter":11,"origin":"grundmodel","cases":["age.1","age.2","age.3"]}}
+    },
+    "rule.age": {
+      "kind": "rule",
+      "description": "Et godkendt fremskridt går én tidsalder frem indtil renæssancen. Herskerens identitet ændrer ikke rækkefølgen.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Tidsaldre"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Et godkendt fremskridt går én tidsalder frem indtil renæssancen. Herskerens identitet ændrer ikke rækkefølgen.",
+        "blocking": true,
+        "verification": ["test_age"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_age": {
+            "kind": "test",
+            "claims": {"action.age":[0]},
+            "assumptions": ["Prøven bruger oplæggets fire tidsaldre i den angivne rækkefølge og højst ét fremskridt pr. trin."],
+            "outside": ["Startperiode, teknologitræ, omkostninger og historisk kampagneforløb."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.age.normal": {
+      "kind": "scenario",
+      "description": "Christian 4. er i en prøve startet i vikingetiden. Godkend et fremskridt. Næste trin er tidlig middelalder.",
+      "scenario": {
+        "category": "normal",
+        "given": "Christian 4. er i en prøve startet i vikingetiden.",
+        "when": "Godkend et fremskridt.",
+        "then": "Næste trin er tidlig middelalder."
+      },
+      "maturity": "specified"
+    },
+    "scenario.age.control": {
+      "kind": "scenario",
+      "description": "Renæssancen er nået. Godkend endnu et fremskridt. Perioden forbliver renæssancen.",
+      "scenario": {"category":"boundary","given":"Renæssancen er nået.","when":"Godkend endnu et fremskridt.","then":"Perioden forbliver renæssancen."},
+      "maturity": "specified"
+    },
+    "action.wonder": {
+      "kind": "action",
+      "label": "Monumentalbyggeri",
+      "description": "Kontrollér en herskers adgang til det vidunder, som et scenarie har tildelt.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 13 · Herskere og vidundere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Vidundere"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🏰 Historiske vidundere"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/289"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/290"}}
+      ],
+      "contract": {
+        "input": {"requested":{"type":"string","min_length":1}},
+        "context": {"assigned":{"type":"string","min_length":1,"nullable":true}},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Prøven bruger en tildeling fra scenariet og afgør kun adgang til typen."],
+        "postconditions": ["En hersker kan kun få adgang til sin tildelte type. En manglende tildeling giver ingen adgang."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"En anden profil mangler en tildeling.","scenarios":["scenario.wonder.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Tillad den efterspurgte type, hvis der findes en tildeling og den stemmer med forespørgslen.",
+      "annotations": {"danernes.version":{"chapter":13,"origin":"grundmodel","cases":["wonder.1","wonder.2"]}}
+    },
+    "rule.wonder": {
+      "kind": "rule",
+      "description": "En hersker kan kun få adgang til sin tildelte type. En manglende tildeling giver ingen adgang.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 13 · Herskere og vidundere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Vidundere"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En hersker kan kun få adgang til sin tildelte type. En manglende tildeling giver ingen adgang.",
+        "blocking": true,
+        "verification": ["test_wonder"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_wonder": {
+            "kind": "test",
+            "claims": {"action.wonder":[0]},
+            "assumptions": ["Prøven bruger en tildeling fra scenariet og afgør kun adgang til typen."],
+            "outside": ["Endelig fordeling af otte eksempler på ti herskere, byggekrav og bonusser."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.wonder.normal": {
+      "kind": "scenario",
+      "description": "En midlertidig prøveprofil har Trelleborg som vidunder. Spørg om adgang til Trelleborg. Adgangen gives.",
+      "scenario": {"category":"normal","given":"En midlertidig prøveprofil har Trelleborg som vidunder.","when":"Spørg om adgang til Trelleborg.","then":"Adgangen gives."},
+      "maturity": "specified"
+    },
+    "scenario.wonder.control": {
+      "kind": "scenario",
+      "description": "En anden profil mangler en tildeling. Spørg om adgang til det første vidunder i listen. Adgangen afvises.",
+      "scenario": {
+        "category": "negative",
+        "given": "En anden profil mangler en tildeling.",
+        "when": "Spørg om adgang til det første vidunder i listen.",
+        "then": "Adgangen afvises."
+      },
+      "maturity": "specified"
+    },
+    "action.victory": {
+      "kind": "action",
+      "label": "Sejrsvilkår",
+      "description": "Afgør sejr ud fra den aktive spiltilstands mål.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 14 · Sejr, nederlag og samtidighed"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Spiltilstande"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🎮 Spiltilstande"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/303"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/304"}}
+      ],
+      "contract": {
+        "input": {"met":{"type":"array","items":{"type":"string","min_length":1}}},
+        "context": {"allowed":{"type":"array","items":{"type":"string","min_length":1}}},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": [
+          "Prøven behandler kun Saml Danmark og Kampen om kronen. Hver tilladt vej er selvstændigt tilstrækkelig. Scenariet vurderer hvert mål særskilt.",
+          "Kun beregnede mål for valgt spilform er med. action.result samler alle vindere i samme sekund."
+        ],
+        "postconditions": ["Et opfyldt mål giver kun sejr i en tilstand, som tillader netop denne vej."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Saml Danmark kræver kontrol over hele landet.","scenarios":["scenario.victory.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Find fælles elementer i opfyldte og tilladte mål. Der er sejr, hvis der findes mindst ét.",
+      "annotations": {"danernes.version":{"chapter":14,"origin":"grundmodel","cases":["victory.1","victory.2"]}}
+    },
+    "rule.victory": {
+      "kind": "rule",
+      "description": "Et opfyldt mål giver kun sejr i en tilstand, som tillader netop denne vej.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 14 · Sejr, nederlag og samtidighed"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.realm","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Kampen om Danmark / Spiltilstande"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Et opfyldt mål giver kun sejr i en tilstand, som tillader netop denne vej.",
+        "blocking": true,
+        "verification": ["test_victory"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_victory": {
+            "kind": "test",
+            "claims": {"action.victory":[0]},
+            "assumptions": [
+              "Prøven behandler kun Saml Danmark og Kampen om kronen. Hver tilladt vej er selvstændigt tilstrækkelig. Scenariet vurderer hvert mål særskilt.",
+              "Kun beregnede mål for valgt spilform er med. action.result samler alle vindere i samme sekund."
+            ],
+            "outside": ["Konkrete tærskler, alliancesejr, kampagner, multiplayer og uafgjorte kampe."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.victory.normal": {
+      "kind": "scenario",
+      "description": "Kampen om kronen tillader militær, økonomi eller diplomati. Opfyld kun det diplomatiske mål. Der er sejr.",
+      "scenario": {
+        "category": "normal",
+        "given": "Kampen om kronen tillader militær, økonomi eller diplomati.",
+        "when": "Opfyld kun det diplomatiske mål.",
+        "then": "Der er sejr."
+      },
+      "maturity": "specified"
+    },
+    "scenario.victory.control": {
+      "kind": "scenario",
+      "description": "Saml Danmark kræver kontrol over hele landet. Opfyld samme diplomatiske mål, men mangl en by. Der er ingen sejr.",
+      "scenario": {
+        "category": "negative",
+        "given": "Saml Danmark kræver kontrol over hele landet.",
+        "when": "Opfyld samme diplomatiske mål, men mangl en by.",
+        "then": "Der er ingen sejr."
+      },
+      "maturity": "specified"
+    }
+  },
+  "edges": [
+    {"id":"edge.action.toll.owned_by.component.economy","from":"action.toll","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.toll.member_of.community.realm","from":"action.toll","relation":"member_of","to":"community.realm"},
+    {"id":"edge.action.toll.reads.entity.city","from":"action.toll","relation":"reads","to":"entity.city"},
+    {"id":"edge.rule.toll.constrains.action.toll","from":"rule.toll","relation":"constrains","to":"action.toll"},
+    {"id":"edge.scenario.toll.normal.exercises.action.toll","from":"scenario.toll.normal","relation":"exercises","to":"action.toll"},
+    {"id":"edge.scenario.toll.normal.verifies.rule.toll","from":"scenario.toll.normal","relation":"verifies","to":"rule.toll"},
+    {"id":"edge.scenario.toll.control.exercises.action.toll","from":"scenario.toll.control","relation":"exercises","to":"action.toll"},
+    {"id":"edge.scenario.toll.control.verifies.rule.toll","from":"scenario.toll.control","relation":"verifies","to":"rule.toll"},
+    {"id":"edge.action.levy.owned_by.component.economy","from":"action.levy","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.levy.member_of.community.realm","from":"action.levy","relation":"member_of","to":"community.realm"},
+    {"id":"edge.rule.levy.constrains.action.levy","from":"rule.levy","relation":"constrains","to":"action.levy"},
+    {"id":"edge.scenario.levy.normal.exercises.action.levy","from":"scenario.levy.normal","relation":"exercises","to":"action.levy"},
+    {"id":"edge.scenario.levy.normal.verifies.rule.levy","from":"scenario.levy.normal","relation":"verifies","to":"rule.levy"},
+    {"id":"edge.scenario.levy.control.exercises.action.levy","from":"scenario.levy.control","relation":"exercises","to":"action.levy"},
+    {"id":"edge.scenario.levy.control.verifies.rule.levy","from":"scenario.levy.control","relation":"verifies","to":"rule.levy"},
+    {"id":"edge.action.ice.owned_by.component.world","from":"action.ice","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.ice.member_of.community.realm","from":"action.ice","relation":"member_of","to":"community.realm"},
+    {"id":"edge.action.ice.reads.entity.terrain","from":"action.ice","relation":"reads","to":"entity.terrain"},
+    {"id":"edge.rule.ice.constrains.action.ice","from":"rule.ice","relation":"constrains","to":"action.ice"},
+    {"id":"edge.scenario.ice.normal.exercises.action.ice","from":"scenario.ice.normal","relation":"exercises","to":"action.ice"},
+    {"id":"edge.scenario.ice.normal.verifies.rule.ice","from":"scenario.ice.normal","relation":"verifies","to":"rule.ice"},
+    {"id":"edge.scenario.ice.control.exercises.action.ice","from":"scenario.ice.control","relation":"exercises","to":"action.ice"},
+    {"id":"edge.scenario.ice.control.verifies.rule.ice","from":"scenario.ice.control","relation":"verifies","to":"rule.ice"},
+    {"id":"edge.action.raid.owned_by.component.economy","from":"action.raid","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.raid.member_of.community.realm","from":"action.raid","relation":"member_of","to":"community.realm"},
+    {"id":"edge.rule.raid.constrains.action.raid","from":"rule.raid","relation":"constrains","to":"action.raid"},
+    {"id":"edge.scenario.raid.normal.exercises.action.raid","from":"scenario.raid.normal","relation":"exercises","to":"action.raid"},
+    {"id":"edge.scenario.raid.normal.verifies.rule.raid","from":"scenario.raid.normal","relation":"verifies","to":"rule.raid"},
+    {"id":"edge.scenario.raid.control.exercises.action.raid","from":"scenario.raid.control","relation":"exercises","to":"action.raid"},
+    {"id":"edge.scenario.raid.control.verifies.rule.raid","from":"scenario.raid.control","relation":"verifies","to":"rule.raid"},
+    {"id":"edge.action.revolt.owned_by.component.game","from":"action.revolt","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.revolt.member_of.community.realm","from":"action.revolt","relation":"member_of","to":"community.realm"},
+    {"id":"edge.rule.revolt.constrains.action.revolt","from":"rule.revolt","relation":"constrains","to":"action.revolt"},
+    {"id":"edge.scenario.revolt.normal.exercises.action.revolt","from":"scenario.revolt.normal","relation":"exercises","to":"action.revolt"},
+    {"id":"edge.scenario.revolt.normal.verifies.rule.revolt","from":"scenario.revolt.normal","relation":"verifies","to":"rule.revolt"},
+    {"id":"edge.scenario.revolt.control.exercises.action.revolt","from":"scenario.revolt.control","relation":"exercises","to":"action.revolt"},
+    {"id":"edge.scenario.revolt.control.verifies.rule.revolt","from":"scenario.revolt.control","relation":"verifies","to":"rule.revolt"},
+    {"id":"edge.action.election.owned_by.component.game","from":"action.election","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.election.member_of.community.realm","from":"action.election","relation":"member_of","to":"community.realm"},
+    {"id":"edge.rule.election.constrains.action.election","from":"rule.election","relation":"constrains","to":"action.election"},
+    {"id":"edge.scenario.election.normal.exercises.action.election","from":"scenario.election.normal","relation":"exercises","to":"action.election"},
+    {"id":"edge.scenario.election.normal.verifies.rule.election","from":"scenario.election.normal","relation":"verifies","to":"rule.election"},
+    {"id":"edge.scenario.election.control.exercises.action.election","from":"scenario.election.control","relation":"exercises","to":"action.election"},
+    {"id":"edge.scenario.election.control.verifies.rule.election","from":"scenario.election.control","relation":"verifies","to":"rule.election"},
+    {"id":"edge.action.dannebrog.owned_by.component.game","from":"action.dannebrog","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.dannebrog.member_of.community.realm","from":"action.dannebrog","relation":"member_of","to":"community.realm"},
+    {"id":"edge.rule.dannebrog.constrains.action.dannebrog","from":"rule.dannebrog","relation":"constrains","to":"action.dannebrog"},
+    {"id":"edge.scenario.dannebrog.normal.exercises.action.dannebrog","from":"scenario.dannebrog.normal","relation":"exercises","to":"action.dannebrog"},
+    {"id":"edge.scenario.dannebrog.normal.verifies.rule.dannebrog","from":"scenario.dannebrog.normal","relation":"verifies","to":"rule.dannebrog"},
+    {"id":"edge.scenario.dannebrog.control.exercises.action.dannebrog","from":"scenario.dannebrog.control","relation":"exercises","to":"action.dannebrog"},
+    {"id":"edge.scenario.dannebrog.control.verifies.rule.dannebrog","from":"scenario.dannebrog.control","relation":"verifies","to":"rule.dannebrog"},
+    {"id":"edge.action.age.owned_by.component.game","from":"action.age","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.age.member_of.community.realm","from":"action.age","relation":"member_of","to":"community.realm"},
+    {"id":"edge.rule.age.constrains.action.age","from":"rule.age","relation":"constrains","to":"action.age"},
+    {"id":"edge.scenario.age.normal.exercises.action.age","from":"scenario.age.normal","relation":"exercises","to":"action.age"},
+    {"id":"edge.scenario.age.normal.verifies.rule.age","from":"scenario.age.normal","relation":"verifies","to":"rule.age"},
+    {"id":"edge.scenario.age.control.exercises.action.age","from":"scenario.age.control","relation":"exercises","to":"action.age"},
+    {"id":"edge.scenario.age.control.verifies.rule.age","from":"scenario.age.control","relation":"verifies","to":"rule.age"},
+    {"id":"edge.action.wonder.owned_by.component.game","from":"action.wonder","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.wonder.member_of.community.realm","from":"action.wonder","relation":"member_of","to":"community.realm"},
+    {"id":"edge.rule.wonder.constrains.action.wonder","from":"rule.wonder","relation":"constrains","to":"action.wonder"},
+    {"id":"edge.scenario.wonder.normal.exercises.action.wonder","from":"scenario.wonder.normal","relation":"exercises","to":"action.wonder"},
+    {"id":"edge.scenario.wonder.normal.verifies.rule.wonder","from":"scenario.wonder.normal","relation":"verifies","to":"rule.wonder"},
+    {"id":"edge.scenario.wonder.control.exercises.action.wonder","from":"scenario.wonder.control","relation":"exercises","to":"action.wonder"},
+    {"id":"edge.scenario.wonder.control.verifies.rule.wonder","from":"scenario.wonder.control","relation":"verifies","to":"rule.wonder"},
+    {"id":"edge.action.victory.owned_by.component.game","from":"action.victory","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.victory.member_of.community.realm","from":"action.victory","relation":"member_of","to":"community.realm"},
+    {"id":"edge.action.victory.reads.entity.city","from":"action.victory","relation":"reads","to":"entity.city"},
+    {"id":"edge.rule.victory.constrains.action.victory","from":"rule.victory","relation":"constrains","to":"action.victory"},
+    {"id":"edge.scenario.victory.normal.exercises.action.victory","from":"scenario.victory.normal","relation":"exercises","to":"action.victory"},
+    {"id":"edge.scenario.victory.normal.verifies.rule.victory","from":"scenario.victory.normal","relation":"verifies","to":"rule.victory"},
+    {"id":"edge.scenario.victory.control.exercises.action.victory","from":"scenario.victory.control","relation":"exercises","to":"action.victory"},
+    {"id":"edge.scenario.victory.control.verifies.rule.victory","from":"scenario.victory.control","relation":"verifies","to":"rule.victory"},
+    {"id":"edge.action.toll.depends_on.action.capture","from":"action.toll","relation":"depends_on","to":"action.capture"},
+    {"id":"edge.action.levy.depends_on.action.gather","from":"action.levy","relation":"depends_on","to":"action.gather"},
+    {"id":"edge.action.victory.depends_on.action.capture","from":"action.victory","relation":"depends_on","to":"action.capture"}
+  ]
+}

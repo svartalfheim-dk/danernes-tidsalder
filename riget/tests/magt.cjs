@@ -50,6 +50,7 @@ async function aabn(b, width, height, tryk = false) {
   await p.clock.pauseAt(new Date('2026-01-02T03:04:05Z'));
   await p.goto(url);
   await p.waitForSelector('#venter', { state: 'hidden' });
+  if (width>height) await p.click('#andre86');
   assert.deepEqual(fejl, []);
 }
 async function bred(width, height) {
@@ -227,6 +228,7 @@ async function filtest(b) {
   const data = fs.readFileSync(sti);
   assert.equal(JSON.parse(data).tid, 9);
   await p.reload();
+  await p.click('#andre86');
   await klik('fortsaetgemt');
   assert.deepEqual(await laes(), foer);
   await klik('fortsaet');
@@ -256,6 +258,7 @@ async function telefon(b) {
   await aabn(b, 390, 844, true);
   assert.ok(await p.isVisible('#vend'));
   await bred(844, 390);
+  await p.click('#andre86');
   await klik('kyster');
   await klik('truet');
   for (const [w, h] of [

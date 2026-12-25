@@ -84,7 +84,7 @@ def coverage(items, text):
             require(code in items and items[code][2] == anchor, f"{action} → {code}")
         if action.startswith("action.project-"):
             require(action.split("-")[-1].upper() in dict(codes), action)
-    require(len(expected) == 117 and seen == expected, str(expected - seen))
+    require(len(expected) == 122 and seen == expected, str(expected - seen))
 
 
 def atlas(data, size):
@@ -128,7 +128,7 @@ def plans():
     controls = [k for k, n in graph["nodes"].items() if n["kind"] == "rule"]
     require(len(controls) == 8 and len(graph["nodes"]) == 32, "Grafikregler og prøver")
     for rule in controls:
-        check = records["check." + rule[5:] + "-v1"]
+        check = records["check." + rule[5:] + "-v1-m86"]
         cases = [e["from"] for e in graph["edges"] if e["to"] == rule and e["relation"] == "verifies"]
         require(len(cases) == 3 and check["scope"] == [rule, *cases], rule)
         require(check["method"] in graph["nodes"][rule]["annotations"]["gdd.pdd"], rule)
@@ -149,7 +149,7 @@ def main():
     coverage(items, (ROOT / "regler/grafik/handlinger.md").read_text())
     samples(items)
     plans()
-    print("210 motivfamilier, 117 handlinger, 6 SVG, 3 billedark og 24 prøvebeskrivelser kontrolleret.")
+    print("210 motivfamilier, 122 handlinger, 6 SVG, 3 billedark og 24 prøvebeskrivelser kontrolleret.")
     print("Billedstil, historisk belæg og visning i en spilklient kræver selvstændig bedømmelse.")
 
 

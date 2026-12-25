@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:23a498c73b8b7c8b5741d1b5aca97b911e340ebf11f5e5e6c9b1a23c66b53419",
+  "pageVersion": "sha256:6882dce5c3dc0ab7a05afde6be43edec663754643d50c1fd67252ef703d81043",
   "claims": [
     {
       "id": "claim_c2a95ca58b354e23ae2560c396953868",
@@ -147,8 +147,8 @@
       "statement": "Oplæggets 23 handlinger er udbygget til 111 i spilleregler 1.",
       "evidence": [
         {
-          "resource": "repo://README.md#L59-L63",
-          "version": "repo-lines-v1:sha256:61a57131d1ab71d186b5a26ede26fd0b5c0beaf187049f8d111010a736225f1a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ZhNDk1YTI2NTA2OGMxZTU3YmFhOGNlYzJkZGJjMGI3NWEwOGVhODE5OWNmMTYxOTk2MjlmZTdjMmNhYTc1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODdjY2ZkNDc2ZGRkZTk5MjM5ZjUyYWM1YzI1ZmNlZWRiOTZjN2E4OWYzNDJlNmJkN2EyZTUxOWRlNzIyZTNlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmFhOWMxODc4OTk3NjhlNDZhMjE0MTA4MDY5Njc4YmEwZjE4MDQ1ZjVjMTBmMGY3MGYxNzg4YTYyMTliNmMzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+          "resource": "repo://README.md#L65-L70",
+          "version": "repo-lines-v1:sha256:cd14b20faf9dfb256638a0b2e0b05fd000027966224be37caff58e1f0c2db869:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ZhNDk1YTI2NTA2OGMxZTU3YmFhOGNlYzJkZGJjMGI3NWEwOGVhODE5OWNmMTYxOTk2MjlmZTdjMmNhYTc1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmFhOWMxODc4OTk3NjhlNDZhMjE0MTA4MDY5Njc4YmEwZjE4MDQ1ZjVjMTBmMGY3MGYxNzg4YTYyMTliNmMzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Y0MGI0YThlMDBmMTcwNTMwM2VkNDA5ZmE4OWUxMWRkZjg5M2Y0NTU2YmYwNmU2YTFhNjNiNDgxNGExM2QyYiJ9"
         },
         {
           "resource": "repo://kilder/regelgrundlag.md#L9-L17",
@@ -169,6 +169,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-24T15:52:43.783Z"
+    "at": "2026-12-25T12:31:30.260Z"
   }
 }

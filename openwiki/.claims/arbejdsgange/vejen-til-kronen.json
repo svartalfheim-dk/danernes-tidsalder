@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:fbe6bc27eb3d6bdda0fcf2dace4c3b6fd13e7cdbd242900a0b74de46a3c1f2c9",
+  "claims": [
+    {
+      "id": "claim_a1aa78d0868d4eaa846c527eaec09feb",
+      "statement": "M8.6 tilbyder øvelser og en direkte vej til Lillebælt. En gyldig lokal gemning får Fortsæt som første valg og åbnes på pause.",
+      "evidence": [
+        {
+          "resource": "repo://riget/vejen-til-kronen.md#L1-L16",
+          "version": "repo-lines-v1:sha256:4e7becca667e4ffc2702a62254b88ff04434b8b8ca0b5172663571ad70c35a31:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1MjdhYTdhYmMwMTAwZTMzNGIyYjI3YmIxZjY2YmY3YzY3Njk4YjE0ZjUzOTE1MjkxODNhMWRkMmQ1NjhiNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYWM4MjM1MmI0YzFiYjZjYTBlMjc4NDc4YmE5NThjOGYxNWQzMWMxMzg4OGIxNGE5YjFlZWE2N2Q0MGI4OWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQwMWQ0MTVlNGRmNTQ0MzA5ZjhjYjI3MjAzMjc4NDZkZGFkYTJiMzgyZGJlOGNhZmY4NjU3OTgzOTgzMzkyODcifQ"
+        },
+        {
+          "resource": "repo://riget/web/start.js#L22-L61",
+          "version": "repo-lines-v1:sha256:b72abef61362a68d8f2a9b8c7b2da012bf8d134208f6fe9f7581ab03d5123daf:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExZGY4N2E0NzMxNmM3MDhjNTUwMjA5OGU5YWY2YzQ0NTM0ZWI4MGJlYWRjZjYwNjMwMjhlZmNhODU5MzdhYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0ZTQwN2UyZjM3OWRhMTg3ODg1ZmRhODcwMjMyYzRkZDk4ODY0MDVjZDFlM2Q5ODAyMWVlNzg2ZDQ0Yzk3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjczNGU3NzljMzdiOWRhOTIwYzdiYmJiMzEzNmEwNDA1YzRiMzYzNTVlYmMxNWZhZmQxOWM0ODIzYWFmODlmZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4M2EzM2E0ZDExNWUzODViNDU5ZjcxN2JmOGE5MDg3NDNmZmRjNzU1YmQ2ZmZiZmU3MGE4YWRlNmE3MGJjM2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8a2c8c67407846a59f0ae749611ca9cc",
+      "statement": "M8.6 fastlægger første ordre i introduktionen. En ledig egen bonde sendes i skoven. Efter fire felter og fem arbejdssekunder går lageret fra 36 til 38 træ.",
+      "evidence": [
+        {
+          "resource": "repo://gdd.json#L615-L621",
+          "version": "repo-lines-v1:sha256:d99648fb1ff911558ba3b633f0f89aa624ccb21a62933e3f4d556da7cd377098:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODM0MzBkNThhYWUxN2IzZmE4ZTdhY2YwYjY3NjcxZDc1YmM3MjQ5MjgzNzI1MGIxOTBlMjE4YmU2ZjFkNmNkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWNjYzNjMjY1ZmNlZDM2Zjk5OTUwNzIwMTI5ZmIyMmRhZGRiYTI2Y2ZhMDE2MzY0YTljZGUwMjBkNjRiMmNjZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmY2ODYzMDUxNTg0MDIzMzAzNGYyZmNlYzc3MzQ2NWRkMWE5N2Q5N2NjZGY4Y2E5Yjc5NGFhMjgxOTM4Y2NmMCJ9"
+        },
+        {
+          "resource": "repo://records.json#L2527-L2541",
+          "version": "repo-lines-v1:sha256:6af4c1275d8a7fb6d6cdf3e1281e9b5b4e826cfe61c77ac6b09f028e3fdfb27c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2YTM0MmY4MWMzZGI4ZGE5M2MzMmY5ZTNmOGI1MTJjZWU1NzUyNjU1ZmUyMDkwYzg3Y2FlOGNiNmIyZjRjMDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MzAwYjRlNjc1NjZjY2ZhZmZkMDQ1MjkwOTFhNWM3NjQ4MjkzZDlkZTdkMjcyOGUxODczMjcyYjUzYzgzNDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU5YjQ1Mzk2MjE3OTJmY2JhYjc3MDNlZWY2YjI3ZTVjMTJhODI3NzUxODRlZThmNTcwNmRiYzE4NTE1NThkYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhOGQ4YTM0YmI5YzQ4YmQwMjVmZDIyMDA4NzhmNTQ1YjhkYzUwYjAyZmQ4NzNmMGZjMzk1ZmFjY2Y5NDQ1OGIifQ"
+        },
+        {
+          "resource": "repo://regler/vejen-til-kronen.md#L17-L23",
+          "version": "repo-lines-v1:sha256:3723e1b663fa0e0cc15a6b43971f390f2c04cf05f85c155ca3d0d9e436df7b6f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjQ4NGMyMzJlYWMxZmI3ZmYyMDNhMGE5NGJjZGVhN2Y5ZDdiMmQyYjE1OGNmMDhiODQ2ODc1NWVhNGE3N2QxOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcxZDQ4ZWEwNzYyMWUyYmY5Zjc1M2E2OTk3NTI2MjI5N2M4NDAxY2FjZDNmYWE2Y2E3NWRkMTNiMTU2NGU0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWQ1ZTJjNGNmZmFmMmYyYzRlNjFlYmM0ZmY5MDFmMTdkMDY0NzI5NmM1ODg0OGUwM2FlZDI4MjdhNGI2ZDhmOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTVmMTljZmVhYzI0YTJmZjJjMDlhMjA1M2ViOWU0MWEyNjhhMDNiZWI0MGI4ZGM2MTg3NDIyMTk1ZDE4YjhlNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_18dc543a51824b35bd52e1bc8cf371c7",
+      "statement": "Introen varer 18 sekunder og bruger dansk ElevenLabs v4 med tre Audio Tags, spillets eget kort og en kameratur langs broen fra SolidCraft.",
+      "evidence": [
+        {
+          "resource": "repo://riget/intro/README.md#L1-L24",
+          "version": "repo-lines-v1:sha256:f570a16fdd76c58a16e986a1579ad78e16db17111d5b4e3a9076970fbacd20ff:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliZDI2ZmMwZjFhMWYxNGU1OWY5YjdlOGVkYTdhNWJhMTlhMGE1ZWQ2Yzc4OWYxMGRlMmQ3OTVjZGUxY2Q2ZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczNzI3YWUyZmUwN2ZlMDIzNWRjOWZkMmMzZTgwODRlZGExNjg3NTAwZTBkZTMzYjFmOWM4ZTUxNDJhNTM1MTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjNjcwODNkZDI3NjAxYjIxNDg2YTk4ZjEwODAzYjczYzlkNTBiZWYyYjcwNjViODQ4MzdmZTJiYTNmNDNlMzgifQ"
+        },
+        {
+          "resource": "repo://riget/intro/fortaelling.txt",
+          "version": "repo-file-v1:sha256:4fa13198ca42b2ba6f97acdb7dd0bf15712b3bec21d24c7a58a1f4a0784255c6"
+        },
+        {
+          "resource": "repo://udvikling/m86/intro.json",
+          "version": "repo-file-v1:sha256:31c5df87858d89deac4987c3e8102346619f6810fc8810149f459d4e38f9fc30"
+        }
+      ]
+    },
+    {
+      "id": "claim_84dc7862b37b4a5ab9b44c383df4a4f7",
+      "statement": "Ved start fra en kamp opbevares en gendannet kamp i hukommelsen. Øvelsen bruger sit eget felttog. Ved retur gendannes kampen på pause.",
+      "evidence": [
+        {
+          "resource": "repo://riget/vejen-til-kronen.md#L19-L27",
+          "version": "repo-lines-v1:sha256:7b4891381a44b8083997f728dfd8cfbf4ac03b3c39ea04b0262818ec067acd6d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDVlYTRhYmYxNDJmYmRlNmNkOGVhNGM4ZWVjMzljYjQ2NTMyY2FiNDAyZDlhZmRkMDYzZGE1NTc2YWUzOWUwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmIwNWIwZDA0Y2M4Nzg4OTc1NDFiMThlNzdiMTAyYTMwMTkyMjA2NWI1YTM0MTdlOGVkZmZiMTI3ZjNmYmQ5MiJ9"
+        },
+        {
+          "resource": "repo://riget/web/fyn.js#L41-L62",
+          "version": "repo-lines-v1:sha256:0d6cb8b5c093272043c5471f251af7f2b84ad7044d65b220e4b43db08871a55d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjYjk1NGM2NDg4ZTM1NDFmZDBjMjkxMDZhMDk0OGU1YWZmZDMwODI2M2JmMGNkYTdjZWZjNjNkNjU5Mzc2ZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2NWM3OWJkNDcxMTM1YTNlNzI1NmQ0M2Y0MmRiMWJhNzVkMWFkNGMwNGQ1OGRkYThkN2UwODFlNGE4NGI4ZDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgxM2RhZWJiY2M1OGE1ODI2OTU1N2E2MGYwYmU5MTdhODc1ZTFjMDlkMTA5MjhiNDVjMjk1YWVhNzUyMGMwZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVkNWVmNGI4MjUyYWE2NzFkZDFjMjA2NzViODAwZWE0YjE2NGYwNGFmOTE3OGVhYThjNDRkNGRiNTU5YjZlOTEifQ"
+        },
+        {
+          "resource": "repo://riget/web/oevelser.js#L31-L66",
+          "version": "repo-lines-v1:sha256:fae49b5f68fc6e6f9fc32da4ffb8448b334d888c6bd3f3b6b661b4d9132be835:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2OGY5MjcwZTVjNzFiYzNmODVhMTYwMWQzNmFhMmE3ZWEyNDFlMTcwYWMwYTAwN2ZhNGNkMTM1NzAzYmY5ZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxNWRhZjFmMTQ0NGY4N2ExODM4NzliYzk4OGUwODdhMWI3NGI2MTYyNGI3NDExMTY5NjJlMTM0YjlmNTlkMjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlZWRlNjk4ZjZhMTJlMzRlMTU0MDczY2Y5ZGI1YzNhZTFlZjg1NzI2Y2FjODI4ZWM0ZGYzZjQ0ZWUxODZjNjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhYjdmODg4OGZjNTRjOTU3Yzc4ODI2OTMyYzA1YTIwOGM0NmJkYTgzOGMzYzE1N2MwNjZjYTJiZjA4YzRiNDIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ddea57fad5de445f95412422d3707f7a",
+      "statement": "GDD 2.5.0 forbinder de fem nye handlinger med 18 scenarier. GDD's status for implementering og evidens er fortsat UNKNOWN.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/vejen-til-kronen.md",
+          "version": "repo-file-v1:sha256:36dcc6c38a40dfc345cc62c9959adbf23d0ac3d2cfb7237748ffb96a77df6540"
+        },
+        {
+          "resource": "repo://udvikling/m86/README.md",
+          "version": "repo-file-v1:sha256:2a4f5bf5e33c984ccecec1d7f2f899db02dcd259db7ced22b65a4a320fda2e47"
+        }
+      ]
+    },
+    {
+      "id": "claim_171b5fc6f150433eb84324c85cc0bf62",
+      "statement": "Hvervning betales ved udførelse. Et forsvar kræver en holdt by. Den gennemspillede øvelse brugte tidspunkterne 81, 117 og 142.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/vejen-til-kronen.md#L7-L19",
+          "version": "repo-lines-v1:sha256:9d7c66c3625d628f4e3d0a0fd93962464e69ee6218609e6db095262b1e0f54c2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0ZmZkNzg1OTYyOGI3YzY3OTc0MTJjN2MyNzE5NGRmZjRkYTg5YzFiMzc0ZGQxYjZjM2M0YzA5NjI3Mzg2ZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE1NWE3MGI5NTY4NjI3MzFkOWQzNjMwZjMxYWM4NjJmODY4OTkwODEzZjhiZDg3YmU5OGRmN2I1Njg0NGYxZmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRiNDUxOWQ2NzA0ZTZmMmRhNTI0ZmRlNjhlODE5ZGU3YWUwODUxY2UwNjQ4ODQyY2NlYTE2YTBjMTdjNWQxMTgifQ"
+        },
+        {
+          "resource": "repo://regler/vejen-til-kronen.md#L19-L28",
+          "version": "repo-lines-v1:sha256:b47e453f8e61c9f14e8eaed091f24dfc4264b7d21915d9b10c9b96cf1240bfcf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFlODllNzMxY2M5NTYzOTVkNzZjMWM2MDQzYTc4OGE4NTYzZWMzZjc3NDM4YTBlMmEyODcwMDY4MTQ1YjgxMTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg4MjhhNjNiMTQ1NzU1M2RlMzU5ZGQ5ODYzMmMyNWRmYzJmODEwMDY4NmZhYWUzNDdlODYwYTFlZDJiMmM2MmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjOGQyYjdkNGQ0ZWYxZmE1NjAxYjQwODMzMTMzZWQ4ZTY4NzYwNDIwNWZjZGNiMjM2MzRjODllYjU2ZTI3YTcifQ"
+        },
+        {
+          "resource": "repo://riget/web/oevelser.js#L120-L154",
+          "version": "repo-lines-v1:sha256:8d87040e2fe4680c016bce3fc39c207bec6be9da9dcc0184693ba02056b6bf8a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlM2RhMzc1ODY2YzczZWY2MGE5NzlhZTQ4OTkzNmZkOGM2ZmI2NzRmMzg4MTJhOGVmZDkwOWVkNDIxOTc3ZGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzMmYzMjc5ZTRlMDUxZmFiZGE3NDU4NDA1NWQ1NmQ5MTUwZWE0MzhiOGQxYzYxYzVmMjY5ZjBiMDNjNjcyMmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzNjg2Njk2ZGY4ZjkwMDM5MjRjYjgzNTFlMDRkN2NhNTc1NGE0YWNiMWRiZjJkODQ3MWQ3NzE4N2ZlYWFjNjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6ce83029864e43ef9f6f7967b5b8d149",
+      "statement": "De automatiske prøver brugte tre browsere og fire størrelser. Fem indførte fejl blev opdaget. Fysiske enheder og nye spillere er ikke afprøvet.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/vejen-til-kronen.md",
+          "version": "repo-file-v1:sha256:36dcc6c38a40dfc345cc62c9959adbf23d0ac3d2cfb7237748ffb96a77df6540"
+        },
+        {
+          "resource": "repo://riget/tests/startfejl.cjs",
+          "version": "repo-file-v1:sha256:371e7130a14cde3ebaaa414836b6727b4b89f0bf75e5488360b1b4c890041f29"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-25T12:31:30.260Z"
+  }
+}

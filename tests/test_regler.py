@@ -52,10 +52,12 @@ class RegelTest(unittest.TestCase):
         cls.chronicle = examples(kroenike=True)
         cls.rules = (ROOT / "regler/spilleregler.md").read_text(encoding="utf-8")
         cls.actions = {k: v for k, v in cls.nodes.items()
-                       if v["kind"] == "action" and k != "action.check-reference"}
+                       if v["kind"] == "action" and k != "action.check-reference"
+                       and v["annotations"]["danernes.version"]["chapter"] <= 17}
 
     def test_revision_and_original_contracts(self):
-        self.assertEqual(baseline(), "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24")
+        self.assertEqual(baseline(), read("pdd/version.json")["revision"])
+        self.assertEqual(read("kontrol/foer-m86/snapshot.json")["revision"], "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24")
         old = model_at("kontrol/foer-regelbog/")
         self.assertTrue(old["nodes"].keys() <= self.nodes.keys())
         self.assertTrue(set(map(canonical, old["edges"])) <= set(map(canonical, self.model["edges"])))
@@ -103,14 +105,17 @@ class RegelTest(unittest.TestCase):
 
     def test_sources_and_catalogue(self):
         self.assertEqual(catalogue(), (ROOT / "regler/handlinger.md").read_text(encoding="utf-8"))
-        plans = {k: v for k, v in read("records.json")["records"].items() if v["kind"] == "check" and v["scope"][0] != "rule.bevy" and not v["scope"][0].startswith("rule.art-")}
+        previous = read("kontrol/foer-m86/records.json")["records"]
+        plans = {k: v for k, v in read("records.json")["records"].items()
+                 if k.removesuffix("-m86") in previous and v["kind"] == "check"
+                 and v["scope"][0] != "rule.bevy" and not v["scope"][0].startswith("rule.art-")}
         self.assertEqual(len(plans), 118)
         for aid, action in self.actions.items():
             name = aid.split(".", 1)[1]
             rule_id = "rule." + name
             rule = self.nodes[rule_id]
             chronicle = aid.startswith("action.chronicle-")
-            plan = plans["check." + name + ("-v1-art" if chronicle else "-v1-bevy-kroenike-art")]
+            plan = plans["check." + name + ("-v1-art" if chronicle else "-v1-bevy-kroenike-art") + "-m86"]
             self.assertTrue(rule["rule"]["blocking"])
             self.assertTrue(plan["negative_controls"])
             self.assertTrue({rule_id, f"scenario.{name}.normal", f"scenario.{name}.control"} <= set(plan["scope"]))

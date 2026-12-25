@@ -5,13 +5,17 @@ description: Et udfyldt arbejdskort til havnen og fremgangsmåden fra SolidCraft
 tags: [produktion, grafik, solidcraft, blender, bevy]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T19:12:10.525Z
+    at: 2026-12-25T12:38:32.945Z
 sources:
   - id: openwiki-source-060d4a68d204f21206928c9a
     resource: repo://grafik/proever/README.md
+  - id: openwiki-source-e66c9459c0702cf939be4688
+    resource: repo://pdd/README.md
+  - id: openwiki-source-63aa5933ca7d1e604923a15c
+    resource: repo://regler/grafik/handlinger.md
   - id: openwiki-source-f8ed1c3162a8e4bdfac47b32
     resource: repo://regler/grafik/produktion.md
-generated: { by: "codex", at: "2026-12-24T19:12:10.525Z" }
+generated: { by: "codex", at: "2026-12-25T12:38:32.945Z" }
 ---
 
 # Fra skitse til spil
@@ -42,7 +46,9 @@ Begynd med spørgsmålet, som billedet skal besvare. I Sydhavn er det, om havnen
 | 1 · Fra skov til skib | Kyst, kamera og markering → bonde, langhus og skov → byggeriets lag og havn → færge → lager, ordre og hjælp | Hele forløbet kan bedømmes ved 0,5, 1 og 3. Begge for tidlige køb kan afvises uden billedrester. |
 | 2 · Hold Helsingør | Torv og værn → fodfolk, spejder og skibe → last, told, syn, skader, besættelse og resultat | Slutsekundets tre udfald kan skelnes. En skjult båd røber sig ikke på minikortet. |
 | 3 · Riget | Viden på kysten, alle projekttegn → Danmarkskort, is, magt og tre sejrsveje → Haralds samling og kildelæsning | Byerne kan findes i alle relevante tider. Et gammelt mål og et aktuelt mål forveksles ikke. |
-| 4 · Hele udvalget | Resterende stedmotiver og profiler, renæssance, Grevens Fejde, alternativ historie, holdspil, afslutning og kreditering | Hver af de 210 familier har en afgørelse og de nødvendige leverancer. Alle 117 handlingsrækker kan efterprøves. |
+| 4 · Hele udvalget | Resterende stedmotiver og profiler, renæssance, Grevens Fejde, alternativ historie, holdspil, afslutning og kreditering | Hver af de 210 familier har en afgørelse og de nødvendige leverancer. Alle handlingsrækker kan efterprøves. |
+
+Den [oprindelige plan](../../regler/grafik/produktion.md) omfattede 117 handlinger. De fem nye ved [spilstart](../arbejdsgange/vejen-til-kronen.md) bringer tallet op på 122. Se [kapitel 18](handlinger.md#18--vejen-til-kronen) for de ekstra billedprøver.
 
 Trinene styrer rækkefølgen. Brug midlertidige navneskilte til en afhængighed fra et senere trin. Prøven med den afhængighed forbliver åben. Den lærde E02 er derfor med i trin 2, så figuren kan genkendes, før vi tilføjer hele forskningsvisningen i trin 3.
 

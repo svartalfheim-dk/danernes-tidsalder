@@ -5,7 +5,7 @@ description: Et samlet designoplæg til Danernes Tidsalder. Afprøv en overfart 
 tags: [design, strategy, progression, gdd, pdd]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T15:52:43.783Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-ab48d76ca5dd5cf874ea6b00
     resource: repo://kilder/regelgrundlag.md

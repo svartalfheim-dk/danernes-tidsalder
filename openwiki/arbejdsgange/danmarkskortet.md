@@ -5,7 +5,7 @@ description: Vælg et hjemsted, kryds bælterne og følg en kamp fra én by til 
 tags: [gameplay, map, history, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-b1543105bd7c869c661dbe64
     resource: repo://kontrol/danmarkskort.md
@@ -43,14 +43,14 @@ sources:
     resource: repo://riget/viden-og-magt.md
   - id: openwiki-source-7bf3fda34708be8ec2c8d98d
     resource: repo://riget/web/spil.js
-generated: { by: "codex", at: "2026-12-25T10:25:43.526Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Saml Danmark
 
 [Spil, byg og test](../../riget/README.md) · [Krav og modprøver](../../riget/proeve.md) · [Spilkontrol](../../kontrol/danmarkskort.md) · [Kortets kilder](../../riget/assets/README.md)
 
-Åbn `Danernes-Tidsalder.html` i en browser i bredformat, og vælg **Saml Danmark**. Gå efter alle **18 byer**. Du begynder som Harald Blåtand i Jelling. Under **Menu → Ny kamp** kan du vælge mellem ti hjemsteder. Det valg starter forfra. Lukker eller genindlæser du filen, går felttoget tabt.
+Åbn `Danernes-Tidsalder.html` i en browser i bredformat, og vælg **Andre spil → Saml Danmark**. Gå efter alle **18 byer**. Du begynder som Harald Blåtand i Jelling. Under **Menu → Ny kamp** kan du vælge mellem ti hjemsteder. Det valg starter forfra. Lukker eller genindlæser du filen, går felttoget tabt.
 
 ## Prøv to veje fra Aarhus
 

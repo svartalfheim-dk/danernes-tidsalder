@@ -21,15 +21,15 @@ class KronikeTest(unittest.TestCase):
             self.assertEqual(digest(ARCHIVE + path), item["sha256"], path)
             if path != "gdd.json":
                 self.assertEqual(digest(path), item["sha256"], path)
-        before, now = read(ARCHIVE + "gdd.json"), read("gdd.json")
+        before, now = read(ARCHIVE + "gdd.json"), read("kontrol/foer-m86/gdd.json")
         for field in ("nodes", "edges"):
             self.assertEqual(before[field], now[field])
         for key, source in before["sources"].items():
             self.assertEqual(now["sources"][key], source)
-        plans = read("records.json")["records"]
+        plans = read("kontrol/foer-m86/records.json")["records"]
         old_plans = read(ARCHIVE + "records.json")["records"]
         self.assertTrue(plans.keys().isdisjoint(old_plans))
-        current = baseline()
+        current = read("kontrol/foer-m86/snapshot.json")["revision"]
         for key, plan in old_plans.items():
             self.assertEqual(plans[key + "-kroenike-art"], dict(plan, spec_revision=current))
         choice = plans[now["questions"]["question.chronicle"]["resolution"]["decision"]]

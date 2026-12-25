@@ -61,6 +61,7 @@ function laes() {
   valgt = JSON.parse(motor.vis(maal, valg));
 }
 function start(profil) {
+  start86.luk();
   afslutDyst();
   motor?.free();
   motor = new wasm_bindgen.Danmark(profil);
@@ -119,6 +120,7 @@ function skiftPause() {
   else opdater();
 }
 function kortformat() {
+  start86.format();
   el('spil').inert = vad6.aaben || kamp() || !bred();
   if (vad6.aaben) vad6.format();
   if (!bred() && modal.open) {
@@ -134,8 +136,15 @@ function kortformat() {
   indret();
 }
 function klokke(t) {
+  if (start86.aktiv) {
+    start86.tegn(t);
+    sidst = t;
+    requestAnimationFrame(klokke);
+    return;
+  }
+  const vent = oevelse86.aktiv && oevelse86.trin();
   liv85.ramme();
-  const dt = hold((t - sidst) / 1000, 0, 1);
+  const dt = vent ? 0 : hold((t - sidst) / 1000, 0, 1);
   sidst = t;
   if (vad6.aaben) {
     vad6.ur(dt);
@@ -532,6 +541,7 @@ function resultat() {
   );
 }
 function taktisk() {
+  start86.luk();
   const b = el('bane');
   if (!b.hasAttribute('srcdoc')) b.srcdoc = aabnBane();
   el('slag').hidden = false;
@@ -563,9 +573,10 @@ function omKortet() {
   );
 }
 async function klar() {
+  skriv('opstart86', 'Indlæser kyster og byer …');
   el('vendland').src = el('jord').src;
   await Promise.all(
-    ['jord', 'skibe', 'steder', 'kystland', 'ark6', 'eng6', 'ress6'].map((i) => el(i).decode()),
+    ['jord', 'skibe', 'steder', 'kystland', 'ark6', 'eng6', 'ress6', 'kyst86'].map((i) => el(i).decode()),
   );
   el('lager').innerHTML = varer
     .map(
@@ -622,6 +633,7 @@ async function klar() {
   window.addEventListener('resize', kortformat);
   document.addEventListener('visibilitychange', () => (sidst = performance.now()));
   document.onkeydown = (e) => {
+    if (start86.aktiv) return;
     if (vad6.aaben) return vad6.tast(e);
     if (!bred() || modal.open || kamp() || e.ctrlKey || e.altKey || e.metaKey) return;
     const t = e.key.toLowerCase();
@@ -656,13 +668,13 @@ async function klar() {
     } else return;
     e.preventDefault();
   };
-  el('venter').hidden = true;
   klargoerDyst();
-  spilvalg();
+  start86.vis();
+  el('venter').hidden = true;
   kortformat();
   requestAnimationFrame(klokke);
 }
 klar().catch((e) => {
-  skriv('venter', 'Kunne ikke indlæse kortet. Åbn hele spilfilen i en browser.');
+  indlaesningsfejl('Kunne ikke indlæse kortet. Åbn hele spilfilen i en browser.');
   throw e;
 });

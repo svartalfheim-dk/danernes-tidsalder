@@ -64,7 +64,7 @@ class VisionTest(unittest.TestCase):
             nodes.update(json.loads(read(path))["nodes"])
         actions = sorted(key for key in nodes if key.startswith("action.") and
                          key != "action.check-reference")
-        self.assertEqual(len(actions), 117)
+        self.assertEqual(len(actions), 122)
         self.assertEqual(sum(a.startswith("action.chronicle-") for a in actions), 6)
         self.assertEqual(sum(nodes[a]["annotations"]["danernes.version"]["origin"] == "grundmodel"
                              for a in actions), 23)

@@ -14,7 +14,7 @@ OLD = "kontrol/foer-bevy/"
 class BevyTest(TestCase):
     def test_change_is_scoped(self):
         old = read(OLD + "gdd.json")
-        current = read("gdd.json")
+        current = read("kontrol/foer-m86/gdd.json")
         snapshot = read(OLD + "snapshot.json")
         self.assertEqual(snapshot["revision"], "sha256:60383b2bf7326c1b28f510ea34143b426c2ae2f606e3e43cfbf3a12869c6ce85")
         for item in snapshot["assets"]:
@@ -32,11 +32,11 @@ class BevyTest(TestCase):
         self.assertEqual(sum(q["status"] == "open" for q in current["questions"].values()), 10)
 
     def test_platform_decision_and_checks(self):
-        revision = baseline()
-        model = read("gdd.json")
+        revision = read("kontrol/foer-m86/snapshot.json")["revision"]
+        model = read("kontrol/foer-m86/gdd.json")
         question = model["questions"]["question.platform"]
         self.assertEqual(question["status"], "resolved")
-        records = read("records.json")["records"]
+        records = read("kontrol/foer-m86/records.json")["records"]
         receipt = records[question["resolution"]["decision"]]
         self.assertEqual((receipt["kind"], receipt["topic"], receipt["outcome"]), ("decision", "model_change", "accepted"))
         self.assertEqual(receipt["scope"], question["targets"])
@@ -59,7 +59,7 @@ class BevyTest(TestCase):
         rule = nodes["rule.bevy"]
         self.assertEqual(rule["rule"]["category"], "architecture")
         self.assertTrue(rule["rule"]["blocking"])
-        plan = read("records.json")["records"]["check.bevy-core-v1-kroenike-art"]
+        plan = read("kontrol/foer-m86/records.json")["records"]["check.bevy-core-v1-kroenike-art"]
         self.assertEqual(rule["rule"]["verification"], [plan["method"]])
         self.assertEqual(set(plan["scope"]), set(nodes))
         self.assertEqual(len(plan["negative_controls"]), 4)

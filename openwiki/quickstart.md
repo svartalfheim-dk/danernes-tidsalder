@@ -1,11 +1,11 @@
 ---
 type: overview
 title: Danernes Tidsalder
-description: Spil Striden om Lillebælt, Felttoget om Fyn, Slaget ved vadet, Kampen om kronen og de tidligere baner, eller find Art Biblen, Danernes Krønike, spillereglerne og de åbne valg.
+description: Begynd med Vejen til kronen, spil ved Lillebælt eller find tidligere baner, Art Biblen, Danernes Krønike og spillereglerne.
 tags: [project, knowledge, decisions, gdd, pdd]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-8037e2358a2c4f9b2c722a11
     resource: repo://AGENTS.md
@@ -79,6 +79,8 @@ sources:
     resource: repo://pdd/README.md
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
+  - id: openwiki-source-83680312d54ab5f31aeecf12
+    resource: repo://records.json
   - id: openwiki-source-63aa5933ca7d1e604923a15c
     resource: repo://regler/grafik/handlinger.md
   - id: openwiki-source-7bc8d966880ff306e1e0754b
@@ -87,10 +89,16 @@ sources:
     resource: repo://regler/rust-og-bevy.md
   - id: openwiki-source-1bc3253f5f89690904ad6468
     resource: repo://regler/spilleregler.md
+  - id: openwiki-source-f737864619ed013427608e65
+    resource: repo://regler/vejen-til-kronen.md
   - id: openwiki-source-e84186ea7c2217f4a9f27374
     resource: repo://riget/et-levende-danmark.md
   - id: openwiki-source-b280dfd742ed457e5d830799
     resource: repo://riget/felttoget-om-fyn.md
+  - id: openwiki-source-7146e6619f64a2f1c03bd00a
+    resource: repo://riget/intro/fortaelling.txt
+  - id: openwiki-source-f5670c27b7b5ebfb52801826
+    resource: repo://riget/intro/README.md
   - id: openwiki-source-e0aa4237b9801aae6ea1e85c
     resource: repo://riget/kampen-om-kronen.md
   - id: openwiki-source-2897d3c039626723d457573a
@@ -103,10 +111,14 @@ sources:
     resource: repo://riget/src/vad/felttog/rivaler/tests.rs
   - id: openwiki-source-cbcd89da76e0d0d98da5f2d9
     resource: repo://riget/striden-om-lillebaelt.md
+  - id: openwiki-source-3b6996f10860654620ae20e7
+    resource: repo://riget/vejen-til-kronen.md
   - id: openwiki-source-6111479a03fbbfe8d32d6aa5
     resource: repo://riget/viden-og-magt.md
-  - id: openwiki-source-30bb9c1231b9d51437b47f2e
-    resource: repo://riget/web/magt.js
+  - id: openwiki-source-090e129016a8c56e388a6104
+    resource: repo://riget/web/liv.js
+  - id: openwiki-source-3299a711bc20b346ccc38eec
+    resource: repo://riget/web/start.js
   - id: openwiki-source-d1de425bb86cc00546a718da
     resource: repo://sydhavn/README.md
   - id: openwiki-source-f71bfa1fe847752fa158b804
@@ -117,16 +129,22 @@ sources:
     resource: repo://udvikling/m6/README.md
   - id: openwiki-source-751b941b9f28d2126a60b316
     resource: repo://udvikling/m7/README.md
+  - id: openwiki-source-1abb5d7253a67265040db918
+    resource: repo://udvikling/m86/intro.json
   - id: openwiki-source-9a3f4f9d659e8a416e997f98
     resource: repo://udvikling/README.md
-generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Danernes Tidsalder
 
 **Ét land. Mange herskere. Én krone.** [Læs hele oplægget Danmarks Herredømme](spil/vision.md). Det foreslår et isometrisk strategispil i realtid om at samle Danmark. [Mikkels første beskeder](../kilder/projektstart.md) fastlægger projektnavn og arbejdsform. Forslagene til spillet er åbne for afprøvning.
 
-**[M8.5 · Et levende Danmark](arbejdsgange/et-levende-danmark.md)** er den aktuelle udgave af Lillebælt. Hør hornet og rådgiveren, se skovhuggeren og før hæren i et animeret forsvar. Brug **Menu → Lyd og bevægelse**. [Prøv en gemt scene](../riget/et-levende-danmark.md) · [Audio Bible](../regler/audio-bible.md) · [GDD og PDD](../udvikling/m85/README.md).
+**[M8.6 · Vejen til kronen](arbejdsgange/vejen-til-kronen.md)** er den aktuelle spilbare udgave. Åbn `Danernes-Tidsalder.html` i bredformat. **Se intro og begynd** følger den danske fortæller over Lillebælt til Fredericia. **Lær at spille** åbner tre øvelser. **Spil nu** går direkte til felttoget. Har du en gyldig lokal gemning af Lillebælt, åbner **Fortsæt** den på pause. Find de tidligere kampformer under **Andre spil**.
+
+[Kom i gang](../riget/vejen-til-kronen.md) · [Kamera, lyd og ElevenLabs v4](../riget/intro/README.md) · [GDD og PDD](../udvikling/m86/README.md) · [Resultater og modprøver](../kontrol/vejen-til-kronen.md)
+
+**[M8.5 · Et levende Danmark](arbejdsgange/et-levende-danmark.md)** gav Lillebælt animationer og lyd. Hør hornet og rådgiveren, se skovhuggeren og før hæren i et animeret forsvar. Brug **Menu → Lyd og bevægelse**. [Prøv en gemt scene](../riget/et-levende-danmark.md) · [Audio Bible](../regler/audio-bible.md) · [GDD og PDD](../udvikling/m85/README.md).
 
 **[Spil Striden om Lillebælt](arbejdsgange/striden-om-lillebaelt.md)** i `Danernes-Tidsalder.html` i bredformat. M8 lader Asger og Sigrid udvikle deres egne landsbyer og sende hære mod dine byer. Flyt hæren til Kolding i tide, eller prøv at generobre byen. [Åbn vejledningen](../riget/striden-om-lillebaelt.md), [se arbejdsplanen med GDD 2.5.0](../udvikling/m8/README.md) eller [følg gennemspilningerne](../kontrol/striden-om-lillebaelt.md).
 
@@ -152,7 +170,7 @@ De første to Rust-pakker er integreret. Se [spilkontrollen](../kontrol/sydhavn.
 
 **Vi bygger spillet i [Rust og Bevy](projekt/rust-og-bevy.md).** [Motorvalget](projekt/beslutninger.md#teknologivalg) er afgjort. Kernen skal kunne afvikle en kamp uden grafik. [Den første motorprøve](projekt/rust-og-bevy.md#kør-prøven) dækker 32 eksempler for ni handlinger.
 
-**Start med [spilleregler 1](spil/regler.md)** for at udvikle spillet. Se, hvordan mad, overtal og told [afgør det sidste sekund i Helsingør](spil/regler.md#det-afgørende-sekund-i-helsingør). Kampen har 111 handlinger, 254 spilscenarier og 353 eksempler.
+**Start med [spilleregler 1](spil/regler.md)** for at udvikle spillet. Se, hvordan mad, overtal og told [afgør det sidste sekund i Helsingør](spil/regler.md#det-afgørende-sekund-i-helsingør). Kampen har 111 handlinger, 254 spilscenarier og 353 eksempler. Med seks boghandlinger og fem handlinger ved spilstart er der [122 visuelle kontroller](grafik/handlinger.md).
 
 | Hvad skal du bruge? | Gå til |
 | --- | --- |
@@ -220,10 +238,10 @@ De første to Rust-pakker er integreret. Se [spilkontrollen](../kontrol/sydhavn.
 
 Gem den oprindelige henvisning og det sted i kilden, der underbygger udsagnet. Saml derefter oplysninger om samme emne på én side. Skriv tydeligt, hvor en fortolkning begynder, og hvad der er en mulig spilidé. [Se et eksempel med projektets navn](arbejdsgange/kilder.md#en-kildenote).
 
-## Første åbne spørgsmål
+## Første ordre i introduktionen
 
 [Hvad skal spilleren kunne gøre først, og hvad skal spilleren kunne se bagefter?](projekt/beslutninger.md#første-spillerhandling)
 
-I arbejdsversionen vises [ordren om at hente træ](spil/prototype.md#første-ordre) straks. Efter det første fulde arbejdstrin stiger lageret. Spørgsmålet afventer formel godkendelse. Se også [de andre åbne valg](projekt/beslutninger.md#andre-åbne-valg), [regneeksemplet med ledingen](arbejdsgange/gdd-og-pdd.md#hvad-koster-ledingen) og [projektets kontroller](../README.md#kontrollér-sammenhængen).
+I arbejdsversionen vises [ordren om at hente træ](spil/prototype.md#første-ordre) straks. I introduktionen går bonden fire felter og arbejder i fem sekunder. Først derefter går lageret i Fredericia fra 36 til 38 træ. Se også [de andre åbne valg](projekt/beslutninger.md#andre-åbne-valg), [regneeksemplet med ledingen](arbejdsgange/gdd-og-pdd.md#hvad-koster-ledingen) og [projektets kontroller](../README.md#kontrollér-sammenhængen).
 
 [graf]: ../gdd-graph.md

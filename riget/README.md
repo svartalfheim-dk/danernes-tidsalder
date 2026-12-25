@@ -1,6 +1,8 @@
 # Saml Danmark
 
-Åbn `Danernes-Tidsalder.html` i en browser i bredformat og vælg **Saml Danmark** for at begynde i Jelling med Harald Blåtand. Se også [Viden på kysten og Rivaliserende kongeriger](viden-og-magt.md). Alt til selve spillet er i filen. Du vinder, når din fane står over alle 18 byer. Der er ingen tidsfrist.
+[Aktuel åbning og øvelser i M8.6](vejen-til-kronen.md)
+
+Åbn `Danernes-Tidsalder.html` i en browser i bredformat og vælg **Andre spil → Saml Danmark** for at begynde i Jelling med Harald Blåtand. Se også [Viden på kysten og Rivaliserende kongeriger](viden-og-magt.md). Alt til selve spillet er i filen. Du vinder, når din fane står over alle 18 byer. Der er ingen tidsfrist.
 
 ## Fra Jelling til Aarhus
 

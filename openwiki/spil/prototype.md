@@ -5,7 +5,7 @@ description: Et bud på en sammenhængende kamp med de ni forslag fra oplægget 
 tags: [prototype, rts, gameplay, simulation, gdd, pdd]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T19:12:10.525Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-cd3209a93a43cf59d2b537ed
     resource: repo://gdd.json
@@ -33,7 +33,9 @@ sources:
     resource: repo://regler/grafik/produktion.md
   - id: openwiki-source-1bc3253f5f89690904ad6468
     resource: repo://regler/spilleregler.md
-generated: { by: "codex", at: "2026-12-24T19:12:10.525Z" }
+  - id: openwiki-source-f737864619ed013427608e65
+    resource: repo://regler/vejen-til-kronen.md
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Første spilbare version
@@ -44,7 +46,7 @@ generated: { by: "codex", at: "2026-12-24T19:12:10.525Z" }
 
 Kan man nå at få folk over på Fyn, før modstanderen lukker havnen? Det er en mulig første kamp at afprøve. Vælg en hersker, undersøg kysten, sæt landsbyboerne i arbejde, byg skibe og landsæt soldater ved en by. Hold øje med fjenden, mens folkene derhjemme arbejder videre.
 
-[Visionsoplægget](vision.md) indeholder ni forslag til første version. Her er de samlet med et særskilt forslag til [første ordre](#første-ordre). Eksemplerne er planlagte prøver med små tal. De beskriver hverken en færdig prototype eller endelige priser. Hvert link til grafen fører videre til den tilsvarende regel og dens scenarier.
+[Visionsoplægget](vision.md) indeholder ni forslag til første version. Her er de samlet med en [første ordre](#første-ordre). Eksemplerne er planlagte prøver med små tal. De beskriver hverken en færdig prototype eller endelige priser. Hvert link til grafen fører videre til den tilsvarende regel og dens scenarier.
 
 ## Teknologi og tone
 
@@ -74,9 +76,9 @@ Vælg mellem fire af de ti foreslåede personer. [Version 1](../../regler/spille
 
 ## Første ordre
 
-[Den første spillerhandling][first-action] afventer formel godkendelse. Giv en ledig landsbyboer ordre til at hente træ i en skov inden for rækkevidde. Spilleren skal kunne skelne mellem, at ordren er modtaget, og at arbejdet har givet udbytte.
+[Den første spillerhandling][first-action] er fastlagt for [introduktionen i M8.6](../arbejdsgange/vejen-til-kronen.md). I Fredericia går lageret fra 36 til 38 efter fire felter og fem arbejdssekunder. Giv en ledig landsbyboer ordre til at hente træ i en skov inden for rækkevidde. Spilleren skal kunne skelne mellem, at ordren er modtaget, og at arbejdet har givet udbytte.
 
-- **Prøve.** Opgaven vises straks som træindsamling. Lagerets tre enheder træ er stadig tre. I [version 1](../../regler/spilleregler.md#04--arbejde-og-seks-varer) leverer en bonde to træ efter fem aktive arbejdssekunder. De går direkte på lageret.
+- **Prøve i Sydhavn.** Opgaven vises straks som træindsamling. Lagerets tre enheder træ er stadig tre. I [version 1](../../regler/spilleregler.md#04--arbejde-og-seks-varer) leverer en bonde to træ efter fem aktive arbejdssekunder. De går direkte på lageret.
 - **Modprøve.** Forsøg at sende en modstanders landsbyboer til den samme skov. Ordren skal afvises, og lageret skal være uændret.
 
 ## Den første billedprøve

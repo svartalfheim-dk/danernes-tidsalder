@@ -72,7 +72,7 @@ class Sydhavn(unittest.TestCase):
             self.assertFalse((SPIL / file).is_symlink())
             self.assertTrue((SPIL / file).is_file())
         self.assertEqual(plan["base_code_revision"], "sha256:" + hashlib.sha256(canonical(code).encode()).hexdigest())
-        plans = read("records.json")["records"]
+        plans = read("kontrol/foer-m86/records.json")["records"]
         ids = plan["integration"]["checks"]
         self.assertEqual(len(set(ids)), 59)
         self.assertTrue(all(plans[k]["kind"] == "check" and plans[k]["negative_controls"] for k in ids))

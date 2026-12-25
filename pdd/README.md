@@ -2,9 +2,13 @@
 
 Start med [spillereglerne](../regler/spilleregler.md), [handlingen og dens modprøve](../regler/handlinger.md) og den tilhørende kontrakt i [grafen](../gdd-graph.md). I version 1 har hver spilhandling mindst to [maskinlæsbare eksempler](eksempler.json). Hvert eksempel er en afgrænset beregning på en kendt tilstand. Spilscenarierne i grafen dækker også længere forløb og samtidige hændelser.
 
+## Spilstart og øvelser
+
+[M8.6](../udvikling/m86/README.md) binder 133 kontrolplaner til den aktuelle model. Fem nye handlinger har 18 scenarier for åbning, menu, film, undervisning og retur. Lydkravene fra M8.5 indgår nu i modellen. De faste svar for spillet og Krøniken er uændrede. Se [den første ordre i to opstillinger](../regler/vejen-til-kronen.md) og [modprøverne](../kontrol/vejen-til-kronen.md).
+
 ## Før ændring
 
-Kør i projektmappen med Python 3.10 eller nyere. De to første kontroller kræver kun standardbiblioteket. Den fulde gennemgang bruger også GDD 2.4.0.
+Kør i projektmappen med Python 3.10 eller nyere. De to første kontroller kræver kun standardbiblioteket. Den fulde gennemgang bruger også GDD 2.5.0.
 
 ```sh
 python3 -m pdd.kontrol
@@ -63,7 +67,7 @@ gdd diff kontrol/foer-bevy/gdd.json gdd.json --format json
 
 Prøven dækker tid, flertal, besættelsesur, forsyningspause, erobring, overtagelse, told, prøvens mål og kampresultat. I [den fulde sammenligning](#sammenlign-en-kommende-spilmotor) vil det samme udsnit mangle 321 svar. Den integrerede motor skal stadig demonstrere alle 353 svar, ens resultater med og uden grafik og korrekt genafspilning.
 
-[Beslutningen](../kilder/teknologivalg.md) afgør `question.platform` gennem `decision.platform-bevy-kroenike-art`. [Arkitekturkravet](../gdd/bevy.json) har fire scenarier under `rule.bevy`. [Den aktuelle plan](../records.json) hedder `check.bevy-core-v1-kroenike-art`. De tidligere 112 kontroller har nye id'er med endelsen `-v1-bevy-kroenike-art` og samme modprøver som i [arkivet](../kontrol/foer-bevy/records.json). Ingen af dem overtager tidligere evidens.
+[Beslutningen](../kilder/teknologivalg.md) afgør `question.platform` gennem `decision.platform-bevy-kroenike-art-m86`. [Arkitekturkravet](../gdd/bevy.json) har fire scenarier under `rule.bevy`. [Den aktuelle plan](../records.json) hedder `check.bevy-core-v1-kroenike-art-m86`. De tidligere 112 kontroller har nye id'er med endelsen `-v1-bevy-kroenike-art-m86` og samme modprøver som i [arkivet](../kontrol/foer-bevy/records.json). Ingen af dem overtager tidligere evidens.
 
 ## Danernes Krønike
 
@@ -91,7 +95,7 @@ python3 -m unittest discover -s tests -p test_grafik.py -v
 gdd pdd gdd.json --scope action.age --scope action.alerts --scope action.camera --scope action.chronicle-frame --scope action.chronicle-read --scope action.chronicle-source --scope action.commands --scope action.damage --scope action.economy-view --scope action.gather --scope action.load --scope action.map --scope action.production --scope action.replay --scope action.sight --scope action.tick --scope action.visibility --scope action.wonder
 ```
 
-[Prøveplanen](../kontrol/grafik.md) og [handlingsoversigten](../regler/grafik/handlinger.md) skal følges ved afprøvning i Bevy. Den [forrige models](../kontrol/foer-art/snapshot.json) 119 kontrolplaner og to beslutninger er videreført med nye id’er, der ender på `-art`. Grafikken tilføjer otte planer og beslutningen om Art Biblen. Der følger ingen attest for det viste billede med planskiftet.
+[Prøveplanen](../kontrol/grafik.md) og [handlingsoversigten](../regler/grafik/handlinger.md) skal følges ved afprøvning i Bevy. Den [daværende models](../kontrol/foer-art/snapshot.json) 119 kontrolplaner og to beslutninger er videreført med nye id’er, der ender på `-art`. Grafikken tilføjer otte planer og beslutningen om Art Biblen. Den oprindelige produktionsplan dækkede 117 handlinger. [Kapitel 18](../regler/grafik/handlinger.md#18--vejen-til-kronen) tilføjer fem, så den aktuelle visuelle kontrol omfatter 122. I M8.6 slutter de nye id’er på `-m86`. En billedprøve kræver fortsat særskilt vurdering.
 
 Ved ændringer sammenlignes modellen først med arkivet. Bevar kilderne, efterprøv modprøverne, og bind først derefter de gennemgåede filer til den nye revision. Hverken GDD-kontrol af planen eller overensstemmende filsummer godkender selve spillet.
 

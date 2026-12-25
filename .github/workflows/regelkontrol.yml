@@ -77,3 +77,8 @@ jobs:
         run: |
           python3 -m pdd.levende
           NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/levende.cjs
+      - name: Vejen til kronen og øvelser
+        run: |
+          python3 -m unittest discover -s tests -p test_spilstart.py -v
+          NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/spilstart.cjs
+          NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/startfejl.cjs

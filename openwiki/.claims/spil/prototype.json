@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:aadfcb96e01e806731ba91c34dcd32d0cfff471d3078106ebcf8c78aa441c749",
+  "pageVersion": "sha256:c1dfccede89175801bca7de41e4eedafe40dc8cc55b09c2d8ff821cf967fe276",
   "claims": [
     {
       "id": "claim_0b65f1eec4e04675b22f54121b4a15e4",
       "statement": "De ni forslag, isometrisk grafik og dansk humor stammer fra oplægget. Det første omfang og første udgivelsesplatform er åbne, mens Rust og Bevy er valgt.",
       "evidence": [
         {
-          "resource": "repo://gdd.json#L624-L630",
-          "version": "repo-lines-v1:sha256:7a4bb54546991aedee958c1dc14a589f2406f0fb3605d23e4d192ba5fd4d30cc:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUyN2U5ODRmOTQxY2IzMTE3OWNiNmY3YjA0YTJiMDJkZGYzZGI2NzgzMTEyZDYyNjIzZjgzNmNhZDc1OGZkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWEzZTEwOGI3YTA0MGU5M2Y1NjE0MTExYTA5YmY1ZGI1OWZlYTU4MzE5YWJjYWRjMzM2NjYxZTI5OTU4NWM2MCJ9"
+          "resource": "repo://gdd.json#L628-L634",
+          "version": "repo-lines-v1:sha256:419ce26af6c587581f3487b15ecc32684e1a4bcecd204116aa0fe0413c1fd5b6:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUyN2U5ODRmOTQxY2IzMTE3OWNiNmY3YjA0YTJiMDJkZGYzZGI2NzgzMTEyZDYyNjIzZjgzNmNhZDc1OGZkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWEzZTEwOGI3YTA0MGU5M2Y1NjE0MTExYTA5YmY1ZGI1OWZlYTU4MzE5YWJjYWRjMzM2NjYxZTI5OTU4NWM2MCJ9"
         },
         {
-          "resource": "repo://gdd.json#L673-L678",
-          "version": "repo-lines-v1:sha256:b66353dd4bb7aa68e3b0d0997edfbdc80f4ab170b5779a0553b0768ceb5d46b8:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTkwYTRhYTQ1NDQ2ZjA3YjFiOTdmMTA1MGNhYmZhY2ExODg1MWIwNjliMmUwNDA4ODBlNzQ1MzAzYzE3MTNhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDhmYmZjNzJiZjQyOTgzN2YxOGY0Mjc5YWU3N2M1ZWMwZmFlMDdiZmFmMzVlYjFmMTkzNjU0ZjVmMjJjNWIwYyJ9"
+          "resource": "repo://gdd.json#L677-L683",
+          "version": "repo-lines-v1:sha256:6e72f6fe9896dcd4da3f0ec1a7e011864557a701ecd384a7255aede7f764dc28:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTkwYTRhYTQ1NDQ2ZjA3YjFiOTdmMTA1MGNhYmZhY2ExODg1MWIwNjliMmUwNDA4ODBlNzQ1MzAzYzE3MTNhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTViMjhkN2U1YTM4YmU4NTFkZGNhY2M0MWRlNGZjZDY4MjBkYWExZjlmNDRiY2M0YTc2ZDhhOGVhYjFmYzUyNCJ9"
         },
         {
           "resource": "repo://kilder/danmarks-herredoemme.md#L99-L132",
@@ -43,7 +43,7 @@
       "statement": "Af de ti herskere er Harald, Svend, Absalon og Margrete tilgængelige i første udvalg. Godkendelsen er åben.",
       "evidence": [
         {
-          "resource": "repo://gdd.json#L618-L623",
+          "resource": "repo://gdd.json#L622-L627",
           "version": "repo-lines-v1:sha256:262e7a92f17daec5732681d4ae765351a9988d0fe370aecc19a6c11c016fe2a0:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNThjZDI1NWU2NDE5YmUzZjM1NjkxY2M1ZDQ5ODlkZDg3MTQwMTFjZDcyM2JmMGJjOGNlMTU4NDQyY2U3Y2Y4ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjQ3YTIxN2QxNzMxZDE0MjU3Y2VlMzY3NjM1YjY1NTE3NDNiYjU5MDkwNDMyZGNkYjgzOWRhNDQ4NThmY2YzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzcxMDBmYjY4Y2IwNThmOWRjNzk4ODRjOTc5YTViZjU5MjMzY2Q4Nzg3NTgzNDhmMzcwNWJiYmQ3N2I4M2ViZSJ9"
         },
         {
@@ -58,15 +58,19 @@
     },
     {
       "id": "claim_4ca4cea296784586b05f445230067d7e",
-      "statement": "Den foreslåede første ordre viser træindsamling uden at hæve lageret. Ordren kan ikke gives til en modstander.",
+      "statement": "Første ordre i M8.6 viser træindsamlingen før levering. Grundreglens modprøve afviser ordrer til en modstander.",
       "evidence": [
         {
-          "resource": "repo://gdd.json#L612-L617",
-          "version": "repo-lines-v1:sha256:1a9eba2f9e1250e568c91fdfa95f270cfb7900fa219d6bf47bfbe9491aaf1390:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODM0MzBkNThhYWUxN2IzZmE4ZTdhY2YwYjY3NjcxZDc1YmM3MjQ5MjgzNzI1MGIxOTBlMjE4YmU2ZjFkNmNkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODgwYzZkYmFjM2JkMzZiMzkzZmUwNmYzMWUxZTIxMGM0ZTEzYzJjM2FkMjhlYWViMTczMWJiMGVlMTExZWNkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmY2ODYzMDUxNTg0MDIzMzAzNGYyZmNlYzc3MzQ2NWRkMWE5N2Q5N2NjZGY4Y2E5Yjc5NGFhMjgxOTM4Y2NmMCJ9"
+          "resource": "repo://gdd.json#L615-L621",
+          "version": "repo-lines-v1:sha256:d99648fb1ff911558ba3b633f0f89aa624ccb21a62933e3f4d556da7cd377098:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODM0MzBkNThhYWUxN2IzZmE4ZTdhY2YwYjY3NjcxZDc1YmM3MjQ5MjgzNzI1MGIxOTBlMjE4YmU2ZjFkNmNkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWNjYzNjMjY1ZmNlZDM2Zjk5OTUwNzIwMTI5ZmIyMmRhZGRiYTI2Y2ZhMDE2MzY0YTljZGUwMjBkNjRiMmNjZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmY2ODYzMDUxNTg0MDIzMzAzNGYyZmNlYzc3MzQ2NWRkMWE5N2Q5N2NjZGY4Y2E5Yjc5NGFhMjgxOTM4Y2NmMCJ9"
         },
         {
           "resource": "repo://gdd/prototype.json#L376-L397",
           "version": "repo-lines-v1:sha256:2cbb2e03e1a3272f16a64a7c79a46a8469046c0f496240a7e1389dcd63be8ea8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2YzgyNGY3OTcyYTg4ZDc3ZjYyOTE1MDI0MGQxMzMyNGQ1NjgxY2QyYzAxOThmNDcyYjIzODI2YjQ3OTA5MGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwMjliODg0OGZlYWI3NjNlYjk1YjIxNmVmODYxMDkwMjRhNjM4MTZjYTgxMWJjZWU1MGNiMTQyNDU2ZjQwMGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljODc5ODc4MDk1ZTJjMmRlYzY3ODI5MDU4ZWE5YTA2ZjQyZDlmODRjMjM4N2E0NGRkZmM5YzkwNWRhNTQ0MjQifQ"
+        },
+        {
+          "resource": "repo://regler/vejen-til-kronen.md#L17-L23",
+          "version": "repo-lines-v1:sha256:3723e1b663fa0e0cc15a6b43971f390f2c04cf05f85c155ca3d0d9e436df7b6f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjQ4NGMyMzJlYWMxZmI3ZmYyMDNhMGE5NGJjZGVhN2Y5ZDdiMmQyYjE1OGNmMDhiODQ2ODc1NWVhNGE3N2QxOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcxZDQ4ZWEwNzYyMWUyYmY5Zjc1M2E2OTk3NTI2MjI5N2M4NDAxY2FjZDNmYWE2Y2E3NWRkMTNiMTU2NGU0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWQ1ZTJjNGNmZmFmMmYyYzRlNjFlYmM0ZmY5MDFmMTdkMDY0NzI5NmM1ODg0OGUwM2FlZDI4MjdhNGI2ZDhmOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTVmMTljZmVhYzI0YTJmZjJjMDlhMjA1M2ViOWU0MWEyNjhhMDNiZWI0MGI4ZGM2MTg3NDIyMTk1ZDE4YjhlNSJ9"
         }
       ]
     },
@@ -129,7 +133,7 @@
       "statement": "Efter 45 gyldige sekunder får byen én ny ejer. Den formelle godkendelse af byreglen er åben.",
       "evidence": [
         {
-          "resource": "repo://gdd.json#L643-L648",
+          "resource": "repo://gdd.json#L647-L652",
           "version": "repo-lines-v1:sha256:5439156d3a56fe4e45a4259605f7e0237ac9894bf4ec8294b31fc41195fa1db6:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTdjOWFjMGM3OTcyMjFiZjBjY2NlZTNmMjA0ZDdmZjY1MmYzYmIwNjA5NTA0ODM1NDg1YjU3ZTBhN2IxYzVmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGZiODMzYjhlMDkzNzY0MjY2OTdiMjhmMjAwZGNhMTYxNzI0MmJkMDlkNmE2OTkxNTlhYTVjMjI1NDhjNzdiOCJ9"
         },
         {
@@ -221,6 +225,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-24T19:12:10.525Z"
+    "at": "2026-12-25T12:31:30.260Z"
   }
 }

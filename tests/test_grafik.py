@@ -22,7 +22,7 @@ class ArtTests(unittest.TestCase):
             self.assertEqual(digest(old + path), item["sha256"], path)
             if path != "gdd.json":
                 self.assertEqual(digest(path), item["sha256"], path)
-        before, now = read(old + "gdd.json"), read("gdd.json")
+        before, now = read(old + "gdd.json"), read("kontrol/foer-m86/gdd.json")
         for key in ("nodes", "edges"):
             self.assertEqual(before[key], now[key])
         self.assertEqual(before["includes"] + ["gdd/grafik.json"], now["includes"])
@@ -31,9 +31,9 @@ class ArtTests(unittest.TestCase):
             if old_question["status"] == "resolved":
                 old_question["resolution"]["decision"] += "-art"
             self.assertEqual(current, old_question)
-        previous, current = read(old + "records.json")["records"], read("records.json")["records"]
+        previous, current = read(old + "records.json")["records"], read("kontrol/foer-m86/records.json")["records"]
         self.assertTrue(current.keys().isdisjoint(previous))
-        revision = baseline()
+        revision = read("kontrol/foer-m86/snapshot.json")["revision"]
         for key, record in previous.items():
             self.assertEqual(current[key + "-art"], dict(record, spec_revision=revision))
         question = now["questions"]["question.art"]

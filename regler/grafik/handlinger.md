@@ -2,7 +2,7 @@
 
 [Art Bible](../art-bible.md) · [Katalog](katalog.md) · [Prøver](../../kontrol/grafik.md)
 
-Her har hver af de 111 kamphandlinger og seks boghandlinger en visuel kontrol. Vælg navnet for at se kontrakten i GDD og koden for at åbne den relevante gruppe i kataloget. Kolonnen med koder viser de nærmeste visuelle afhængigheder. Anvend også fælles lag, valgt type og tilhørende varianter. Interne handlinger har ofte en kontrol af, hvad brugeren ikke må få vist. Kontrollen af wikihenvisninger er en redaktionel opgave.
+Her har hver af de 111 kamphandlinger, seks boghandlinger og fem handlinger ved spilstart en visuel kontrol. Vælg navnet for at se kontrakten i GDD og koden for at åbne den relevante gruppe i kataloget. Kolonnen med koder viser de nærmeste visuelle afhængigheder. Anvend også fælles lag, valgt type og tilhørende varianter. Interne handlinger har ofte en kontrol af, hvad brugeren ikke må få vist. Kontrollen af wikihenvisninger er en redaktionel opgave.
 
 ## 01 · Tid, gyldighed og rækkefølge
 
@@ -200,3 +200,13 @@ Her har hver af de 111 kamphandlinger og seks boghandlinger en visuel kontrol. V
 | [Læs og prøv selv](../../gdd-graph.md#gdd-node-action.chronicle-read) | [G20](katalog.md#skærme-og-betjening) [G21](katalog.md#skærme-og-betjening) | Vis spørgsmålsudsnittet først. Lukning og genåbning skjuler svaret. |
 | [Se kilden](../../gdd-graph.md#gdd-node-action.chronicle-source) | [G20](katalog.md#skærme-og-betjening) [G21](katalog.md#skærme-og-betjening) | Bevar billedtekst og lokal kilde offline. Ingen automatisk ekstern åbning. |
 | [Sammenlign efter kampen](../../gdd-graph.md#gdd-node-action.chronicle-report) | [G20](katalog.md#skærme-og-betjening) [G18](katalog.md#skærme-og-betjening) | Stil spillerens udfald og det uændrede historiske udfald ved siden af hinanden. |
+
+## 18 · Vejen til kronen
+
+| Handling | Grafik | Hvad skal kunne efterprøves? |
+| --- | --- | --- |
+| [Åbn spillet](../../gdd-graph.md#gdd-node-action.boot) | [G19](katalog.md#skærme-og-betjening) [G15](katalog.md#skærme-og-betjening) | Vis reel ventestatus og åbn først titlen i bredformat. |
+| [Vælg eller fortsæt](../../gdd-graph.md#gdd-node-action.start-menu) | [G14](katalog.md#skærme-og-betjening) [G15](katalog.md#skærme-og-betjening) [G16](katalog.md#skærme-og-betjening) | Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning. |
+| [Følg fortællingen](../../gdd-graph.md#gdd-node-action.intro) | [G06](katalog.md#skærme-og-betjening) [G15](katalog.md#skærme-og-betjening) | Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over. |
+| [Lær at spille](../../gdd-graph.md#gdd-node-action.tutorial) | [G06](katalog.md#skærme-og-betjening) [G03](katalog.md#skærme-og-betjening) [G04](katalog.md#skærme-og-betjening) | Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling. |
+| [Afslut øvelsen](../../gdd-graph.md#gdd-node-action.tutorial-return) | [G15](katalog.md#skærme-og-betjening) [G16](katalog.md#skærme-og-betjening) | Vend tilbage uden at ændre en anden kamp eller dens gemning. |

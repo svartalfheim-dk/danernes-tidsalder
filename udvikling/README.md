@@ -1,6 +1,6 @@
 # Start udviklingen af Danernes Tidsalder
 
-**Aktuelt · [M8.5 · Et levende Danmark](m85/README.md)**. [Spil Lillebælt](../riget/et-levende-danmark.md) og følg [afprøvningen](../kontrol/et-levende-danmark.md). Forløbet nedenfor dokumenterer den første integration i Sydhavn.
+**Aktuelt · [M8.6 · Vejen til kronen](m86/README.md)**. [Kom i gang](../riget/vejen-til-kronen.md) og se [prøveresultaterne](../kontrol/vejen-til-kronen.md). De næste afsnit handler om den første integration i Sydhavn.
 
 **Sydhavn · spilprøve M1**  
 [Fra skov til skib](../sydhavn/README.md) er spilbar i bredformat. De to pakker i [M1a](../kontrol/m1a/status.md) er integreret. Spilprøven bruger dem i den samme simulation i browser og Rust-prøver.
@@ -59,7 +59,7 @@ gdd pdd gdd.json --scope action.gather --scope action.work --require-evidence --
 
 ## Det spilbare forløb
 
-[Spilkontrollen](../kontrol/sydhavn.md) viser forløbet ved 0, 4, 8, 9, 28, 29, 41, 53, 54 og 64 sekunder. Den faste opstilling lader os afprøve valget af bonde og skov. [Den permanente introduktion](../openwiki/projekt/beslutninger.md#første-spillerhandling) er stadig et åbent produktvalg. Hovedmodellens spærring er bevaret. Vurdér den afprøvede indledning og aflevering af træ før samlet accept.
+[Spilkontrollen](../kontrol/sydhavn.md) viser forløbet ved 0, 4, 8, 9, 28, 29, 41, 53, 54 og 64 sekunder. Den faste opstilling lader os afprøve valget af bonde og skov. [Den guidede begyndelse](m86/README.md) blev fastlagt i M8.6. I Sydhavn gælder det oprindelige prøveforløb fortsat.
 
 ## Læs den oprindelige journal
 

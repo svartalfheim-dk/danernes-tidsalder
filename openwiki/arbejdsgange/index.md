@@ -10,4 +10,5 @@
 - [Slaget ved vadet](slaget-ved-vadet.md) - Fra fire bønder til et forsynet østtorv på den lokale taktiske bane i M6.
 - [Striden om Lillebælt](striden-om-lillebaelt.md) - Forsvar Kolding og Fredericia, følg rivalernes egne landsbyer og lær at genkende et angreb over land eller vand.
 - [Udvikling i Sydhavn](sydhavn.md) - Spil Fra skov til skib i bredformat, gentag kontrollerne, og læs hvad der er integreret i Rust og Bevy.
+- [Vejen til kronen](vejen-til-kronen.md) - Vælg intro eller fri kamp ved Lillebælt, øv træindsamling, hvervning og forsvar, og vend sikkert tilbage til din gemning.
 - [Viden og magt](viden-og-magt.md) - Nå tidlig middelalder fra Sydhavn, eller før to hære mod tre andre herskere på Danmarkskortet.

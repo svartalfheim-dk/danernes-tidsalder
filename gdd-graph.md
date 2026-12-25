@@ -1,4 +1,4 @@
-<!-- gdd-navigation/0.1 project=project.danernes-tidsalder sha256=29c4925b66900a60e4dffbc9efad1a83f8cd0556f5122d4889e83172b34c61bf -->
+<!-- gdd-navigation/0.1 project=project.danernes-tidsalder sha256=d2b5671a46c08569797d42234f2287de0764b89a399c7c746014b4cdb850f8ee -->
 # Danernes Tidsalder
 
 Graph navigation for `project.danernes-tidsalder`.
@@ -74,6 +74,12 @@ action · Tæl overlevende krigsskibe inden for tre inklusive, og luk kun ved st
 
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader](<./regler/spilleregler.md>) · contract (pinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / En kamp om Helsingør](<./kilder/tre-spil.md>) · provenance (pinned)
+
+<a name="gdd-node-action.boot"></a>
+
+### `action.boot`
+
+action · Vis reel ventestatus og åbn først titlen i bredformat.
 
 <a name="gdd-node-action.breakthrough"></a>
 
@@ -431,6 +437,12 @@ action · Vurder, om is gør en bestemt vandstrækning farbar til fods.
 - [Kampen om Danmark · Kampen om Danmark / Vinter](<./openwiki/spil/riget.md#vinter>) · provenance (unpinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?](<./kilder/tre-spil.md>) · provenance (pinned)
 - [Visionsoplæg · Visionsoplæg / ⚔️ Særlige danske spilmekanikker](<./openwiki/spil/vision.md>) · provenance (unpinned)
+
+<a name="gdd-node-action.intro"></a>
+
+### `action.intro`
+
+action · Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over.
 
 <a name="gdd-node-action.levy"></a>
 
@@ -955,6 +967,12 @@ action · En betalt, ubrudt mission kan kun vise det først udløbende løfte. E
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 12 · Aftaler, støtte og efterretning](<./regler/spilleregler.md>) · contract (pinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder](<./kilder/tre-spil.md>) · provenance (pinned)
 
+<a name="gdd-node-action.start-menu"></a>
+
+### `action.start-menu`
+
+action · Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning.
+
 <a name="gdd-node-action.stats"></a>
 
 ### `action.stats`
@@ -1064,6 +1082,18 @@ action · Gyldig modpart skal acceptere før 30 sekunder og opfylde fredskravet.
 - [Byerne gennem fire spilaldre · Byerne gennem fire spilaldre / B03 Et kongemøde flytter](<./kilder/kroenike/byer.md>) · provenance (pinned)
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 12 · Aftaler, støtte og efterretning](<./regler/spilleregler.md>) · contract (pinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder](<./kilder/tre-spil.md>) · provenance (pinned)
+
+<a name="gdd-node-action.tutorial"></a>
+
+### `action.tutorial`
+
+action · Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling.
+
+<a name="gdd-node-action.tutorial-return"></a>
+
+### `action.tutorial-return`
+
+action · Vend tilbage uden at ændre en anden kamp eller dens gemning.
 
 <a name="gdd-node-action.unite"></a>
 
@@ -1410,6 +1440,12 @@ component · Forbinder grafen med konkrete afsnit i OpenWiki.
 - [Fra kilde til spilidé · Fra kilde til spilidé / Saml emnet i OpenWiki](<./openwiki/arbejdsgange/kilder.md#saml-emnet-i-openwiki>) · provenance (unpinned)
 - [Projektets beslutninger · Projektets beslutninger / Arbejdsform](<./openwiki/projekt/beslutninger.md#arbejdsform>) · provenance (unpinned)
 
+<a name="gdd-node-component.start"></a>
+
+### `component.start`
+
+component · Vælg en kamp og lær at spille i en afgrænset klienttilstand.
+
 <a name="gdd-node-component.world"></a>
 
 ### `component.world`
@@ -1621,6 +1657,12 @@ rule · Vis tid, lager, betaling og arbejdsfase fra samme afsluttede tilstand. E
 
 rule · Alle lag og valgmuligheder skal bygge på det samme tilladte udsnit. Et skjult mål må ikke genkendes på sine følgevirkninger.
 
+<a name="gdd-node-rule.audio"></a>
+
+### `rule.audio`
+
+rule · Et offentligt varsel, anslag eller udfald kan høres én gang. Slukning, indlæsning og ændret billedhastighed bevarer de samme ordrer og udfald.
+
 <a name="gdd-node-rule.banner"></a>
 
 ### `rule.banner`
@@ -1648,6 +1690,12 @@ rule · Tæl overlevende krigsskibe inden for tre inklusive, og luk kun ved stre
 
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader](<./regler/spilleregler.md>) · contract (pinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / En kamp om Helsingør](<./kilder/tre-spil.md>) · provenance (pinned)
+
+<a name="gdd-node-rule.boot"></a>
+
+### `rule.boot`
+
+rule · Vis reel ventestatus og åbn først titlen i bredformat.
 
 <a name="gdd-node-rule.breakthrough"></a>
 
@@ -1927,6 +1975,12 @@ rule · En ny isvej kræver vinter, egnet farvand og bærende is samtidigt.
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser](<./regler/spilleregler.md>) · contract (pinned)
 - [Kampen om Danmark · Kampen om Danmark / Vinter](<./openwiki/spil/riget.md#vinter>) · provenance (unpinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?](<./kilder/tre-spil.md>) · provenance (pinned)
+
+<a name="gdd-node-rule.intro"></a>
+
+### `rule.intro`
+
+rule · Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over.
 
 <a name="gdd-node-rule.levy"></a>
 
@@ -2430,6 +2484,12 @@ rule · En betalt, ubrudt mission kan kun vise det først udløbende løfte. En 
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 12 · Aftaler, støtte og efterretning](<./regler/spilleregler.md>) · contract (pinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder](<./kilder/tre-spil.md>) · provenance (pinned)
 
+<a name="gdd-node-rule.start-menu"></a>
+
+### `rule.start-menu`
+
+rule · Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning.
+
 <a name="gdd-node-rule.stats"></a>
 
 ### `rule.stats`
@@ -2529,6 +2589,18 @@ rule · Gyldig modpart skal acceptere før 30 sekunder og opfylde fredskravet. E
 
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 12 · Aftaler, støtte og efterretning](<./regler/spilleregler.md>) · contract (pinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder](<./kilder/tre-spil.md>) · provenance (pinned)
+
+<a name="gdd-node-rule.tutorial"></a>
+
+### `rule.tutorial`
+
+rule · Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling.
+
+<a name="gdd-node-rule.tutorial-return"></a>
+
+### `rule.tutorial-return`
+
+rule · Vend tilbage uden at ændre en anden kamp eller dens gemning.
 
 <a name="gdd-node-rule.unite"></a>
 
@@ -2855,6 +2927,48 @@ scenario · En modstander bygger et annonceret vidunder uden for syn. Åbn varsl
 
 scenario · Den ene af to ellers ens scener indeholder et ukendt skib. Sammenlign verden, lys, minikort, markør, hjælp og fokus. Tilføj derefter et forkert skumspor i kontrolkopien. Originalerne er ens for spilleren. Kopien med skumsporet skal afsløre fejlen, selv hvis selve skibet er skjult.
 
+<a name="gdd-node-scenario.audio.alarm"></a>
+
+### `scenario.audio.alarm`
+
+scenario · Et offentligt varsel har fået et nyt nummer. Åbn meldingen og se den igen. Ét horn og én rådgiver med synlig tekst.
+
+<a name="gdd-node-scenario.audio.gem"></a>
+
+### `scenario.audio.gem`
+
+scenario · Gamle M8-pil ved sekund 179 indeholder en synlig træffer. Indlæs, vent, fortsæt og tegn igen i samme sekund. Ingen genvist pil og ingen ny kamplyd.
+
+<a name="gdd-node-scenario.audio.pause"></a>
+
+### `scenario.audio.pause`
+
+scenario · Vagtstuen har plads og 48 mad. Planlæg en øksekriger, vent og fortsæt. Intet træk eller kvittering i pause. Først ved fortsæt trækkes 6 mad og 2 træ.
+
+<a name="gdd-node-scenario.audio.skjult"></a>
+
+### `scenario.audio.skjult`
+
+scenario · Skud eller fald ved et skjult felt. Opdater den offentlige tilstand. Ingen ny markør, stemme eller våbenlyd fra den skjulte virkning.
+
+<a name="gdd-node-scenario.audio.slag"></a>
+
+### `scenario.audio.slag`
+
+scenario · Kolding er synlig ved 178. Lad næste sekund begynde og gentegn flere gange. Ét smæld og en synlig pil, også når første viste stilling ligger efter strengens slip.
+
+<a name="gdd-node-scenario.audio.stop"></a>
+
+### `scenario.audio.stop`
+
+scenario · En bonde hugger træ. Stop bonden før næste udbytte. Både hug og udbytte standser.
+
+<a name="gdd-node-scenario.audio.tempo"></a>
+
+### `scenario.audio.tempo`
+
+scenario · Kolding ved 162. Forsvar med 4, 20 og 50 opdateringer pr. sekund og slå lyd og bevægelse fra i den sidste prøve. Samme 24 offentlige tilstande. Samme udfald ved 187.
+
 <a name="gdd-node-scenario.banner.control"></a>
 
 ### `scenario.banner.control`
@@ -2916,6 +3030,24 @@ scenario · Fjendtlige afstande 2 og 3, ét eget på 2. Afgør anløb. Kysten er
 ### `scenario.blockade.simultaneous`
 
 scenario · Sidste blokerende krigsskib synker i ankomstintervallet. Gennemfør kampen og losningen. Åben kaj kan modtage den overlevende færge.
+
+<a name="gdd-node-scenario.boot.control"></a>
+
+### `scenario.boot.control`
+
+scenario · Grafikken er beskadiget. Åbn filen. Forklaring og prøv igen, ingen fremrykning.
+
+<a name="gdd-node-scenario.boot.normal"></a>
+
+### `scenario.boot.normal`
+
+scenario · En hel spilfil åbnes lokalt. Vent på grafik og motor. Titlen er synlig med uret på nul.
+
+<a name="gdd-node-scenario.boot.turn"></a>
+
+### `scenario.boot.turn`
+
+scenario · Filen åbner i højformat. Vend to gange. Ét startvalg og nul sekunder.
 
 <a name="gdd-node-scenario.breakthrough.control"></a>
 
@@ -3360,6 +3492,30 @@ scenario · Isen er væk på samme strækning, mens årstiden stadig er vinter. 
 ### `scenario.ice.normal`
 
 scenario · Et udpeget bælte er frosset til om vinteren. Prøv at krydse isen til fods. Isvejen er tilgængelig.
+
+<a name="gdd-node-scenario.intro.control"></a>
+
+### `scenario.intro.control`
+
+scenario · Fortælleren taler. Spring over. Talen stopper. Ingen angrebslyd eller ekstra spilsekund.
+
+<a name="gdd-node-scenario.intro.normal"></a>
+
+### `scenario.intro.normal`
+
+scenario · Spilleren vælger introduktionen. Følg fortællingen. Undertekster uden tags og første øvelse ved Fredericia.
+
+<a name="gdd-node-scenario.intro.pause"></a>
+
+### `scenario.intro.pause`
+
+scenario · Filmen er aktiv. Vend skærmen og vend tilbage. Afspilning bliver på pause.
+
+<a name="gdd-node-scenario.intro.silent"></a>
+
+### `scenario.intro.silent`
+
+scenario · Reduceret bevægelse og slukket lyd. Åbn filmen. Stille billede, læsbar tekst og vej til øvelsen.
 
 <a name="gdd-node-scenario.levy.control"></a>
 
@@ -4169,6 +4325,30 @@ scenario · En almindelig spion har 15 sekunder på stedet og ingen modspion. Æ
 
 scenario · En almindelig spion har 15 sekunder på stedet og ingen modspion. Afgør missionen. Vilkår, mandat og frist vises for én stemme.
 
+<a name="gdd-node-scenario.start-menu.control"></a>
+
+### `scenario.start-menu.control`
+
+scenario · Nyt besøg uden kamp. Tryk Escape. Titlen bliver stående uden bagvedliggende spilvalg.
+
+<a name="gdd-node-scenario.start-menu.file"></a>
+
+### `scenario.start-menu.file`
+
+scenario · En god gemning findes. Vælg en uforenelig fil. Fejlmelding og gyldig gemning bevaret.
+
+<a name="gdd-node-scenario.start-menu.normal"></a>
+
+### `scenario.start-menu.normal`
+
+scenario · Lillebælt er gemt. Tryk Fortsæt. Gendan den gemte tid på pause uden film.
+
+<a name="gdd-node-scenario.start-menu.touch"></a>
+
+### `scenario.start-menu.touch`
+
+scenario · 568 × 320 eller 844 × 390. Åbn menuen igen under en størrelsesændring. Fil og de primære valg kan nås uden rulning.
+
 <a name="gdd-node-scenario.stats.control"></a>
 
 ### `scenario.stats.control`
@@ -4312,6 +4492,48 @@ scenario · Fredelige parter og en accepteret handelsaftale efter 29. Ændr fors
 ### `scenario.treaty.normal`
 
 scenario · Fredelige parter og en accepteret handelsaftale efter 29. Kontrollér oprettelse uden profilbonus. Aktiv i 120 sekunder.
+
+<a name="gdd-node-scenario.tutorial-return.again"></a>
+
+### `scenario.tutorial-return.again`
+
+scenario · Trin er afsluttet. Vælg igen. Kun den nye øvelses tilstand er aktiv.
+
+<a name="gdd-node-scenario.tutorial-return.control"></a>
+
+### `scenario.tutorial-return.control`
+
+scenario · Kampen er gemt. Udfør en øvelsesordre og afbryd. Samme gemte fil før og efter.
+
+<a name="gdd-node-scenario.tutorial-return.normal"></a>
+
+### `scenario.tutorial-return.normal`
+
+scenario · Spilleren har en åben kamp. Åbn og forlad træning. Den samme kamp står på pause.
+
+<a name="gdd-node-scenario.tutorial.battle"></a>
+
+### `scenario.tutorial.battle`
+
+scenario · Tre sekunder før varslet. Flyt hæren til Kolding og forsvar. Først ved holdt by er øvelsen vundet.
+
+<a name="gdd-node-scenario.tutorial.control"></a>
+
+### `scenario.tutorial.control`
+
+scenario · Bonden har endnu ikke leveret. Stop og lad en anden levere. Første bonde har ikke leveret. Ingen godkendelse af trinnet.
+
+<a name="gdd-node-scenario.tutorial.normal"></a>
+
+### `scenario.tutorial.normal`
+
+scenario · Fredericia har 36 træ og en valgt ledig bonde. Hug træ. Henter træ ved 36 og først efter levering 38.
+
+<a name="gdd-node-scenario.tutorial.plan"></a>
+
+### `scenario.tutorial.plan`
+
+scenario · Pause og ledig vagtstue. Planlæg, ryd, planlæg igen og fortsæt. Kun én betaling og én ny øksekriger efter ti sekunder.
 
 <a name="gdd-node-scenario.unite.control"></a>
 
@@ -12181,6 +12403,516 @@ scenario · To arbejdere er klar til at tage skovens sidste enhed. Fordel i begg
 
 [`scenario.art-delivery.mangel`](#gdd-node-scenario.art-delivery.mangel) → [`rule.art-delivery`](#gdd-node-rule.art-delivery) · verifies
 
+<a name="gdd-edge-edge.rule.audio.constrains.action.alerts"></a>
+
+### `edge.rule.audio.constrains.action.alerts`
+
+[`rule.audio`](#gdd-node-rule.audio) → [`action.alerts`](#gdd-node-action.alerts) · constrains
+
+<a name="gdd-edge-edge.rule.audio.constrains.action.session"></a>
+
+### `edge.rule.audio.constrains.action.session`
+
+[`rule.audio`](#gdd-node-rule.audio) → [`action.session`](#gdd-node-action.session) · constrains
+
+<a name="gdd-edge-edge.rule.audio.constrains.action.replay"></a>
+
+### `edge.rule.audio.constrains.action.replay`
+
+[`rule.audio`](#gdd-node-rule.audio) → [`action.replay`](#gdd-node-action.replay) · constrains
+
+<a name="gdd-edge-edge.rule.audio.constrains.action.visibility"></a>
+
+### `edge.rule.audio.constrains.action.visibility`
+
+[`rule.audio`](#gdd-node-rule.audio) → [`action.visibility`](#gdd-node-action.visibility) · constrains
+
+<a name="gdd-edge-edge.rule.audio.constrains.action.damage"></a>
+
+### `edge.rule.audio.constrains.action.damage`
+
+[`rule.audio`](#gdd-node-rule.audio) → [`action.damage`](#gdd-node-action.damage) · constrains
+
+<a name="gdd-edge-edge.rule.audio.constrains.action.gather"></a>
+
+### `edge.rule.audio.constrains.action.gather`
+
+[`rule.audio`](#gdd-node-rule.audio) → [`action.gather`](#gdd-node-action.gather) · constrains
+
+<a name="gdd-edge-edge.scenario.audio.alarm.exercises.action.alerts"></a>
+
+### `edge.scenario.audio.alarm.exercises.action.alerts`
+
+[`scenario.audio.alarm`](#gdd-node-scenario.audio.alarm) → [`action.alerts`](#gdd-node-action.alerts) · exercises
+
+<a name="gdd-edge-edge.scenario.audio.alarm.verifies.rule.audio"></a>
+
+### `edge.scenario.audio.alarm.verifies.rule.audio`
+
+[`scenario.audio.alarm`](#gdd-node-scenario.audio.alarm) → [`rule.audio`](#gdd-node-rule.audio) · verifies
+
+<a name="gdd-edge-edge.scenario.audio.pause.exercises.action.session"></a>
+
+### `edge.scenario.audio.pause.exercises.action.session`
+
+[`scenario.audio.pause`](#gdd-node-scenario.audio.pause) → [`action.session`](#gdd-node-action.session) · exercises
+
+<a name="gdd-edge-edge.scenario.audio.pause.verifies.rule.audio"></a>
+
+### `edge.scenario.audio.pause.verifies.rule.audio`
+
+[`scenario.audio.pause`](#gdd-node-scenario.audio.pause) → [`rule.audio`](#gdd-node-rule.audio) · verifies
+
+<a name="gdd-edge-edge.scenario.audio.slag.exercises.action.damage"></a>
+
+### `edge.scenario.audio.slag.exercises.action.damage`
+
+[`scenario.audio.slag`](#gdd-node-scenario.audio.slag) → [`action.damage`](#gdd-node-action.damage) · exercises
+
+<a name="gdd-edge-edge.scenario.audio.slag.verifies.rule.audio"></a>
+
+### `edge.scenario.audio.slag.verifies.rule.audio`
+
+[`scenario.audio.slag`](#gdd-node-scenario.audio.slag) → [`rule.audio`](#gdd-node-rule.audio) · verifies
+
+<a name="gdd-edge-edge.scenario.audio.stop.exercises.action.gather"></a>
+
+### `edge.scenario.audio.stop.exercises.action.gather`
+
+[`scenario.audio.stop`](#gdd-node-scenario.audio.stop) → [`action.gather`](#gdd-node-action.gather) · exercises
+
+<a name="gdd-edge-edge.scenario.audio.stop.verifies.rule.audio"></a>
+
+### `edge.scenario.audio.stop.verifies.rule.audio`
+
+[`scenario.audio.stop`](#gdd-node-scenario.audio.stop) → [`rule.audio`](#gdd-node-rule.audio) · verifies
+
+<a name="gdd-edge-edge.scenario.audio.skjult.exercises.action.visibility"></a>
+
+### `edge.scenario.audio.skjult.exercises.action.visibility`
+
+[`scenario.audio.skjult`](#gdd-node-scenario.audio.skjult) → [`action.visibility`](#gdd-node-action.visibility) · exercises
+
+<a name="gdd-edge-edge.scenario.audio.skjult.verifies.rule.audio"></a>
+
+### `edge.scenario.audio.skjult.verifies.rule.audio`
+
+[`scenario.audio.skjult`](#gdd-node-scenario.audio.skjult) → [`rule.audio`](#gdd-node-rule.audio) · verifies
+
+<a name="gdd-edge-edge.scenario.audio.gem.exercises.action.replay"></a>
+
+### `edge.scenario.audio.gem.exercises.action.replay`
+
+[`scenario.audio.gem`](#gdd-node-scenario.audio.gem) → [`action.replay`](#gdd-node-action.replay) · exercises
+
+<a name="gdd-edge-edge.scenario.audio.gem.verifies.rule.audio"></a>
+
+### `edge.scenario.audio.gem.verifies.rule.audio`
+
+[`scenario.audio.gem`](#gdd-node-scenario.audio.gem) → [`rule.audio`](#gdd-node-rule.audio) · verifies
+
+<a name="gdd-edge-edge.scenario.audio.tempo.exercises.action.replay"></a>
+
+### `edge.scenario.audio.tempo.exercises.action.replay`
+
+[`scenario.audio.tempo`](#gdd-node-scenario.audio.tempo) → [`action.replay`](#gdd-node-action.replay) · exercises
+
+<a name="gdd-edge-edge.scenario.audio.tempo.verifies.rule.audio"></a>
+
+### `edge.scenario.audio.tempo.verifies.rule.audio`
+
+[`scenario.audio.tempo`](#gdd-node-scenario.audio.tempo) → [`rule.audio`](#gdd-node-rule.audio) · verifies
+
+<a name="gdd-edge-edge.scenario.boot.normal.exercises.action.boot"></a>
+
+### `edge.scenario.boot.normal.exercises.action.boot`
+
+[`scenario.boot.normal`](#gdd-node-scenario.boot.normal) → [`action.boot`](#gdd-node-action.boot) · exercises
+
+<a name="gdd-edge-edge.scenario.boot.normal.verifies.rule.boot"></a>
+
+### `edge.scenario.boot.normal.verifies.rule.boot`
+
+[`scenario.boot.normal`](#gdd-node-scenario.boot.normal) → [`rule.boot`](#gdd-node-rule.boot) · verifies
+
+<a name="gdd-edge-edge.scenario.boot.control.exercises.action.boot"></a>
+
+### `edge.scenario.boot.control.exercises.action.boot`
+
+[`scenario.boot.control`](#gdd-node-scenario.boot.control) → [`action.boot`](#gdd-node-action.boot) · exercises
+
+<a name="gdd-edge-edge.scenario.boot.control.verifies.rule.boot"></a>
+
+### `edge.scenario.boot.control.verifies.rule.boot`
+
+[`scenario.boot.control`](#gdd-node-scenario.boot.control) → [`rule.boot`](#gdd-node-rule.boot) · verifies
+
+<a name="gdd-edge-edge.scenario.boot.turn.exercises.action.boot"></a>
+
+### `edge.scenario.boot.turn.exercises.action.boot`
+
+[`scenario.boot.turn`](#gdd-node-scenario.boot.turn) → [`action.boot`](#gdd-node-action.boot) · exercises
+
+<a name="gdd-edge-edge.scenario.boot.turn.verifies.rule.boot"></a>
+
+### `edge.scenario.boot.turn.verifies.rule.boot`
+
+[`scenario.boot.turn`](#gdd-node-scenario.boot.turn) → [`rule.boot`](#gdd-node-rule.boot) · verifies
+
+<a name="gdd-edge-edge.action.boot.owned_by.component.start"></a>
+
+### `edge.action.boot.owned_by.component.start`
+
+[`action.boot`](#gdd-node-action.boot) → [`component.start`](#gdd-node-component.start) · owned\_by
+
+<a name="gdd-edge-edge.rule.boot.constrains.action.boot"></a>
+
+### `edge.rule.boot.constrains.action.boot`
+
+[`rule.boot`](#gdd-node-rule.boot) → [`action.boot`](#gdd-node-action.boot) · constrains
+
+<a name="gdd-edge-edge.action.boot.depends_on.action.setup"></a>
+
+### `edge.action.boot.depends_on.action.setup`
+
+[`action.boot`](#gdd-node-action.boot) → [`action.setup`](#gdd-node-action.setup) · depends\_on
+
+<a name="gdd-edge-edge.action.boot.depends_on.action.tick"></a>
+
+### `edge.action.boot.depends_on.action.tick`
+
+[`action.boot`](#gdd-node-action.boot) → [`action.tick`](#gdd-node-action.tick) · depends\_on
+
+<a name="gdd-edge-edge.scenario.start-menu.normal.exercises.action.start-menu"></a>
+
+### `edge.scenario.start-menu.normal.exercises.action.start-menu`
+
+[`scenario.start-menu.normal`](#gdd-node-scenario.start-menu.normal) → [`action.start-menu`](#gdd-node-action.start-menu) · exercises
+
+<a name="gdd-edge-edge.scenario.start-menu.normal.verifies.rule.start-menu"></a>
+
+### `edge.scenario.start-menu.normal.verifies.rule.start-menu`
+
+[`scenario.start-menu.normal`](#gdd-node-scenario.start-menu.normal) → [`rule.start-menu`](#gdd-node-rule.start-menu) · verifies
+
+<a name="gdd-edge-edge.scenario.start-menu.control.exercises.action.start-menu"></a>
+
+### `edge.scenario.start-menu.control.exercises.action.start-menu`
+
+[`scenario.start-menu.control`](#gdd-node-scenario.start-menu.control) → [`action.start-menu`](#gdd-node-action.start-menu) · exercises
+
+<a name="gdd-edge-edge.scenario.start-menu.control.verifies.rule.start-menu"></a>
+
+### `edge.scenario.start-menu.control.verifies.rule.start-menu`
+
+[`scenario.start-menu.control`](#gdd-node-scenario.start-menu.control) → [`rule.start-menu`](#gdd-node-rule.start-menu) · verifies
+
+<a name="gdd-edge-edge.scenario.start-menu.touch.exercises.action.start-menu"></a>
+
+### `edge.scenario.start-menu.touch.exercises.action.start-menu`
+
+[`scenario.start-menu.touch`](#gdd-node-scenario.start-menu.touch) → [`action.start-menu`](#gdd-node-action.start-menu) · exercises
+
+<a name="gdd-edge-edge.scenario.start-menu.touch.verifies.rule.start-menu"></a>
+
+### `edge.scenario.start-menu.touch.verifies.rule.start-menu`
+
+[`scenario.start-menu.touch`](#gdd-node-scenario.start-menu.touch) → [`rule.start-menu`](#gdd-node-rule.start-menu) · verifies
+
+<a name="gdd-edge-edge.scenario.start-menu.file.exercises.action.start-menu"></a>
+
+### `edge.scenario.start-menu.file.exercises.action.start-menu`
+
+[`scenario.start-menu.file`](#gdd-node-scenario.start-menu.file) → [`action.start-menu`](#gdd-node-action.start-menu) · exercises
+
+<a name="gdd-edge-edge.scenario.start-menu.file.verifies.rule.start-menu"></a>
+
+### `edge.scenario.start-menu.file.verifies.rule.start-menu`
+
+[`scenario.start-menu.file`](#gdd-node-scenario.start-menu.file) → [`rule.start-menu`](#gdd-node-rule.start-menu) · verifies
+
+<a name="gdd-edge-edge.action.start-menu.owned_by.component.start"></a>
+
+### `edge.action.start-menu.owned_by.component.start`
+
+[`action.start-menu`](#gdd-node-action.start-menu) → [`component.start`](#gdd-node-component.start) · owned\_by
+
+<a name="gdd-edge-edge.rule.start-menu.constrains.action.start-menu"></a>
+
+### `edge.rule.start-menu.constrains.action.start-menu`
+
+[`rule.start-menu`](#gdd-node-rule.start-menu) → [`action.start-menu`](#gdd-node-action.start-menu) · constrains
+
+<a name="gdd-edge-edge.action.start-menu.depends_on.action.boot"></a>
+
+### `edge.action.start-menu.depends_on.action.boot`
+
+[`action.start-menu`](#gdd-node-action.start-menu) → [`action.boot`](#gdd-node-action.boot) · depends\_on
+
+<a name="gdd-edge-edge.action.start-menu.depends_on.action.chronicle-frame"></a>
+
+### `edge.action.start-menu.depends_on.action.chronicle-frame`
+
+[`action.start-menu`](#gdd-node-action.start-menu) → [`action.chronicle-frame`](#gdd-node-action.chronicle-frame) · depends\_on
+
+<a name="gdd-edge-edge.action.start-menu.depends_on.action.replay"></a>
+
+### `edge.action.start-menu.depends_on.action.replay`
+
+[`action.start-menu`](#gdd-node-action.start-menu) → [`action.replay`](#gdd-node-action.replay) · depends\_on
+
+<a name="gdd-edge-edge.scenario.intro.normal.exercises.action.intro"></a>
+
+### `edge.scenario.intro.normal.exercises.action.intro`
+
+[`scenario.intro.normal`](#gdd-node-scenario.intro.normal) → [`action.intro`](#gdd-node-action.intro) · exercises
+
+<a name="gdd-edge-edge.scenario.intro.normal.verifies.rule.intro"></a>
+
+### `edge.scenario.intro.normal.verifies.rule.intro`
+
+[`scenario.intro.normal`](#gdd-node-scenario.intro.normal) → [`rule.intro`](#gdd-node-rule.intro) · verifies
+
+<a name="gdd-edge-edge.scenario.intro.control.exercises.action.intro"></a>
+
+### `edge.scenario.intro.control.exercises.action.intro`
+
+[`scenario.intro.control`](#gdd-node-scenario.intro.control) → [`action.intro`](#gdd-node-action.intro) · exercises
+
+<a name="gdd-edge-edge.scenario.intro.control.verifies.rule.intro"></a>
+
+### `edge.scenario.intro.control.verifies.rule.intro`
+
+[`scenario.intro.control`](#gdd-node-scenario.intro.control) → [`rule.intro`](#gdd-node-rule.intro) · verifies
+
+<a name="gdd-edge-edge.scenario.intro.pause.exercises.action.intro"></a>
+
+### `edge.scenario.intro.pause.exercises.action.intro`
+
+[`scenario.intro.pause`](#gdd-node-scenario.intro.pause) → [`action.intro`](#gdd-node-action.intro) · exercises
+
+<a name="gdd-edge-edge.scenario.intro.pause.verifies.rule.intro"></a>
+
+### `edge.scenario.intro.pause.verifies.rule.intro`
+
+[`scenario.intro.pause`](#gdd-node-scenario.intro.pause) → [`rule.intro`](#gdd-node-rule.intro) · verifies
+
+<a name="gdd-edge-edge.scenario.intro.silent.exercises.action.intro"></a>
+
+### `edge.scenario.intro.silent.exercises.action.intro`
+
+[`scenario.intro.silent`](#gdd-node-scenario.intro.silent) → [`action.intro`](#gdd-node-action.intro) · exercises
+
+<a name="gdd-edge-edge.scenario.intro.silent.verifies.rule.intro"></a>
+
+### `edge.scenario.intro.silent.verifies.rule.intro`
+
+[`scenario.intro.silent`](#gdd-node-scenario.intro.silent) → [`rule.intro`](#gdd-node-rule.intro) · verifies
+
+<a name="gdd-edge-edge.action.intro.owned_by.component.start"></a>
+
+### `edge.action.intro.owned_by.component.start`
+
+[`action.intro`](#gdd-node-action.intro) → [`component.start`](#gdd-node-component.start) · owned\_by
+
+<a name="gdd-edge-edge.rule.intro.constrains.action.intro"></a>
+
+### `edge.rule.intro.constrains.action.intro`
+
+[`rule.intro`](#gdd-node-rule.intro) → [`action.intro`](#gdd-node-action.intro) · constrains
+
+<a name="gdd-edge-edge.action.intro.depends_on.action.start-menu"></a>
+
+### `edge.action.intro.depends_on.action.start-menu`
+
+[`action.intro`](#gdd-node-action.intro) → [`action.start-menu`](#gdd-node-action.start-menu) · depends\_on
+
+<a name="gdd-edge-edge.action.intro.depends_on.action.camera"></a>
+
+### `edge.action.intro.depends_on.action.camera`
+
+[`action.intro`](#gdd-node-action.intro) → [`action.camera`](#gdd-node-action.camera) · depends\_on
+
+<a name="gdd-edge-edge.action.intro.depends_on.action.visibility"></a>
+
+### `edge.action.intro.depends_on.action.visibility`
+
+[`action.intro`](#gdd-node-action.intro) → [`action.visibility`](#gdd-node-action.visibility) · depends\_on
+
+<a name="gdd-edge-edge.scenario.tutorial.normal.exercises.action.tutorial"></a>
+
+### `edge.scenario.tutorial.normal.exercises.action.tutorial`
+
+[`scenario.tutorial.normal`](#gdd-node-scenario.tutorial.normal) → [`action.tutorial`](#gdd-node-action.tutorial) · exercises
+
+<a name="gdd-edge-edge.scenario.tutorial.normal.verifies.rule.tutorial"></a>
+
+### `edge.scenario.tutorial.normal.verifies.rule.tutorial`
+
+[`scenario.tutorial.normal`](#gdd-node-scenario.tutorial.normal) → [`rule.tutorial`](#gdd-node-rule.tutorial) · verifies
+
+<a name="gdd-edge-edge.scenario.tutorial.control.exercises.action.tutorial"></a>
+
+### `edge.scenario.tutorial.control.exercises.action.tutorial`
+
+[`scenario.tutorial.control`](#gdd-node-scenario.tutorial.control) → [`action.tutorial`](#gdd-node-action.tutorial) · exercises
+
+<a name="gdd-edge-edge.scenario.tutorial.control.verifies.rule.tutorial"></a>
+
+### `edge.scenario.tutorial.control.verifies.rule.tutorial`
+
+[`scenario.tutorial.control`](#gdd-node-scenario.tutorial.control) → [`rule.tutorial`](#gdd-node-rule.tutorial) · verifies
+
+<a name="gdd-edge-edge.scenario.tutorial.plan.exercises.action.tutorial"></a>
+
+### `edge.scenario.tutorial.plan.exercises.action.tutorial`
+
+[`scenario.tutorial.plan`](#gdd-node-scenario.tutorial.plan) → [`action.tutorial`](#gdd-node-action.tutorial) · exercises
+
+<a name="gdd-edge-edge.scenario.tutorial.plan.verifies.rule.tutorial"></a>
+
+### `edge.scenario.tutorial.plan.verifies.rule.tutorial`
+
+[`scenario.tutorial.plan`](#gdd-node-scenario.tutorial.plan) → [`rule.tutorial`](#gdd-node-rule.tutorial) · verifies
+
+<a name="gdd-edge-edge.scenario.tutorial.battle.exercises.action.tutorial"></a>
+
+### `edge.scenario.tutorial.battle.exercises.action.tutorial`
+
+[`scenario.tutorial.battle`](#gdd-node-scenario.tutorial.battle) → [`action.tutorial`](#gdd-node-action.tutorial) · exercises
+
+<a name="gdd-edge-edge.scenario.tutorial.battle.verifies.rule.tutorial"></a>
+
+### `edge.scenario.tutorial.battle.verifies.rule.tutorial`
+
+[`scenario.tutorial.battle`](#gdd-node-scenario.tutorial.battle) → [`rule.tutorial`](#gdd-node-rule.tutorial) · verifies
+
+<a name="gdd-edge-edge.action.tutorial.owned_by.component.start"></a>
+
+### `edge.action.tutorial.owned_by.component.start`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`component.start`](#gdd-node-component.start) · owned\_by
+
+<a name="gdd-edge-edge.rule.tutorial.constrains.action.tutorial"></a>
+
+### `edge.rule.tutorial.constrains.action.tutorial`
+
+[`rule.tutorial`](#gdd-node-rule.tutorial) → [`action.tutorial`](#gdd-node-action.tutorial) · constrains
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.intro"></a>
+
+### `edge.action.tutorial.depends_on.action.intro`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.intro`](#gdd-node-action.intro) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.first-action"></a>
+
+### `edge.action.tutorial.depends_on.action.first-action`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.first-action`](#gdd-node-action.first-action) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.commands"></a>
+
+### `edge.action.tutorial.depends_on.action.commands`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.commands`](#gdd-node-action.commands) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.work"></a>
+
+### `edge.action.tutorial.depends_on.action.work`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.work`](#gdd-node-action.work) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.gather"></a>
+
+### `edge.action.tutorial.depends_on.action.gather`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.gather`](#gdd-node-action.gather) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.queue"></a>
+
+### `edge.action.tutorial.depends_on.action.queue`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.queue`](#gdd-node-action.queue) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.alerts"></a>
+
+### `edge.action.tutorial.depends_on.action.alerts`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.alerts`](#gdd-node-action.alerts) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial.depends_on.action.transfer"></a>
+
+### `edge.action.tutorial.depends_on.action.transfer`
+
+[`action.tutorial`](#gdd-node-action.tutorial) → [`action.transfer`](#gdd-node-action.transfer) · depends\_on
+
+<a name="gdd-edge-edge.scenario.tutorial-return.normal.exercises.action.tutorial-return"></a>
+
+### `edge.scenario.tutorial-return.normal.exercises.action.tutorial-return`
+
+[`scenario.tutorial-return.normal`](#gdd-node-scenario.tutorial-return.normal) → [`action.tutorial-return`](#gdd-node-action.tutorial-return) · exercises
+
+<a name="gdd-edge-edge.scenario.tutorial-return.normal.verifies.rule.tutorial-return"></a>
+
+### `edge.scenario.tutorial-return.normal.verifies.rule.tutorial-return`
+
+[`scenario.tutorial-return.normal`](#gdd-node-scenario.tutorial-return.normal) → [`rule.tutorial-return`](#gdd-node-rule.tutorial-return) · verifies
+
+<a name="gdd-edge-edge.scenario.tutorial-return.control.exercises.action.tutorial-return"></a>
+
+### `edge.scenario.tutorial-return.control.exercises.action.tutorial-return`
+
+[`scenario.tutorial-return.control`](#gdd-node-scenario.tutorial-return.control) → [`action.tutorial-return`](#gdd-node-action.tutorial-return) · exercises
+
+<a name="gdd-edge-edge.scenario.tutorial-return.control.verifies.rule.tutorial-return"></a>
+
+### `edge.scenario.tutorial-return.control.verifies.rule.tutorial-return`
+
+[`scenario.tutorial-return.control`](#gdd-node-scenario.tutorial-return.control) → [`rule.tutorial-return`](#gdd-node-rule.tutorial-return) · verifies
+
+<a name="gdd-edge-edge.scenario.tutorial-return.again.exercises.action.tutorial-return"></a>
+
+### `edge.scenario.tutorial-return.again.exercises.action.tutorial-return`
+
+[`scenario.tutorial-return.again`](#gdd-node-scenario.tutorial-return.again) → [`action.tutorial-return`](#gdd-node-action.tutorial-return) · exercises
+
+<a name="gdd-edge-edge.scenario.tutorial-return.again.verifies.rule.tutorial-return"></a>
+
+### `edge.scenario.tutorial-return.again.verifies.rule.tutorial-return`
+
+[`scenario.tutorial-return.again`](#gdd-node-scenario.tutorial-return.again) → [`rule.tutorial-return`](#gdd-node-rule.tutorial-return) · verifies
+
+<a name="gdd-edge-edge.action.tutorial-return.owned_by.component.start"></a>
+
+### `edge.action.tutorial-return.owned_by.component.start`
+
+[`action.tutorial-return`](#gdd-node-action.tutorial-return) → [`component.start`](#gdd-node-component.start) · owned\_by
+
+<a name="gdd-edge-edge.rule.tutorial-return.constrains.action.tutorial-return"></a>
+
+### `edge.rule.tutorial-return.constrains.action.tutorial-return`
+
+[`rule.tutorial-return`](#gdd-node-rule.tutorial-return) → [`action.tutorial-return`](#gdd-node-action.tutorial-return) · constrains
+
+<a name="gdd-edge-edge.action.tutorial-return.depends_on.action.tutorial"></a>
+
+### `edge.action.tutorial-return.depends_on.action.tutorial`
+
+[`action.tutorial-return`](#gdd-node-action.tutorial-return) → [`action.tutorial`](#gdd-node-action.tutorial) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial-return.depends_on.action.replay"></a>
+
+### `edge.action.tutorial-return.depends_on.action.replay`
+
+[`action.tutorial-return`](#gdd-node-action.tutorial-return) → [`action.replay`](#gdd-node-action.replay) · depends\_on
+
+<a name="gdd-edge-edge.action.tutorial-return.depends_on.action.tick"></a>
+
+### `edge.action.tutorial-return.depends_on.action.tick`
+
+[`action.tutorial-return`](#gdd-node-action.tutorial-return) → [`action.tick`](#gdd-node-action.tick) · depends\_on
+
 ## Questions
 
 <a name="gdd-question-question.ages"></a>
@@ -12224,7 +12956,7 @@ open · Hvilke af de seks ressourcer skal med fra start, og går udbytte direkte
 
 ### `question.first-action`
 
-open · Hvad skal spilleren kunne gøre først i Danernes Tidsalder, og hvilken forskel skal spilleren kunne se bagefter?
+resolved · Hvad skal spilleren kunne gøre først i Danernes Tidsalder, og hvilken forskel skal spilleren kunne se bagefter?
 
 - [Projektets beslutninger · Projektets beslutninger / Første spillerhandling](<./openwiki/projekt/beslutninger.md>) · provenance (unpinned)
 

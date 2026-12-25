@@ -5,7 +5,7 @@ description: Fra fire bønder til et forsynet østtorv på den lokale taktiske b
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-581397a66be7052158328942
     resource: repo://kontrol/slaget-ved-vadet.md
@@ -23,18 +23,22 @@ sources:
     resource: repo://riget/src/vad/slag.rs
   - id: openwiki-source-7f4f51f7acf864c03c5b2827
     resource: repo://riget/src/vad/tests.rs
+  - id: openwiki-source-3b6996f10860654620ae20e7
+    resource: repo://riget/vejen-til-kronen.md
+  - id: openwiki-source-30bb9c1231b9d51437b47f2e
+    resource: repo://riget/web/magt.js
   - id: openwiki-source-710dc56a89b27ee4094c0729
     resource: repo://riget/web/vad.js
   - id: openwiki-source-b55b61f2a6da9eb1a1e11db4
     resource: repo://udvikling/m6/README.md
-generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Slaget ved vadet
 
 [Spil, byg og test](../../riget/slaget-ved-vadet.md) · [Mål før kode](../../riget/maal-m6.md) · [GDD-plan](../../udvikling/m6/README.md) · [Spilkontrol](../../kontrol/slaget-ved-vadet.md)
 
-Vælg **Slaget ved vadet** i `Danernes-Tidsalder.html` i bredformat. På ti minutter skal du forsvare dit langhus og tage østtorvet. Du styrer den enkelte bonde og soldat. Slaget er en fiktiv øvelse i tidlig middelalder i Jylland. Åen og de to overgange er tegnet til øvelsen. Tid og priser er spilvalg.
+Vælg **Andre spil → Slaget ved vadet** i `Danernes-Tidsalder.html` i bredformat. På ti minutter skal du forsvare dit langhus og tage østtorvet. Du styrer den enkelte bonde og soldat. Slaget er en fiktiv øvelse i tidlig middelalder i Jylland. Åen og de to overgange er tegnet til øvelsen. Tid og priser er spilvalg.
 
 ## Hvilken bonde kan du undvære?
 

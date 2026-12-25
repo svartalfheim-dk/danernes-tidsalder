@@ -5,7 +5,7 @@ description: Prøv den danske rådgiver, stil ordrer i kø under pausen og efter
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-45bbc8c4232b6184811bc351
     resource: repo://regler/audio-bible.md
@@ -17,18 +17,20 @@ sources:
     resource: repo://riget/src/vad/felttog/rivaler/forsyning.rs
   - id: openwiki-source-9d5654750b59ea15e864a929
     resource: repo://riget/tests/levende.cjs
+  - id: openwiki-source-3b6996f10860654620ae20e7
+    resource: repo://riget/vejen-til-kronen.md
   - id: openwiki-source-6360c376b83e80134d64225c
     resource: repo://riget/web/eng.js
   - id: openwiki-source-090e129016a8c56e388a6104
     resource: repo://riget/web/liv.js
   - id: openwiki-source-e8e61ed2420e2bdf0bcb0baa
     resource: repo://udvikling/m85/README.md
-generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Et levende Danmark
 
-M8.5 bygger videre på [Striden om Lillebælt](striden-om-lillebaelt.md). Åbn **Danernes-Tidsalder.html** i bredformat, og vælg denne kampagne. [Spillervejledningen](../../riget/et-levende-danmark.md) viser, hvordan man kommer direkte til scenerne fra spillepakken.
+M8.5 bygger videre på [Striden om Lillebælt](striden-om-lillebaelt.md). Åbn **Danernes-Tidsalder.html** i bredformat, og vælg **Spil nu** på [den nye startskærm](vejen-til-kronen.md). [Spillervejledningen](../../riget/et-levende-danmark.md) viser, hvordan man kommer direkte til scenerne fra spillepakken.
 
 ## Tre steder at lytte
 

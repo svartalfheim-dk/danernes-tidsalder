@@ -20,6 +20,7 @@ Læs først [spillereglerne](spilleregler.md). Find et kapitel eller søg på et
 | [14 · Sejr, nederlag og samtidighed](#14--sejr-nederlag-og-samtidighed) | 9 | [Læs kapitlet](spilleregler.md#14--sejr-nederlag-og-samtidighed) |
 | [15 · Kampagner, computer og flere spillere](#15--kampagner-computer-og-flere-spillere) | 9 | [Læs kapitlet](spilleregler.md#15--kampagner-computer-og-flere-spillere) |
 | [17 · Danernes Krønike](#17--danernes-krønike) | 6 | [Læs kapitlet](kroenike.md) |
+| [18 · Vejen til kronen](#18--vejen-til-kronen) | 5 | [Læs kapitlet](vejen-til-kronen.md) |
 
 ## 01 · Tid, gyldighed og rækkefølge
 
@@ -2349,5 +2350,120 @@ Vis den afsluttede kamps resultat ved siden af et uafhængigt historisk opslag.
 | [Grænse](../gdd-graph.md#gdd-node-scenario.chronicle-report.extra1) | Kampen er ikke slut. | Forsøg at læse foreløbigt resultat. | Begge felter er tomme. |
 
 **Fejl der skal fanges** — Sammenhold visningen med de angivne scenarier. Indfør denne fejl i en kopi og forvent afvisning. Omskriv stormen i 1534 efter sejr eller røb et foreløbigt nederlag.
+
+[Til kapitlerne](#handlinger-og-modprøver)
+
+## 18 · Vejen til kronen
+
+### Åbn spillet
+
+[`action.boot`](../gdd-graph.md#gdd-node-action.boot) · [Krav](../gdd-graph.md#gdd-node-rule.boot) · Vejen til kronen · Prøver `boot.normal` til `boot.turn`
+
+Vis reel ventestatus og åbn først titlen i bredformat.
+
+Vis reel ventestatus og åbn først titlen i bredformat. En indlæsningsfejl skal give en vej tilbage uden at starte tid.
+
+**Forudsætning** — En hel spilfil åbnes lokalt. Klienten har kun adgang til det frigivne udsnit og lokale valg.
+
+**Afhænger af** — [Valg og låsning af kamp](../gdd-graph.md#gdd-node-action.setup) · [Ét sekund og pause](../gdd-graph.md#gdd-node-action.tick)
+
+| Prøve | Før | Handling | Forventet resultat |
+| --- | --- | --- | --- |
+| [Almindelig](../gdd-graph.md#gdd-node-scenario.boot.normal) | En hel spilfil åbnes lokalt. | Vent på grafik og motor. | Titlen er synlig med uret på nul. |
+| [Modprøve](../gdd-graph.md#gdd-node-scenario.boot.control) | Grafikken er beskadiget. | Åbn filen. | Forklaring og prøv igen, ingen fremrykning. |
+| [Samtidig](../gdd-graph.md#gdd-node-scenario.boot.turn) | Filen åbner i højformat. | Vend to gange. | Ét startvalg og nul sekunder. |
+
+**Fejl der skal fanges** — Kør riget/tests/spilstart.cjs. En indlæsningsfejl skal give en vej tilbage uden at starte tid.
+
+[Til kapitlerne](#handlinger-og-modprøver)
+
+### Vælg eller fortsæt
+
+[`action.start-menu`](../gdd-graph.md#gdd-node-action.start-menu) · [Krav](../gdd-graph.md#gdd-node-rule.start-menu) · Vejen til kronen · Prøver `start-menu.normal` til `start-menu.file`
+
+Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning.
+
+Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning. Luk, en ugyldig fil og gentagne valg må ikke kassere den gamle kamp.
+
+**Forudsætning** — Lillebælt er gemt. Klienten har kun adgang til det frigivne udsnit og lokale valg.
+
+**Afhænger af** — [Åbn spillet](../gdd-graph.md#gdd-node-action.boot) · [Før kampstart](../gdd-graph.md#gdd-node-action.chronicle-frame) · [Genafspilning og versionskontrol](../gdd-graph.md#gdd-node-action.replay)
+
+| Prøve | Før | Handling | Forventet resultat |
+| --- | --- | --- | --- |
+| [Almindelig](../gdd-graph.md#gdd-node-scenario.start-menu.normal) | Lillebælt er gemt. | Tryk Fortsæt. | Gendan den gemte tid på pause uden film. |
+| [Modprøve](../gdd-graph.md#gdd-node-scenario.start-menu.control) | Nyt besøg uden kamp. | Tryk Escape. | Titlen bliver stående uden bagvedliggende spilvalg. |
+| [Samtidig](../gdd-graph.md#gdd-node-scenario.start-menu.touch) | 568 × 320 eller 844 × 390. | Åbn menuen igen under en størrelsesændring. | Fil og de primære valg kan nås uden rulning. |
+| [Modprøve](../gdd-graph.md#gdd-node-scenario.start-menu.file) | En god gemning findes. | Vælg en uforenelig fil. | Fejlmelding og gyldig gemning bevaret. |
+
+**Fejl der skal fanges** — Kør riget/tests/spilstart.cjs. Luk, en ugyldig fil og gentagne valg må ikke kassere den gamle kamp.
+
+[Til kapitlerne](#handlinger-og-modprøver)
+
+### Følg fortællingen
+
+[`action.intro`](../gdd-graph.md#gdd-node-action.intro) · [Krav](../gdd-graph.md#gdd-node-rule.intro) · Vejen til kronen · Prøver `intro.normal` til `intro.silent`
+
+Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over.
+
+Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over. En stoppet film må hverken afgive lyd eller flytte hæren.
+
+**Forudsætning** — Spilleren vælger introduktionen. Klienten har kun adgang til det frigivne udsnit og lokale valg.
+
+**Afhænger af** — [Zoom og panorering](../gdd-graph.md#gdd-node-action.camera) · [Vælg eller fortsæt](../gdd-graph.md#gdd-node-action.start-menu) · [Krigståge](../gdd-graph.md#gdd-node-action.visibility)
+
+| Prøve | Før | Handling | Forventet resultat |
+| --- | --- | --- | --- |
+| [Almindelig](../gdd-graph.md#gdd-node-scenario.intro.normal) | Spilleren vælger introduktionen. | Følg fortællingen. | Undertekster uden tags og første øvelse ved Fredericia. |
+| [Modprøve](../gdd-graph.md#gdd-node-scenario.intro.control) | Fortælleren taler. | Spring over. | Talen stopper. Ingen angrebslyd eller ekstra spilsekund. |
+| [Samtidig](../gdd-graph.md#gdd-node-scenario.intro.pause) | Filmen er aktiv. | Vend skærmen og vend tilbage. | Afspilning bliver på pause. |
+| [Grænse](../gdd-graph.md#gdd-node-scenario.intro.silent) | Reduceret bevægelse og slukket lyd. | Åbn filmen. | Stille billede, læsbar tekst og vej til øvelsen. |
+
+**Fejl der skal fanges** — Kør riget/tests/spilstart.cjs. En stoppet film må hverken afgive lyd eller flytte hæren.
+
+[Til kapitlerne](#handlinger-og-modprøver)
+
+### Lær at spille
+
+[`action.tutorial`](../gdd-graph.md#gdd-node-action.tutorial) · [Krav](../gdd-graph.md#gdd-node-rule.tutorial) · Vejen til kronen · Prøver `tutorial.normal` til `tutorial.battle`
+
+Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling.
+
+Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling. Stop før første levering eller ryd planen. Ingen fremrykning på kladde, tid eller klik alene.
+
+**Forudsætning** — Fredericia har 36 træ og en valgt ledig bonde. Klienten har kun adgang til det frigivne udsnit og lokale valg.
+
+**Afhænger af** — [Varsling og kortfokus](../gdd-graph.md#gdd-node-action.alerts) · [Markering og ordrekø](../gdd-graph.md#gdd-node-action.commands) · [Første spillerhandling](../gdd-graph.md#gdd-node-action.first-action) · [Automatisk indsamling](../gdd-graph.md#gdd-node-action.gather) · [Følg fortællingen](../gdd-graph.md#gdd-node-action.intro) · [Kø, afbrydelse og tab](../gdd-graph.md#gdd-node-action.queue) · [Overtagelse af anlæg](../gdd-graph.md#gdd-node-action.transfer) · [Arbejdsplads og leverance](../gdd-graph.md#gdd-node-action.work)
+
+| Prøve | Før | Handling | Forventet resultat |
+| --- | --- | --- | --- |
+| [Almindelig](../gdd-graph.md#gdd-node-scenario.tutorial.normal) | Fredericia har 36 træ og en valgt ledig bonde. | Hug træ. | Henter træ ved 36 og først efter levering 38. |
+| [Modprøve](../gdd-graph.md#gdd-node-scenario.tutorial.control) | Bonden har endnu ikke leveret. | Stop og lad en anden levere. | Første bonde har ikke leveret. Ingen godkendelse af trinnet. |
+| [Samtidig](../gdd-graph.md#gdd-node-scenario.tutorial.plan) | Pause og ledig vagtstue. | Planlæg, ryd, planlæg igen og fortsæt. | Kun én betaling og én ny øksekriger efter ti sekunder. |
+| [Grænse](../gdd-graph.md#gdd-node-scenario.tutorial.battle) | Tre sekunder før varslet. | Flyt hæren til Kolding og forsvar. | Først ved holdt by er øvelsen vundet. |
+
+**Fejl der skal fanges** — Kør riget/tests/spilstart.cjs. Stop før første levering eller ryd planen. Ingen fremrykning på kladde, tid eller klik alene.
+
+[Til kapitlerne](#handlinger-og-modprøver)
+
+### Afslut øvelsen
+
+[`action.tutorial-return`](../gdd-graph.md#gdd-node-action.tutorial-return) · [Krav](../gdd-graph.md#gdd-node-rule.tutorial-return) · Vejen til kronen · Prøver `tutorial-return.normal` til `tutorial-return.again`
+
+Vend tilbage uden at ændre en anden kamp eller dens gemning.
+
+Vend tilbage uden at ændre en anden kamp eller dens gemning. En afbrudt øvelse må aldrig skrives i kampens log eller gentage et gammelt signal.
+
+**Forudsætning** — Spilleren har en åben kamp. Klienten har kun adgang til det frigivne udsnit og lokale valg.
+
+**Afhænger af** — [Genafspilning og versionskontrol](../gdd-graph.md#gdd-node-action.replay) · [Ét sekund og pause](../gdd-graph.md#gdd-node-action.tick) · [Lær at spille](../gdd-graph.md#gdd-node-action.tutorial)
+
+| Prøve | Før | Handling | Forventet resultat |
+| --- | --- | --- | --- |
+| [Almindelig](../gdd-graph.md#gdd-node-scenario.tutorial-return.normal) | Spilleren har en åben kamp. | Åbn og forlad træning. | Den samme kamp står på pause. |
+| [Modprøve](../gdd-graph.md#gdd-node-scenario.tutorial-return.control) | Kampen er gemt. | Udfør en øvelsesordre og afbryd. | Samme gemte fil før og efter. |
+| [Samtidig](../gdd-graph.md#gdd-node-scenario.tutorial-return.again) | Trin er afsluttet. | Vælg igen. | Kun den nye øvelses tilstand er aktiv. |
+
+**Fejl der skal fanges** — Kør riget/tests/spilstart.cjs. En afbrudt øvelse må aldrig skrives i kampens log eller gentage et gammelt signal.
 
 [Til kapitlerne](#handlinger-og-modprøver)

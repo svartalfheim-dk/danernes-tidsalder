@@ -114,10 +114,10 @@ function spilvalg() {
         'M8.5 · Et levende Danmark · Forsvar Kolding og Fredericia',
         'skjold',
         'hovedvalg front8',
-        'rivalspil',
+        start86.aktiv ? 'rivalvalg86' : 'rivalspil',
       ) +
       (fyn7.gemt(true)
-        ? valgknap('hent8', 'Fortsæt ved Lillebælt', 'Gemt kamp med rivaler', 'play', '', 'fortsaet8')
+        ? valgknap('hent8', 'Fortsæt ved Lillebælt', 'Gemt kamp med rivaler', 'play', '', start86.aktiv ? 'hentvalg86' : 'fortsaet8')
         : '') +
       valgknap(
         'fyn',
@@ -216,6 +216,7 @@ function afslutDyst() {
   el('tilbage').textContent = '‹ Danmarkskort';
 }
 function begyndDyst(k, gemt = true) {
+  start86.luk();
   afslutDyst();
   kerne = k;
   flok = 0;

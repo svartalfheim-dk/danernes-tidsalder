@@ -1,0 +1,146 @@
+{
+  "format": "gdd-snapshot/0.2",
+  "revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24",
+  "assets": [
+    {
+      "path": "gdd.json",
+      "sha256": "b78c24d650fd974ccd56334e72599678cc5d6f717fb76e66e009b29bbed16df1"
+    },
+    {
+      "path": "gdd/arbejde.json",
+      "sha256": "1d4311a3fcbf0c7a57d9ad911b069e82ae866eca13c7c96df98d8639ac278f2a"
+    },
+    {
+      "path": "gdd/bevy.json",
+      "sha256": "b5a6f0ade52d5396ce99b945fa263c46538d69cd3d1cd02edd1f62af6b82ace3"
+    },
+    {
+      "path": "gdd/grafik.json",
+      "sha256": "eb0e10ee5bfbee0f70292358618c34a54b81082378361d3752e788f038ff64b8"
+    },
+    {
+      "path": "gdd/kamp.json",
+      "sha256": "f5c82d71ead5268ebee1b06649eab354520e71774860413aa76f199dce20c39b"
+    },
+    {
+      "path": "gdd/kroenike.json",
+      "sha256": "569838b19ccde05f56ce5789a59ae046527fc20aefd78d77987890f8b3ac5301"
+    },
+    {
+      "path": "gdd/laerdom.json",
+      "sha256": "bcc54ad21daaef3399eca10197dbfe56ce10d53c4eaaf5e83612c58f113bcfaf"
+    },
+    {
+      "path": "gdd/magt.json",
+      "sha256": "6e795f65992f2f55e10465505e161c1aef6783d247dd1fa3b06e5a316bf6176d"
+    },
+    {
+      "path": "gdd/overfart.json",
+      "sha256": "4211691fe3d64d22713d33404eb2ec7207b1963646399feeefc0b89bc110e236"
+    },
+    {
+      "path": "gdd/prototype.json",
+      "sha256": "741dc2399c8d329c5359314604e191a6b92af8bbf0789be8093e3ade44fc2ed7"
+    },
+    {
+      "path": "gdd/riget.json",
+      "sha256": "dfa3b7c0b80fd9d7257aaef367bffb960d83747deff8f08b079ed7de252a241b"
+    },
+    {
+      "path": "gdd/slag.json",
+      "sha256": "d48a0610db3f6a6de9867a0a87dd9a22c88c6c1ce8f13c42a3fb2900858d0c02"
+    },
+    {
+      "path": "gdd/spilformer.json",
+      "sha256": "a6b33d60d4a0d9fa07f4ad34b1b6efa671dd7169bfd0ca2967f8f8b68d497823"
+    },
+    {
+      "path": "gdd/udvikling.json",
+      "sha256": "d961954e71b79e607949da654bf71b0b8da1c68965efc9708a6dc7fbb67d3141"
+    },
+    {
+      "path": "kilder/grafik/opdrag.md",
+      "sha256": "2287d5d601efb15d7cfaf28cf82f9892e70097682eb6f4d7d8cbf125cc669963"
+    },
+    {
+      "path": "kilder/historie/laering.md",
+      "sha256": "4cddca0e56ada7610eebeaa5c4d2802a9929844eb765ed4f90f9c5b5177a3f81"
+    },
+    {
+      "path": "kilder/historie/personer.md",
+      "sha256": "67ab15a3463c1ab72d70391907a29b4ee6e3dbdb5f8865c1427e4ffb2d501489"
+    },
+    {
+      "path": "kilder/historie/riget.md",
+      "sha256": "a52725fee0fc92402be39464991c516afd3e07b840306e94fdecb28bd52b826e"
+    },
+    {
+      "path": "kilder/kroenike/byer.md",
+      "sha256": "bd31a35593a937aa18cf3d71b5475928c5c406dfaf638875540fbd147bf65e37"
+    },
+    {
+      "path": "kilder/kroenike/byggeri.md",
+      "sha256": "8aece3232ea742e7994364e6de717a9e8eebec8aad16930c1c5a1cfb8fc15e6f"
+    },
+    {
+      "path": "kilder/kroenike/hverdag.md",
+      "sha256": "8000113d68b63b785452e0996bc5815530fe3dbb14a00244b892c76e2b3303e0"
+    },
+    {
+      "path": "kilder/kroenike/magt.md",
+      "sha256": "661d68f55074d9acb42fd5eea75dcd0fdda8ed00ff4363cfeb2d843f856c7155"
+    },
+    {
+      "path": "kilder/kroenike/militaer.md",
+      "sha256": "e553863361c037db4cec2d5848cd2768bed2a2935ca5b0a8431015752206789d"
+    },
+    {
+      "path": "kilder/kroenike/opdrag.md",
+      "sha256": "d6acf88bce0efe7b9ee5e995ff0d8ac0860bc64725b9e7f03665d723ac9bd07d"
+    },
+    {
+      "path": "kilder/kroenike/soefart.md",
+      "sha256": "7068278b8b72daf621c631cea4718d06e8fde9a3e8333c6c5e779f6967d4cd06"
+    },
+    {
+      "path": "kilder/teknologivalg.md",
+      "sha256": "816b3ebf75fcd178543611adcf291033c2e65496abfcb5c51eca074acddc2498"
+    },
+    {
+      "path": "pdd/eksempler.json",
+      "sha256": "89a4982d21f0309ff44caade0687867a84a5de6653f7bb70fbcb781349d392d8"
+    },
+    {
+      "path": "pdd/kroenike.json",
+      "sha256": "7155080c1a105e405636381e42d66edf64b2e05c6e81b31c34bd445de82c5d3a"
+    },
+    {
+      "path": "regler/art-bible.md",
+      "sha256": "ce5e95adf6e4104e5ab2728cc7fbeaad23a864b857bc91678f0fb2472072b779"
+    },
+    {
+      "path": "regler/grafik/handlinger.md",
+      "sha256": "45636ebadc2817de9c4992814fc8acf74ef80630bd32f7ace7ff4acc16061c48"
+    },
+    {
+      "path": "regler/grafik/katalog.md",
+      "sha256": "9c64a60cc00a4ba17b49de44cc0bbe215af1e8777f4fc1b1334c38497ca6cb7e"
+    },
+    {
+      "path": "regler/grafik/produktion.md",
+      "sha256": "e975135aebd11a2e133ede05bf416fc1cf850dbe395d43dec2e8c03b9d9cef14"
+    },
+    {
+      "path": "regler/kroenike.md",
+      "sha256": "3900d4916d384a655c3dc0bc6b0e2f30aabf8194e4cbb9fe2bfde58fadde0356"
+    },
+    {
+      "path": "regler/rust-og-bevy.md",
+      "sha256": "f4b9968962cae8df8fdd3584d36da40f926aeccf5eab4e0cc4d6bf98e1f7ccd4"
+    },
+    {
+      "path": "regler/spilleregler.md",
+      "sha256": "6ef605920c3f5d4bc5602b421f9d6ef6001d4289b99f6ded16e57f0246682dd5"
+    }
+  ]
+}

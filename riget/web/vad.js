@@ -105,6 +105,10 @@ const vad6 = (() => {
   }
   function send(n, f = {}) {
     const data = JSON.stringify({ n, v: s.valgte, ...f });
+    if (oevelse86.aktiv && !oevelse86.tilladt(JSON.parse(data), s.pause, d)) {
+      svar('Følg øvelsen øverst på skærmen.');
+      return false;
+    }
     if (s.pause) {
       s.ko = false;
       fortryd();
@@ -128,6 +132,7 @@ const vad6 = (() => {
     laes();
     panel();
     svar(res.Ok);
+    if (oevelse86.aktiv) oevelse86.ordre(JSON.parse(data), d);
     return true;
   }
   function peg({ o, p, højre, skift, valgte }) {
@@ -318,7 +323,7 @@ const vad6 = (() => {
     if (haer().length < 5) return 'Vælg vagtstuen og hverv øksekrigere. Lad dem tage det første angreb.';
     return 'Vælg Hær og Tag ' + (d.m7?.maal || 'østtorvet') + '. Lad gerne en vagt blive hjemme.';
   }
-  function panel() {
+  function panel(fraUr = false) {
     const troep = haer(),
       frie = ledige(),
       angreb = d.tog != null && d.tog - d.tid <= 15;
@@ -369,7 +374,7 @@ const vad6 = (() => {
       );
     const [tekst, type] = handlinger();
     // Et nyt sekund må ikke fjerne en knap mellem nedtryk og klik.
-    if (el('felt6')._tekst !== tekst && !el('felt6').querySelector('button:active')) {
+    if (el('felt6')._tekst !== tekst && !(fraUr && el('felt6').querySelector('button:active'))) {
       tegning('felt6', tekst);
       const c = el('portraet6');
       if (c) malBrik6(c.getContext('2d'), type, 68, 132, 129);
@@ -490,6 +495,7 @@ const vad6 = (() => {
   }
   function ord(n) {
     if (!k || !bred()) return;
+    if (oevelse86.aktiv && ['gem','download','hent','igen','ud'].includes(n)) return;
     if (modal.open) modal.close();
     if (d.m7 && n === 'menu') return fyn7.menu();
     if (d.forsvar && n === 'beskyt') return send('gaa', { p: d.hjem });
@@ -621,6 +627,7 @@ const vad6 = (() => {
     el('svar6').hidden = true;
   }
   function begynd(f = null, syv = null) {
+    start86.luk();
     luk();
     if (!syv) afslutDyst();
     aktiv = false;
@@ -692,6 +699,10 @@ const vad6 = (() => {
           if (k.tik() === false && d.m7) return fyn7.udfald();
           laes();
           s.del = Math.max(0, s.del - 1);
+          if (oevelse86.aktiv && oevelse86.leveret(d)) {
+            panel();
+            return;
+          }
           if (landsby) {
             if (k.forsvar()) return fyn7.indfald();
             if (d.m8.trussel && d.m8.trussel.nr !== varslet) {
@@ -702,7 +713,7 @@ const vad6 = (() => {
           }
         }
         liv85.slag(d, s);
-        panel();
+        panel(true);
         if (d.slut) return slut();
         if (d.log[0]?.[0] > t) svar(d.log[0][1]);
         return;
@@ -722,6 +733,9 @@ const vad6 = (() => {
     },
     get pause() {
       return s.pause;
+    },
+    get enkelt() {
+      return s.valgte.length === 1 ? s.valgte[0] : null;
     },
     svar,
     hjaelp,

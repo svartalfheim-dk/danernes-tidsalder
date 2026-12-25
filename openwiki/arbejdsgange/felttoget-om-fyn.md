@@ -5,7 +5,7 @@ description: Før en hær fra Fredericia til tre fynske byer. Se, hvad der sker 
 tags: [gameplay, rts, campaign, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-33ed6478c64ea09396d61547
     resource: repo://kontrol/felttoget-om-fyn.md
@@ -19,16 +19,20 @@ sources:
     resource: repo://riget/src/vad/felttog/rivaler/forsyning.rs
   - id: openwiki-source-70c00174bbf5d40340faa18a
     resource: repo://riget/src/vad/felttog/tests.rs
+  - id: openwiki-source-3b6996f10860654620ae20e7
+    resource: repo://riget/vejen-til-kronen.md
   - id: openwiki-source-fe37b3b26e9e2f002b2a1b6a
     resource: repo://riget/web/fyn.js
-generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
+  - id: openwiki-source-30bb9c1231b9d51437b47f2e
+    resource: repo://riget/web/magt.js
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Felttoget om Fyn
 
 [Spil, byg og test](../../riget/felttoget-om-fyn.md) · [Mål før kode](../../riget/maal-m7.md) · [Plan med GDD 2.5.0](../../udvikling/m7/README.md) · [Kontrolresultater](../../kontrol/felttoget-om-fyn.md)
 
-Vælg **Felttoget om Fyn** i hovedspillet. Tag Middelfart, Odense og Nyborg inden en spiltime. Åbn Fredericia, og find vagtstuen under **Folk**. Hverv to øksekrigere, og gå **Til kortet**. Når de er klar, kan du sætte kurs mod Middelfart. Med seks soldater skal du bruge fire færger. Værftet bygger den sidste for 10 træ.
+Vælg **Andre spil → Felttoget om Fyn** på [startskærmen](vejen-til-kronen.md). Tag Middelfart, Odense og Nyborg inden en spiltime. Åbn Fredericia, og find vagtstuen under **Folk**. Hverv to øksekrigere, og gå **Til kortet**. Når de er klar, kan du sætte kurs mod Middelfart. Med seks soldater skal du bruge fire færger. Værftet bygger den sidste for 10 træ.
 
 ## Fra landsbyen til torvet
 

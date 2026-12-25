@@ -1,0 +1,1260 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.ch04": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "04 · Arbejde og seks varer",
+      "description": "Handlinger i Arbejde og seks varer. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        }
+      ]
+    },
+    "community.ch05": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "05 · Byggeri, produktion og forbedringer",
+      "description": "Handlinger i Byggeri, produktion og forbedringer. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        }
+      ]
+    },
+    "action.work": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Arbejdsplads og leverance",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/43"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/44"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/45"}}
+      ],
+      "description": "Tildel pladser efter id og høst kun ved den foreskrevne periode. Summen af udbytter må ikke overstige resten.",
+      "behavior": "Tildel pladser efter id og høst kun ved den foreskrevne periode. Summen af udbytter må ikke overstige resten.",
+      "contract": {
+        "input": {"resource":{"type":"string","min_length":1},"workers":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {
+          "active": {"type":"integer","minimum":0},
+          "time": {"type":"integer","minimum":0},
+          "remaining": {"type":"integer","minimum":0},
+          "slots": {"type":"integer","minimum":0}
+        },
+        "output": {"type":"object","properties":{"produced":{"type":"integer","minimum":0},"rest":{"type":"integer","minimum":0}},"required":["produced","rest"]},
+        "errors": {},
+        "preconditions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+        "postconditions": ["Tildel pladser efter id og høst kun ved den foreskrevne periode. Summen af udbytter må ikke overstige resten."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Kun fire aktive sekunder er gået.","scenarios":["scenario.work.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.work.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":4,"origin":"regelbog","cases":["work.1","work.2","work.3"]}}
+    },
+    "rule.work": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Tildel pladser efter id og høst kun ved den foreskrevne periode. Summen af udbytter må ikke overstige resten.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/43"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/44"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/45"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Tildel pladser efter id og høst kun ved den foreskrevne periode. Summen af udbytter må ikke overstige resten.",
+        "blocking": true,
+        "verification": ["test_work"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_work": {
+            "kind": "test",
+            "claims": {"action.work":[0]},
+            "assumptions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+            "outside": ["Enkeltprøven dækker arbejdsplads og leverance. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.work.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To aktive skovarbejdere med fem arbejdssekunder deler tre træ. Afslut arbejdstrinet. Laveste id får 2, næste 1, rest 0.",
+      "scenario": {
+        "category": "normal",
+        "given": "To aktive skovarbejdere med fem arbejdssekunder deler tre træ.",
+        "when": "Afslut arbejdstrinet.",
+        "then": "Laveste id får 2, næste 1, rest 0."
+      }
+    },
+    "scenario.work.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To aktive skovarbejdere med fem arbejdssekunder deler tre træ. Ændr forsøget. Kun fire aktive sekunder er gået. Afslut arbejdstrinet. Ingen leverance, rest 3.",
+      "scenario": {
+        "category": "negative",
+        "given": "To aktive skovarbejdere med fem arbejdssekunder deler tre træ. Ændr forsøget. Kun fire aktive sekunder er gået.",
+        "when": "Afslut arbejdstrinet.",
+        "then": "Ingen leverance, rest 3."
+      }
+    },
+    "scenario.work.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To arbejdere er klar til at tage skovens sidste enhed. Fordel i begge ankomstrækkefølger. Laveste id får én og skoven tømmes præcis én gang.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "To arbejdere er klar til at tage skovens sidste enhed.",
+        "when": "Fordel i begge ankomstrækkefølger.",
+        "then": "Laveste id får én og skoven tømmes præcis én gang."
+      }
+    },
+    "action.harvest": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Høst og indkaldelse",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/46"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/47"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/48"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/49"}}
+      ],
+      "description": "Ved hele 30 sekunder giver kun tilbageværende arbejdere på gårde to mad hver efter samme intervals indkaldelser.",
+      "behavior": "Ved hele 30 sekunder giver kun tilbageværende arbejdere på gårde to mad hver efter samme intervals indkaldelser.",
+      "contract": {
+        "input": {"time":{"type":"integer","minimum":0}},
+        "context": {"farmers":{"type":"integer","minimum":0},"called":{"type":"integer","minimum":0},"travelling":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"food":{"type":"integer","minimum":0}},"required":["food"]},
+        "errors": {},
+        "preconditions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+        "postconditions": ["Ved hele 30 sekunder giver kun tilbageværende arbejdere på gårde to mad hver efter samme intervals indkaldelser."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"De to øvrige er på vej hjem ved 30.","scenarios":["scenario.harvest.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.harvest.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":4,"origin":"regelbog","cases":["harvest.1","harvest.2","harvest.3","harvest.4"]}}
+    },
+    "rule.harvest": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ved hele 30 sekunder giver kun tilbageværende arbejdere på gårde to mad hver efter samme intervals indkaldelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/46"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/47"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/48"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/49"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ved hele 30 sekunder giver kun tilbageværende arbejdere på gårde to mad hver efter samme intervals indkaldelser.",
+        "blocking": true,
+        "verification": ["test_harvest"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_harvest": {
+            "kind": "test",
+            "claims": {"action.harvest":[0]},
+            "assumptions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+            "outside": ["Enkeltprøven dækker høst og indkaldelse. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.harvest.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fire på gårdene og to indkaldt i intervallet til 30. Beregn høsten. Fire mad.",
+      "scenario": {"category":"normal","given":"Fire på gårdene og to indkaldt i intervallet til 30.","when":"Beregn høsten.","then":"Fire mad."}
+    },
+    "scenario.harvest.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fire på gårdene og to indkaldt i intervallet til 30. Ændr forsøget. De to øvrige er på vej hjem ved 30. Beregn høsten. Nul mad.",
+      "scenario": {
+        "category": "negative",
+        "given": "Fire på gårdene og to indkaldt i intervallet til 30. Ændr forsøget. De to øvrige er på vej hjem ved 30.",
+        "when": "Beregn høsten.",
+        "then": "Nul mad."
+      }
+    },
+    "scenario.harvest.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ved sekund 30 indkaldes to af fire på gårde. Gennemfør ordrer og høst i samme interval. Kun de to tilbageværende giver fire mad.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "Ved sekund 30 indkaldes to af fire på gårde.",
+        "when": "Gennemfør ordrer og høst i samme interval.",
+        "then": "Kun de to tilbageværende giver fire mad."
+      }
+    },
+    "action.upkeep": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Forsørgelse",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/50"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/51"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/52"}}
+      ],
+      "description": "Træk ved hvert helt minut én mad pr. påbegyndt gruppe på fire, aldrig mere end lageret. Spær ny uddannelse ved mangel.",
+      "behavior": "Træk ved hvert helt minut én mad pr. påbegyndt gruppe på fire, aldrig mere end lageret. Spær ny uddannelse ved mangel.",
+      "contract": {
+        "input": {"people":{"type":"integer","minimum":0},"time":{"type":"integer","minimum":0}},
+        "context": {"food":{"type":"integer","minimum":0}},
+        "output": {
+          "type": "object",
+          "properties": {"remaining":{"type":"integer","minimum":0},"deficit":{"type":"integer","minimum":0},"blocked":{"type":"boolean"}},
+          "required": ["remaining","deficit","blocked"]
+        },
+        "errors": {},
+        "preconditions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+        "postconditions": ["Træk ved hvert helt minut én mad pr. påbegyndt gruppe på fire, aldrig mere end lageret. Spær ny uddannelse ved mangel."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Fem personer og én mad ved minutskifte.","scenarios":["scenario.upkeep.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":4,"origin":"regelbog","cases":["upkeep.1","upkeep.2","upkeep.3"]}}
+    },
+    "rule.upkeep": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Træk ved hvert helt minut én mad pr. påbegyndt gruppe på fire, aldrig mere end lageret. Spær ny uddannelse ved mangel.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/50"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/51"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/52"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Træk ved hvert helt minut én mad pr. påbegyndt gruppe på fire, aldrig mere end lageret. Spær ny uddannelse ved mangel.",
+        "blocking": true,
+        "verification": ["test_upkeep"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_upkeep": {
+            "kind": "test",
+            "claims": {"action.upkeep":[0]},
+            "assumptions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+            "outside": ["Enkeltprøven dækker forsørgelse. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.upkeep.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fem personer og to mad ved minutskifte. Forsørg dem. Nul tilbage og fri uddannelse.",
+      "scenario": {"category":"normal","given":"Fem personer og to mad ved minutskifte.","when":"Forsørg dem.","then":"Nul tilbage og fri uddannelse."}
+    },
+    "scenario.upkeep.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fem personer og to mad ved minutskifte. Ændr forsøget. Fem personer og én mad ved minutskifte. Forsørg dem. Nul tilbage, én i underskud, nye ordrer spærres.",
+      "scenario": {
+        "category": "negative",
+        "given": "Fem personer og to mad ved minutskifte. Ændr forsøget. Fem personer og én mad ved minutskifte.",
+        "when": "Forsørg dem.",
+        "then": "Nul tilbage, én i underskud, nye ordrer spærres."
+      }
+    },
+    "action.population": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Levende og reserverede pladser",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/53"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/54"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/55"}}
+      ],
+      "description": "Brug mindste af 120 og fire plus boligernes bidrag. Reservér også den sidste plads ved køb.",
+      "behavior": "Brug mindste af 120 og fire plus boligernes bidrag. Reservér også den sidste plads ved køb.",
+      "contract": {
+        "input": {"requested":{"type":"integer","minimum":0}},
+        "context": {
+          "alive": {"type":"integer","minimum":0},
+          "reserved": {"type":"integer","minimum":0},
+          "houses": {"type":"integer","minimum":0},
+          "farms": {"type":"integer","minimum":0},
+          "towns": {"type":"integer","minimum":0}
+        },
+        "output": {"type":"object","properties":{"allowed":{"type":"boolean"},"cap":{"type":"integer","minimum":0}},"required":["allowed","cap"]},
+        "errors": {},
+        "preconditions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+        "postconditions": ["Brug mindste af 120 og fire plus boligernes bidrag. Reservér også den sidste plads ved køb."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"To pladser er allerede reserveret.","scenarios":["scenario.population.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":4,"origin":"regelbog","cases":["population.1","population.2","population.3"]}}
+    },
+    "rule.population": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Brug mindste af 120 og fire plus boligernes bidrag. Reservér også den sidste plads ved køb.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 04 · Arbejde og seks varer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan spilleren blive bedre til?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/53"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/54"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/55"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Brug mindste af 120 og fire plus boligernes bidrag. Reservér også den sidste plads ved køb.",
+        "blocking": true,
+        "verification": ["test_population"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_population": {
+            "kind": "test",
+            "claims": {"action.population":[0]},
+            "assumptions": ["Brug heltal og afregn efter bevægelse og indkaldelse. Bundne værdier indgår ikke i disponibelt lager."],
+            "outside": ["Enkeltprøven dækker levende og reserverede pladser. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.population.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ét langhus, ingen gårde, 10 levende og én reserveret plads. Bestil én person. Kapacitet 12 og ordren kan rummes.",
+      "scenario": {
+        "category": "normal",
+        "given": "Ét langhus, ingen gårde, 10 levende og én reserveret plads.",
+        "when": "Bestil én person.",
+        "then": "Kapacitet 12 og ordren kan rummes."
+      }
+    },
+    "scenario.population.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ét langhus, ingen gårde, 10 levende og én reserveret plads. Ændr forsøget. To pladser er allerede reserveret. Bestil én person. Ordren er for stor. Eksisterende folk beholdes.",
+      "scenario": {
+        "category": "negative",
+        "given": "Ét langhus, ingen gårde, 10 levende og én reserveret plads. Ændr forsøget. To pladser er allerede reserveret.",
+        "when": "Bestil én person.",
+        "then": "Ordren er for stor. Eksisterende folk beholdes."
+      }
+    },
+    "action.site": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Byggegrund og fundament",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/63"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/64"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/65"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/66"}}
+      ],
+      "description": "Byg kun på egen, uomstridt og egnet grund med tilstrækkelig alder. Fasthold reservationen fra betaling.",
+      "behavior": "Byg kun på egen, uomstridt og egnet grund med tilstrækkelig alder. Fasthold reservationen fra betaling.",
+      "contract": {
+        "input": {"type":{"type":"string","min_length":1},"ground":{"type":"integer","minimum":0}},
+        "context": {"coast":{"type":"boolean"},"owned":{"type":"boolean"},"occupied":{"type":"boolean"},"level":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"allowed":{"type":"boolean"}},"required":["allowed"]},
+        "errors": {},
+        "preconditions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+        "postconditions": ["Byg kun på egen, uomstridt og egnet grund med tilstrækkelig alder. Fasthold reservationen fra betaling."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Kontrollér hvem der råder over de berørte enheder, adgang eller plads.","scenarios":["scenario.site.control"]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"En havn er allerede under opførelse dér.","scenarios":["scenario.site.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.site.simultaneous"]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.site.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":5,"origin":"regelbog","cases":["site.1","site.2","site.3","site.4"]}}
+    },
+    "rule.site": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Byg kun på egen, uomstridt og egnet grund med tilstrækkelig alder. Fasthold reservationen fra betaling.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/63"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/64"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/65"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/66"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Byg kun på egen, uomstridt og egnet grund med tilstrækkelig alder. Fasthold reservationen fra betaling.",
+        "blocking": true,
+        "verification": ["test_site"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_site": {
+            "kind": "test",
+            "claims": {"action.site":[0]},
+            "assumptions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+            "outside": ["Enkeltprøven dækker byggegrund og fundament. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.site.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Egen fri vandgrund ved Nyborg i I. Placér en havn. Grunden reserveres og ét fundament kan opstå.",
+      "scenario": {"category":"normal","given":"Egen fri vandgrund ved Nyborg i I.","when":"Placér en havn.","then":"Grunden reserveres og ét fundament kan opstå."}
+    },
+    "scenario.site.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Egen fri vandgrund ved Nyborg i I. Ændr forsøget. En havn er allerede under opførelse dér. Placér en havn. Afvis uden ny reservation.",
+      "scenario": {
+        "category": "negative",
+        "given": "Egen fri vandgrund ved Nyborg i I. Ændr forsøget. En havn er allerede under opførelse dér.",
+        "when": "Placér en havn.",
+        "then": "Afvis uden ny reservation."
+      }
+    },
+    "scenario.site.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To samtidige gyldige ordrer peger på én tom grund. Forsøg begge reservationer. Kun første ordre i den faste rækkefølge får grunden.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "To samtidige gyldige ordrer peger på én tom grund.",
+        "when": "Forsøg begge reservationer.",
+        "then": "Kun første ordre i den faste rækkefølge får grunden."
+      }
+    },
+    "action.queue": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Kø, afbrydelse og tab",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/67"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/68"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/69"}}
+      ],
+      "description": "Start tidligst næste arbejdsinterval. Annullering før arbejde giver fuld betalt pris retur. Tab hos producenten giver ingen refusion eller gratis enhed.",
+      "behavior": "Start tidligst næste arbejdsinterval. Annullering før arbejde giver fuld betalt pris retur. Tab hos producenten giver ingen refusion eller gratis enhed.",
+      "contract": {
+        "input": {"cancel":{"type":"boolean"}},
+        "context": {
+          "paid": {"type":"array","items":{"type":"integer","minimum":0}},
+          "work": {"type":"integer","minimum":0},
+          "timeLeft": {"type":"integer","minimum":0},
+          "lost": {"type":"boolean"},
+          "count": {"type":"integer","minimum":0}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"refund":{"type":"array","items":{"type":"integer","minimum":0}},"units":{"type":"integer","minimum":0},"remaining":{"type":"integer","minimum":0}},
+          "required": ["refund","units","remaining"]
+        },
+        "errors": {},
+        "preconditions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+        "postconditions": [
+          "Start tidligst næste arbejdsinterval. Annullering før arbejde giver fuld betalt pris retur. Tab hos producenten giver ingen refusion eller gratis enhed."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Ét arbejdssekund er allerede udført.","scenarios":["scenario.queue.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.queue.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":5,"origin":"regelbog","cases":["queue.1","queue.2","queue.3"]}}
+    },
+    "rule.queue": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Start tidligst næste arbejdsinterval. Annullering før arbejde giver fuld betalt pris retur. Tab hos producenten giver ingen refusion eller gratis enhed.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/67"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/68"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/69"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Start tidligst næste arbejdsinterval. Annullering før arbejde giver fuld betalt pris retur. Tab hos producenten giver ingen refusion eller gratis enhed.",
+        "blocking": true,
+        "verification": ["test_queue"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_queue": {
+            "kind": "test",
+            "claims": {"action.queue":[0]},
+            "assumptions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+            "outside": ["Enkeltprøven dækker kø, afbrydelse og tab. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.queue.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En færge er købt for ti træ, ingen fremdrift. Annullér den. Ti træ tilbage og nul enheder.",
+      "scenario": {"category":"normal","given":"En færge er købt for ti træ, ingen fremdrift.","when":"Annullér den.","then":"Ti træ tilbage og nul enheder."}
+    },
+    "scenario.queue.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En færge er købt for ti træ, ingen fremdrift. Ændr forsøget. Ét arbejdssekund er allerede udført. Annullér den. Nul tilbage og nul enheder.",
+      "scenario": {
+        "category": "negative",
+        "given": "En færge er købt for ti træ, ingen fremdrift. Ændr forsøget. Ét arbejdssekund er allerede udført.",
+        "when": "Annullér den.",
+        "then": "Nul tilbage og nul enheder."
+      }
+    },
+    "action.train": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Opførsel og uddannelse",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/70"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/71"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/72"}}
+      ],
+      "description": "Forbrug alle krævede varer på én gang efter kontrol af alder, adgang, kø og personplads. Skibe og civile bruger samme betalingsprincip.",
+      "behavior": "Forbrug alle krævede varer på én gang efter kontrol af alder, adgang, kø og personplads. Skibe og civile bruger samme betalingsprincip.",
+      "contract": {
+        "input": {"product":{"type":"string","min_length":1},"amount":{"type":"integer","minimum":0}},
+        "context": {
+          "paid": {"type":"boolean"},
+          "queueSpace": {"type":"boolean"},
+          "available": {"type":"boolean"},
+          "stock": {"type":"array","items":{"type":"integer","minimum":0}},
+          "price": {"type":"array","items":{"type":"integer","minimum":0}}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"accepted":{"type":"boolean"},"stock":{"type":"array","items":{"type":"integer","minimum":0}}},
+          "required": ["accepted","stock"]
+        },
+        "errors": {},
+        "preconditions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+        "postconditions": ["Forbrug alle krævede varer på én gang efter kontrol af alder, adgang, kø og personplads. Skibe og civile bruger samme betalingsprincip."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Fire betalte ordrer fylder havnen.","scenarios":["scenario.train.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.train.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":5,"origin":"regelbog","cases":["train.1","train.2","train.3"]}}
+    },
+    "rule.train": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Forbrug alle krævede varer på én gang efter kontrol af alder, adgang, kø og personplads. Skibe og civile bruger samme betalingsprincip.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/70"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/71"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/72"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Forbrug alle krævede varer på én gang efter kontrol af alder, adgang, kø og personplads. Skibe og civile bruger samme betalingsprincip.",
+        "blocking": true,
+        "verification": ["test_train"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_train": {
+            "kind": "test",
+            "claims": {"action.train":[0]},
+            "assumptions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+            "outside": ["Enkeltprøven dækker opførsel og uddannelse. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.train.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Havnen er fri med præcis ti træ. Bestil en færge. Én reservation, nul træ og ingen øjeblikkelig færge.",
+      "scenario": {"category":"normal","given":"Havnen er fri med præcis ti træ.","when":"Bestil en færge.","then":"Én reservation, nul træ og ingen øjeblikkelig færge."}
+    },
+    "scenario.train.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Havnen er fri med præcis ti træ. Ændr forsøget. Fire betalte ordrer fylder havnen. Bestil en færge. Afvis og behold ti træ.",
+      "scenario": {
+        "category": "negative",
+        "given": "Havnen er fri med præcis ti træ. Ændr forsøget. Fire betalte ordrer fylder havnen.",
+        "when": "Bestil en færge.",
+        "then": "Afvis og behold ti træ."
+      }
+    },
+    "action.quay": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Havnens specialisering",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/73"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/74"}}
+      ],
+      "description": "Brug seks træ og ti sekunder ved tom havn. Tillad kun én virkning ad gangen. Et værft afrunder fire femtedele op.",
+      "behavior": "Brug seks træ og ti sekunder ved tom havn. Tillad kun én virkning ad gangen. Et værft afrunder fire femtedele op.",
+      "contract": {
+        "input": {"choice":{"type":"string","min_length":1},"duration":{"type":"integer","minimum":0}},
+        "context": {"free":{"type":"boolean"},"wood":{"type":"integer","minimum":0}},
+        "output": {
+          "type": "object",
+          "properties": {"places":{"type":"integer","minimum":0},"seconds":{"type":"integer","minimum":0},"accepted":{"type":"boolean"}},
+          "required": ["places","seconds","accepted"]
+        },
+        "errors": {},
+        "preconditions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+        "postconditions": ["Brug seks træ og ti sekunder ved tom havn. Tillad kun én virkning ad gangen. Et værft afrunder fire femtedele op."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Havnen er optaget.","scenarios":["scenario.quay.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":5,"origin":"regelbog","cases":["quay.1","quay.2"]}}
+    },
+    "rule.quay": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Brug seks træ og ti sekunder ved tom havn. Tillad kun én virkning ad gangen. Et værft afrunder fire femtedele op.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/73"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/74"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Brug seks træ og ti sekunder ved tom havn. Tillad kun én virkning ad gangen. Et værft afrunder fire femtedele op.",
+        "blocking": true,
+        "verification": ["test_quay"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_quay": {
+            "kind": "test",
+            "claims": {"action.quay":[0]},
+            "assumptions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+            "outside": ["Enkeltprøven dækker havnens specialisering. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.quay.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En havn med seks træ har fri kø. Bestil værft og beregn tiden for et vagtskib efter afslutning. Tolv sekunder bliver ti og der er én lastplads pr. sekund.",
+      "scenario": {
+        "category": "normal",
+        "given": "En havn med seks træ har fri kø.",
+        "when": "Bestil værft og beregn tiden for et vagtskib efter afslutning.",
+        "then": "Tolv sekunder bliver ti og der er én lastplads pr. sekund."
+      }
+    },
+    "scenario.quay.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En havn med seks træ har fri kø. Ændr forsøget. Havnen er optaget. Bestil værft og beregn tiden for et vagtskib efter afslutning. Afvis uden at miste den nuværende funktion.",
+      "scenario": {
+        "category": "negative",
+        "given": "En havn med seks træ har fri kø. Ændr forsøget. Havnen er optaget.",
+        "when": "Bestil værft og beregn tiden for et vagtskib efter afslutning.",
+        "then": "Afvis uden at miste den nuværende funktion."
+      }
+    },
+    "action.exchange": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Bytte og brygning",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/75"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/76"}}
+      ],
+      "description": "Hold byttepartier og brygning adskilt. Bind to mad til en øl og respekter de 20 arbejdssekunder.",
+      "behavior": "Hold byttepartier og brygning adskilt. Bind to mad til en øl og respekter de 20 arbejdssekunder.",
+      "contract": {
+        "input": {"recipe":{"type":"string","min_length":1}},
+        "context": {"stock":{"type":"array","items":{"type":"integer","minimum":0}},"elapsed":{"type":"integer","minimum":0},"allowed":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"stock":{"type":"array","items":{"type":"integer","minimum":0}},"produced":{"type":"integer","minimum":0}},
+          "required": ["stock","produced"]
+        },
+        "errors": {},
+        "preconditions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+        "postconditions": ["Hold byttepartier og brygning adskilt. Bind to mad til en øl og respekter de 20 arbejdssekunder."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Aflæs efter 19 sekunder.","scenarios":["scenario.exchange.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.exchange.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":5,"origin":"regelbog","cases":["exchange.1","exchange.2"]}}
+    },
+    "rule.exchange": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Hold byttepartier og brygning adskilt. Bind to mad til en øl og respekter de 20 arbejdssekunder.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/75"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/76"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Hold byttepartier og brygning adskilt. Bind to mad til en øl og respekter de 20 arbejdssekunder.",
+        "blocking": true,
+        "verification": ["test_exchange"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_exchange": {
+            "kind": "test",
+            "claims": {"action.exchange":[0]},
+            "assumptions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+            "outside": ["Enkeltprøven dækker bytte og brygning. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.exchange.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Bryggeri med to mad har afsluttet 20 sekunder. Aflæs første bryg. Én øl, to mad er brugt.",
+      "scenario": {"category":"normal","given":"Bryggeri med to mad har afsluttet 20 sekunder.","when":"Aflæs første bryg.","then":"Én øl, to mad er brugt."}
+    },
+    "scenario.exchange.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Bryggeri med to mad har afsluttet 20 sekunder. Ændr forsøget. Aflæs efter 19 sekunder. Aflæs første bryg. Nul øl og maden er fortsat bundet.",
+      "scenario": {
+        "category": "negative",
+        "given": "Bryggeri med to mad har afsluttet 20 sekunder. Ændr forsøget. Aflæs efter 19 sekunder.",
+        "when": "Aflæs første bryg.",
+        "then": "Nul øl og maden er fortsat bundet."
+      }
+    },
+    "action.upgrade-buy": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Køb af enhedsforbedring",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/77"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/78"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/79"}}
+      ],
+      "description": "Bedre buer koster ti sølv og 20 sekunder fra II. Forstærkede skrog kræver værft i III, tolv sølv og 20 sekunder. Én gang pr. rige.",
+      "behavior": "Bedre buer koster ti sølv og 20 sekunder fra II. Forstærkede skrog kræver værft i III, tolv sølv og 20 sekunder. Én gang pr. rige.",
+      "contract": {
+        "input": {"type":{"type":"string","min_length":1}},
+        "context": {
+          "era": {"type":"integer","minimum":0},
+          "silver": {"type":"integer","minimum":0},
+          "active": {"type":"boolean"},
+          "known": {"type":"boolean"},
+          "facility": {"type":"boolean"}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"cost":{"type":"integer","minimum":0},"duration":{"type":"integer","minimum":0},"allowed":{"type":"boolean"}},
+          "required": ["cost","duration","allowed"]
+        },
+        "errors": {},
+        "preconditions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+        "postconditions": ["Bedre buer koster ti sølv og 20 sekunder fra II. Forstærkede skrog kræver værft i III, tolv sølv og 20 sekunder. Én gang pr. rige."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.upgrade-buy.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Forbedringen findes i en anden kø.","scenarios":["scenario.upgrade-buy.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.upgrade-buy.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":5,"origin":"regelbog","cases":["upgrade-buy.1","upgrade-buy.2","upgrade-buy.3"]}}
+    },
+    "rule.upgrade-buy": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Bedre buer koster ti sølv og 20 sekunder fra II. Forstærkede skrog kræver værft i III, tolv sølv og 20 sekunder. Én gang pr. rige.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/77"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/78"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/79"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Bedre buer koster ti sølv og 20 sekunder fra II. Forstærkede skrog kræver værft i III, tolv sølv og 20 sekunder. Én gang pr. rige.",
+        "blocking": true,
+        "verification": ["test_upgrade_buy"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_upgrade_buy": {
+            "kind": "test",
+            "claims": {"action.upgrade-buy":[0]},
+            "assumptions": ["Pris, alder og optagne pladser aflæses ved ordren. Arbejdssekunder regnes efter godkendelse."],
+            "outside": ["Enkeltprøven dækker køb af enhedsforbedring. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.upgrade-buy.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "12 sølv og værft i III. Bestil forstærkede skrog. Betal 12, virkning efter 20.",
+      "scenario": {"category":"normal","given":"12 sølv og værft i III.","when":"Bestil forstærkede skrog.","then":"Betal 12, virkning efter 20."}
+    },
+    "scenario.upgrade-buy.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "12 sølv og værft i III. Ændr forsøget. Forbedringen findes i en anden kø. Bestil forstærkede skrog. Ingen opgave og samme saldo.",
+      "scenario": {
+        "category": "negative",
+        "given": "12 sølv og værft i III. Ændr forsøget. Forbedringen findes i en anden kø.",
+        "when": "Bestil forstærkede skrog.",
+        "then": "Ingen opgave og samme saldo."
+      }
+    },
+    "entity.job": {
+      "kind": "entity",
+      "label": "Reservation og arbejde",
+      "description": "Reservation og arbejde. Beregn næste tilstand efter den angivne fase i kapitel 01.",
+      "fields": {
+        "id": {"type":"integer","minimum":0},
+        "site": {"type":"integer","minimum":0},
+        "owner": {"type":"integer","minimum":0},
+        "paid": {"type":"array","items":{"type":"integer","minimum":0}},
+        "work": {"type":"integer","minimum":0},
+        "left": {"type":"integer","minimum":0},
+        "product": {"type":"string","min_length":1}
+      },
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        }
+      ],
+      "maturity": "specified"
+    }
+  },
+  "edges": [
+    {"id":"edge.action.gather.member_of.community.ch04","from":"action.gather","relation":"member_of","to":"community.ch04"},
+    {"id":"edge.action.production.member_of.community.ch05","from":"action.production","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.upgrade.member_of.community.ch05","from":"action.upgrade","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.work.owned_by.component.economy","from":"action.work","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.work.member_of.community.ch04","from":"action.work","relation":"member_of","to":"community.ch04"},
+    {"id":"edge.action.work.depends_on.action.gather","from":"action.work","relation":"depends_on","to":"action.gather"},
+    {"id":"edge.rule.work.constrains.action.work","from":"rule.work","relation":"constrains","to":"action.work"},
+    {"id":"edge.scenario.work.normal.exercises.action.work","from":"scenario.work.normal","relation":"exercises","to":"action.work"},
+    {"id":"edge.scenario.work.normal.verifies.rule.work","from":"scenario.work.normal","relation":"verifies","to":"rule.work"},
+    {"id":"edge.scenario.work.control.exercises.action.work","from":"scenario.work.control","relation":"exercises","to":"action.work"},
+    {"id":"edge.scenario.work.control.verifies.rule.work","from":"scenario.work.control","relation":"verifies","to":"rule.work"},
+    {"id":"edge.scenario.work.simultaneous.exercises.action.work","from":"scenario.work.simultaneous","relation":"exercises","to":"action.work"},
+    {"id":"edge.scenario.work.simultaneous.verifies.rule.work","from":"scenario.work.simultaneous","relation":"verifies","to":"rule.work"},
+    {"id":"edge.action.harvest.owned_by.component.economy","from":"action.harvest","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.harvest.member_of.community.ch04","from":"action.harvest","relation":"member_of","to":"community.ch04"},
+    {"id":"edge.action.harvest.depends_on.action.levy","from":"action.harvest","relation":"depends_on","to":"action.levy"},
+    {"id":"edge.rule.harvest.constrains.action.harvest","from":"rule.harvest","relation":"constrains","to":"action.harvest"},
+    {"id":"edge.scenario.harvest.normal.exercises.action.harvest","from":"scenario.harvest.normal","relation":"exercises","to":"action.harvest"},
+    {"id":"edge.scenario.harvest.normal.verifies.rule.harvest","from":"scenario.harvest.normal","relation":"verifies","to":"rule.harvest"},
+    {"id":"edge.scenario.harvest.control.exercises.action.harvest","from":"scenario.harvest.control","relation":"exercises","to":"action.harvest"},
+    {"id":"edge.scenario.harvest.control.verifies.rule.harvest","from":"scenario.harvest.control","relation":"verifies","to":"rule.harvest"},
+    {"id":"edge.scenario.harvest.simultaneous.exercises.action.harvest","from":"scenario.harvest.simultaneous","relation":"exercises","to":"action.harvest"},
+    {"id":"edge.scenario.harvest.simultaneous.verifies.rule.harvest","from":"scenario.harvest.simultaneous","relation":"verifies","to":"rule.harvest"},
+    {"id":"edge.action.upkeep.owned_by.component.economy","from":"action.upkeep","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.upkeep.member_of.community.ch04","from":"action.upkeep","relation":"member_of","to":"community.ch04"},
+    {"id":"edge.action.upkeep.depends_on.action.harvest","from":"action.upkeep","relation":"depends_on","to":"action.harvest"},
+    {"id":"edge.rule.upkeep.constrains.action.upkeep","from":"rule.upkeep","relation":"constrains","to":"action.upkeep"},
+    {"id":"edge.scenario.upkeep.normal.exercises.action.upkeep","from":"scenario.upkeep.normal","relation":"exercises","to":"action.upkeep"},
+    {"id":"edge.scenario.upkeep.normal.verifies.rule.upkeep","from":"scenario.upkeep.normal","relation":"verifies","to":"rule.upkeep"},
+    {"id":"edge.scenario.upkeep.control.exercises.action.upkeep","from":"scenario.upkeep.control","relation":"exercises","to":"action.upkeep"},
+    {"id":"edge.scenario.upkeep.control.verifies.rule.upkeep","from":"scenario.upkeep.control","relation":"verifies","to":"rule.upkeep"},
+    {"id":"edge.action.population.owned_by.component.economy","from":"action.population","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.population.member_of.community.ch04","from":"action.population","relation":"member_of","to":"community.ch04"},
+    {"id":"edge.rule.population.constrains.action.population","from":"rule.population","relation":"constrains","to":"action.population"},
+    {"id":"edge.scenario.population.normal.exercises.action.population","from":"scenario.population.normal","relation":"exercises","to":"action.population"},
+    {"id":"edge.scenario.population.normal.verifies.rule.population","from":"scenario.population.normal","relation":"verifies","to":"rule.population"},
+    {
+      "id": "edge.scenario.population.control.exercises.action.population",
+      "from": "scenario.population.control",
+      "relation": "exercises",
+      "to": "action.population"
+    },
+    {"id":"edge.scenario.population.control.verifies.rule.population","from":"scenario.population.control","relation":"verifies","to":"rule.population"},
+    {"id":"edge.action.site.owned_by.component.world","from":"action.site","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.site.member_of.community.ch05","from":"action.site","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.site.depends_on.action.map","from":"action.site","relation":"depends_on","to":"action.map"},
+    {"id":"edge.rule.site.constrains.action.site","from":"rule.site","relation":"constrains","to":"action.site"},
+    {"id":"edge.scenario.site.normal.exercises.action.site","from":"scenario.site.normal","relation":"exercises","to":"action.site"},
+    {"id":"edge.scenario.site.normal.verifies.rule.site","from":"scenario.site.normal","relation":"verifies","to":"rule.site"},
+    {"id":"edge.scenario.site.control.exercises.action.site","from":"scenario.site.control","relation":"exercises","to":"action.site"},
+    {"id":"edge.scenario.site.control.verifies.rule.site","from":"scenario.site.control","relation":"verifies","to":"rule.site"},
+    {"id":"edge.scenario.site.simultaneous.exercises.action.site","from":"scenario.site.simultaneous","relation":"exercises","to":"action.site"},
+    {"id":"edge.scenario.site.simultaneous.verifies.rule.site","from":"scenario.site.simultaneous","relation":"verifies","to":"rule.site"},
+    {"id":"edge.action.queue.owned_by.component.economy","from":"action.queue","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.queue.member_of.community.ch05","from":"action.queue","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.queue.depends_on.action.production","from":"action.queue","relation":"depends_on","to":"action.production"},
+    {"id":"edge.rule.queue.constrains.action.queue","from":"rule.queue","relation":"constrains","to":"action.queue"},
+    {"id":"edge.scenario.queue.normal.exercises.action.queue","from":"scenario.queue.normal","relation":"exercises","to":"action.queue"},
+    {"id":"edge.scenario.queue.normal.verifies.rule.queue","from":"scenario.queue.normal","relation":"verifies","to":"rule.queue"},
+    {"id":"edge.scenario.queue.control.exercises.action.queue","from":"scenario.queue.control","relation":"exercises","to":"action.queue"},
+    {"id":"edge.scenario.queue.control.verifies.rule.queue","from":"scenario.queue.control","relation":"verifies","to":"rule.queue"},
+    {"id":"edge.action.train.owned_by.component.economy","from":"action.train","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.train.member_of.community.ch05","from":"action.train","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.train.depends_on.action.site","from":"action.train","relation":"depends_on","to":"action.site"},
+    {"id":"edge.action.train.depends_on.action.production","from":"action.train","relation":"depends_on","to":"action.production"},
+    {"id":"edge.action.train.depends_on.action.population","from":"action.train","relation":"depends_on","to":"action.population"},
+    {"id":"edge.action.train.depends_on.action.upkeep","from":"action.train","relation":"depends_on","to":"action.upkeep"},
+    {"id":"edge.rule.train.constrains.action.train","from":"rule.train","relation":"constrains","to":"action.train"},
+    {"id":"edge.scenario.train.normal.exercises.action.train","from":"scenario.train.normal","relation":"exercises","to":"action.train"},
+    {"id":"edge.scenario.train.normal.verifies.rule.train","from":"scenario.train.normal","relation":"verifies","to":"rule.train"},
+    {"id":"edge.scenario.train.control.exercises.action.train","from":"scenario.train.control","relation":"exercises","to":"action.train"},
+    {"id":"edge.scenario.train.control.verifies.rule.train","from":"scenario.train.control","relation":"verifies","to":"rule.train"},
+    {"id":"edge.action.quay.owned_by.component.economy","from":"action.quay","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.quay.member_of.community.ch05","from":"action.quay","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.quay.depends_on.action.queue","from":"action.quay","relation":"depends_on","to":"action.queue"},
+    {"id":"edge.rule.quay.constrains.action.quay","from":"rule.quay","relation":"constrains","to":"action.quay"},
+    {"id":"edge.scenario.quay.normal.exercises.action.quay","from":"scenario.quay.normal","relation":"exercises","to":"action.quay"},
+    {"id":"edge.scenario.quay.normal.verifies.rule.quay","from":"scenario.quay.normal","relation":"verifies","to":"rule.quay"},
+    {"id":"edge.scenario.quay.control.exercises.action.quay","from":"scenario.quay.control","relation":"exercises","to":"action.quay"},
+    {"id":"edge.scenario.quay.control.verifies.rule.quay","from":"scenario.quay.control","relation":"verifies","to":"rule.quay"},
+    {"id":"edge.action.exchange.owned_by.component.economy","from":"action.exchange","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.exchange.member_of.community.ch05","from":"action.exchange","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.exchange.depends_on.action.production","from":"action.exchange","relation":"depends_on","to":"action.production"},
+    {"id":"edge.rule.exchange.constrains.action.exchange","from":"rule.exchange","relation":"constrains","to":"action.exchange"},
+    {"id":"edge.scenario.exchange.normal.exercises.action.exchange","from":"scenario.exchange.normal","relation":"exercises","to":"action.exchange"},
+    {"id":"edge.scenario.exchange.normal.verifies.rule.exchange","from":"scenario.exchange.normal","relation":"verifies","to":"rule.exchange"},
+    {"id":"edge.scenario.exchange.control.exercises.action.exchange","from":"scenario.exchange.control","relation":"exercises","to":"action.exchange"},
+    {"id":"edge.scenario.exchange.control.verifies.rule.exchange","from":"scenario.exchange.control","relation":"verifies","to":"rule.exchange"},
+    {"id":"edge.action.upgrade-buy.owned_by.component.economy","from":"action.upgrade-buy","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.upgrade-buy.member_of.community.ch05","from":"action.upgrade-buy","relation":"member_of","to":"community.ch05"},
+    {"id":"edge.action.upgrade-buy.depends_on.action.research","from":"action.upgrade-buy","relation":"depends_on","to":"action.research"},
+    {"id":"edge.action.upgrade-buy.depends_on.action.production","from":"action.upgrade-buy","relation":"depends_on","to":"action.production"},
+    {"id":"edge.rule.upgrade-buy.constrains.action.upgrade-buy","from":"rule.upgrade-buy","relation":"constrains","to":"action.upgrade-buy"},
+    {
+      "id": "edge.scenario.upgrade-buy.normal.exercises.action.upgrade-buy",
+      "from": "scenario.upgrade-buy.normal",
+      "relation": "exercises",
+      "to": "action.upgrade-buy"
+    },
+    {"id":"edge.scenario.upgrade-buy.normal.verifies.rule.upgrade-buy","from":"scenario.upgrade-buy.normal","relation":"verifies","to":"rule.upgrade-buy"},
+    {
+      "id": "edge.scenario.upgrade-buy.control.exercises.action.upgrade-buy",
+      "from": "scenario.upgrade-buy.control",
+      "relation": "exercises",
+      "to": "action.upgrade-buy"
+    },
+    {"id":"edge.scenario.upgrade-buy.control.verifies.rule.upgrade-buy","from":"scenario.upgrade-buy.control","relation":"verifies","to":"rule.upgrade-buy"},
+    {"id":"edge.action.upgrade.depends_on.action.upgrade-buy","from":"action.upgrade","relation":"depends_on","to":"action.upgrade-buy"},
+    {"id":"edge.action.gather.depends_on.action.order","from":"action.gather","relation":"depends_on","to":"action.order"},
+    {"id":"edge.action.quay.depends_on.action.production","from":"action.quay","relation":"depends_on","to":"action.production"},
+    {"id":"edge.entity.job.owned_by.component.economy","from":"entity.job","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.queue.reads.entity.job","from":"action.queue","relation":"reads","to":"entity.job"},
+    {"id":"edge.action.train.reads.entity.job","from":"action.train","relation":"reads","to":"entity.job"},
+    {"id":"edge.action.upgrade-buy.reads.entity.job","from":"action.upgrade-buy","relation":"reads","to":"entity.job"},
+    {"id":"edge.action.quay.reads.entity.job","from":"action.quay","relation":"reads","to":"entity.job"}
+  ]
+}

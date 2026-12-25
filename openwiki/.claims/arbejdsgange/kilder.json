@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:06d7d7b4296415f8a19a4ae7727957eef08184fe7452506944a2f92bf6ea0fee",
+  "pageVersion": "sha256:69ab366faecd5c53cf9604f76b3aee47a6a4667646151a56acc6ec8469e4faf0",
   "claims": [
     {
       "id": "claim_3338d4f40abb43929ed95730fbd1f4ce",
       "statement": "Kildenoter i kilder/ bevarer præcise holdepunkter og afgrænser oplysninger efter tid og sted, hvor det er relevant.",
       "evidence": [
         {
-          "resource": "repo://README.md#L7-L11",
+          "resource": "repo://README.md#L13-L17",
           "version": "repo-lines-v1:sha256:acca66dfb6e54bfff9b3c06f0260270df3f86e951a7c783a9a8d30ec7640ae13:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRmYjI0YjY5OWNiNzNhYmU2NDg5ZTQwNGEyYzE3Y2M3MDJjNWRhZGM5MTM5ZTM5MmZkOTNjMTk1OWZkMTQxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxZmU2ZGQ3MTU5OTI1ZjkwMWVhMzExZGU2ZGY5N2E2MTQ3ZWFjNzA1ZTYzZmMzYjBjZDBlZmViY2M0ZWM2ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWRmMGI0ZDM4ZmE0YzJjNjI4MjQxMjdmYjIyMDUzNTM2ZGVlYTVjNmZmOTg5ZGJkOTA2MGU0OWQyYTU0NmVkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNmY2QyZWE2NGE0N2IwYmM3NGM3MWNiOWJmNDc1ZGIzOGU1MmIwNmFmYWQ0NGYyMWFkMDNhZjAzMTUyYWRhMiJ9"
         },
         {
@@ -31,7 +31,7 @@
       "statement": "Ved uenighed bevares begge henvisninger, mens kildens udsagn adskilles fra fortolkning og mulig brug i spillet.",
       "evidence": [
         {
-          "resource": "repo://README.md#L9-L11",
+          "resource": "repo://README.md#L15-L17",
           "version": "repo-lines-v1:sha256:48118b203218986c716cfdcfcfec4a15408bccaf9a90183186abee23470cb8e0:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjAwMWRjZmRiYThhZjhlOTg2ODQ1NDcyM2Y1MWEwY2E4NzEwYzA4ZGYzNjJhMTE5ZTE5NDgyMzQ3ZjQxZGI4YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxZmU2ZGQ3MTU5OTI1ZjkwMWVhMzExZGU2ZGY5N2E2MTQ3ZWFjNzA1ZTYzZmMzYjBjZDBlZmViY2M0ZWM2ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTA3Nzg0YjU3MzJhZDY1YWQxMTMxY2I0MWVkYjg2YmM0ZDg1ODg5NGE4ZTEwZDk5ODEwMGU3OTYzZmM4MzljYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNmY2QyZWE2NGE0N2IwYmM3NGM3MWNiOWJmNDc1ZGIzOGU1MmIwNmFmYWQ0NGYyMWFkMDNhZjAzMTUyYWRhMiJ9"
         },
         {
@@ -45,8 +45,8 @@
       "statement": "Wikien samler noter efter emne med beslægtede navne og henvisninger. En aftalt handling kan knyttes til sin kilde i grafen.",
       "evidence": [
         {
-          "resource": "repo://README.md#L11-L17",
-          "version": "repo-lines-v1:sha256:c81950eb685957ba0c48b5d144615a6111ec33074c30663cf1eb43358fff190f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxZmU2ZGQ3MTU5OTI1ZjkwMWVhMzExZGU2ZGY5N2E2MTQ3ZWFjNzA1ZTYzZmMzYjBjZDBlZmViY2M0ZWM2ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTUzNzM4YjAzODgwYTUxYjk5ODI1NTQwYzM2YjNhYzQwZjgzMjk1YjYwZDY0NjM2NTBjYmVjZWJkZDNmMjM5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTM4MTdhMDM0MGI2YjNmNDMyMzI2NTQ2ZTJmYmMyM2EzZGFhNDE0NDAyNTI2NjE0MGZhZmJjYzliZjZlYjhiMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGNlOTQ5NmY2MGFiYTdiN2EyMzRiOTY2NzM3ODM5MWY1ZWEwZThkOWYwMWYwNGU3ZGRjOGM1Mjc0ZGE3ODY4MSJ9"
+          "resource": "repo://README.md#L13-L24",
+          "version": "repo-lines-v1:sha256:f77f6dd55b0a26ecefac946296f10ea5f2113c871f7d3120c159014ad8e89ed3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkZmIyNGI2OTljYjczYWJlNjQ4OWU0MDRhMmMxN2NjNzAyYzVkYWRjOTEzOWUzOTJmZDkzYzE5NTlmZDE0MTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2VlYWI3N2Q5MmUwNjg5NjAyY2UzMDllOTczMTFhMGE2MTJlNGU0Y2UzYzIwMTdkMmQ0OTQ3MDQ2ZGE2ODIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzYTJjZWQ1M2EzMTQwM2M4Y2IzZDdiMTI5MjQzMTdjZjMyMzUxMTFkM2IwNzBhMjA4YjkyOGQyMDMwNTNkYjcifQ"
         },
         {
           "resource": "repo://gdd.json#L14-L29",
@@ -91,7 +91,7 @@
           "version": "repo-lines-v1:sha256:0b697251642dcae4e38c2e94f9ce01d46fca59430b932dcd802370040aa2a4b9:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWRlOTMzZDdjNDg5MGM3NzFhMzc3ZDU0NDkzNmYyOTM5Mzk1NDFlNTMwMDkzNmFhYzBkZGM4OWM5MGNjN2ViNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTI0ODUwOGNjMTI2NzYzN2Y4YmQ5Mzc4YmU1OWU0NWZhMGZlNjgwNWY0NDQ3MjczYjQ5MTljM2U5YTIxZDM3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjc5MjRlMmE5YjNlODdjZGExODNjNTE0Y2E1ZDVlZjYwMDJkMmQ3YzBlZjAxMDJhZGMyNjZhNmI4MGVmNjc2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         },
         {
-          "resource": "repo://pdd/README.md#L41-L46",
+          "resource": "repo://pdd/README.md#L45-L50",
           "version": "repo-lines-v1:sha256:785737120cf5bbb333ccd6240d480444788c26c5f95947f66c73f25f3f9c4a6b:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjhkMmJiMGVhOTFkZjQ3YmEzZjZjMTY1MGNmZmVkMzJjZWIwYzEyY2IzYzI1OTE0ZTkyZDgyODI0NDFlYTk0ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODZlNDM4MzU5OWU4ODg2NTMxZTFmYzFiZTllOGUxMjNiMTA0YzY2ZTkxMmViZDk2Nzc2NzZmMzA5M2U2OTYyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzZkN2Q5MWM2MjVkNTQyMzdmNGM3ZmI4ZjQ1ZDgzZDE4NzU0NGEyNTEyNDIwOWJiNGI4ZTlmNjE5YWM3YThiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWY0MTA2N2E3NzQyNzlkM2Q1NWE5MjRkOTQ1ZTU3ZTUyOTBkNzBkOWI1NDIwZDg3Njc2ZDgwOTE0ZjI0ZDY2OCJ9"
         }
       ]
@@ -151,6 +151,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-24T17:17:58.121Z"
+    "at": "2026-12-25T12:31:30.260Z"
   }
 }

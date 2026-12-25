@@ -213,7 +213,7 @@ const liv85 = (() => {
       spil('aarer', 'miljoe', 1, 1, 0, 'aarer', true);
     else stop((s, k) => k === 'aarer');
   }
-  function indstil() {
+  function indstil(forside = false) {
     function felt(id, navn) {
       return `<label>${navn}<input aria-label="${navn}" type="range" min="0" max="100" data-lyd="${id}" value="${valg[id]}"><output>${valg[id]} %</output></label>`;
     }
@@ -224,11 +224,11 @@ const liv85 = (() => {
       'Lyd og bevægelse',
       `<div id="lyd85">
     ${knap('til', 'Spillyd')}${knap('ro', 'Reduceret bevægelse')}
-    ${felt('miljoe', 'Vind og vand')}${felt('effekt', 'Arbejde og kamp')}${felt('varsel', 'Varsler')}${lydklip.raad ? felt('tale', 'Rådgiver') : ''}
+    ${felt('miljoe', 'Vind og vand')}${felt('effekt', 'Arbejde og kamp')}${felt('varsel', 'Varsler')}${lydklip.raad ? felt('tale', forside ? 'Fortæller og rådgiver' : 'Rådgiver') : ''}
     <p>${fejl ? 'Nogle lyde er utilgængelige i denne browser. ' : ''}Du kan altid læse alle varsler. Dine valg gælder på denne enhed.</p></div>`,
       [
         ['Prøv hornet', null],
-        ['Tilbage til spillet', null, '', 'guld'],
+        [forside ? 'Tilbage' : 'Tilbage til spillet', null, '', 'guld'],
       ],
     );
     const test = el('indhold').querySelector('.svar button');
@@ -283,6 +283,9 @@ const liv85 = (() => {
     slag,
     ramme,
     indstil,
+    get valg() {
+      return { ...valg };
+    },
     raad,
     get ro() {
       return valg.ro;

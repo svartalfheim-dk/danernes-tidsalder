@@ -5,7 +5,7 @@ description: Forsvar Kolding og Fredericia, følg rivalernes egne landsbyer og l
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-1541f48d73dbac1e2c64e765
     resource: repo://kontrol/striden-om-lillebaelt.md
@@ -23,13 +23,17 @@ sources:
     resource: repo://riget/src/vad/slag.rs
   - id: openwiki-source-cbcd89da76e0d0d98da5f2d9
     resource: repo://riget/striden-om-lillebaelt.md
+  - id: openwiki-source-3b6996f10860654620ae20e7
+    resource: repo://riget/vejen-til-kronen.md
   - id: openwiki-source-fe37b3b26e9e2f002b2a1b6a
     resource: repo://riget/web/fyn.js
   - id: openwiki-source-090e129016a8c56e388a6104
     resource: repo://riget/web/liv.js
   - id: openwiki-source-a39194e454da6bb75446c035
     resource: repo://riget/web/rivaler.js
-generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
+  - id: openwiki-source-3299a711bc20b346ccc38eec
+    resource: repo://riget/web/start.js
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Striden om Lillebælt
@@ -38,7 +42,9 @@ generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 
 **M8.5 · [Et levende Danmark](et-levende-danmark.md)** tilføjer blandt andet dansk rådgiver, horn og animeret forsvar. Hele riget spiser hvert minut. Brug **Menu → Lyd og bevægelse** i kampagnen.
 
-Vælg **Striden om Lillebælt** i `Danernes-Tidsalder.html` i bredformat. Du har Kolding og Fredericia. Tag også Jelling og Middelfart inden en spiltime. Du taber, hvis begge startbyer går tabt. Asger og Sigrid er opdigtede høvdinge. Byerne, den fælles slagmark og priserne er valgt til spillet. De historiske opslag på kortet skal læses særskilt.
+Vælg **Spil nu** på [startskærmen](vejen-til-kronen.md) i `Danernes-Tidsalder.html` i bredformat. **Lær at spille** åbner øvelser. Har du en gyldig lokal gemning af Lillebælt, er **Fortsæt** det første valg og åbner den på pause.
+
+Du har Kolding og Fredericia. Tag også Jelling og Middelfart inden en spiltime. Du taber, hvis begge startbyer går tabt. Asger og Sigrid er opdigtede høvdinge. Byerne, den fælles slagmark og priserne er valgt til spillet. De historiske opslag på kortet skal læses særskilt.
 
 ## Hvor kommer hæren fra?
 

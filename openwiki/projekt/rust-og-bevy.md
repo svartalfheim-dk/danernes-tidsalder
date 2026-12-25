@@ -5,7 +5,7 @@ description: Rust og Bevy er valgt til Danernes Tidsalder. Følg et kampsekund f
 tags: [architecture, rust, bevy, ecs, gdd, pdd, simulation]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T20:48:17.143Z
+    at: 2026-12-25T12:38:32.945Z
 sources:
   - id: openwiki-source-cd3209a93a43cf59d2b537ed
     resource: repo://gdd.json
@@ -43,7 +43,7 @@ sources:
     resource: repo://spil/src/lib.rs
   - id: openwiki-source-7e87321742e5f6dc69415cde
     resource: repo://spil/src/main.rs
-generated: { by: "codex", at: "2026-12-24T20:48:17.143Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Rust og Bevy
@@ -54,7 +54,7 @@ generated: { by: "codex", at: "2026-12-24T20:48:17.143Z" }
 
 ## Motorvalg og afgrænsning
 
-[Mikkel valgte Rust og Bevy den 24. december 2026](../../kilder/teknologivalg.md#mikkels-beslutning). I GDD har [spørgsmålet om motorvalg][valg] status `resolved` og henviser til `decision.platform-bevy-kroenike-art`. [Prototypens tidligere muligheder](../spil/prototype.md#teknologi-og-tone) er bevaret i [det oprindelige oplæg](../spil/vision.md).
+[Mikkel valgte Rust og Bevy den 24. december 2026](../../kilder/teknologivalg.md#mikkels-beslutning). I GDD har [spørgsmålet om motorvalg][valg] status `resolved` og henviser til `decision.platform-bevy-kroenike-art-m86`. [Prototypens tidligere muligheder](../spil/prototype.md#teknologi-og-tone) er bevaret i [det oprindelige oplæg](../spil/vision.md).
 
 Valget afgør, hvad vi bygger kernen i. Første udgivelsesplatform, et eventuelt særskilt værktøj som Rune til brugerfladen og den endelige motorversion kan afgøres senere. [PDD-prøven](../../pdd/bevy/Cargo.toml) bruger Bevy ECS 0.20.1. Kampens 111 handlinger, 254 spilscenarier og 353 faste facit er uændrede.
 

@@ -204,6 +204,9 @@
     {"id":"edge.game","from":"action.first-action","relation":"owned_by","to":"component.game"}
   ],
   "sources": {
+    "source.opening": {"role": "design", "title": "Vejen til kronen · Spilstart", "uri": "regler/vejen-til-kronen.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "94dbc77bbea2f305c29c5d6a3aee397fab9082409c995d6c2568b259048e8935"}},
+    "source.opening-brief": {"role": "input", "title": "Vejen til kronen", "uri": "kilder/spilstart.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "fe6c077d0a1dcf316a3117da690103cc9c1d50390f11e53cb0665015002256b8"}},
+    "source.audio": {"role": "design", "title": "Audio Bible for Danernes Tidsalder", "uri": "regler/audio-bible.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "edf0a14cc988b8ea283861608e49510bd660f968288e87bcd18ecb967b85bd3d"}},
     "source.brief": {
       "role": "input",
       "title": "Projektstart",
@@ -564,7 +567,7 @@
       "format": "text/markdown",
       "normative": true,
       "revision": {
-        "sha256": "45636ebadc2817de9c4992814fc8acf74ef80630bd32f7ace7ff4acc16061c48"
+        "sha256": "7b36b32e281b10be7e83b6a4de6b5e3f6a8d32e55f06aff58a58d0e96579bb01"
       }
     },
     "source.art-sketch": {
@@ -593,7 +596,7 @@
       ],
       "status": "resolved",
       "resolution": {
-        "decision": "decision.art-v1"
+        "decision": "decision.art-v1-m86"
       }
     },
     "question.chronicle": {
@@ -606,14 +609,15 @@
       ],
       "status": "resolved",
       "resolution": {
-        "decision": "decision.chronicle-v1-art"
+        "decision": "decision.chronicle-v1-art-m86"
       }
     },
     "question.first-action": {
       "statement": "Hvad skal spilleren kunne gøre først i Danernes Tidsalder, og hvilken forskel skal spilleren kunne se bagefter?",
       "targets": ["action.first-action"],
       "blocks": ["implementation","acceptance"],
-      "status": "open"
+      "status": "resolved",
+      "resolution": {"decision":"decision.first-action-m86"}
     },
     "question.roster": {
       "statement": "Hvilke fire af de ti herskere skal være med i den første prøve, og hvordan skelner vi deres spillestil?",
@@ -626,7 +630,7 @@
       "targets": ["component.game"],
       "blocks": ["acceptance"],
       "status": "resolved",
-      "resolution": {"decision":"decision.platform-bevy-kroenike-art"}
+      "resolution": {"decision":"decision.platform-bevy-kroenike-art-m86"}
     },
     "question.map": {
       "statement": "Hvilke byer, ruter, kystlinjer og afstande skal med på det første kort?",
@@ -691,6 +695,8 @@
     "gdd/spilformer.json",
     "gdd/bevy.json",
     "gdd/kroenike.json",
-    "gdd/grafik.json"
+    "gdd/grafik.json",
+    "udvikling/m85/lyd.json",
+    "gdd/spilstart.json"
   ]
 }

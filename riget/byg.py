@@ -57,10 +57,17 @@ def byg(maal, offline, bindgen):
                         "--out-dir", d, wasm], check=True)
         html = (WEB / "spil.html").read_text(encoding="utf-8")
         html = html.replace("@@CSS@@", "\n".join((WEB / sti).read_text(encoding="utf-8")
-                                                 for sti in ("spil.css", "magt.css", "krone.css", "vad.css", "fyn.css", "rivaler.css", "liv.css")))
+                                                 for sti in ("spil.css", "magt.css", "krone.css", "vad.css", "fyn.css", "rivaler.css", "liv.css", "start.css")))
+        intro = ROD / "intro"
+        html = html.replace("@@baelte@@", kod(intro / "baeltet.webp"))
+        html = html.replace("@@cinzel@@", kod(intro / "cinzel.woff2"))
+        html = html.replace("@@licens@@", (intro / "OFL.md").read_text())
+        html = html.replace("@@scene@@", (intro / "scene.js").read_text())
+        html = html.replace("@@stemme@@", kod(intro / "fortaeller.mp3"))
+        html = html.replace("@@kaj@@", ",".join("'" + kod(intro / f"bro{i}.webp") + "'" for i in range(9)))
         html = html.replace("@@BINDGEN@@", (d / "danmarkskort.js").read_text(encoding="utf-8"))
         html = html.replace("@@WASM@@", kod(d / "danmarkskort_bg.wasm"))
-        for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler", "liv", "figurer"):
+        for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler", "liv", "figurer", "start", "film", "oevelser"):
             html = html.replace("@@" + modul + "@@", (WEB / (modul + ".js")).read_text(encoding="utf-8"))
         lyd = ROD / "assets" / "lyd"
         klip = ["kyst", "aarer", "horn", "hug1", "hug2", "ja", "nej", "jern", "pil"]

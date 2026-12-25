@@ -1,0 +1,1373 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.ch06": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "06 · Styrker, slag og reparation",
+      "description": "Handlinger i Styrker, slag og reparation. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        }
+      ]
+    },
+    "community.ch07": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "07 · Leding, skatter og hændelser",
+      "description": "Handlinger i Leding, skatter og hændelser. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}}
+      ]
+    },
+    "action.target": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Rækkevidde og måltype",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/80"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/81"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/82"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/83"}}
+      ],
+      "description": "Angrib kun synlige fjendtlige mål af tilladt type med klar nedkøling i det lukkede afstandsinterval.",
+      "behavior": "Angrib kun synlige fjendtlige mål af tilladt type med klar nedkøling i det lukkede afstandsinterval.",
+      "contract": {
+        "input": {"distance":{"type":"integer","minimum":0},"type":{"type":"string","min_length":1}},
+        "context": {
+          "minimum": {"type":"integer","minimum":0},
+          "maximum": {"type":"integer","minimum":0},
+          "ready": {"type":"boolean"},
+          "visible": {"type":"boolean"},
+          "hostile": {"type":"boolean"},
+          "allowed": {"type":"boolean"}
+        },
+        "output": {"type":"object","properties":{"valid":{"type":"boolean"}},"required":["valid"]},
+        "errors": {},
+        "preconditions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+        "postconditions": ["Angrib kun synlige fjendtlige mål af tilladt type med klar nedkøling i det lukkede afstandsinterval."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Afstand to.","scenarios":["scenario.target.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":6,"origin":"regelbog","cases":["target.1","target.2","target.3","target.4"]}}
+    },
+    "rule.target": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Angrib kun synlige fjendtlige mål af tilladt type med klar nedkøling i det lukkede afstandsinterval.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/80"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/81"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/82"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/83"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Angrib kun synlige fjendtlige mål af tilladt type med klar nedkøling i det lukkede afstandsinterval.",
+        "blocking": true,
+        "verification": ["test_target"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_target": {
+            "kind": "test",
+            "claims": {"action.target":[0]},
+            "assumptions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+            "outside": ["Enkeltprøven dækker rækkevidde og måltype. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.target.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Klar blide mod synligt fjendtligt tårn otte væk. Affyr. Målet er lovligt.",
+      "scenario": {"category":"normal","given":"Klar blide mod synligt fjendtligt tårn otte væk.","when":"Affyr.","then":"Målet er lovligt."}
+    },
+    "scenario.target.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Klar blide mod synligt fjendtligt tårn otte væk. Ændr forsøget. Afstand to. Affyr. Ingen affyring under minimum tre.",
+      "scenario": {
+        "category": "negative",
+        "given": "Klar blide mod synligt fjendtligt tårn otte væk. Ændr forsøget. Afstand to.",
+        "when": "Affyr.",
+        "then": "Ingen affyring under minimum tre."
+      }
+    },
+    "action.damage": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Skade pr. træffer",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/84"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/85"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/86"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/87"}}
+      ],
+      "description": "Maksimum af én og angreb plus type, profil, forbedring og moralbonus minus panser og dækning efter et lovligt træf.",
+      "behavior": "Maksimum af én og angreb plus type, profil, forbedring og moralbonus minus panser og dækning efter et lovligt træf.",
+      "contract": {
+        "input": {"attack":{"type":"integer","minimum":0},"counter":{"type":"integer","minimum":0}},
+        "context": {
+          "profile": {"type":"integer","minimum":0},
+          "upgrade": {"type":"integer","minimum":0},
+          "morale": {"type":"integer","minimum":0},
+          "armor": {"type":"integer","minimum":0},
+          "cover": {"type":"integer","minimum":0}
+        },
+        "output": {"type":"object","properties":{"loss":{"type":"integer","minimum":0}},"required":["loss"]},
+        "errors": {},
+        "preconditions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+        "postconditions": ["Maksimum af én og angreb plus type, profil, forbedring og moralbonus minus panser og dækning efter et lovligt træf."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Fire i angreb uden bonus mod fem i panser.","scenarios":["scenario.damage.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":6,"origin":"regelbog","cases":["damage.1","damage.2","damage.3","damage.4"]}}
+    },
+    "rule.damage": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Maksimum af én og angreb plus type, profil, forbedring og moralbonus minus panser og dækning efter et lovligt træf.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/84"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/85"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/86"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/87"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Maksimum af én og angreb plus type, profil, forbedring og moralbonus minus panser og dækning efter et lovligt træf.",
+        "blocking": true,
+        "verification": ["test_damage"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_damage": {
+            "kind": "test",
+            "claims": {"action.damage":[0]},
+            "assumptions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+            "outside": ["Enkeltprøven dækker skade pr. træffer. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.damage.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spydmand rammer ridder med tre panser uden yderligere effekter. Beregn 4 plus 5 minus 3. Skade seks.",
+      "scenario": {"category":"normal","given":"Spydmand rammer ridder med tre panser uden yderligere effekter.","when":"Beregn 4 plus 5 minus 3.","then":"Skade seks."}
+    },
+    "scenario.damage.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spydmand rammer ridder med tre panser uden yderligere effekter. Ændr forsøget. Fire i angreb uden bonus mod fem i panser. Beregn 4 plus 5 minus 3. Skade én.",
+      "scenario": {
+        "category": "negative",
+        "given": "Spydmand rammer ridder med tre panser uden yderligere effekter. Ændr forsøget. Fire i angreb uden bonus mod fem i panser.",
+        "when": "Beregn 4 plus 5 minus 3.",
+        "then": "Skade én."
+      }
+    },
+    "action.volley": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Samtidig skade og dødsfald",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/88"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/89"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/90"}}
+      ],
+      "description": "Summér besluttede træffere fra samme øjeblik før fjernelse. Et mål dør ved nul liv og kan kun fjernes én gang.",
+      "behavior": "Summér besluttede træffere fra samme øjeblik før fjernelse. Et mål dør ved nul liv og kan kun fjernes én gang.",
+      "contract": {
+        "input": {"hits":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {"hp":{"type":"integer","minimum":0},"alive":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"hp":{"type":"integer","minimum":0},"dead":{"type":"boolean"}},"required":["hp","dead"]},
+        "errors": {},
+        "preconditions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+        "postconditions": ["Summér besluttede træffere fra samme øjeblik før fjernelse. Et mål dør ved nul liv og kan kun fjernes én gang."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Byt deres id før samme salve.","scenarios":["scenario.volley.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.volley.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":6,"origin":"regelbog","cases":["volley.1","volley.2","volley.3"]}}
+    },
+    "rule.volley": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Summér besluttede træffere fra samme øjeblik før fjernelse. Et mål dør ved nul liv og kan kun fjernes én gang.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/88"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/89"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/90"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Summér besluttede træffere fra samme øjeblik før fjernelse. Et mål dør ved nul liv og kan kun fjernes én gang.",
+        "blocking": true,
+        "verification": ["test_volley"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_volley": {
+            "kind": "test",
+            "claims": {"action.volley":[0]},
+            "assumptions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+            "outside": ["Enkeltprøven dækker samtidig skade og dødsfald. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.volley.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To enheder med fire liv hver træffer samtidig for fire. Afslut slaget. Begge falder og begge dødsfald tælles én gang.",
+      "scenario": {
+        "category": "normal",
+        "given": "To enheder med fire liv hver træffer samtidig for fire.",
+        "when": "Afslut slaget.",
+        "then": "Begge falder og begge dødsfald tælles én gang."
+      }
+    },
+    "scenario.volley.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To enheder med fire liv hver træffer samtidig for fire. Ændr forsøget. Byt deres id før samme salve. Afslut slaget. Resultatet er stadig gensidigt tab.",
+      "scenario": {
+        "category": "negative",
+        "given": "To enheder med fire liv hver træffer samtidig for fire. Ændr forsøget. Byt deres id før samme salve.",
+        "when": "Afslut slaget.",
+        "then": "Resultatet er stadig gensidigt tab."
+      }
+    },
+    "scenario.volley.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To fjender rammer hinanden dødeligt ved t = 20. Beregn begge træffere før fjernelse. Begge dør ved 20 og ingen angriber ved 21.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "To fjender rammer hinanden dødeligt ved t = 20.",
+        "when": "Beregn begge træffere før fjernelse.",
+        "then": "Begge dør ved 20 og ingen angriber ved 21."
+      }
+    },
+    "action.repair": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Heling og reparation",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/91"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/92"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/93"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/94"}}
+      ],
+      "description": "Fem uafbrudte sekunder og én træ giver højst fem liv eller syv ved vidunderet, aldrig over maksimum.",
+      "behavior": "Fem uafbrudte sekunder og én træ giver højst fem liv eller syv ved vidunderet, aldrig over maksimum.",
+      "contract": {
+        "input": {"seconds":{"type":"integer","minimum":0}},
+        "context": {
+          "life": {"type":"integer","minimum":0},
+          "maximum": {"type":"integer","minimum":0},
+          "wood": {"type":"integer","minimum":0},
+          "safe": {"type":"boolean"},
+          "wonder": {"type":"boolean"}
+        },
+        "output": {"type":"object","properties":{"life":{"type":"integer","minimum":0},"spent":{"type":"integer","minimum":0}},"required":["life","spent"]},
+        "errors": {},
+        "preconditions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+        "postconditions": ["Fem uafbrudte sekunder og én træ giver højst fem liv eller syv ved vidunderet, aldrig over maksimum."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Ny skade efter fire sekunder.","scenarios":["scenario.repair.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":6,"origin":"regelbog","cases":["repair.1","repair.2","repair.3","repair.4"]}}
+    },
+    "rule.repair": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Fem uafbrudte sekunder og én træ giver højst fem liv eller syv ved vidunderet, aldrig over maksimum.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/91"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/92"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/93"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/94"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Fem uafbrudte sekunder og én træ giver højst fem liv eller syv ved vidunderet, aldrig over maksimum.",
+        "blocking": true,
+        "verification": ["test_repair"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_repair": {
+            "kind": "test",
+            "claims": {"action.repair":[0]},
+            "assumptions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+            "outside": ["Enkeltprøven dækker heling og reparation. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.repair.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Skib i egen havn med 12 af 14 liv og ét træ. Reparér i fem sekunder. 14 liv og ét træ brugt.",
+      "scenario": {"category":"normal","given":"Skib i egen havn med 12 af 14 liv og ét træ.","when":"Reparér i fem sekunder.","then":"14 liv og ét træ brugt."}
+    },
+    "scenario.repair.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Skib i egen havn med 12 af 14 liv og ét træ. Ændr forsøget. Ny skade efter fire sekunder. Reparér i fem sekunder. Reparationsuret nulstilles uden betaling.",
+      "scenario": {
+        "category": "negative",
+        "given": "Skib i egen havn med 12 af 14 liv og ét træ. Ændr forsøget. Ny skade efter fire sekunder.",
+        "when": "Reparér i fem sekunder.",
+        "then": "Reparationsuret nulstilles uden betaling."
+      }
+    },
+    "action.return-home": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Hjemsendelse",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/111"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/112"}}
+      ],
+      "description": "Kun levende indkaldte sendes tilbage, med samme id og uden høst før ankomst til fri gård.",
+      "behavior": "Kun levende indkaldte sendes tilbage, med samme id og uden høst før ankomst til fri gård.",
+      "contract": {
+        "input": {"people":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {
+          "alive": {"type":"array","items":{"type":"integer","minimum":0}},
+          "reserved": {"type":"array","items":{"type":"integer","minimum":0}},
+          "homeFree": {"type":"boolean"}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"returning":{"type":"array","items":{"type":"integer","minimum":0}},"restored":{"type":"integer","minimum":0}},
+          "required": ["returning","restored"]
+        },
+        "errors": {},
+        "preconditions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+        "postconditions": ["Kun levende indkaldte sendes tilbage, med samme id og uden høst før ankomst til fri gård."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Én faldt før hjemsendelsen.","scenarios":["scenario.return-home.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":7,"origin":"regelbog","cases":["return-home.1","return-home.2"]}}
+    },
+    "rule.return-home": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Kun levende indkaldte sendes tilbage, med samme id og uden høst før ankomst til fri gård.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/111"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/112"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun levende indkaldte sendes tilbage, med samme id og uden høst før ankomst til fri gård.",
+        "blocking": true,
+        "verification": ["test_return_home"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_return_home": {
+            "kind": "test",
+            "claims": {"action.return-home":[0]},
+            "assumptions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+            "outside": ["Enkeltprøven dækker hjemsendelse. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.return-home.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "De to indkaldte er i live, en gård er ledig. Hjemsend begge. Begge går hjem og ingen høst krediteres straks.",
+      "scenario": {
+        "category": "normal",
+        "given": "De to indkaldte er i live, en gård er ledig.",
+        "when": "Hjemsend begge.",
+        "then": "Begge går hjem og ingen høst krediteres straks."
+      }
+    },
+    "scenario.return-home.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "De to indkaldte er i live, en gård er ledig. Ændr forsøget. Én faldt før hjemsendelsen. Hjemsend begge. Kun én kan vende tilbage.",
+      "scenario": {
+        "category": "negative",
+        "given": "De to indkaldte er i live, en gård er ledig. Ændr forsøget. Én faldt før hjemsendelsen.",
+        "when": "Hjemsend begge.",
+        "then": "Kun én kan vende tilbage."
+      }
+    },
+    "action.tax": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Skat og uro",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/113"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/114"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/115"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/116"}}
+      ],
+      "description": "Grundindtægt fire og tillæg nul, to eller fire. Begræns uro til 0–6 efter levevilkår og kirke. Oprørsby betaler intet.",
+      "behavior": "Grundindtægt fire og tillæg nul, to eller fire. Begræns uro til 0–6 efter levevilkår og kirke. Oprørsby betaler intet.",
+      "contract": {
+        "input": {"rate":{"type":"integer","minimum":0}},
+        "context": {"unrest":{"type":"integer","minimum":0},"shortage":{"type":"boolean"},"church":{"type":"boolean"},"rebellion":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"silver":{"type":"integer","minimum":0},"unrest":{"type":"integer","minimum":0}},"required":["silver","unrest"]},
+        "errors": {},
+        "preconditions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+        "postconditions": ["Grundindtægt fire og tillæg nul, to eller fire. Begræns uro til 0–6 efter levevilkår og kirke. Oprørsby betaler intet."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Oprør er allerede aktivt.","scenarios":["scenario.tax.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":7,"origin":"regelbog","cases":["tax.1","tax.2","tax.3","tax.4"]}}
+    },
+    "rule.tax": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Grundindtægt fire og tillæg nul, to eller fire. Begræns uro til 0–6 efter levevilkår og kirke. Oprørsby betaler intet.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/113"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/114"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/115"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/116"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Grundindtægt fire og tillæg nul, to eller fire. Begræns uro til 0–6 efter levevilkår og kirke. Oprørsby betaler intet.",
+        "blocking": true,
+        "verification": ["test_tax"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_tax": {
+            "kind": "test",
+            "claims": {"action.tax":[0]},
+            "assumptions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+            "outside": ["Enkeltprøven dækker skat og uro. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.tax.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Høj skat ved to uro uden underskud eller kirke. Afregn et minut. Otte sølv og fire uro.",
+      "scenario": {"category":"normal","given":"Høj skat ved to uro uden underskud eller kirke.","when":"Afregn et minut.","then":"Otte sølv og fire uro."}
+    },
+    "scenario.tax.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Høj skat ved to uro uden underskud eller kirke. Ændr forsøget. Oprør er allerede aktivt. Afregn et minut. Ingen skatteindtægt eller grundindtægt.",
+      "scenario": {
+        "category": "negative",
+        "given": "Høj skat ved to uro uden underskud eller kirke. Ændr forsøget. Oprør er allerede aktivt.",
+        "when": "Afregn et minut.",
+        "then": "Ingen skatteindtægt eller grundindtægt."
+      }
+    },
+    "action.festival": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Fest og moral",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/117"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/118"}}
+      ],
+      "description": "Brug én øl pr. gyldig fest. Træk to uro, giv én lokal moral i 30 sekunder og spærring i 60.",
+      "behavior": "Brug én øl pr. gyldig fest. Træk to uro, giv én lokal moral i 30 sekunder og spærring i 60.",
+      "contract": {
+        "input": {"time":{"type":"integer","minimum":0}},
+        "context": {"beer":{"type":"integer","minimum":0},"cooldown":{"type":"integer","minimum":0},"unrest":{"type":"integer","minimum":0},"activeFlag":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"beer":{"type":"integer","minimum":0},"unrest":{"type":"integer","minimum":0},"morale":{"type":"integer","minimum":0}},
+          "required": ["beer","unrest","morale"]
+        },
+        "errors": {},
+        "preconditions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+        "postconditions": ["Brug én øl pr. gyldig fest. Træk to uro, giv én lokal moral i 30 sekunder og spærring i 60."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Sidste fest ligger 59 sekunder tilbage.","scenarios":["scenario.festival.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":7,"origin":"regelbog","cases":["festival.1","festival.2"]}}
+    },
+    "rule.festival": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Brug én øl pr. gyldig fest. Træk to uro, giv én lokal moral i 30 sekunder og spærring i 60.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/117"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/118"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Brug én øl pr. gyldig fest. Træk to uro, giv én lokal moral i 30 sekunder og spærring i 60.",
+        "blocking": true,
+        "verification": ["test_festival"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_festival": {
+            "kind": "test",
+            "claims": {"action.festival":[0]},
+            "assumptions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+            "outside": ["Enkeltprøven dækker fest og moral. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.festival.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Én øl, én uro, Dannebrog aktivt og fri fest. Hold fest. Nul øl, nul uro, moral otte.",
+      "scenario": {"category":"normal","given":"Én øl, én uro, Dannebrog aktivt og fri fest.","when":"Hold fest.","then":"Nul øl, nul uro, moral otte."}
+    },
+    "scenario.festival.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Én øl, én uro, Dannebrog aktivt og fri fest. Ændr forsøget. Sidste fest ligger 59 sekunder tilbage. Hold fest. Afvis og behold øllet.",
+      "scenario": {
+        "category": "negative",
+        "given": "Én øl, én uro, Dannebrog aktivt og fri fest. Ændr forsøget. Sidste fest ligger 59 sekunder tilbage.",
+        "when": "Hold fest.",
+        "then": "Afvis og behold øllet."
+      }
+    },
+    "action.rebels": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Oprørsvarsel",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/119"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/120"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/121"}}
+      ],
+      "description": "Ved høj skat og mindst fire uro i 30 sekunder kan præcis to oprørere opstå. Et brud afbryder uret.",
+      "behavior": "Ved høj skat og mindst fire uro i 30 sekunder kan præcis to oprørere opstå. Et brud afbryder uret.",
+      "contract": {
+        "input": {"elapsed":{"type":"integer","minimum":0}},
+        "context": {"rate":{"type":"integer","minimum":0},"unrest":{"type":"integer","minimum":0},"active":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"warning":{"type":"boolean"},"spawned":{"type":"integer","minimum":0}},"required":["warning","spawned"]},
+        "errors": {},
+        "preconditions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+        "postconditions": ["Ved høj skat og mindst fire uro i 30 sekunder kan præcis to oprørere opstå. Et brud afbryder uret."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Uro er faldet til tre i sidste trin.","scenarios":["scenario.rebels.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":7,"origin":"regelbog","cases":["rebels.1","rebels.2","rebels.3"]}}
+    },
+    "rule.rebels": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ved høj skat og mindst fire uro i 30 sekunder kan præcis to oprørere opstå. Et brud afbryder uret.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/119"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/120"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/121"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ved høj skat og mindst fire uro i 30 sekunder kan præcis to oprørere opstå. Et brud afbryder uret.",
+        "blocking": true,
+        "verification": ["test_rebels"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_rebels": {
+            "kind": "test",
+            "claims": {"action.rebels":[0]},
+            "assumptions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+            "outside": ["Enkeltprøven dækker oprørsvarsel. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.rebels.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et gyldigt varsel når 30 ved høj skat og fire uro. Afgør oprøret. To oprørere og ophørt varsel.",
+      "scenario": {"category":"normal","given":"Et gyldigt varsel når 30 ved høj skat og fire uro.","when":"Afgør oprøret.","then":"To oprørere og ophørt varsel."}
+    },
+    "scenario.rebels.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et gyldigt varsel når 30 ved høj skat og fire uro. Ændr forsøget. Uro er faldet til tre i sidste trin. Afgør oprøret. Intet oprør og intet opsparet varsel.",
+      "scenario": {
+        "category": "negative",
+        "given": "Et gyldigt varsel når 30 ved høj skat og fire uro. Ændr forsøget. Uro er faldet til tre i sidste trin.",
+        "when": "Afgør oprøret.",
+        "then": "Intet oprør og intet opsparet varsel."
+      }
+    },
+    "action.season": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Frost og redning",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/122"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/123"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/124"}}
+      ],
+      "description": "Isen bærer kun på den udpegede strækning i intervallet 500 til før 580 pr. 600 sekunder. Ved skift vælges nærmeste bred.",
+      "behavior": "Isen bærer kun på den udpegede strækning i intervallet 500 til før 580 pr. 600 sekunder. Ved skift vælges nærmeste bred.",
+      "contract": {
+        "input": {"time":{"type":"integer","minimum":0},"crossing":{"type":"string","min_length":1}},
+        "context": {"eligible":{"type":"boolean"},"position":{"type":"integer","minimum":0},"length":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"open":{"type":"boolean"},"evacuated":{"type":"boolean"}},"required":["open","evacuated"]},
+        "errors": {},
+        "preconditions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+        "postconditions": ["Isen bærer kun på den udpegede strækning i intervallet 500 til før 580 pr. 600 sekunder. Ved skift vælges nærmeste bred."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Intervallet begynder nu ved 580.","scenarios":["scenario.season.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":7,"origin":"regelbog","cases":["season.1","season.2","season.3"]}}
+    },
+    "rule.season": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Isen bærer kun på den udpegede strækning i intervallet 500 til før 580 pr. 600 sekunder. Ved skift vælges nærmeste bred.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/122"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/123"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/124"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Isen bærer kun på den udpegede strækning i intervallet 500 til før 580 pr. 600 sekunder. Ved skift vælges nærmeste bred.",
+        "blocking": true,
+        "verification": ["test_season"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_season": {
+            "kind": "test",
+            "claims": {"action.season":[0]},
+            "assumptions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+            "outside": ["Enkeltprøven dækker frost og redning. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.season.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fodfolk er midt på Lillebælt ved 579. Kontrollér vejens underlag. Isen bærer.",
+      "scenario": {"category":"normal","given":"Fodfolk er midt på Lillebælt ved 579.","when":"Kontrollér vejens underlag.","then":"Isen bærer."}
+    },
+    "scenario.season.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fodfolk er midt på Lillebælt ved 579. Ændr forsøget. Intervallet begynder nu ved 580. Kontrollér vejens underlag. Isen er lukket og midtergruppen reddes til udgangsbredden.",
+      "scenario": {
+        "category": "negative",
+        "given": "Fodfolk er midt på Lillebælt ved 579. Ændr forsøget. Intervallet begynder nu ved 580.",
+        "when": "Kontrollér vejens underlag.",
+        "then": "Isen er lukket og midtergruppen reddes til udgangsbredden."
+      }
+    },
+    "action.expedition": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Udrejse og hjemkomst",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/125"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/126"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/127"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/128"}}
+      ],
+      "description": "Ét aktivt togt pr. rige. Normalt 90 sekunder, med Trelleborg 70. Vent på egen havn. Betal kun ved første hjemkomst.",
+      "behavior": "Ét aktivt togt pr. rige. Normalt 90 sekunder, med Trelleborg 70. Vent på egen havn. Betal kun ved første hjemkomst.",
+      "contract": {
+        "input": {"elapsed":{"type":"integer","minimum":0}},
+        "context": {
+          "available": {"type":"boolean"},
+          "port": {"type":"boolean"},
+          "monument": {"type":"boolean"},
+          "age": {"type":"integer","minimum":0},
+          "settled": {"type":"boolean"}
+        },
+        "output": {"type":"object","properties":{"away":{"type":"boolean"},"credit":{"type":"integer","minimum":0}},"required":["away","credit"]},
+        "errors": {},
+        "preconditions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+        "postconditions": ["Ét aktivt togt pr. rige. Normalt 90 sekunder, med Trelleborg 70. Vent på egen havn. Betal kun ved første hjemkomst."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Ingen egen havn er åben.","scenarios":["scenario.expedition.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.expedition.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":7,"origin":"regelbog","cases":["expedition.1","expedition.2","expedition.3","expedition.4"]}}
+    },
+    "rule.expedition": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ét aktivt togt pr. rige. Normalt 90 sekunder, med Trelleborg 70. Vent på egen havn. Betal kun ved første hjemkomst.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/125"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/126"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/127"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/128"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ét aktivt togt pr. rige. Normalt 90 sekunder, med Trelleborg 70. Vent på egen havn. Betal kun ved første hjemkomst.",
+        "blocking": true,
+        "verification": ["test_expedition"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_expedition": {
+            "kind": "test",
+            "claims": {"action.expedition":[0]},
+            "assumptions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+            "outside": ["Enkeltprøven dækker udrejse og hjemkomst. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.expedition.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et almindeligt togt har været væk i 90 sekunder og en havn er åben. Gennemfør retur. Tolv sølv til en almindelig profil og skibet tilbage.",
+      "scenario": {
+        "category": "normal",
+        "given": "Et almindeligt togt har været væk i 90 sekunder og en havn er åben.",
+        "when": "Gennemfør retur.",
+        "then": "Tolv sølv til en almindelig profil og skibet tilbage."
+      }
+    },
+    "scenario.expedition.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et almindeligt togt har været væk i 90 sekunder og en havn er åben. Ændr forsøget. Ingen egen havn er åben. Gennemfør retur. Skibet venter, nul sølv.",
+      "scenario": {
+        "category": "negative",
+        "given": "Et almindeligt togt har været væk i 90 sekunder og en havn er åben. Ændr forsøget. Ingen egen havn er åben.",
+        "when": "Gennemfør retur.",
+        "then": "Skibet venter, nul sølv."
+      }
+    },
+    "action.banner": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Dannebrogs udløsning",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/129"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/130"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/131"}}
+      ],
+      "description": "Ét generobret hjemsted efter 300 kan udløse 30 sekunder fra næste interval én gang i en tilladt kampagne.",
+      "behavior": "Ét generobret hjemsted efter 300 kan udløse 30 sekunder fra næste interval én gang i en tilladt kampagne.",
+      "contract": {
+        "input": {"time":{"type":"integer","minimum":0},"retaken":{"type":"boolean"}},
+        "context": {"enabled":{"type":"boolean"},"already":{"type":"boolean"},"home":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"start":{"type":"boolean"},"duration":{"type":"integer","minimum":0}},"required":["start","duration"]},
+        "errors": {},
+        "preconditions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+        "postconditions": ["Ét generobret hjemsted efter 300 kan udløse 30 sekunder fra næste interval én gang i en tilladt kampagne."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.banner.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Den er allerede udløst tidligere.","scenarios":["scenario.banner.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":7,"origin":"regelbog","cases":["banner.1","banner.2","banner.3"]}}
+    },
+    "rule.banner": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ét generobret hjemsted efter 300 kan udløse 30 sekunder fra næste interval én gang i en tilladt kampagne.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/129"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/130"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/131"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ét generobret hjemsted efter 300 kan udløse 30 sekunder fra næste interval én gang i en tilladt kampagne.",
+        "blocking": true,
+        "verification": ["test_banner"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_banner": {
+            "kind": "test",
+            "claims": {"action.banner":[0]},
+            "assumptions": ["Hændelser evalueres i simuleret tid og med den aktuelle spillers eller bys historik."],
+            "outside": ["Enkeltprøven dækker dannebrogs udløsning. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.banner.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En aktiveret kampagne ved 301, tabt startby vindes tilbage første gang. Vurdér begivenheden. En enkelt virkning i 30 sekunder.",
+      "scenario": {
+        "category": "normal",
+        "given": "En aktiveret kampagne ved 301, tabt startby vindes tilbage første gang.",
+        "when": "Vurdér begivenheden.",
+        "then": "En enkelt virkning i 30 sekunder."
+      }
+    },
+    "scenario.banner.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En aktiveret kampagne ved 301, tabt startby vindes tilbage første gang. Ændr forsøget. Den er allerede udløst tidligere. Vurdér begivenheden. Ingen ny bonus.",
+      "scenario": {
+        "category": "negative",
+        "given": "En aktiveret kampagne ved 301, tabt startby vindes tilbage første gang. Ændr forsøget. Den er allerede udløst tidligere.",
+        "when": "Vurdér begivenheden.",
+        "then": "Ingen ny bonus."
+      }
+    },
+    "action.cooldown": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Nedkøling og første slag",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/95"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/96"}}
+      ],
+      "description": "Første slag efter aktivering er klart. Efterfølgende slag kræver hele våbnets interval. Et nyt mål nulstiller ikke uret.",
+      "behavior": "Første slag efter aktivering er klart. Efterfølgende slag kræver hele våbnets interval. Et nyt mål nulstiller ikke uret.",
+      "contract": {
+        "input": {"now":{"type":"integer","minimum":0}},
+        "context": {"last":{"type":"integer","minimum":0},"period":{"type":"integer","minimum":0},"justSpawned":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"ready":{"type":"boolean"}},"required":["ready"]},
+        "errors": {},
+        "preconditions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+        "postconditions": ["Første slag efter aktivering er klart. Efterfølgende slag kræver hele våbnets interval. Et nyt mål nulstiller ikke uret."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Nyt mål ved otte.","scenarios":["scenario.cooldown.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":6,"origin":"regelbog","cases":["cooldown.1","cooldown.2"]}}
+    },
+    "rule.cooldown": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Første slag efter aktivering er klart. Efterfølgende slag kræver hele våbnets interval. Et nyt mål nulstiller ikke uret.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/95"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/96"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Første slag efter aktivering er klart. Efterfølgende slag kræver hele våbnets interval. Et nyt mål nulstiller ikke uret.",
+        "blocking": true,
+        "verification": ["test_cooldown"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_cooldown": {
+            "kind": "test",
+            "claims": {"action.cooldown":[0]},
+            "assumptions": ["Brug værdierne i kapitel 06 og samme frosne kampbillede for alle deltagere i en salve."],
+            "outside": ["Enkeltprøven dækker nedkøling og første slag. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.cooldown.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et skud afgives ved syv med interval to. Kontrollér ved ni. Tillad nyt skud.",
+      "scenario": {"category":"normal","given":"Et skud afgives ved syv med interval to.","when":"Kontrollér ved ni.","then":"Tillad nyt skud."}
+    },
+    "scenario.cooldown.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et skud afgives ved syv med interval to. Ændr forsøget. Nyt mål ved otte. Kontrollér ved ni. Intet nyt skud endnu.",
+      "scenario": {
+        "category": "negative",
+        "given": "Et skud afgives ved syv med interval to. Ændr forsøget. Nyt mål ved otte.",
+        "when": "Kontrollér ved ni.",
+        "then": "Intet nyt skud endnu."
+      }
+    },
+    "entity.person": {
+      "kind": "entity",
+      "label": "Person i felten",
+      "description": "Person i felten. Beregn næste tilstand efter den angivne fase i kapitel 01.",
+      "fields": {
+        "id": {"type":"integer","minimum":0},
+        "owner": {"type":"integer","minimum":0},
+        "kind": {"type":"string","min_length":1},
+        "life": {"type":"integer","minimum":0},
+        "place": {"type":"integer","minimum":0},
+        "remaining": {"type":"integer","minimum":0},
+        "cooldown": {"type":"integer","minimum":0},
+        "aboard": {"type":"boolean"}
+      },
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 06 · Styrker, slag og reparation"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        }
+      ],
+      "maturity": "specified"
+    }
+  },
+  "edges": [
+    {"id":"edge.action.levy.member_of.community.ch07","from":"action.levy","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.ice.member_of.community.ch07","from":"action.ice","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.raid.member_of.community.ch07","from":"action.raid","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.revolt.member_of.community.ch07","from":"action.revolt","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.dannebrog.member_of.community.ch07","from":"action.dannebrog","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.target.owned_by.component.world","from":"action.target","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.target.member_of.community.ch06","from":"action.target","relation":"member_of","to":"community.ch06"},
+    {"id":"edge.action.target.depends_on.action.visibility","from":"action.target","relation":"depends_on","to":"action.visibility"},
+    {"id":"edge.rule.target.constrains.action.target","from":"rule.target","relation":"constrains","to":"action.target"},
+    {"id":"edge.scenario.target.normal.exercises.action.target","from":"scenario.target.normal","relation":"exercises","to":"action.target"},
+    {"id":"edge.scenario.target.normal.verifies.rule.target","from":"scenario.target.normal","relation":"verifies","to":"rule.target"},
+    {"id":"edge.scenario.target.control.exercises.action.target","from":"scenario.target.control","relation":"exercises","to":"action.target"},
+    {"id":"edge.scenario.target.control.verifies.rule.target","from":"scenario.target.control","relation":"verifies","to":"rule.target"},
+    {"id":"edge.action.damage.owned_by.component.world","from":"action.damage","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.damage.member_of.community.ch06","from":"action.damage","relation":"member_of","to":"community.ch06"},
+    {"id":"edge.action.damage.depends_on.action.target","from":"action.damage","relation":"depends_on","to":"action.target"},
+    {"id":"edge.action.damage.depends_on.action.upgrade","from":"action.damage","relation":"depends_on","to":"action.upgrade"},
+    {"id":"edge.action.damage.depends_on.action.dannebrog","from":"action.damage","relation":"depends_on","to":"action.dannebrog"},
+    {"id":"edge.rule.damage.constrains.action.damage","from":"rule.damage","relation":"constrains","to":"action.damage"},
+    {"id":"edge.scenario.damage.normal.exercises.action.damage","from":"scenario.damage.normal","relation":"exercises","to":"action.damage"},
+    {"id":"edge.scenario.damage.normal.verifies.rule.damage","from":"scenario.damage.normal","relation":"verifies","to":"rule.damage"},
+    {"id":"edge.scenario.damage.control.exercises.action.damage","from":"scenario.damage.control","relation":"exercises","to":"action.damage"},
+    {"id":"edge.scenario.damage.control.verifies.rule.damage","from":"scenario.damage.control","relation":"verifies","to":"rule.damage"},
+    {"id":"edge.action.volley.owned_by.component.world","from":"action.volley","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.volley.member_of.community.ch06","from":"action.volley","relation":"member_of","to":"community.ch06"},
+    {"id":"edge.action.volley.depends_on.action.damage","from":"action.volley","relation":"depends_on","to":"action.damage"},
+    {"id":"edge.rule.volley.constrains.action.volley","from":"rule.volley","relation":"constrains","to":"action.volley"},
+    {"id":"edge.scenario.volley.normal.exercises.action.volley","from":"scenario.volley.normal","relation":"exercises","to":"action.volley"},
+    {"id":"edge.scenario.volley.normal.verifies.rule.volley","from":"scenario.volley.normal","relation":"verifies","to":"rule.volley"},
+    {"id":"edge.scenario.volley.control.exercises.action.volley","from":"scenario.volley.control","relation":"exercises","to":"action.volley"},
+    {"id":"edge.scenario.volley.control.verifies.rule.volley","from":"scenario.volley.control","relation":"verifies","to":"rule.volley"},
+    {"id":"edge.scenario.volley.simultaneous.exercises.action.volley","from":"scenario.volley.simultaneous","relation":"exercises","to":"action.volley"},
+    {"id":"edge.scenario.volley.simultaneous.verifies.rule.volley","from":"scenario.volley.simultaneous","relation":"verifies","to":"rule.volley"},
+    {"id":"edge.action.repair.owned_by.component.world","from":"action.repair","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.repair.member_of.community.ch06","from":"action.repair","relation":"member_of","to":"community.ch06"},
+    {"id":"edge.action.repair.depends_on.action.volley","from":"action.repair","relation":"depends_on","to":"action.volley"},
+    {"id":"edge.rule.repair.constrains.action.repair","from":"rule.repair","relation":"constrains","to":"action.repair"},
+    {"id":"edge.scenario.repair.normal.exercises.action.repair","from":"scenario.repair.normal","relation":"exercises","to":"action.repair"},
+    {"id":"edge.scenario.repair.normal.verifies.rule.repair","from":"scenario.repair.normal","relation":"verifies","to":"rule.repair"},
+    {"id":"edge.scenario.repair.control.exercises.action.repair","from":"scenario.repair.control","relation":"exercises","to":"action.repair"},
+    {"id":"edge.scenario.repair.control.verifies.rule.repair","from":"scenario.repair.control","relation":"verifies","to":"rule.repair"},
+    {"id":"edge.action.return-home.owned_by.component.economy","from":"action.return-home","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.return-home.member_of.community.ch07","from":"action.return-home","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.return-home.depends_on.action.levy","from":"action.return-home","relation":"depends_on","to":"action.levy"},
+    {"id":"edge.rule.return-home.constrains.action.return-home","from":"rule.return-home","relation":"constrains","to":"action.return-home"},
+    {
+      "id": "edge.scenario.return-home.normal.exercises.action.return-home",
+      "from": "scenario.return-home.normal",
+      "relation": "exercises",
+      "to": "action.return-home"
+    },
+    {"id":"edge.scenario.return-home.normal.verifies.rule.return-home","from":"scenario.return-home.normal","relation":"verifies","to":"rule.return-home"},
+    {
+      "id": "edge.scenario.return-home.control.exercises.action.return-home",
+      "from": "scenario.return-home.control",
+      "relation": "exercises",
+      "to": "action.return-home"
+    },
+    {"id":"edge.scenario.return-home.control.verifies.rule.return-home","from":"scenario.return-home.control","relation":"verifies","to":"rule.return-home"},
+    {"id":"edge.action.tax.owned_by.component.economy","from":"action.tax","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.tax.member_of.community.ch07","from":"action.tax","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.tax.depends_on.action.upkeep","from":"action.tax","relation":"depends_on","to":"action.upkeep"},
+    {"id":"edge.rule.tax.constrains.action.tax","from":"rule.tax","relation":"constrains","to":"action.tax"},
+    {"id":"edge.scenario.tax.normal.exercises.action.tax","from":"scenario.tax.normal","relation":"exercises","to":"action.tax"},
+    {"id":"edge.scenario.tax.normal.verifies.rule.tax","from":"scenario.tax.normal","relation":"verifies","to":"rule.tax"},
+    {"id":"edge.scenario.tax.control.exercises.action.tax","from":"scenario.tax.control","relation":"exercises","to":"action.tax"},
+    {"id":"edge.scenario.tax.control.verifies.rule.tax","from":"scenario.tax.control","relation":"verifies","to":"rule.tax"},
+    {"id":"edge.action.festival.owned_by.component.economy","from":"action.festival","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.festival.member_of.community.ch07","from":"action.festival","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.festival.depends_on.action.dannebrog","from":"action.festival","relation":"depends_on","to":"action.dannebrog"},
+    {"id":"edge.rule.festival.constrains.action.festival","from":"rule.festival","relation":"constrains","to":"action.festival"},
+    {"id":"edge.scenario.festival.normal.exercises.action.festival","from":"scenario.festival.normal","relation":"exercises","to":"action.festival"},
+    {"id":"edge.scenario.festival.normal.verifies.rule.festival","from":"scenario.festival.normal","relation":"verifies","to":"rule.festival"},
+    {"id":"edge.scenario.festival.control.exercises.action.festival","from":"scenario.festival.control","relation":"exercises","to":"action.festival"},
+    {"id":"edge.scenario.festival.control.verifies.rule.festival","from":"scenario.festival.control","relation":"verifies","to":"rule.festival"},
+    {"id":"edge.action.rebels.owned_by.component.game","from":"action.rebels","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.rebels.member_of.community.ch07","from":"action.rebels","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.rebels.depends_on.action.tax","from":"action.rebels","relation":"depends_on","to":"action.tax"},
+    {"id":"edge.action.rebels.depends_on.action.revolt","from":"action.rebels","relation":"depends_on","to":"action.revolt"},
+    {"id":"edge.rule.rebels.constrains.action.rebels","from":"rule.rebels","relation":"constrains","to":"action.rebels"},
+    {"id":"edge.scenario.rebels.normal.exercises.action.rebels","from":"scenario.rebels.normal","relation":"exercises","to":"action.rebels"},
+    {"id":"edge.scenario.rebels.normal.verifies.rule.rebels","from":"scenario.rebels.normal","relation":"verifies","to":"rule.rebels"},
+    {"id":"edge.scenario.rebels.control.exercises.action.rebels","from":"scenario.rebels.control","relation":"exercises","to":"action.rebels"},
+    {"id":"edge.scenario.rebels.control.verifies.rule.rebels","from":"scenario.rebels.control","relation":"verifies","to":"rule.rebels"},
+    {"id":"edge.action.season.owned_by.component.world","from":"action.season","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.season.member_of.community.ch07","from":"action.season","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.season.depends_on.action.ice","from":"action.season","relation":"depends_on","to":"action.ice"},
+    {"id":"edge.rule.season.constrains.action.season","from":"rule.season","relation":"constrains","to":"action.season"},
+    {"id":"edge.scenario.season.normal.exercises.action.season","from":"scenario.season.normal","relation":"exercises","to":"action.season"},
+    {"id":"edge.scenario.season.normal.verifies.rule.season","from":"scenario.season.normal","relation":"verifies","to":"rule.season"},
+    {"id":"edge.scenario.season.control.exercises.action.season","from":"scenario.season.control","relation":"exercises","to":"action.season"},
+    {"id":"edge.scenario.season.control.verifies.rule.season","from":"scenario.season.control","relation":"verifies","to":"rule.season"},
+    {"id":"edge.action.expedition.owned_by.component.game","from":"action.expedition","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.expedition.member_of.community.ch07","from":"action.expedition","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.expedition.depends_on.action.raid","from":"action.expedition","relation":"depends_on","to":"action.raid"},
+    {"id":"edge.rule.expedition.constrains.action.expedition","from":"rule.expedition","relation":"constrains","to":"action.expedition"},
+    {"id":"edge.scenario.expedition.normal.exercises.action.expedition","from":"scenario.expedition.normal","relation":"exercises","to":"action.expedition"},
+    {"id":"edge.scenario.expedition.normal.verifies.rule.expedition","from":"scenario.expedition.normal","relation":"verifies","to":"rule.expedition"},
+    {
+      "id": "edge.scenario.expedition.control.exercises.action.expedition",
+      "from": "scenario.expedition.control",
+      "relation": "exercises",
+      "to": "action.expedition"
+    },
+    {"id":"edge.scenario.expedition.control.verifies.rule.expedition","from":"scenario.expedition.control","relation":"verifies","to":"rule.expedition"},
+    {"id":"edge.action.banner.owned_by.component.game","from":"action.banner","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.banner.member_of.community.ch07","from":"action.banner","relation":"member_of","to":"community.ch07"},
+    {"id":"edge.action.banner.depends_on.action.capture","from":"action.banner","relation":"depends_on","to":"action.capture"},
+    {"id":"edge.rule.banner.constrains.action.banner","from":"rule.banner","relation":"constrains","to":"action.banner"},
+    {"id":"edge.scenario.banner.normal.exercises.action.banner","from":"scenario.banner.normal","relation":"exercises","to":"action.banner"},
+    {"id":"edge.scenario.banner.normal.verifies.rule.banner","from":"scenario.banner.normal","relation":"verifies","to":"rule.banner"},
+    {"id":"edge.scenario.banner.control.exercises.action.banner","from":"scenario.banner.control","relation":"exercises","to":"action.banner"},
+    {"id":"edge.scenario.banner.control.verifies.rule.banner","from":"scenario.banner.control","relation":"verifies","to":"rule.banner"},
+    {"id":"edge.action.cooldown.owned_by.component.world","from":"action.cooldown","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.cooldown.member_of.community.ch06","from":"action.cooldown","relation":"member_of","to":"community.ch06"},
+    {"id":"edge.action.cooldown.depends_on.action.tick","from":"action.cooldown","relation":"depends_on","to":"action.tick"},
+    {"id":"edge.rule.cooldown.constrains.action.cooldown","from":"rule.cooldown","relation":"constrains","to":"action.cooldown"},
+    {"id":"edge.scenario.cooldown.normal.exercises.action.cooldown","from":"scenario.cooldown.normal","relation":"exercises","to":"action.cooldown"},
+    {"id":"edge.scenario.cooldown.normal.verifies.rule.cooldown","from":"scenario.cooldown.normal","relation":"verifies","to":"rule.cooldown"},
+    {"id":"edge.scenario.cooldown.control.exercises.action.cooldown","from":"scenario.cooldown.control","relation":"exercises","to":"action.cooldown"},
+    {"id":"edge.scenario.cooldown.control.verifies.rule.cooldown","from":"scenario.cooldown.control","relation":"verifies","to":"rule.cooldown"},
+    {"id":"edge.action.revolt.depends_on.action.tax","from":"action.revolt","relation":"depends_on","to":"action.tax"},
+    {"id":"edge.action.banner.depends_on.action.dannebrog","from":"action.banner","relation":"depends_on","to":"action.dannebrog"},
+    {"id":"edge.entity.person.owned_by.component.world","from":"entity.person","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.target.reads.entity.person","from":"action.target","relation":"reads","to":"entity.person"},
+    {"id":"edge.action.damage.reads.entity.person","from":"action.damage","relation":"reads","to":"entity.person"},
+    {"id":"edge.action.volley.reads.entity.person","from":"action.volley","relation":"reads","to":"entity.person"},
+    {"id":"edge.action.repair.reads.entity.person","from":"action.repair","relation":"reads","to":"entity.person"},
+    {"id":"edge.action.return-home.reads.entity.person","from":"action.return-home","relation":"reads","to":"entity.person"},
+    {"id":"edge.action.guard.reads.entity.person","from":"action.guard","relation":"reads","to":"entity.person"}
+  ]
+}

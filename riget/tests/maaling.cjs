@@ -22,6 +22,7 @@ const fil = pathToFileURL(path.resolve(process.argv[2] || 'riget/dist/Danernes-T
       const fejl = [];
       p.on('pageerror', (e) => fejl.push(e.message));
       await p.goto(fil);
+      await p.click('#andre86');
       await p.waitForSelector(krone ? '#kronespil' : '#riger');
       const klar = await p.evaluate(() => Math.round(performance.now()));
       if (krone) {

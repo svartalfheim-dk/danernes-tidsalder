@@ -1,0 +1,3024 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "component.chronicle": {
+      "kind": "component",
+      "maturity": "specified",
+      "label": "Danernes Krønike",
+      "description": "Lokal historiebog til spilleren.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.chronicle-wiki",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Læs mens du spiller"
+          }
+        }
+      ],
+      "interfaces": [
+        "action.chronicle-frame",
+        "action.chronicle-discover",
+        "action.chronicle-index",
+        "action.chronicle-read",
+        "action.chronicle-source",
+        "action.chronicle-report"
+      ],
+      "boundary": {
+        "responsibility": "Præsentér historiske oplysninger og kildevalg. Hold lokale fund pr. kamp og profil.",
+        "rationale": "Spilleren kan forstå en hændelse uden at kunne ændre resultat eller udsyn ved at læse.",
+        "excludes": [
+          "Kampens simulation, skjult verdensdata, ændringer af kampregler og ekstern arkivering."
+        ]
+      }
+    },
+    "community.chronicle": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "Historie og læring",
+      "description": "Kildekritik og spillerens egen kamp.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        }
+      ]
+    },
+    "entity.chronicle": {
+      "kind": "entity",
+      "maturity": "specified",
+      "label": "Spillerens opdagelser",
+      "description": "Kun lokale id’er for spillerens kamp. Ingen kampordrer eller lagrede elevsvar.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        }
+      ],
+      "fields": {
+        "profile": {
+          "type": "string",
+          "min_length": 1
+        },
+        "match": {
+          "type": "string",
+          "min_length": 1
+        },
+        "seen": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "min_length": 1
+          }
+        }
+      }
+    },
+    "action.chronicle-frame": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Før kampstart",
+      "description": "Vælg en kildebelagt præmis før kampstart. Den må ikke gemmes bag frivillige beskeder.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Før kampstart"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.history-personer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Ti personer og deres bygninger / Skipper Clement"
+          }
+        },
+        {
+          "source": "source.history-riget",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Riget, hverdagen og de syv danske mekanikker / Dannebrog"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/0"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/1"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/2"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/3"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/4"
+          }
+        }
+      ],
+      "behavior": "Vælg en kildebelagt præmis før kampstart. Den må ikke gemmes bag frivillige beskeder.",
+      "contract": {
+        "input": {
+          "mode": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "offers": {
+            "type": "boolean"
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "min_length": 1
+            },
+            "reference": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "reference"
+          ]
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Brug opstillingens faste id, før kampens første ordre er afgivet."
+        ],
+        "postconditions": [
+          "Grevens Fejde er alternativ historie med H09, også uden frivillige opslag.",
+          "Harald og sundet har hver sin præmis. Ukendte opstillinger får kun spilreglens rubrik."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": false,
+            "rationale": "Offentligt opslag uden adgang til modspilleres tilstand.",
+            "scenarios": []
+          },
+          "idempotency": {
+            "relevant": false,
+            "rationale": "Beregningen er rent lokal og uden skrivning.",
+            "scenarios": []
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Modprøven skelner gyldig visning fra afslag eller en uafhængig grænse.",
+            "scenarios": [
+              "scenario.chronicle-frame.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": false,
+            "rationale": "Én læsning af et afsluttet trin.",
+            "scenarios": []
+          },
+          "atomicity": {
+            "relevant": false,
+            "rationale": "Beregningen afleverer en samlet visning uden eksterne ændringer.",
+            "scenarios": []
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 17,
+          "origin": "kroenike",
+          "cases": [
+            "chronicle-frame.1",
+            "chronicle-frame.2",
+            "chronicle-frame.3",
+            "chronicle-frame.4",
+            "chronicle-frame.5"
+          ]
+        }
+      }
+    },
+    "rule.chronicle-frame": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Før kampstart",
+      "description": "Vælg en kildebelagt præmis før kampstart. Den må ikke gemmes bag frivillige beskeder.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Før kampstart"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Grevens Fejde er alternativ historie med H09, også uden frivillige opslag. Harald og sundet har hver sin præmis. Ukendte opstillinger får kun spilreglens rubrik.",
+        "blocking": true,
+        "verification": [
+          "test_chronicle_frame"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_chronicle_frame": {
+            "kind": "test",
+            "claims": {
+              "action.chronicle-frame": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Brug opstillingens faste id, før kampens første ordre er afgivet."
+            ],
+            "outside": [
+              "Fagligt eftersyn af den fulde tekst om de tre konger og fysisk visning før start."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.chronicle-frame.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Før kampstart · 1",
+      "description": "Spilleren vælger Grevens Fejde. Vis præmissen. Alternativ historie og H09 skelner Christian 4. fra Rantzaus felttog i 1534.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Før kampstart"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Spilleren vælger Grevens Fejde.",
+        "when": "Vis præmissen.",
+        "then": "Alternativ historie og H09 skelner Christian 4. fra Rantzaus felttog i 1534."
+      }
+    },
+    "scenario.chronicle-frame.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Før kampstart · 2",
+      "description": "Spilleren har fravalgt beskeder. Start samme opstilling. Rubrik og tidsforskel vises stadig før første ordre.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Før kampstart"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Spilleren har fravalgt beskeder.",
+        "when": "Start samme opstilling.",
+        "then": "Rubrik og tidsforskel vises stadig før første ordre."
+      }
+    },
+    "scenario.chronicle-frame.extra1": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Før kampstart · 3",
+      "description": "Dannebrog udløses i Haralds kampagne. Åbn oplysningen. Sagn, den senere tid og H05 er synlige. Der gives ingen ny bonus.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Før kampstart"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Dannebrog udløses i Haralds kampagne.",
+        "when": "Åbn oplysningen.",
+        "then": "Sagn, den senere tid og H05 er synlige. Der gives ingen ny bonus."
+      }
+    },
+    "action.chronicle-discover": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Opdag et opslag",
+      "description": "Registrér et nyt opslag én gang efter et synligt og vellykket trin for den berørte spiller.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.chronicle-hverdag",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Hverdagsliv, mad, tøj og håndværk / D01 Hvad er der i grødgryden?"
+          }
+        },
+        {
+          "source": "source.chronicle-hverdag",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Hverdagsliv, mad, tøj og håndværk / D02 Fra få fibre til en hel dragt"
+          }
+        },
+        {
+          "source": "source.chronicle-hverdag",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Hverdagsliv, mad, tøj og håndværk / D03 Hvem måtte blive borgmester?"
+          }
+        },
+        {
+          "source": "source.chronicle-hverdag",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Hverdagsliv, mad, tøj og håndværk / D04 En fest for hvem?"
+          }
+        },
+        {
+          "source": "source.chronicle-militaer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Våben, rustninger og militær organisation / M01 Sværdet som statussymbol"
+          }
+        },
+        {
+          "source": "source.chronicle-militaer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Våben, rustninger og militær organisation / M02 Hvem stiller skibet?"
+          }
+        },
+        {
+          "source": "source.chronicle-militaer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Våben, rustninger og militær organisation / M03 Ring efter ring eller hele plader?"
+          }
+        },
+        {
+          "source": "source.chronicle-militaer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Våben, rustninger og militær organisation / M04 Hvem kom, når kongen kaldte?"
+          }
+        },
+        {
+          "source": "source.chronicle-byer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Byerne gennem fire spilaldre / B01 Et marked før vikingerne"
+          }
+        },
+        {
+          "source": "source.chronicle-byer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Byerne gennem fire spilaldre / B02 En havn på vandring"
+          }
+        },
+        {
+          "source": "source.chronicle-byer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Byerne gennem fire spilaldre / B03 Et kongemøde flytter"
+          }
+        },
+        {
+          "source": "source.chronicle-byer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Byerne gennem fire spilaldre / B04 Told ad en anden vej"
+          }
+        },
+        {
+          "source": "source.chronicle-soefart",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vikingeskibe, handel og søfart / S01 Hvorfor så mange årer?"
+          }
+        },
+        {
+          "source": "source.chronicle-soefart",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vikingeskibe, handel og søfart / S02 En bådbygger ændrer metallet"
+          }
+        },
+        {
+          "source": "source.chronicle-soefart",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vikingeskibe, handel og søfart / S03 Var en stor kogge altid fuld?"
+          }
+        },
+        {
+          "source": "source.chronicle-soefart",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vikingeskibe, handel og søfart / S04 Et brev på guld"
+          }
+        },
+        {
+          "source": "source.chronicle-magt",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Religion, lovgivning og kongemagt / R01 Kors og hammer i én form"
+          }
+        },
+        {
+          "source": "source.chronicle-magt",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Religion, lovgivning og kongemagt / R02 En tiendedel til hvem?"
+          }
+        },
+        {
+          "source": "source.chronicle-magt",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Religion, lovgivning og kongemagt / R03 Hvem sætter grænser for kongen?"
+          }
+        },
+        {
+          "source": "source.chronicle-magt",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Religion, lovgivning og kongemagt / R04 Hvornår blev kongen arvekonge?"
+          }
+        },
+        {
+          "source": "source.chronicle-byggeri",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Arkitektur og byggemetoder / A01 Hvor stod ilden?"
+          }
+        },
+        {
+          "source": "source.chronicle-byggeri",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Arkitektur og byggemetoder / A02 En kirke i flere tider"
+          }
+        },
+        {
+          "source": "source.chronicle-byggeri",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Arkitektur og byggemetoder / A03 Hvad var der på borgbanken?"
+          }
+        },
+        {
+          "source": "source.chronicle-byggeri",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Arkitektur og byggemetoder / A04 Et slot oven på en borg"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/5"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/6"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/7"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/8"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/9"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/10"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/11"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/12"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/13"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/14"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/15"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/16"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/17"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/18"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/19"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/20"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/21"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/22"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/23"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/24"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/25"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/26"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/27"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/28"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/29"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/30"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/31"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/32"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/33"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/34"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/35"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/36"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/37"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/38"
+          }
+        }
+      ],
+      "behavior": "Registrér et nyt opslag én gang efter et synligt og vellykket trin for den berørte spiller.",
+      "contract": {
+        "input": {
+          "action": {
+            "type": "string",
+            "min_length": 1
+          },
+          "subject": {
+            "type": "string",
+            "min_length": 1
+          },
+          "age": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "context": {
+          "own": {
+            "type": "boolean"
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "success": {
+            "type": "boolean"
+          },
+          "live": {
+            "type": "boolean"
+          },
+          "offers": {
+            "type": "boolean"
+          },
+          "seen": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "min_length": 1
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "new": {
+              "type": "string"
+            },
+            "notify": {
+              "type": "boolean"
+            },
+            "seen": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "min_length": 1
+              }
+            }
+          },
+          "required": [
+            "new",
+            "notify",
+            "seen"
+          ]
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Ét allerede afgjort trin. Brug kampens lokale mængde af kendte id'er. Syn og tilknytning til spilleren afgøres opstrøms."
+        ],
+        "postconditions": [
+          "Kun egne synlige og vellykkede hændelser i en levende kamp kan tilføje et kendt id.",
+          "Bevar alle tidligere fund som en sorteret mængde. Samme opslag må aldrig give en ny besked i samme kamp.",
+          "Et fravalgt tilbud undertrykker beskeden og bevarer selve fundet."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Egen virkning og syn skal kontrolleres før visning.",
+            "scenarios": [
+              "scenario.chronicle-discover.control"
+            ]
+          },
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Opdagelser er en mængde pr. spiller og kamp.",
+            "scenarios": [
+              "scenario.chronicle-discover.extra1"
+            ]
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Modprøven skelner gyldig visning fra afslag eller en uafhængig grænse.",
+            "scenarios": [
+              "scenario.chronicle-discover.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": true,
+            "rationale": "Flere hændelser i samme sekund må ikke overskrive fund.",
+            "scenarios": [
+              "scenario.chronicle-discover.extra2"
+            ]
+          },
+          "atomicity": {
+            "relevant": false,
+            "rationale": "Beregningen afleverer en samlet visning uden eksterne ændringer.",
+            "scenarios": []
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 17,
+          "origin": "kroenike",
+          "cases": [
+            "chronicle-discover.1",
+            "chronicle-discover.2",
+            "chronicle-discover.3",
+            "chronicle-discover.4",
+            "chronicle-discover.5",
+            "chronicle-discover.6",
+            "chronicle-discover.7",
+            "chronicle-discover.8",
+            "chronicle-discover.9",
+            "chronicle-discover.10",
+            "chronicle-discover.11",
+            "chronicle-discover.12",
+            "chronicle-discover.13",
+            "chronicle-discover.14",
+            "chronicle-discover.15",
+            "chronicle-discover.16",
+            "chronicle-discover.17",
+            "chronicle-discover.18",
+            "chronicle-discover.19",
+            "chronicle-discover.20",
+            "chronicle-discover.21",
+            "chronicle-discover.22",
+            "chronicle-discover.23",
+            "chronicle-discover.24",
+            "chronicle-discover.25",
+            "chronicle-discover.26",
+            "chronicle-discover.27",
+            "chronicle-discover.28",
+            "chronicle-discover.29",
+            "chronicle-discover.30",
+            "chronicle-discover.31",
+            "chronicle-discover.32",
+            "chronicle-discover.33",
+            "chronicle-discover.34"
+          ]
+        }
+      }
+    },
+    "rule.chronicle-discover": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Opdag et opslag",
+      "description": "Registrér et nyt opslag én gang efter et synligt og vellykket trin for den berørte spiller.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun egne synlige og vellykkede hændelser i en levende kamp kan tilføje et kendt id. Bevar alle tidligere fund som en sorteret mængde. Samme opslag må aldrig give en ny besked i samme kamp. Et fravalgt tilbud undertrykker beskeden og bevarer selve fundet.",
+        "blocking": true,
+        "verification": [
+          "test_chronicle_discover"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_chronicle_discover": {
+            "kind": "test",
+            "claims": {
+              "action.chronicle-discover": [
+                0,
+                1,
+                2
+              ]
+            },
+            "assumptions": [
+              "Ét allerede afgjort trin. Brug kampens lokale mængde af kendte id'er. Syn og tilknytning til spilleren afgøres opstrøms."
+            ],
+            "outside": [
+              "Bevis for korrekt udsyn i motoren, samtidige hændelser på tværs af enheder og lagring ved strømsvigt."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.chronicle-discover.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Opdag et opslag · 1",
+      "description": "Egen synlig told i alder IV. Modtag B04 første gang. Kun B04 tilføjes og tilbydes en gang.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Egen synlig told i alder IV.",
+        "when": "Modtag B04 første gang.",
+        "then": "Kun B04 tilføjes og tilbydes en gang."
+      }
+    },
+    "scenario.chronicle-discover.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Opdag et opslag · 2",
+      "description": "En modspiller handler i tågen. Forsøg at udløse samme opslag. Ingen ny post, markering eller synlig følge.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "En modspiller handler i tågen.",
+        "when": "Forsøg at udløse samme opslag.",
+        "then": "Ingen ny post, markering eller synlig følge."
+      }
+    },
+    "scenario.chronicle-discover.extra1": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Opdag et opslag · 3",
+      "description": "Posten findes allerede i samme gemte kamp. Indlæs og gentag. Uændret mængde og ingen gentagen besked.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Posten findes allerede i samme gemte kamp.",
+        "when": "Indlæs og gentag.",
+        "then": "Uændret mængde og ingen gentagen besked."
+      }
+    },
+    "scenario.chronicle-discover.extra2": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Opdag et opslag · 4",
+      "description": "To synlige hændelser i samme sekund. Behandl begge og gentag den første. To forskellige id’er, begge bevaret, ingen dublet eller omsortering af kampordrer.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "concurrency",
+        "given": "To synlige hændelser i samme sekund.",
+        "when": "Behandl begge og gentag den første.",
+        "then": "To forskellige id’er, begge bevaret, ingen dublet eller omsortering af kampordrer."
+      }
+    },
+    "scenario.chronicle-discover.extra3": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Opdag et opslag · 5",
+      "description": "Eget resultat med beskeder slået fra. Genafspil derefter forløbet. Fundet blev gemt uden besked i den oprindelige kamp. Genafspilning giver ingen ny tilstand.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Opdag et opslag"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Eget resultat med beskeder slået fra.",
+        "when": "Genafspil derefter forløbet.",
+        "then": "Fundet blev gemt uden besked i den oprindelige kamp. Genafspilning giver ingen ny tilstand."
+      }
+    },
+    "action.chronicle-index": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Find et emne",
+      "description": "Filtrér bogen på emne, spilalder og egne opdagelser i denne kamp.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Find et emne"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.history-laering",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Hvad kan kilden fortælle os? / Opdrag og afgrænsning"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/39"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/40"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/41"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/42"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/43"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/44"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/45"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/46"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/47"
+          }
+        }
+      ],
+      "behavior": "Filtrér bogen på emne, spilalder og egne opdagelser i denne kamp.",
+      "contract": {
+        "input": {
+          "topic": {
+            "type": "string",
+            "min_length": 1
+          },
+          "age": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "mine": {
+            "type": "boolean"
+          }
+        },
+        "context": {
+          "seen": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "min_length": 1
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "min_length": 1
+              }
+            }
+          },
+          "required": [
+            "ids"
+          ]
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Indlæst lokalt register. Alder 0 omfatter alle aldre. Emnet alle omfatter også øvelser."
+        ],
+        "postconditions": [
+          "Brug snittet af filtre. Ukendte id'er vises aldrig. Resultatet er sorteret uden dubletter.",
+          "H-serien kan læses uden en kamp, men får hverken en fast alder eller en plads blandt de automatiske opdagelser."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Lokale fund fra andre spilleres profiler må ikke ses.",
+            "scenarios": [
+              "scenario.chronicle-index.control"
+            ]
+          },
+          "idempotency": {
+            "relevant": false,
+            "rationale": "Beregningen er rent lokal og uden skrivning.",
+            "scenarios": []
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Modprøven skelner gyldig visning fra afslag eller en uafhængig grænse.",
+            "scenarios": [
+              "scenario.chronicle-index.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": false,
+            "rationale": "Én læsning af et afsluttet trin.",
+            "scenarios": []
+          },
+          "atomicity": {
+            "relevant": false,
+            "rationale": "Beregningen afleverer en samlet visning uden eksterne ændringer.",
+            "scenarios": []
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 17,
+          "origin": "kroenike",
+          "cases": [
+            "chronicle-index.1",
+            "chronicle-index.2",
+            "chronicle-index.3",
+            "chronicle-index.4",
+            "chronicle-index.5",
+            "chronicle-index.6",
+            "chronicle-index.7",
+            "chronicle-index.8",
+            "chronicle-index.9"
+          ]
+        }
+      }
+    },
+    "rule.chronicle-index": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Find et emne",
+      "description": "Filtrér bogen på emne, spilalder og egne opdagelser i denne kamp.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Find et emne"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Brug snittet af filtre. Ukendte id'er vises aldrig. Resultatet er sorteret uden dubletter. H-serien kan læses uden en kamp, men får hverken en fast alder eller en plads blandt de automatiske opdagelser.",
+        "blocking": true,
+        "verification": [
+          "test_chronicle_index"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_chronicle_index": {
+            "kind": "test",
+            "claims": {
+              "action.chronicle-index": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Indlæst lokalt register. Alder 0 omfatter alle aldre. Emnet alle omfatter også øvelser."
+            ],
+            "outside": [
+              "Skrifttype, skærmstørrelse og brugerundersøgelse af filtrenes navne."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.chronicle-index.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Find et emne · 1",
+      "description": "Hele bogen er tilgængelig. Vælg søfart uden aldersfilter. S01 til S04 i rækkefølge.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Find et emne"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Hele bogen er tilgængelig.",
+        "when": "Vælg søfart uden aldersfilter.",
+        "then": "S01 til S04 i rækkefølge."
+      }
+    },
+    "scenario.chronicle-index.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Find et emne · 2",
+      "description": "Kun A02 er opdaget. Vælg søfart i alder II og Min kamp. Listen er tom. Ingen anden profils opdagelser vises.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Find et emne"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Kun A02 er opdaget.",
+        "when": "Vælg søfart i alder II og Min kamp.",
+        "then": "Listen er tom. Ingen anden profils opdagelser vises."
+      }
+    },
+    "scenario.chronicle-index.extra1": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Find et emne · 3",
+      "description": "Kun gamle øvelser er valgt. Afgræns til alder III. Tom liste. Der gættes ingen alder ud fra datoen.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Find et emne"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Kun gamle øvelser er valgt.",
+        "when": "Afgræns til alder III.",
+        "then": "Tom liste. Der gættes ingen alder ud fra datoen."
+      }
+    },
+    "action.chronicle-read": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Læs og prøv selv",
+      "description": "Vis et spørgsmål med periode og kontekst. Afslør kun svaret på anmodning.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Læs og prøv selv"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.history-laering",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Hvad kan kilden fortælle os? / Opdrag og afgrænsning"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/48"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/49"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/50"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/51"
+          }
+        }
+      ],
+      "behavior": "Vis et spørgsmål med periode og kontekst. Afslør kun svaret på anmodning.",
+      "contract": {
+        "input": {
+          "id": {
+            "type": "string",
+            "min_length": 1
+          },
+          "reveal": {
+            "type": "boolean"
+          }
+        },
+        "context": {},
+        "output": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "boolean"
+            },
+            "answer": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "question",
+            "answer"
+          ]
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Id'et slås op lokalt. Spørgsmål og svar til et kendt id er allerede skrevet."
+        ],
+        "postconditions": [
+          "Et kendt id viser spørgsmålet. Et ukendt viser hverken spørgsmål eller svar.",
+          "Svaret er synligt præcis når et kendt opslag er åbnet med aktivt svarvalg."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": false,
+            "rationale": "Offentligt opslag uden adgang til modspilleres tilstand.",
+            "scenarios": []
+          },
+          "idempotency": {
+            "relevant": false,
+            "rationale": "Beregningen er rent lokal og uden skrivning.",
+            "scenarios": []
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Modprøven skelner gyldig visning fra afslag eller en uafhængig grænse.",
+            "scenarios": [
+              "scenario.chronicle-read.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": false,
+            "rationale": "Én læsning af et afsluttet trin.",
+            "scenarios": []
+          },
+          "atomicity": {
+            "relevant": false,
+            "rationale": "Beregningen afleverer en samlet visning uden eksterne ændringer.",
+            "scenarios": []
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 17,
+          "origin": "kroenike",
+          "cases": [
+            "chronicle-read.1",
+            "chronicle-read.2",
+            "chronicle-read.3",
+            "chronicle-read.4"
+          ]
+        }
+      }
+    },
+    "rule.chronicle-read": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Læs og prøv selv",
+      "description": "Vis et spørgsmål med periode og kontekst. Afslør kun svaret på anmodning.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Læs og prøv selv"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Et kendt id viser spørgsmålet. Et ukendt viser hverken spørgsmål eller svar. Svaret er synligt præcis når et kendt opslag er åbnet med aktivt svarvalg.",
+        "blocking": true,
+        "verification": [
+          "test_chronicle_read"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_chronicle_read": {
+            "kind": "test",
+            "claims": {
+              "action.chronicle-read": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Id'et slås op lokalt. Spørgsmål og svar til et kendt id er allerede skrevet."
+            ],
+            "outside": [
+              "Spillerens læseudbytte og redaktionel gennemgang af ordvalg og belæg."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.chronicle-read.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Læs og prøv selv · 1",
+      "description": "B04 er åbnet. Vælg Vis svar. Vis forskellen mellem Nyborg i 1560 og spillets eneste toldsnit.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Læs og prøv selv"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "B04 er åbnet.",
+        "when": "Vælg Vis svar.",
+        "then": "Vis forskellen mellem Nyborg i 1560 og spillets eneste toldsnit."
+      }
+    },
+    "scenario.chronicle-read.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Læs og prøv selv · 2",
+      "description": "B04 har haft åbent svar. Luk og åbn opslaget igen. Svaret starter skjult og åbning giver ingen ny opdagelse.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Læs og prøv selv"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "B04 har haft åbent svar.",
+        "when": "Luk og åbn opslaget igen.",
+        "then": "Svaret starter skjult og åbning giver ingen ny opdagelse."
+      }
+    },
+    "scenario.chronicle-read.extra1": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Læs og prøv selv · 3",
+      "description": "Et opslag er åbent midt i erobringen. Afspil samme ordrelog med og uden genlæsning. Efter hvert sekund er verden, udsyn, ressourcer, timer og sejr identiske. Et åbent opslag skaber ingen pause.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Læs og prøv selv"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Et opslag er åbent midt i erobringen.",
+        "when": "Afspil samme ordrelog med og uden genlæsning.",
+        "then": "Efter hvert sekund er verden, udsyn, ressourcer, timer og sejr identiske. Et åbent opslag skaber ingen pause."
+      }
+    },
+    "action.chronicle-source": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Se kilden",
+      "description": "Vis kildens lokale beskrivelse. Tillad kun åbning af en ekstern kilde efter en bevidst handling.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Se kilden"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.history-laering",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Hvad kan kilden fortælle os? / Opdrag og afgrænsning"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/52"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/53"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/54"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/55"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/56"
+          }
+        }
+      ],
+      "behavior": "Vis kildens lokale beskrivelse. Tillad kun åbning af en ekstern kilde efter en bevidst handling.",
+      "contract": {
+        "input": {
+          "id": {
+            "type": "string",
+            "min_length": 1
+          },
+          "request": {
+            "type": "boolean"
+          }
+        },
+        "context": {
+          "online": {
+            "type": "boolean"
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "local": {
+              "type": "boolean"
+            },
+            "external": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "local",
+            "external"
+          ]
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Online betyder her, at den valgte kilde kan nås. Resultatet giver alene tilladelse. Intet netkald udføres."
+        ],
+        "postconditions": [
+          "Kendte opslag bevarer den lokale kildenote ved udfald.",
+          "Kun en udtrykkelig anmodning om en tilgængelig kilde i et kendt opslag kan give ekstern adgang."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Ingen ekstern læsning uden en aktiv anmodning.",
+            "scenarios": [
+              "scenario.chronicle-source.extra1"
+            ]
+          },
+          "idempotency": {
+            "relevant": false,
+            "rationale": "Beregningen er rent lokal og uden skrivning.",
+            "scenarios": []
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Modprøven skelner gyldig visning fra afslag eller en uafhængig grænse.",
+            "scenarios": [
+              "scenario.chronicle-source.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": false,
+            "rationale": "Én læsning af et afsluttet trin.",
+            "scenarios": []
+          },
+          "atomicity": {
+            "relevant": false,
+            "rationale": "Beregningen afleverer en samlet visning uden eksterne ændringer.",
+            "scenarios": []
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 17,
+          "origin": "kroenike",
+          "cases": [
+            "chronicle-source.1",
+            "chronicle-source.2",
+            "chronicle-source.3",
+            "chronicle-source.4",
+            "chronicle-source.5"
+          ]
+        }
+      }
+    },
+    "rule.chronicle-source": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Se kilden",
+      "description": "Vis kildens lokale beskrivelse. Tillad kun åbning af en ekstern kilde efter en bevidst handling.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Se kilden"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kendte opslag bevarer den lokale kildenote ved udfald. Kun en udtrykkelig anmodning om en tilgængelig kilde i et kendt opslag kan give ekstern adgang.",
+        "blocking": true,
+        "verification": [
+          "test_chronicle_source"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_chronicle_source": {
+            "kind": "test",
+            "claims": {
+              "action.chronicle-source": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Online betyder her, at den valgte kilde kan nås. Resultatet giver alene tilladelse. Intet netkald udføres."
+            ],
+            "outside": [
+              "Indholdet på en fjern server og om en ekstern webside er tilgængelig i fremtiden."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.chronicle-source.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Se kilden · 1",
+      "description": "Støbeformen R01 er åbnet. Vælg en kilde som kan nås. Lokal note bevares, og kun det valgte link kan åbnes.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Se kilden"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Støbeformen R01 er åbnet.",
+        "when": "Vælg en kilde som kan nås.",
+        "then": "Lokal note bevares, og kun det valgte link kan åbnes."
+      }
+    },
+    "scenario.chronicle-source.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Se kilden · 2",
+      "description": "Artiklen kan ikke nås. Vælg link fra H02. Bevar lokal henvisning og forklaring. Ingen ny søgning.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Se kilden"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Artiklen kan ikke nås.",
+        "when": "Vælg link fra H02.",
+        "then": "Bevar lokal henvisning og forklaring. Ingen ny søgning."
+      }
+    },
+    "scenario.chronicle-source.extra1": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Se kilden · 3",
+      "description": "En tilgængelig artikel er vist i en note. Læs uden at vælge linket. Ingen ekstern adgang.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Se kilden"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "En tilgængelig artikel er vist i en note.",
+        "when": "Læs uden at vælge linket.",
+        "then": "Ingen ekstern adgang."
+      }
+    },
+    "action.chronicle-report": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Sammenlign efter kampen",
+      "description": "Vis den afsluttede kamps resultat ved siden af et uafhængigt historisk opslag.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Sammenlign efter kampen"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.history-personer",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Ti personer og deres bygninger / Skipper Clement"
+          }
+        },
+        {
+          "source": "source.history-riget",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Riget, hverdagen og de syv danske mekanikker / Dannebrog"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/57"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/58"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/59"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/60"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/61"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/62"
+          }
+        },
+        {
+          "source": "source.chronicle-cases",
+          "purpose": "contract",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/63"
+          }
+        }
+      ],
+      "behavior": "Vis den afsluttede kamps resultat ved siden af et uafhængigt historisk opslag.",
+      "contract": {
+        "input": {
+          "mode": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "finished": {
+            "type": "boolean"
+          },
+          "outcome": {
+            "type": "enum",
+            "values": [
+              "sejr",
+              "nederlag",
+              "delt"
+            ]
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "played": {
+              "type": "string"
+            },
+            "history": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "played",
+            "history"
+          ]
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Resultatet er det offentlige udfald set fra denne spiller. Startopstillingen er den samme som ved kampstart."
+        ],
+        "postconditions": [
+          "Et foreløbigt udfald giver ingen slutrapport. Efter slut vises det modtagne udfald uændret.",
+          "Historiehenvisningen afgøres af opstilling alene og må hverken følge vinderen eller opfindes for ukendte opstillinger."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": false,
+            "rationale": "Offentligt opslag uden adgang til modspilleres tilstand.",
+            "scenarios": []
+          },
+          "idempotency": {
+            "relevant": false,
+            "rationale": "Beregningen er rent lokal og uden skrivning.",
+            "scenarios": []
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Modprøven skelner gyldig visning fra afslag eller en uafhængig grænse.",
+            "scenarios": [
+              "scenario.chronicle-report.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": false,
+            "rationale": "Én læsning af et afsluttet trin.",
+            "scenarios": []
+          },
+          "atomicity": {
+            "relevant": false,
+            "rationale": "Beregningen afleverer en samlet visning uden eksterne ændringer.",
+            "scenarios": []
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 17,
+          "origin": "kroenike",
+          "cases": [
+            "chronicle-report.1",
+            "chronicle-report.2",
+            "chronicle-report.3",
+            "chronicle-report.4",
+            "chronicle-report.5",
+            "chronicle-report.6",
+            "chronicle-report.7"
+          ]
+        }
+      }
+    },
+    "rule.chronicle-report": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Sammenlign efter kampen",
+      "description": "Vis den afsluttede kamps resultat ved siden af et uafhængigt historisk opslag.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Sammenlign efter kampen"
+          }
+        },
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Grænsen til kampen"
+          }
+        },
+        {
+          "source": "source.chronicle-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af Danernes Krønike / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Et foreløbigt udfald giver ingen slutrapport. Efter slut vises det modtagne udfald uændret. Historiehenvisningen afgøres af opstilling alene og må hverken følge vinderen eller opfindes for ukendte opstillinger.",
+        "blocking": true,
+        "verification": [
+          "test_chronicle_report"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_chronicle_report": {
+            "kind": "test",
+            "claims": {
+              "action.chronicle-report": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Resultatet er det offentlige udfald set fra denne spiller. Startopstillingen er den samme som ved kampstart."
+            ],
+            "outside": [
+              "Genberegning af vinderne og vurdering af, om spilleren forstår forskellen på kamp og historie."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.chronicle-report.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Sammenlign efter kampen · 1",
+      "description": "Clement vinder sin kamp. Læs slutrapporten. Sejr og H09 vises adskilt. Historisk faldt byen.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Sammenlign efter kampen"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Clement vinder sin kamp.",
+        "when": "Læs slutrapporten.",
+        "then": "Sejr og H09 vises adskilt. Historisk faldt byen."
+      }
+    },
+    "scenario.chronicle-report.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Sammenlign efter kampen · 2",
+      "description": "Clement taber i den samme opstilling. Sammenlign med sejr. Kun spillerresultatet ændres. H09 er uændret.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Sammenlign efter kampen"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Clement taber i den samme opstilling.",
+        "when": "Sammenlign med sejr.",
+        "then": "Kun spillerresultatet ændres. H09 er uændret."
+      }
+    },
+    "scenario.chronicle-report.extra1": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Sammenlign efter kampen · 3",
+      "description": "Kampen er ikke slut. Forsøg at læse foreløbigt resultat. Begge felter er tomme.",
+      "source_refs": [
+        {
+          "source": "source.chronicle",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Krønike / Sammenlign efter kampen"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Kampen er ikke slut.",
+        "when": "Forsøg at læse foreløbigt resultat.",
+        "then": "Begge felter er tomme."
+      }
+    }
+  },
+  "edges": [
+    {
+      "id": "edge.entity.chronicle.owned_by.component.chronicle",
+      "from": "entity.chronicle",
+      "relation": "owned_by",
+      "to": "component.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-frame.owned_by.component.chronicle",
+      "from": "action.chronicle-frame",
+      "relation": "owned_by",
+      "to": "component.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-frame.member_of.community.chronicle",
+      "from": "action.chronicle-frame",
+      "relation": "member_of",
+      "to": "community.chronicle"
+    },
+    {
+      "id": "edge.rule.chronicle-frame.constrains.action.chronicle-frame",
+      "from": "rule.chronicle-frame",
+      "relation": "constrains",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.action.chronicle-frame.depends_on.action.setup",
+      "from": "action.chronicle-frame",
+      "relation": "depends_on",
+      "to": "action.setup"
+    },
+    {
+      "id": "edge.action.chronicle-frame.depends_on.action.campaign",
+      "from": "action.chronicle-frame",
+      "relation": "depends_on",
+      "to": "action.campaign"
+    },
+    {
+      "id": "edge.scenario.chronicle-frame.normal.exercises.action.chronicle-frame",
+      "from": "scenario.chronicle-frame.normal",
+      "relation": "exercises",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.scenario.chronicle-frame.normal.verifies.rule.chronicle-frame",
+      "from": "scenario.chronicle-frame.normal",
+      "relation": "verifies",
+      "to": "rule.chronicle-frame"
+    },
+    {
+      "id": "edge.scenario.chronicle-frame.control.exercises.action.chronicle-frame",
+      "from": "scenario.chronicle-frame.control",
+      "relation": "exercises",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.scenario.chronicle-frame.control.verifies.rule.chronicle-frame",
+      "from": "scenario.chronicle-frame.control",
+      "relation": "verifies",
+      "to": "rule.chronicle-frame"
+    },
+    {
+      "id": "edge.scenario.chronicle-frame.extra1.exercises.action.chronicle-frame",
+      "from": "scenario.chronicle-frame.extra1",
+      "relation": "exercises",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.scenario.chronicle-frame.extra1.verifies.rule.chronicle-frame",
+      "from": "scenario.chronicle-frame.extra1",
+      "relation": "verifies",
+      "to": "rule.chronicle-frame"
+    },
+    {
+      "id": "edge.action.chronicle-discover.owned_by.component.chronicle",
+      "from": "action.chronicle-discover",
+      "relation": "owned_by",
+      "to": "component.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-discover.member_of.community.chronicle",
+      "from": "action.chronicle-discover",
+      "relation": "member_of",
+      "to": "community.chronicle"
+    },
+    {
+      "id": "edge.rule.chronicle-discover.constrains.action.chronicle-discover",
+      "from": "rule.chronicle-discover",
+      "relation": "constrains",
+      "to": "action.chronicle-discover"
+    },
+    {
+      "id": "edge.action.chronicle-discover.reads.entity.chronicle",
+      "from": "action.chronicle-discover",
+      "relation": "reads",
+      "to": "entity.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.visibility",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.replay",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.tick",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.capture",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.capture"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.delivery",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.delivery"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.election",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.election"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.festival",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.festival"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.fleet",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.fleet"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.gather",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.harvest",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.harvest"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.levy",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.levy"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.load",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.load"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.mandate",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.mandate"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.production",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.production"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.repair",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.repair"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.setup",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.setup"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.site",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.site"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.tax",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.tax"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.toll",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.toll"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.train",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.train"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.treaty",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.treaty"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.wonder",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.wonder"
+    },
+    {
+      "id": "edge.action.chronicle-discover.depends_on.action.work",
+      "from": "action.chronicle-discover",
+      "relation": "depends_on",
+      "to": "action.work"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.normal.exercises.action.chronicle-discover",
+      "from": "scenario.chronicle-discover.normal",
+      "relation": "exercises",
+      "to": "action.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.normal.verifies.rule.chronicle-discover",
+      "from": "scenario.chronicle-discover.normal",
+      "relation": "verifies",
+      "to": "rule.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.control.exercises.action.chronicle-discover",
+      "from": "scenario.chronicle-discover.control",
+      "relation": "exercises",
+      "to": "action.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.control.verifies.rule.chronicle-discover",
+      "from": "scenario.chronicle-discover.control",
+      "relation": "verifies",
+      "to": "rule.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.extra1.exercises.action.chronicle-discover",
+      "from": "scenario.chronicle-discover.extra1",
+      "relation": "exercises",
+      "to": "action.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.extra1.verifies.rule.chronicle-discover",
+      "from": "scenario.chronicle-discover.extra1",
+      "relation": "verifies",
+      "to": "rule.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.extra2.exercises.action.chronicle-discover",
+      "from": "scenario.chronicle-discover.extra2",
+      "relation": "exercises",
+      "to": "action.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.extra2.verifies.rule.chronicle-discover",
+      "from": "scenario.chronicle-discover.extra2",
+      "relation": "verifies",
+      "to": "rule.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.extra3.exercises.action.chronicle-discover",
+      "from": "scenario.chronicle-discover.extra3",
+      "relation": "exercises",
+      "to": "action.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-discover.extra3.verifies.rule.chronicle-discover",
+      "from": "scenario.chronicle-discover.extra3",
+      "relation": "verifies",
+      "to": "rule.chronicle-discover"
+    },
+    {
+      "id": "edge.action.chronicle-index.owned_by.component.chronicle",
+      "from": "action.chronicle-index",
+      "relation": "owned_by",
+      "to": "component.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-index.member_of.community.chronicle",
+      "from": "action.chronicle-index",
+      "relation": "member_of",
+      "to": "community.chronicle"
+    },
+    {
+      "id": "edge.rule.chronicle-index.constrains.action.chronicle-index",
+      "from": "rule.chronicle-index",
+      "relation": "constrains",
+      "to": "action.chronicle-index"
+    },
+    {
+      "id": "edge.action.chronicle-index.reads.entity.chronicle",
+      "from": "action.chronicle-index",
+      "relation": "reads",
+      "to": "entity.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-index.depends_on.action.chronicle-discover",
+      "from": "action.chronicle-index",
+      "relation": "depends_on",
+      "to": "action.chronicle-discover"
+    },
+    {
+      "id": "edge.scenario.chronicle-index.normal.exercises.action.chronicle-index",
+      "from": "scenario.chronicle-index.normal",
+      "relation": "exercises",
+      "to": "action.chronicle-index"
+    },
+    {
+      "id": "edge.scenario.chronicle-index.normal.verifies.rule.chronicle-index",
+      "from": "scenario.chronicle-index.normal",
+      "relation": "verifies",
+      "to": "rule.chronicle-index"
+    },
+    {
+      "id": "edge.scenario.chronicle-index.control.exercises.action.chronicle-index",
+      "from": "scenario.chronicle-index.control",
+      "relation": "exercises",
+      "to": "action.chronicle-index"
+    },
+    {
+      "id": "edge.scenario.chronicle-index.control.verifies.rule.chronicle-index",
+      "from": "scenario.chronicle-index.control",
+      "relation": "verifies",
+      "to": "rule.chronicle-index"
+    },
+    {
+      "id": "edge.scenario.chronicle-index.extra1.exercises.action.chronicle-index",
+      "from": "scenario.chronicle-index.extra1",
+      "relation": "exercises",
+      "to": "action.chronicle-index"
+    },
+    {
+      "id": "edge.scenario.chronicle-index.extra1.verifies.rule.chronicle-index",
+      "from": "scenario.chronicle-index.extra1",
+      "relation": "verifies",
+      "to": "rule.chronicle-index"
+    },
+    {
+      "id": "edge.action.chronicle-read.owned_by.component.chronicle",
+      "from": "action.chronicle-read",
+      "relation": "owned_by",
+      "to": "component.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-read.member_of.community.chronicle",
+      "from": "action.chronicle-read",
+      "relation": "member_of",
+      "to": "community.chronicle"
+    },
+    {
+      "id": "edge.rule.chronicle-read.constrains.action.chronicle-read",
+      "from": "rule.chronicle-read",
+      "relation": "constrains",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.action.chronicle-read.depends_on.action.chronicle-index",
+      "from": "action.chronicle-read",
+      "relation": "depends_on",
+      "to": "action.chronicle-index"
+    },
+    {
+      "id": "edge.scenario.chronicle-read.normal.exercises.action.chronicle-read",
+      "from": "scenario.chronicle-read.normal",
+      "relation": "exercises",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.chronicle-read.normal.verifies.rule.chronicle-read",
+      "from": "scenario.chronicle-read.normal",
+      "relation": "verifies",
+      "to": "rule.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.chronicle-read.control.exercises.action.chronicle-read",
+      "from": "scenario.chronicle-read.control",
+      "relation": "exercises",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.chronicle-read.control.verifies.rule.chronicle-read",
+      "from": "scenario.chronicle-read.control",
+      "relation": "verifies",
+      "to": "rule.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.chronicle-read.extra1.exercises.action.chronicle-read",
+      "from": "scenario.chronicle-read.extra1",
+      "relation": "exercises",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.chronicle-read.extra1.verifies.rule.chronicle-read",
+      "from": "scenario.chronicle-read.extra1",
+      "relation": "verifies",
+      "to": "rule.chronicle-read"
+    },
+    {
+      "id": "edge.action.chronicle-source.owned_by.component.chronicle",
+      "from": "action.chronicle-source",
+      "relation": "owned_by",
+      "to": "component.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-source.member_of.community.chronicle",
+      "from": "action.chronicle-source",
+      "relation": "member_of",
+      "to": "community.chronicle"
+    },
+    {
+      "id": "edge.rule.chronicle-source.constrains.action.chronicle-source",
+      "from": "rule.chronicle-source",
+      "relation": "constrains",
+      "to": "action.chronicle-source"
+    },
+    {
+      "id": "edge.action.chronicle-source.depends_on.action.chronicle-read",
+      "from": "action.chronicle-source",
+      "relation": "depends_on",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.chronicle-source.normal.exercises.action.chronicle-source",
+      "from": "scenario.chronicle-source.normal",
+      "relation": "exercises",
+      "to": "action.chronicle-source"
+    },
+    {
+      "id": "edge.scenario.chronicle-source.normal.verifies.rule.chronicle-source",
+      "from": "scenario.chronicle-source.normal",
+      "relation": "verifies",
+      "to": "rule.chronicle-source"
+    },
+    {
+      "id": "edge.scenario.chronicle-source.control.exercises.action.chronicle-source",
+      "from": "scenario.chronicle-source.control",
+      "relation": "exercises",
+      "to": "action.chronicle-source"
+    },
+    {
+      "id": "edge.scenario.chronicle-source.control.verifies.rule.chronicle-source",
+      "from": "scenario.chronicle-source.control",
+      "relation": "verifies",
+      "to": "rule.chronicle-source"
+    },
+    {
+      "id": "edge.scenario.chronicle-source.extra1.exercises.action.chronicle-source",
+      "from": "scenario.chronicle-source.extra1",
+      "relation": "exercises",
+      "to": "action.chronicle-source"
+    },
+    {
+      "id": "edge.scenario.chronicle-source.extra1.verifies.rule.chronicle-source",
+      "from": "scenario.chronicle-source.extra1",
+      "relation": "verifies",
+      "to": "rule.chronicle-source"
+    },
+    {
+      "id": "edge.action.chronicle-report.owned_by.component.chronicle",
+      "from": "action.chronicle-report",
+      "relation": "owned_by",
+      "to": "component.chronicle"
+    },
+    {
+      "id": "edge.action.chronicle-report.member_of.community.chronicle",
+      "from": "action.chronicle-report",
+      "relation": "member_of",
+      "to": "community.chronicle"
+    },
+    {
+      "id": "edge.rule.chronicle-report.constrains.action.chronicle-report",
+      "from": "rule.chronicle-report",
+      "relation": "constrains",
+      "to": "action.chronicle-report"
+    },
+    {
+      "id": "edge.action.chronicle-report.depends_on.action.chronicle-frame",
+      "from": "action.chronicle-report",
+      "relation": "depends_on",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.action.chronicle-report.depends_on.action.result",
+      "from": "action.chronicle-report",
+      "relation": "depends_on",
+      "to": "action.result"
+    },
+    {
+      "id": "edge.action.chronicle-report.depends_on.action.campaign",
+      "from": "action.chronicle-report",
+      "relation": "depends_on",
+      "to": "action.campaign"
+    },
+    {
+      "id": "edge.scenario.chronicle-report.normal.exercises.action.chronicle-report",
+      "from": "scenario.chronicle-report.normal",
+      "relation": "exercises",
+      "to": "action.chronicle-report"
+    },
+    {
+      "id": "edge.scenario.chronicle-report.normal.verifies.rule.chronicle-report",
+      "from": "scenario.chronicle-report.normal",
+      "relation": "verifies",
+      "to": "rule.chronicle-report"
+    },
+    {
+      "id": "edge.scenario.chronicle-report.control.exercises.action.chronicle-report",
+      "from": "scenario.chronicle-report.control",
+      "relation": "exercises",
+      "to": "action.chronicle-report"
+    },
+    {
+      "id": "edge.scenario.chronicle-report.control.verifies.rule.chronicle-report",
+      "from": "scenario.chronicle-report.control",
+      "relation": "verifies",
+      "to": "rule.chronicle-report"
+    },
+    {
+      "id": "edge.scenario.chronicle-report.extra1.exercises.action.chronicle-report",
+      "from": "scenario.chronicle-report.extra1",
+      "relation": "exercises",
+      "to": "action.chronicle-report"
+    },
+    {
+      "id": "edge.scenario.chronicle-report.extra1.verifies.rule.chronicle-report",
+      "from": "scenario.chronicle-report.extra1",
+      "relation": "verifies",
+      "to": "rule.chronicle-report"
+    }
+  ]
+}

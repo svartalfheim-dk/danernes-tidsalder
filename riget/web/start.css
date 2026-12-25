@@ -1,0 +1,479 @@
+/* @@licens@@ */
+@font-face {
+  font-family: Cinzel;
+  src: url(data:font/woff2;base64,@@cinzel@@) format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+#venter {
+  background: radial-gradient(ellipse at 50% 70%, #25424c, #071521);
+  z-index: 7;
+  color: #e3c18a;
+}
+#venter em {
+  font:
+    600 min(6vw, 44px) Cinzel,
+    Georgia,
+    serif;
+  letter-spacing: 0.045em;
+}
+#opstart86 {
+  display: block;
+  color: #ffefd6;
+  font: italic 18px var(--serif);
+  margin: 1em;
+}
+#igen86 {
+  margin: auto;
+}
+#port86 {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+  border: 0;
+  border-radius: 0;
+  color: #ffefcf;
+  background: #0b1821;
+  --or: #e3bb76;
+  --titre: 600 min(5.5vw, 9.3vh) / 0.99 Cinzel, Georgia, serif;
+  --bouton: clamp(35px, 6.65vh, 65px);
+  --gap: clamp(6px, 1.15vh, 14px);
+  font-size: clamp(14px, min(1.38vw, 2.1vh), 24px);
+}
+#port86::backdrop {
+  background: #071521;
+}
+#hav86,
+#forside86,
+#film86 {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#forside86 {
+  background:
+    linear-gradient(90deg, #030f19af, #05142342 38%, transparent 66%),
+    linear-gradient(0deg, #020b14e6 0%, #030f1940 23%, transparent 42%);
+}
+#forside86::before {
+  content: '';
+  position: absolute;
+  inset: clamp(5px, 1.4vh, 18px);
+  border: 1px solid #e8c18052;
+  box-shadow: inset 0 0 0 3px #01091035;
+  pointer-events: none;
+}
+#port86 button {
+  color: #fff1d2;
+  box-shadow:
+    0 3px 12px #0209136b,
+    inset 0 0 0 3px #12233285,
+    inset 0 0 0 4px #dcb77137;
+  border: 1px solid #c8a772ae;
+  background: linear-gradient(180deg, #19323ef5, #0b202cf0);
+  text-shadow: 0 1px 3px #030c15;
+  border-radius: 2px;
+  letter-spacing: 0.012em;
+  min-height: var(--bouton);
+  position: relative;
+  font-size: 1em;
+  padding: 0.35em 1em;
+}
+#port86 button svg {
+  color: #ebc37d;
+}
+#port86 button:focus-visible {
+  outline: 2px solid #ffe4a3;
+  outline-offset: 3px;
+}
+#port86 button:hover {
+  border-color: #ffeab3;
+}
+#port86 .hoved86 {
+  background: linear-gradient(#993e2e, #6d2017);
+  border-color: #ebbf72;
+  box-shadow:
+    inset 0 0 0 3px #511e15,
+    inset 0 0 0 4px #e6bb6d93,
+    0 4px 24px #020b19a6;
+}
+#port86 .hoved86::after,
+#port86 .hoved86::before {
+  content: '';
+  position: absolute;
+  width: 0.36em;
+  height: 0.36em;
+  transform: rotate(45deg);
+  background: #f6cb80;
+  outline: 1px solid #e5ba7b;
+  outline-offset: 2px;
+}
+#port86 .hoved86::before {
+  left: 1.12em;
+}
+#port86 .hoved86::after {
+  right: 1.12em;
+}
+#port86 .let86 {
+  min-height: 36px;
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+  color: #f5d399;
+  padding-inline: 0;
+}
+.startvalg86 {
+  position: absolute;
+  top: 48.6%;
+  transform: translateY(-50%);
+  left: max(calc(var(--side) + 4vw), 8vw);
+  width: min(36vw, 62vh);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--gap);
+  text-align: center;
+}
+.startvalg86 h1,
+.startvalg86 h2,
+.felttekst86 h2 {
+  color: #f9dd9e;
+  margin: 0;
+  font: var(--titre);
+  letter-spacing: 0.024em;
+  text-shadow:
+    0 2px 2px #351810,
+    0 5px 22px #000b;
+}
+.startvalg86 h1 {
+  background: linear-gradient(#fff4d7 6%, #e0ad5d 48%, #ffedc5 54%, #edbb6b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 3px 5px #0f0803);
+}
+.startvalg86 h2 {
+  font-size: min(4vw, 6.7vh);
+}
+#port86 .segl86 {
+  height: clamp(22px, 5.1vh, 70px);
+  width: 100%;
+  color: #e6bd77;
+  filter: drop-shadow(0 2px 4px #090909);
+}
+.motto86 {
+  font: italic 1.17em var(--serif);
+  margin: 0.14em 0 min(2.85vh, 2vw);
+  color: #ffeac4;
+  text-shadow: 0 2px 7px black;
+}
+#port86 .startvalg86 > button {
+  font: 600 1.05em var(--serif);
+}
+#port86 .startvalg86 > button small {
+  font:
+    normal 0.77em Arial,
+    sans-serif;
+  margin-top: 0.14em;
+}
+.par86 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+#port86 .par86 button {
+  font-size: 0.84em;
+  padding: 0.35em 0.1em;
+}
+.titelvalg86 {
+  position: absolute;
+  right: max(3.2vw, var(--side));
+  top: 4.7vh;
+  display: flex;
+  gap: 0.45em;
+}
+#port86 .titelvalg86 button,
+#port86 #afspil86 button {
+  font-size: 0.83em;
+  min-height: clamp(32px, 5vh, 52px);
+  padding: 0.5em 0.9em;
+  background: #071a26df;
+  box-shadow: 0 2px 6px #03091270;
+}
+#port86 [aria-pressed='true'] {
+  color: #ffdc91;
+  border-color: #fed288;
+}
+#port86 [aria-pressed='false'] {
+  text-decoration: line-through;
+  color: #dbdce1;
+}
+.felttekst86 {
+  position: absolute;
+  bottom: 6vh;
+  right: max(5.2vw, var(--side));
+  max-width: 39vw;
+  text-align: right;
+  filter: drop-shadow(0 2px 4px #000);
+}
+.felttekst86 > span,
+.udgave86 {
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.64em;
+  font-weight: 600;
+  color: #f0cc88;
+}
+.felttekst86 h2 {
+  font-size: 1.58em;
+  line-height: 1.22;
+  margin: 0.2em 0;
+}
+.felttekst86 p {
+  margin: 0 0 0 auto;
+  color: #fff4db;
+  max-width: 26em;
+  font-size: 0.9em;
+  text-shadow: 0 1px 2px black;
+}
+#port86 .felttekst86 button {
+  margin: 0.46em 0 0 auto;
+  font-size: 0.89em;
+}
+.udgave86 {
+  position: absolute;
+  bottom: 5vh;
+  left: max(5vw, var(--side));
+}
+#film86 {
+  background: #020a11;
+}
+#rejse86 {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+#tekst86 {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: 16%;
+  font: 600 min(3.6vw, 4.2vh) var(--serif);
+  color: #fff7e2;
+  text-shadow: 0 2px 4px black;
+  text-align: center;
+}
+#tekst86 span {
+  padding: 0.26em 0.6em;
+  background: #03131de3;
+  box-decoration-break: clone;
+  line-height: 1.7;
+}
+#afspil86 {
+  position: absolute;
+  display: flex;
+  left: max(3vw, var(--side));
+  right: max(3vw, var(--side));
+  gap: 0.5em;
+  bottom: 3.2vh;
+}
+#spring86 {
+  margin-left: auto;
+}
+#forloeb86 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  accent-color: var(--or);
+}
+@media (max-aspect-ratio: 3/2) {
+  .startvalg86 {
+    width: 43vw;
+    left: max(4vw, var(--side));
+  }
+  .felttekst86 {
+    max-width: 44vw;
+  }
+}
+@media (min-aspect-ratio: 2/1) {
+  .startvalg86 {
+    left: max(9vw, var(--side));
+    width: 35vw;
+  }
+}
+@media (max-height: 550px) {
+  #port86 {
+    --bouton: clamp(34px, 9.5vh, 47px);
+    --gap: 6px;
+    --titre: 600 min(5.8vw, 9.5vh) / 0.99 Cinzel, Georgia, serif;
+  }
+  .startvalg86 {
+    left: max(5vw, var(--side));
+    width: 40vw;
+    top: 47.5%;
+  }
+  #port86 .segl86 {
+    height: 6.3vh;
+    min-height: 16px;
+  }
+  .motto86 {
+    margin: 0 0 0.45em;
+    font-size: 1em;
+  }
+  #port86 .startvalg86 > button {
+    padding: 0.24em 0.55em;
+    font-size: 1em;
+  }
+  #port86 .startvalg86 > button small {
+    display: none;
+  }
+  #port86 .par86 button {
+    font-size: 0.82em;
+    gap: 0.29em;
+  }
+  .felttekst86 {
+    bottom: 4.5vh;
+    max-width: 46vw;
+    right: max(4vw, var(--side));
+  }
+  .felttekst86 h2 {
+    font-size: 1.23em;
+  }
+  .felttekst86 p {
+    font-size: 0.86em;
+    line-height: 1.25;
+  }
+  .felttekst86 > span {
+    display: none;
+  }
+  .felttekst86 h2::before {
+    content: 'Opdigtet felttog';
+    display: block;
+    font: 10px Arial;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
+  #port86 .felttekst86 button {
+    margin-top: 0;
+    min-height: 32px;
+  }
+  .udgave86 {
+    bottom: 4.1vh;
+    font-size: 9px;
+  }
+  #forside86 {
+    background:
+      linear-gradient(90deg, #040f1ab0, #030f1911 65%),
+      linear-gradient(0deg, #03101af5 0%, #030f199b 25%, transparent 47%);
+  }
+  .titelvalg86 {
+    top: 4vh;
+  }
+  #tekst86 {
+    bottom: 18%;
+  }
+}
+@media (max-height: 365px) {
+  .udgave86 {
+    display: none;
+  }
+  .startvalg86 {
+    top: 50%;
+  }
+  #port86:has(#fortsaet8) .segl86 {
+    display: none;
+  }
+}
+@media (max-height: 300px) {
+  .motto86,
+  #port86 .segl86 {
+    display: none;
+  }
+  #port86 {
+    --bouton: 30px;
+  }
+}
+.traener86 {
+  --guide: clamp(46px, 6.6vh, 64px);
+}
+.traener86 #spil {
+  padding-top: var(--guide);
+}
+.traener86 main {
+  height: calc(100dvh - var(--h) - var(--guide));
+}
+.traener86 #vad6 {
+  top: var(--guide);
+}
+#guide86 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 6;
+  height: var(--guide);
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  padding: 2px max(0.7em, var(--side));
+  color: #ffebbe;
+  background: linear-gradient(110deg, #5d381e, #352313 70%, #1d1915);
+  border-bottom: 1px solid #e2bb72;
+}
+#guide86 b {
+  color: #f5c46e;
+}
+#guide86 button {
+  height: calc(var(--guide) - 8px);
+  min-height: 0;
+  padding: 0 0.7em;
+  background: #251810;
+}
+#guide86 svg {
+  width: 1.28em;
+  height: 1.28em;
+}
+#slut86 {
+  margin-left: auto;
+  white-space: nowrap;
+}
+#raad86 {
+  flex: 1;
+}
+.traener86 .tip86 {
+  outline: 3px solid #ffdb77 !important;
+  outline-offset: -3px;
+  box-shadow: inset 0 0 12px #fbc35480;
+}
+.traener86 .tip86:focus-visible {
+  outline: 3px dashed white !important;
+}
+@media (max-height: 500px) {
+  #guide86 {
+    font-size: clamp(12px, 1.9vw, 15px);
+    gap: 0.5em;
+    line-height: 1.2;
+  }
+  #guide86 button {
+    padding: 0 0.4em;
+  }
+  #guide86 #forfra86 {
+    width: 38px;
+  }
+}
+@media (orientation: portrait) {
+  #guide86 {
+    display: none;
+  }
+}

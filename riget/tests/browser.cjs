@@ -25,6 +25,7 @@ async function kontroller(browser) {
     await p.goto(pathToFileURL(fil).href);
     await p.waitForSelector('#venter', { state: 'hidden' });
     if (height >= width) await p.setViewportSize({ width: height, height: width });
+    await p.locator('#andre86').click();
     await p.locator('#solo').click();
     if (height >= width) await p.setViewportSize({ width, height });
     assert.deepEqual(fejl, []);

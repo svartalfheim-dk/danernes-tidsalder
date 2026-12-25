@@ -1,0 +1,1740 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "component.start": {
+      "kind": "component",
+      "maturity": "specified",
+      "label": "Vejen til kronen",
+      "description": "Vælg en kamp og lær at spille i en afgrænset klienttilstand.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Klargøring"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "interfaces": [
+        "action.boot",
+        "action.start-menu",
+        "action.intro",
+        "action.tutorial",
+        "action.tutorial-return"
+      ],
+      "boundary": {
+        "responsibility": "Vis indlæsning, valg, intro og hjælp til egne ordrer.",
+        "rationale": "Øvelse og almindelig kamp bruger samme motor med hver sin tilstand.",
+        "excludes": [
+          "Afgørelse af en ordre og udfald af en kamp."
+        ]
+      }
+    },
+    "scenario.boot.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En hel spilfil åbnes lokalt. Vent på grafik og motor. Titlen er synlig med uret på nul.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Klargøring"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "En hel spilfil åbnes lokalt.",
+        "when": "Vent på grafik og motor.",
+        "then": "Titlen er synlig med uret på nul."
+      }
+    },
+    "scenario.boot.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Grafikken er beskadiget. Åbn filen. Forklaring og prøv igen, ingen fremrykning.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Klargøring"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Grafikken er beskadiget.",
+        "when": "Åbn filen.",
+        "then": "Forklaring og prøv igen, ingen fremrykning."
+      }
+    },
+    "scenario.boot.turn": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Filen åbner i højformat. Vend to gange. Ét startvalg og nul sekunder.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Klargøring"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "concurrency",
+        "given": "Filen åbner i højformat.",
+        "when": "Vend to gange.",
+        "then": "Ét startvalg og nul sekunder."
+      }
+    },
+    "action.boot": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Åbn spillet",
+      "description": "Vis reel ventestatus og åbn først titlen i bredformat.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Klargøring"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "behavior": "Vis reel ventestatus og åbn først titlen i bredformat. En indlæsningsfejl skal give en vej tilbage uden at starte tid.",
+      "contract": {
+        "input": {
+          "event": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "state": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "output": {
+          "type": "string",
+          "min_length": 1
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "En hel spilfil åbnes lokalt.",
+          "Klienten har kun adgang til det frigivne udsnit og lokale valg."
+        ],
+        "postconditions": [
+          "Vis reel ventestatus og åbn først titlen i bredformat.",
+          "En indlæsningsfejl skal give en vej tilbage uden at starte tid."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Brug kun egne tilgængelige valg i den aktive tilstand.",
+            "scenarios": [
+              "scenario.boot.control"
+            ]
+          },
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Et gentaget valg må aldrig skabe ekstra virkning.",
+            "scenarios": [
+              "scenario.boot.control"
+            ]
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Afvis en ufuldstændig overgang.",
+            "scenarios": [
+              "scenario.boot.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": true,
+            "rationale": "Valg og tidsopdatering kan falde tæt.",
+            "scenarios": [
+              "scenario.boot.turn"
+            ]
+          },
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Bevar sidste gyldige tilstand ved afbrudt handling.",
+            "scenarios": [
+              "scenario.boot.control"
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 18,
+          "origin": "spilstart",
+          "cases": [
+            "boot.normal",
+            "boot.control",
+            "boot.turn"
+          ]
+        }
+      }
+    },
+    "rule.boot": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Åbn spillet",
+      "description": "Vis reel ventestatus og åbn først titlen i bredformat.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Klargøring"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vis reel ventestatus og åbn først titlen i bredformat.",
+        "blocking": true,
+        "verification": [
+          "client_boot"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "client_boot": {
+            "kind": "test",
+            "claims": {
+              "action.boot": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Lokal klient og låste spilfiler. Udfør også modprøver i kopier."
+            ],
+            "outside": [
+              "Fysisk enhed, menneskelig forståelse og kunstnerisk vurdering."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.start-menu.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Lillebælt er gemt. Tryk Fortsæt. Gendan den gemte tid på pause uden film.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Valg af spil"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Lillebælt er gemt.",
+        "when": "Tryk Fortsæt.",
+        "then": "Gendan den gemte tid på pause uden film."
+      }
+    },
+    "scenario.start-menu.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Nyt besøg uden kamp. Tryk Escape. Titlen bliver stående uden bagvedliggende spilvalg.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Valg af spil"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Nyt besøg uden kamp.",
+        "when": "Tryk Escape.",
+        "then": "Titlen bliver stående uden bagvedliggende spilvalg."
+      }
+    },
+    "scenario.start-menu.touch": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "568 × 320 eller 844 × 390. Åbn menuen igen under en størrelsesændring. Fil og de primære valg kan nås uden rulning.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Valg af spil"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "concurrency",
+        "given": "568 × 320 eller 844 × 390.",
+        "when": "Åbn menuen igen under en størrelsesændring.",
+        "then": "Fil og de primære valg kan nås uden rulning."
+      }
+    },
+    "scenario.start-menu.file": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En god gemning findes. Vælg en uforenelig fil. Fejlmelding og gyldig gemning bevaret.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Valg af spil"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "En god gemning findes.",
+        "when": "Vælg en uforenelig fil.",
+        "then": "Fejlmelding og gyldig gemning bevaret."
+      }
+    },
+    "action.start-menu": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Vælg eller fortsæt",
+      "description": "Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Valg af spil"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "behavior": "Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning. Luk, en ugyldig fil og gentagne valg må ikke kassere den gamle kamp.",
+      "contract": {
+        "input": {
+          "event": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "state": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "output": {
+          "type": "string",
+          "min_length": 1
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Lillebælt er gemt.",
+          "Klienten har kun adgang til det frigivne udsnit og lokale valg."
+        ],
+        "postconditions": [
+          "Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning.",
+          "Luk, en ugyldig fil og gentagne valg må ikke kassere den gamle kamp."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Brug kun egne tilgængelige valg i den aktive tilstand.",
+            "scenarios": [
+              "scenario.start-menu.control"
+            ]
+          },
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Et gentaget valg må aldrig skabe ekstra virkning.",
+            "scenarios": [
+              "scenario.start-menu.control"
+            ]
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Afvis en ufuldstændig overgang.",
+            "scenarios": [
+              "scenario.start-menu.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": true,
+            "rationale": "Valg og tidsopdatering kan falde tæt.",
+            "scenarios": [
+              "scenario.start-menu.touch"
+            ]
+          },
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Bevar sidste gyldige tilstand ved afbrudt handling.",
+            "scenarios": [
+              "scenario.start-menu.control"
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 18,
+          "origin": "spilstart",
+          "cases": [
+            "start-menu.normal",
+            "start-menu.control",
+            "start-menu.touch",
+            "start-menu.file"
+          ]
+        }
+      }
+    },
+    "rule.start-menu": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Vælg eller fortsæt",
+      "description": "Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Valg af spil"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning.",
+        "blocking": true,
+        "verification": [
+          "client_start_menu"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "client_start_menu": {
+            "kind": "test",
+            "claims": {
+              "action.start-menu": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Lokal klient og låste spilfiler. Udfør også modprøver i kopier."
+            ],
+            "outside": [
+              "Fysisk enhed, menneskelig forståelse og kunstnerisk vurdering."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.intro.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spilleren vælger introduktionen. Følg fortællingen. Undertekster uden tags og første øvelse ved Fredericia.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Fortælling"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Spilleren vælger introduktionen.",
+        "when": "Følg fortællingen.",
+        "then": "Undertekster uden tags og første øvelse ved Fredericia."
+      }
+    },
+    "scenario.intro.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fortælleren taler. Spring over. Talen stopper. Ingen angrebslyd eller ekstra spilsekund.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Fortælling"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Fortælleren taler.",
+        "when": "Spring over.",
+        "then": "Talen stopper. Ingen angrebslyd eller ekstra spilsekund."
+      }
+    },
+    "scenario.intro.pause": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Filmen er aktiv. Vend skærmen og vend tilbage. Afspilning bliver på pause.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Fortælling"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "concurrency",
+        "given": "Filmen er aktiv.",
+        "when": "Vend skærmen og vend tilbage.",
+        "then": "Afspilning bliver på pause."
+      }
+    },
+    "scenario.intro.silent": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Reduceret bevægelse og slukket lyd. Åbn filmen. Stille billede, læsbar tekst og vej til øvelsen.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Fortælling"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Reduceret bevægelse og slukket lyd.",
+        "when": "Åbn filmen.",
+        "then": "Stille billede, læsbar tekst og vej til øvelsen."
+      }
+    },
+    "action.intro": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Følg fortællingen",
+      "description": "Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Fortælling"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "behavior": "Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over. En stoppet film må hverken afgive lyd eller flytte hæren.",
+      "contract": {
+        "input": {
+          "event": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "state": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "output": {
+          "type": "string",
+          "min_length": 1
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Spilleren vælger introduktionen.",
+          "Klienten har kun adgang til det frigivne udsnit og lokale valg."
+        ],
+        "postconditions": [
+          "Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over.",
+          "En stoppet film må hverken afgive lyd eller flytte hæren."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Brug kun egne tilgængelige valg i den aktive tilstand.",
+            "scenarios": [
+              "scenario.intro.control"
+            ]
+          },
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Et gentaget valg må aldrig skabe ekstra virkning.",
+            "scenarios": [
+              "scenario.intro.control"
+            ]
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Afvis en ufuldstændig overgang.",
+            "scenarios": [
+              "scenario.intro.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": true,
+            "rationale": "Valg og tidsopdatering kan falde tæt.",
+            "scenarios": [
+              "scenario.intro.pause"
+            ]
+          },
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Bevar sidste gyldige tilstand ved afbrudt handling.",
+            "scenarios": [
+              "scenario.intro.control"
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 18,
+          "origin": "spilstart",
+          "cases": [
+            "intro.normal",
+            "intro.control",
+            "intro.pause",
+            "intro.silent"
+          ]
+        }
+      }
+    },
+    "rule.intro": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Følg fortællingen",
+      "description": "Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Fortælling"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over.",
+        "blocking": true,
+        "verification": [
+          "client_intro"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "client_intro": {
+            "kind": "test",
+            "claims": {
+              "action.intro": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Lokal klient og låste spilfiler. Udfør også modprøver i kopier."
+            ],
+            "outside": [
+              "Fysisk enhed, menneskelig forståelse og kunstnerisk vurdering."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.tutorial.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fredericia har 36 træ og en valgt ledig bonde. Hug træ. Henter træ ved 36 og først efter levering 38.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Første ordre og øvelser"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Fredericia har 36 træ og en valgt ledig bonde.",
+        "when": "Hug træ.",
+        "then": "Henter træ ved 36 og først efter levering 38."
+      }
+    },
+    "scenario.tutorial.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Bonden har endnu ikke leveret. Stop og lad en anden levere. Første bonde har ikke leveret. Ingen godkendelse af trinnet.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Første ordre og øvelser"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Bonden har endnu ikke leveret.",
+        "when": "Stop og lad en anden levere.",
+        "then": "Første bonde har ikke leveret. Ingen godkendelse af trinnet."
+      }
+    },
+    "scenario.tutorial.plan": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Pause og ledig vagtstue. Planlæg, ryd, planlæg igen og fortsæt. Kun én betaling og én ny øksekriger efter ti sekunder.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Første ordre og øvelser"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "concurrency",
+        "given": "Pause og ledig vagtstue.",
+        "when": "Planlæg, ryd, planlæg igen og fortsæt.",
+        "then": "Kun én betaling og én ny øksekriger efter ti sekunder."
+      }
+    },
+    "scenario.tutorial.battle": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre sekunder før varslet. Flyt hæren til Kolding og forsvar. Først ved holdt by er øvelsen vundet.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Første ordre og øvelser"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "boundary",
+        "given": "Tre sekunder før varslet.",
+        "when": "Flyt hæren til Kolding og forsvar.",
+        "then": "Først ved holdt by er øvelsen vundet."
+      }
+    },
+    "action.tutorial": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Lær at spille",
+      "description": "Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Første ordre og øvelser"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "behavior": "Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling. Stop før første levering eller ryd planen. Ingen fremrykning på kladde, tid eller klik alene.",
+      "contract": {
+        "input": {
+          "event": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "state": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "output": {
+          "type": "string",
+          "min_length": 1
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Fredericia har 36 træ og en valgt ledig bonde.",
+          "Klienten har kun adgang til det frigivne udsnit og lokale valg."
+        ],
+        "postconditions": [
+          "Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling.",
+          "Stop før første levering eller ryd planen. Ingen fremrykning på kladde, tid eller klik alene."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Brug kun egne tilgængelige valg i den aktive tilstand.",
+            "scenarios": [
+              "scenario.tutorial.control"
+            ]
+          },
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Et gentaget valg må aldrig skabe ekstra virkning.",
+            "scenarios": [
+              "scenario.tutorial.control"
+            ]
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Afvis en ufuldstændig overgang.",
+            "scenarios": [
+              "scenario.tutorial.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": true,
+            "rationale": "Valg og tidsopdatering kan falde tæt.",
+            "scenarios": [
+              "scenario.tutorial.plan"
+            ]
+          },
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Bevar sidste gyldige tilstand ved afbrudt handling.",
+            "scenarios": [
+              "scenario.tutorial.control"
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 18,
+          "origin": "spilstart",
+          "cases": [
+            "tutorial.normal",
+            "tutorial.control",
+            "tutorial.plan",
+            "tutorial.battle"
+          ]
+        }
+      }
+    },
+    "rule.tutorial": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Lær at spille",
+      "description": "Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Første ordre og øvelser"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling.",
+        "blocking": true,
+        "verification": [
+          "client_tutorial"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "client_tutorial": {
+            "kind": "test",
+            "claims": {
+              "action.tutorial": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Lokal klient og låste spilfiler. Udfør også modprøver i kopier."
+            ],
+            "outside": [
+              "Fysisk enhed, menneskelig forståelse og kunstnerisk vurdering."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.tutorial-return.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spilleren har en åben kamp. Åbn og forlad træning. Den samme kamp står på pause.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Tilbage til kamp"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Spilleren har en åben kamp.",
+        "when": "Åbn og forlad træning.",
+        "then": "Den samme kamp står på pause."
+      }
+    },
+    "scenario.tutorial-return.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Kampen er gemt. Udfør en øvelsesordre og afbryd. Samme gemte fil før og efter.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Tilbage til kamp"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Kampen er gemt.",
+        "when": "Udfør en øvelsesordre og afbryd.",
+        "then": "Samme gemte fil før og efter."
+      }
+    },
+    "scenario.tutorial-return.again": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Trin er afsluttet. Vælg igen. Kun den nye øvelses tilstand er aktiv.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Tilbage til kamp"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "concurrency",
+        "given": "Trin er afsluttet.",
+        "when": "Vælg igen.",
+        "then": "Kun den nye øvelses tilstand er aktiv."
+      }
+    },
+    "action.tutorial-return": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Afslut øvelsen",
+      "description": "Vend tilbage uden at ændre en anden kamp eller dens gemning.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Tilbage til kamp"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "behavior": "Vend tilbage uden at ændre en anden kamp eller dens gemning. En afbrudt øvelse må aldrig skrives i kampens log eller gentage et gammelt signal.",
+      "contract": {
+        "input": {
+          "event": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "state": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "output": {
+          "type": "string",
+          "min_length": 1
+        },
+        "errors": {},
+        "error_cases": {},
+        "preconditions": [
+          "Spilleren har en åben kamp.",
+          "Klienten har kun adgang til det frigivne udsnit og lokale valg."
+        ],
+        "postconditions": [
+          "Vend tilbage uden at ændre en anden kamp eller dens gemning.",
+          "En afbrudt øvelse må aldrig skrives i kampens log eller gentage et gammelt signal."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": true,
+            "rationale": "Brug kun egne tilgængelige valg i den aktive tilstand.",
+            "scenarios": [
+              "scenario.tutorial-return.control"
+            ]
+          },
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Et gentaget valg må aldrig skabe ekstra virkning.",
+            "scenarios": [
+              "scenario.tutorial-return.control"
+            ]
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "Afvis en ufuldstændig overgang.",
+            "scenarios": [
+              "scenario.tutorial-return.control"
+            ]
+          },
+          "concurrency": {
+            "relevant": true,
+            "rationale": "Valg og tidsopdatering kan falde tæt.",
+            "scenarios": [
+              "scenario.tutorial-return.again"
+            ]
+          },
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Bevar sidste gyldige tilstand ved afbrudt handling.",
+            "scenarios": [
+              "scenario.tutorial-return.control"
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "danernes.version": {
+          "chapter": 18,
+          "origin": "spilstart",
+          "cases": [
+            "tutorial-return.normal",
+            "tutorial-return.control",
+            "tutorial-return.again"
+          ]
+        }
+      }
+    },
+    "rule.tutorial-return": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Afslut øvelsen",
+      "description": "Vend tilbage uden at ændre en anden kamp eller dens gemning.",
+      "source_refs": [
+        {
+          "source": "source.opening",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen · Spilstart / Tilbage til kamp"
+          }
+        },
+        {
+          "source": "source.opening-brief",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Vejen til kronen / Bestilling"
+          }
+        }
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vend tilbage uden at ændre en anden kamp eller dens gemning.",
+        "blocking": true,
+        "verification": [
+          "client_tutorial_return"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "client_tutorial_return": {
+            "kind": "test",
+            "claims": {
+              "action.tutorial-return": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Lokal klient og låste spilfiler. Udfør også modprøver i kopier."
+            ],
+            "outside": [
+              "Fysisk enhed, menneskelig forståelse og kunstnerisk vurdering."
+            ]
+          }
+        }
+      }
+    }
+  },
+  "edges": [
+    {
+      "id": "edge.scenario.boot.normal.exercises.action.boot",
+      "from": "scenario.boot.normal",
+      "relation": "exercises",
+      "to": "action.boot"
+    },
+    {
+      "id": "edge.scenario.boot.normal.verifies.rule.boot",
+      "from": "scenario.boot.normal",
+      "relation": "verifies",
+      "to": "rule.boot"
+    },
+    {
+      "id": "edge.scenario.boot.control.exercises.action.boot",
+      "from": "scenario.boot.control",
+      "relation": "exercises",
+      "to": "action.boot"
+    },
+    {
+      "id": "edge.scenario.boot.control.verifies.rule.boot",
+      "from": "scenario.boot.control",
+      "relation": "verifies",
+      "to": "rule.boot"
+    },
+    {
+      "id": "edge.scenario.boot.turn.exercises.action.boot",
+      "from": "scenario.boot.turn",
+      "relation": "exercises",
+      "to": "action.boot"
+    },
+    {
+      "id": "edge.scenario.boot.turn.verifies.rule.boot",
+      "from": "scenario.boot.turn",
+      "relation": "verifies",
+      "to": "rule.boot"
+    },
+    {
+      "id": "edge.action.boot.owned_by.component.start",
+      "from": "action.boot",
+      "relation": "owned_by",
+      "to": "component.start"
+    },
+    {
+      "id": "edge.rule.boot.constrains.action.boot",
+      "from": "rule.boot",
+      "relation": "constrains",
+      "to": "action.boot"
+    },
+    {
+      "id": "edge.action.boot.depends_on.action.setup",
+      "from": "action.boot",
+      "relation": "depends_on",
+      "to": "action.setup"
+    },
+    {
+      "id": "edge.action.boot.depends_on.action.tick",
+      "from": "action.boot",
+      "relation": "depends_on",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.scenario.start-menu.normal.exercises.action.start-menu",
+      "from": "scenario.start-menu.normal",
+      "relation": "exercises",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.scenario.start-menu.normal.verifies.rule.start-menu",
+      "from": "scenario.start-menu.normal",
+      "relation": "verifies",
+      "to": "rule.start-menu"
+    },
+    {
+      "id": "edge.scenario.start-menu.control.exercises.action.start-menu",
+      "from": "scenario.start-menu.control",
+      "relation": "exercises",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.scenario.start-menu.control.verifies.rule.start-menu",
+      "from": "scenario.start-menu.control",
+      "relation": "verifies",
+      "to": "rule.start-menu"
+    },
+    {
+      "id": "edge.scenario.start-menu.touch.exercises.action.start-menu",
+      "from": "scenario.start-menu.touch",
+      "relation": "exercises",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.scenario.start-menu.touch.verifies.rule.start-menu",
+      "from": "scenario.start-menu.touch",
+      "relation": "verifies",
+      "to": "rule.start-menu"
+    },
+    {
+      "id": "edge.scenario.start-menu.file.exercises.action.start-menu",
+      "from": "scenario.start-menu.file",
+      "relation": "exercises",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.scenario.start-menu.file.verifies.rule.start-menu",
+      "from": "scenario.start-menu.file",
+      "relation": "verifies",
+      "to": "rule.start-menu"
+    },
+    {
+      "id": "edge.action.start-menu.owned_by.component.start",
+      "from": "action.start-menu",
+      "relation": "owned_by",
+      "to": "component.start"
+    },
+    {
+      "id": "edge.rule.start-menu.constrains.action.start-menu",
+      "from": "rule.start-menu",
+      "relation": "constrains",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.action.start-menu.depends_on.action.boot",
+      "from": "action.start-menu",
+      "relation": "depends_on",
+      "to": "action.boot"
+    },
+    {
+      "id": "edge.action.start-menu.depends_on.action.chronicle-frame",
+      "from": "action.start-menu",
+      "relation": "depends_on",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.action.start-menu.depends_on.action.replay",
+      "from": "action.start-menu",
+      "relation": "depends_on",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.scenario.intro.normal.exercises.action.intro",
+      "from": "scenario.intro.normal",
+      "relation": "exercises",
+      "to": "action.intro"
+    },
+    {
+      "id": "edge.scenario.intro.normal.verifies.rule.intro",
+      "from": "scenario.intro.normal",
+      "relation": "verifies",
+      "to": "rule.intro"
+    },
+    {
+      "id": "edge.scenario.intro.control.exercises.action.intro",
+      "from": "scenario.intro.control",
+      "relation": "exercises",
+      "to": "action.intro"
+    },
+    {
+      "id": "edge.scenario.intro.control.verifies.rule.intro",
+      "from": "scenario.intro.control",
+      "relation": "verifies",
+      "to": "rule.intro"
+    },
+    {
+      "id": "edge.scenario.intro.pause.exercises.action.intro",
+      "from": "scenario.intro.pause",
+      "relation": "exercises",
+      "to": "action.intro"
+    },
+    {
+      "id": "edge.scenario.intro.pause.verifies.rule.intro",
+      "from": "scenario.intro.pause",
+      "relation": "verifies",
+      "to": "rule.intro"
+    },
+    {
+      "id": "edge.scenario.intro.silent.exercises.action.intro",
+      "from": "scenario.intro.silent",
+      "relation": "exercises",
+      "to": "action.intro"
+    },
+    {
+      "id": "edge.scenario.intro.silent.verifies.rule.intro",
+      "from": "scenario.intro.silent",
+      "relation": "verifies",
+      "to": "rule.intro"
+    },
+    {
+      "id": "edge.action.intro.owned_by.component.start",
+      "from": "action.intro",
+      "relation": "owned_by",
+      "to": "component.start"
+    },
+    {
+      "id": "edge.rule.intro.constrains.action.intro",
+      "from": "rule.intro",
+      "relation": "constrains",
+      "to": "action.intro"
+    },
+    {
+      "id": "edge.action.intro.depends_on.action.start-menu",
+      "from": "action.intro",
+      "relation": "depends_on",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.action.intro.depends_on.action.camera",
+      "from": "action.intro",
+      "relation": "depends_on",
+      "to": "action.camera"
+    },
+    {
+      "id": "edge.action.intro.depends_on.action.visibility",
+      "from": "action.intro",
+      "relation": "depends_on",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.tutorial.normal.exercises.action.tutorial",
+      "from": "scenario.tutorial.normal",
+      "relation": "exercises",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.scenario.tutorial.normal.verifies.rule.tutorial",
+      "from": "scenario.tutorial.normal",
+      "relation": "verifies",
+      "to": "rule.tutorial"
+    },
+    {
+      "id": "edge.scenario.tutorial.control.exercises.action.tutorial",
+      "from": "scenario.tutorial.control",
+      "relation": "exercises",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.scenario.tutorial.control.verifies.rule.tutorial",
+      "from": "scenario.tutorial.control",
+      "relation": "verifies",
+      "to": "rule.tutorial"
+    },
+    {
+      "id": "edge.scenario.tutorial.plan.exercises.action.tutorial",
+      "from": "scenario.tutorial.plan",
+      "relation": "exercises",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.scenario.tutorial.plan.verifies.rule.tutorial",
+      "from": "scenario.tutorial.plan",
+      "relation": "verifies",
+      "to": "rule.tutorial"
+    },
+    {
+      "id": "edge.scenario.tutorial.battle.exercises.action.tutorial",
+      "from": "scenario.tutorial.battle",
+      "relation": "exercises",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.scenario.tutorial.battle.verifies.rule.tutorial",
+      "from": "scenario.tutorial.battle",
+      "relation": "verifies",
+      "to": "rule.tutorial"
+    },
+    {
+      "id": "edge.action.tutorial.owned_by.component.start",
+      "from": "action.tutorial",
+      "relation": "owned_by",
+      "to": "component.start"
+    },
+    {
+      "id": "edge.rule.tutorial.constrains.action.tutorial",
+      "from": "rule.tutorial",
+      "relation": "constrains",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.intro",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.intro"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.first-action",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.first-action"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.commands",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.work",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.work"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.gather",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.queue",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.queue"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.alerts",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.alerts"
+    },
+    {
+      "id": "edge.action.tutorial.depends_on.action.transfer",
+      "from": "action.tutorial",
+      "relation": "depends_on",
+      "to": "action.transfer"
+    },
+    {
+      "id": "edge.scenario.tutorial-return.normal.exercises.action.tutorial-return",
+      "from": "scenario.tutorial-return.normal",
+      "relation": "exercises",
+      "to": "action.tutorial-return"
+    },
+    {
+      "id": "edge.scenario.tutorial-return.normal.verifies.rule.tutorial-return",
+      "from": "scenario.tutorial-return.normal",
+      "relation": "verifies",
+      "to": "rule.tutorial-return"
+    },
+    {
+      "id": "edge.scenario.tutorial-return.control.exercises.action.tutorial-return",
+      "from": "scenario.tutorial-return.control",
+      "relation": "exercises",
+      "to": "action.tutorial-return"
+    },
+    {
+      "id": "edge.scenario.tutorial-return.control.verifies.rule.tutorial-return",
+      "from": "scenario.tutorial-return.control",
+      "relation": "verifies",
+      "to": "rule.tutorial-return"
+    },
+    {
+      "id": "edge.scenario.tutorial-return.again.exercises.action.tutorial-return",
+      "from": "scenario.tutorial-return.again",
+      "relation": "exercises",
+      "to": "action.tutorial-return"
+    },
+    {
+      "id": "edge.scenario.tutorial-return.again.verifies.rule.tutorial-return",
+      "from": "scenario.tutorial-return.again",
+      "relation": "verifies",
+      "to": "rule.tutorial-return"
+    },
+    {
+      "id": "edge.action.tutorial-return.owned_by.component.start",
+      "from": "action.tutorial-return",
+      "relation": "owned_by",
+      "to": "component.start"
+    },
+    {
+      "id": "edge.rule.tutorial-return.constrains.action.tutorial-return",
+      "from": "rule.tutorial-return",
+      "relation": "constrains",
+      "to": "action.tutorial-return"
+    },
+    {
+      "id": "edge.action.tutorial-return.depends_on.action.tutorial",
+      "from": "action.tutorial-return",
+      "relation": "depends_on",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.action.tutorial-return.depends_on.action.replay",
+      "from": "action.tutorial-return",
+      "relation": "depends_on",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.action.tutorial-return.depends_on.action.tick",
+      "from": "action.tutorial-return",
+      "relation": "depends_on",
+      "to": "action.tick"
+    }
+  ]
+}

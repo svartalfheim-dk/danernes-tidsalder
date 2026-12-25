@@ -1,0 +1,26 @@
+{
+  "model": "eleven_v4",
+  "sprog": "da",
+  "stemme": "Leif – Warm Nordic Storyteller",
+  "tags": [
+    "quietly",
+    "curious",
+    "confidently"
+  ],
+  "sha256": {
+    "baeltet.webp": "62c84ea77a71f313c8bf78a6e47bba93ae2662ddf2bd171fc1f2c2fb89d87d96",
+    "bro0.webp": "9ad9d8e1f4721ef3f96ef732140fab17221d7091e728ec0d3e15b9c7c4571e77",
+    "bro1.webp": "9ef5773d332eb2f74bc5d0ac4141a63d635e893a2725087d6d414818ae06b2d5",
+    "bro2.webp": "f1eaf5b39157bc2a652e2023f953bf87ba6b70b47e1bb3a246eea1d6159812cb",
+    "bro3.webp": "79b2e87daf1f07e141067c3e783844935e7fb6dbe49a007b024a4a6955f30e58",
+    "bro4.webp": "5b7d4f55166d147b477080cf24b58e37ceb361e7661dc7860081c56fc5d9f3a6",
+    "bro5.webp": "c737d4e899da958d59fb7e87e9a3cb4045565d181cf589a6b9dfd8428a9ad927",
+    "bro6.webp": "7493ac6ceec36afe67716c4b0b9a54592e3ec3d74836561422e7e93d76e16a5f",
+    "bro7.webp": "ec4a3c665f67d29f3b5b0f6b4fd80d9e5fbc23e8a517883d7c12d23586eecc02",
+    "bro8.webp": "fdf6639ccbcb8f2256142e8a99dbb918ea450664361a670fcc5f2031cae70ef2",
+    "cinzel.woff2": "61efc27ceb7d08bb841652fa8979c0b6833b92548b7f9544c07968a6c02f28e4",
+    "fortaeller.mp3": "04ceaf47f22adee5fefb55d91aa386399634ff48d42382d67f6f55ba168de8e4",
+    "fortaelling.txt": "4fa13198ca42b2ba6f97acdb7dd0bf15712b3bec21d24c7a58a1f4a0784255c6",
+    "ord.json": "230f18c22c72bdbff34450c74e33fe826a00d2ee96f8d52150f1175952b34248"
+  }
+}

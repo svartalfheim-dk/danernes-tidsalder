@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:819ba814c8f8418cc0bb2462c1b0e41a8c915dbf76c6645c8fdf9b25cb9f0a0c",
+  "pageVersion": "sha256:cd521b5ae195751ce876c8597d52bf52e11115d7871f28537808c49b06e6543d",
   "claims": [
     {
       "id": "claim_3d39ab311d38425fb0b7e2bf3956fd07",
-      "statement": "Der findes en visuel kontrol til 111 kamphandlinger og seks boghandlinger. Henvisningskontrol er en redaktionel opgave.",
+      "statement": "Der findes en visuel kontrol til 111 kamphandlinger, seks handlinger i Krøniken og fem i introduktionen. Henvisningskontrollen er redaktionel.",
       "evidence": [
         {
-          "resource": "repo://regler/grafik/handlinger.md#L1-L5",
-          "version": "repo-lines-v1:sha256:65ab2eb1e8f763b977188167e671ea152366443a3b382dbe8f0ad910b2010624:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM2YzRmMTkwMzk2NzUzNzY0MDQ4MTQxYzhlNTQwODM2Mjg5ZDdjZWE0YjE4NTBlMDllZjBjNDU5Yjc2NTU0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjU5ZmFmNWFiYjRiZjUwMjk1OGE2OTZmYjY5NDJjODM1YTIxNGFhZTNhYTMxNjIwYTMzODBkNmZmYjRlMzhkMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzYxNjQ1NmJjYTI1NGUyZTA4MTExYjVjZjVhM2FiYTMzOTc0NDg2N2RiZDI2MGEzOGRiOGFlNDM3OGIwMmYyOCJ9"
+          "resource": "repo://regler/grafik/handlinger.md#L1-L7",
+          "version": "repo-lines-v1:sha256:66d6791e799042c0efbaa4241433068a23dcd009d46f3d5a348d81a508520ebe:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM2YzRmMTkwMzk2NzUzNzY0MDQ4MTQxYzhlNTQwODM2Mjg5ZDdjZWE0YjE4NTBlMDllZjBjNDU5Yjc2NTU0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2I5YzJlNjYxNzI2YmNkNDk2ZTcyMjI5ZTBjYWJkOGVkNTg3YzIyZGMxNzRjNWI2ZjU1M2JlMjYzYTQ2MDE4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjZlNjEyZjVjMDkzMWEyM2JkMjlhZmFhMzZiMDhiNzJjM2I2NmUyYTA0ODRjMDIwNzM0MjhhNDk5MDYzODE3NiJ9"
+        },
+        {
+          "resource": "repo://regler/grafik/handlinger.md#L204-L212",
+          "version": "repo-lines-v1:sha256:6dec8f1f1292df319a654d6b0d48aad0a4121daebb790505b0af419abae4c3b2:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjlmNjkzMjhhYWQyNWFmYzYxZTY5ZDMwYmQ1ODExMDIxOTYxNzUyYTA0MDQyNjAxMzZjNzgyZDQxMDczNmY3YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWIzMjRlNDdmZTZiODk2YThhMDJlZGRjNmYxNzhlN2ZmNzA5M2Q3ODU2MGQ4M2M2MWY5Y2Q1ZWMxNjM0ZDFhNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDcwYzBhNGU1NTk0YTc0MzdmMTU5Y2JjZDYyYTgzMGFmYTNkOWI4NWEyMzhiYTQxYjA0YzM5MzFkNmNiYzlkOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         }
       ]
     },
@@ -175,6 +179,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-24T19:12:10.525Z"
+    "at": "2026-12-25T12:31:30.260Z"
   }
 }

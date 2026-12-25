@@ -5,7 +5,7 @@ description: Vælg en hersker, læs rivalernes varsler, og vind et kongevalg, s�
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T01:29:56.629Z
+    at: 2026-12-25T12:38:32.945Z
 sources:
   - id: openwiki-source-5b614f54db952f39f1d75d9d
     resource: repo://kontrol/kampen-om-kronen.md
@@ -23,14 +23,16 @@ sources:
     resource: repo://riget/src/magt/mod.rs
   - id: openwiki-source-3aca3a7e5de69d8aab17eca7
     resource: repo://riget/tests/krone.cjs
-generated: { by: "codex", at: "2026-12-25T01:29:56.629Z" }
+  - id: openwiki-source-30bb9c1231b9d51437b47f2e
+    resource: repo://riget/web/magt.js
+generated: { by: "codex", at: "2026-12-25T12:38:32.945Z" }
 ---
 
 # Kampen om kronen
 
 [Spillevejledning og bygning](../../riget/kampen-om-kronen.md) · [Mål og modprøver](../../riget/maal-m5.md) · [Målte resultater](../../kontrol/kampen-om-kronen.md)
 
-Vælg **Kampen om kronen** i `Danernes-Tidsalder.html` i bredformat. Harald begynder i Jelling, Svend i Roskilde, Absalon i København og Margrete i Ringsted. Du har én af kortets 18 byer. De tre andre herskere kan vinde efter de samme regler som dig. Mødet mellem herskerne er alternativ historie. Brug [Krøniken](../historie/kroenike.md) til at undersøge, hvornår stederne og personerne hører til.
+På [startskærmen](vejen-til-kronen.md) vælger du **Andre spil → Kampen om kronen** i `Danernes-Tidsalder.html` i bredformat. Harald begynder i Jelling, Svend i Roskilde, Absalon i København og Margrete i Ringsted. Du har én af kortets 18 byer. De tre andre herskere kan vinde efter de samme regler som dig. Mødet mellem herskerne er alternativ historie. Brug [Krøniken](../historie/kroenike.md) til at undersøge, hvornår stederne og personerne hører til.
 
 ## Sådan vinder du uden at erobre Helsingør
 

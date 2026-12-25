@@ -5,18 +5,18 @@ description: Slå en handling op og find motivet, signalet på skærmen og det s
 tags: [handlinger, grafik, kontrol, gdd]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T19:12:10.525Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
   - id: openwiki-source-63aa5933ca7d1e604923a15c
     resource: repo://regler/grafik/handlinger.md
-generated: { by: "codex", at: "2026-12-24T19:12:10.525Z" }
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Visuelle svar på spillerens handlinger
 
 [Art Bible](art-bible.md) · [Katalog](katalog.md) · [Prøveplan](kontrol.md) · [Spilleregler](../spil/regler.md)
 
-Slå en handling op, og vælg derefter en kode for at finde de tilhørende motiver. Vælg selve navnet for at læse [GDD-kontrakten](../../regler/grafik/handlinger.md). Her er 111 kamphandlinger og seks handlinger i Krøniken. Kapitel 16 handler om kontrol af dokumenterne og kræver ingen spilgrafik.
+Slå en handling op, og vælg derefter en kode for at finde de tilhørende motiver. Vælg selve navnet for at læse [GDD-kontrakten](../../regler/grafik/handlinger.md). Her er 111 kamphandlinger, seks handlinger i Krøniken og fem ved spilstart. Kapitel 16 handler om kontrol af dokumenterne og kræver ingen spilgrafik.
 
 Prøv for eksempel at indkalde en bonde midt i høsten. Se først efter ændringen ved marken, så i oversigten over arbejdskraft og til sidst ved hærens faner. I andre tilfælde er tavsheden vigtigst. For et skjult mål er selv en lille ændring på minikortet en mulig fejl.
 
@@ -220,6 +220,16 @@ Prøv for eksempel at indkalde en bonde midt i høsten. Se først efter ændring
 | [Sammenlign efter kampen][action.chronicle-report] | [G20](katalog.md#skærme-og-betjening) [G18](katalog.md#skærme-og-betjening) | Stil spillerens udfald og det uændrede historiske udfald ved siden af hinanden. |
 
 
+## 18 · Vejen til kronen
+
+| Handling | Grafik | Hvad skal kunne efterprøves? |
+| --- | --- | --- |
+| [Åbn spillet][action.boot] | [G19](katalog.md#skærme-og-betjening) [G15](katalog.md#skærme-og-betjening) | Vis reel ventestatus og åbn først titlen i bredformat. |
+| [Vælg eller fortsæt][action.start-menu] | [G14](katalog.md#skærme-og-betjening) [G15](katalog.md#skærme-og-betjening) [G16](katalog.md#skærme-og-betjening) | Vis kampens mål, filvalg, indstillinger og en sikker vej til sidste gemning. |
+| [Følg fortællingen][action.intro] | [G06](katalog.md#skærme-og-betjening) [G15](katalog.md#skærme-og-betjening) | Giv kontrol over dansk v4-tale, undertekster, animation, pause og spring over. |
+| [Lær at spille][action.tutorial] | [G06](katalog.md#skærme-og-betjening) [G03](katalog.md#skærme-og-betjening) [G04](katalog.md#skærme-og-betjening) | Afvent rigtig levering, uddannelse eller holdt forsvar i en særskilt øvestilling. |
+| [Afslut øvelsen][action.tutorial-return] | [G15](katalog.md#skærme-og-betjening) [G16](katalog.md#skærme-og-betjening) | Vend tilbage uden at ændre en anden kamp eller dens gemning. |
+
 [action.tick]: ../../gdd-graph.md#gdd-node-action.tick
 [action.order]: ../../gdd-graph.md#gdd-node-action.order
 [action.priority]: ../../gdd-graph.md#gdd-node-action.priority
@@ -337,3 +347,8 @@ Prøv for eksempel at indkalde en bonde midt i høsten. Se først efter ændring
 [action.chronicle-read]: ../../gdd-graph.md#gdd-node-action.chronicle-read
 [action.chronicle-source]: ../../gdd-graph.md#gdd-node-action.chronicle-source
 [action.chronicle-report]: ../../gdd-graph.md#gdd-node-action.chronicle-report
+[action.boot]: ../../gdd-graph.md#gdd-node-action.boot
+[action.start-menu]: ../../gdd-graph.md#gdd-node-action.start-menu
+[action.intro]: ../../gdd-graph.md#gdd-node-action.intro
+[action.tutorial]: ../../gdd-graph.md#gdd-node-action.tutorial
+[action.tutorial-return]: ../../gdd-graph.md#gdd-node-action.tutorial-return

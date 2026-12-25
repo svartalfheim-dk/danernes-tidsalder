@@ -36,6 +36,7 @@ const fyn7 = (() => {
     el('tid').removeAttribute('title');
   }
   function begynd(f = null, ny = false) {
+    start86.luk();
     luk();
     if (vad6.aaben) vad6.luk();
     afslutDyst();
@@ -126,6 +127,8 @@ const fyn7 = (() => {
   }
   function ordre(n, hus = false, by = maal, rute = valg) {
     const besked = vad6.aaben ? vad6.svar : sig;
+    if (oevelse86.aktiv && !oevelse86.kort(n, by))
+      return besked('Følg øvelsen øverst på skærmen.');
     if (vad6.aaben ? vad6.pause : pause) {
       if (n === 'rejse' || n === 'tilbagetog' || n === 'stop') {
         return besked(plan85.tilfoej(() => ordre(n, hus, by, rute)));
@@ -419,6 +422,7 @@ const fyn7 = (() => {
     );
   }
   function rapport() {
+    if (oevelse86.aktiv) return oevelse86.forsvar(v.rapport);
     if (v.m8) return rival8.rapport(v, knap, rad);
     const a = v.rapport;
     let t = v.slut || a.udfald,
@@ -496,6 +500,7 @@ const fyn7 = (() => {
     setTimeout(() => URL.revokeObjectURL(u), 2000);
   }
   function menu7() {
+    if (oevelse86.aktiv) return oevelse86.menu();
     const lokal = vad6.aaben,
       slag = k.fase() === 'slag';
     const sted = lokal ? vad6.data.m7.maal || vad6.data.m7.by : navn(r.sted);
@@ -505,6 +510,8 @@ const fyn7 = (() => {
         '<p>Uret står stille. Gemmer du nu, følger kun udførte ordrer med. Du har én lokal gemmeplads.</p><div class="starter">' +
         plan85.menu +
         (v.m8 ? knap('lyd', 'Lyd og bevægelse', 'Styr lyde og animationer') : '') +
+        (v.m8 && !plan85.antal && !v.slut && !v.rapport
+          ? knap('oev', 'Lær at spille', 'Dit felttog venter her') : '') +
         (k.forsvar()
           ? knap('raad8', 'Krigsråd')
           : slag
@@ -523,14 +530,18 @@ const fyn7 = (() => {
     );
   }
   function afslut() {
+    const tilbage = !!v.m8;
     luk();
     start(0);
     kortformat();
-    spilvalg();
+    if (tilbage) start86.vis();
+    else spilvalg();
   }
   function klik7(n) {
     if (!k || !bred()) return;
     if (modal.open) modal.close();
+    if (oevelse86.aktiv && ['oev','hent','download','gem','ny','ud'].includes(n)) return;
+    if (n === 'oev') return oevelse86.vaelg();
     if (n.startsWith('by')) return vaelg(Number(n.slice(2)));
     if (n === 'send') return afgang();
     if (n === 'lyd') return liv85.indstil();
@@ -589,6 +600,7 @@ const fyn7 = (() => {
     folk,
     hjaelp,
     menu: menu7,
+    kopi: () => k.gem(),
     gemt,
     get aaben() {
       return !!k;

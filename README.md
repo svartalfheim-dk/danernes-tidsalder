@@ -1,6 +1,10 @@
 # Danernes Tidsalder
 
-**M8.5 · [Et levende Danmark](riget/et-levende-danmark.md)** er den aktuelle spilbare udgave. Vælg **Striden om Lillebælt** og åbn **Menu → Lyd og bevægelse**. [Audio Bible](regler/audio-bible.md) · [Mål og modprøver](riget/maal-m85.md) · [GDD 2.5.0 og PDD](udvikling/m85/README.md) · [Prøveresultater](kontrol/et-levende-danmark.md)
+**M8.6 · [Vejen til kronen](riget/vejen-til-kronen.md)** er den aktuelle spilbare udgave. Åbn `Danernes-Tidsalder.html` i bredformat. **Se intro og begynd** fører fra Lillebælt til din første ordre. **Lær at spille** åbner tre øvelser. **Spil nu** begynder et frit felttog.
+
+[Mål og PDD](udvikling/m86/README.md) · [Krav](regler/vejen-til-kronen.md) · [Film og ElevenLabs v4](riget/intro/README.md) · [Afprøvning](kontrol/vejen-til-kronen.md)
+
+**M8.5 · [Et levende Danmark](riget/et-levende-danmark.md)** gav felttoget lyd, pauseplaner og animationer. [Audio Bible](regler/audio-bible.md) · [Mål og modprøver](riget/maal-m85.md) · [GDD 2.5.0 og PDD](udvikling/m85/README.md) · [Prøveresultater](kontrol/et-levende-danmark.md)
 
 [Spil Striden om Lillebælt](riget/striden-om-lillebaelt.md) · [Spil Felttoget om Fyn](riget/felttoget-om-fyn.md) · [Spil Slaget ved vadet](riget/slaget-ved-vadet.md) · [Spil Kampen om kronen](riget/kampen-om-kronen.md) · [Spil Viden på kysten og Rivaliserende kongeriger](riget/viden-og-magt.md) · [Spil Saml Danmark](riget/README.md) · [Spil Hold Helsingør](helsingoer/README.md) · [Spil Fra skov til skib](sydhavn/README.md) · [Udvikling](#begynd-udviklingen-i-sydhavn) · [Læs spilleregler 1](regler/spilleregler.md) · [Slå en handling og dens modprøve op](regler/handlinger.md) · [Åbn OpenWiki](openwiki/quickstart.md) · [Se beslutningerne](openwiki/projekt/beslutninger.md) · [Udforsk GDD-grafen](gdd-graph.md)
 
@@ -14,7 +18,7 @@
 
 ## Fra idé til spilregel
 
-I introduktionen sendes en landsbyboer efter træ. Ordren vises straks. Først ved levering stiger beholdningen. [Spørgsmålet om den første spillerhandling](gdd-graph.md#gdd-question-question.first-action) er stadig åbent som en formel beslutning om implementering og godkendelse.
+I introduktionen sender du en ledig egen bonde efter træ. Ordren vises straks. Først ved levering stiger beholdningen. [Beslutningen om første spillerhandling](gdd-graph.md#gdd-question-question.first-action) er afgrænset til introduktionen. I frit spil vælger du selv din åbning.
 
 **Graph-Driven Development (GDD)** knytter en aftalt handling til dens kilde, regel og scenarier i [gdd.json](gdd.json). **Proof-Driven Development (PDD)** angiver før implementering, hvad der skal holde, hvilke antagelser det kræver, og hvilken konkret fejl kontrollen skal afsløre.
 
@@ -60,7 +64,7 @@ De første skitser er nu uddybet i regelbogen. [Modellen ved projektstart](kontr
 
 ## Spillets regler og kontrol
 
-Arbejdsversion 1 omfatter **111 spilhandlinger, 254 spilscenarier og 353 eksempler med faste svar**. Dertil kommer den særskilte kontrol af henvisninger i wikien. [Følg et byskifte sekund for sekund](openwiki/spil/regler.md) eller gå til [de 16 projekter](regler/spilleregler.md#projekterne).
+Grundreglerne har **111 spilhandlinger, 254 spilscenarier og 353 eksempler med faste svar**. Seks handlinger for Krøniken og fem for spilstart bringer antallet af spil- og klienthandlinger op på 122. Dertil kommer den særskilte kontrol af henvisninger i wikien. [Følg et byskifte sekund for sekund](openwiki/spil/regler.md) eller gå til [de 16 projekter](regler/spilleregler.md#projekterne).
 
 Ved ny adfærd skal den berørte kontrakt, dens forudsætninger og den forventede fejl i modprøven beskrives først. [Kontrolvejledningen](pdd/README.md) forklarer, hvordan en afvigelse kan ses og reproduceres. Den lokale kontrol dokumenterer det specificerede regelsæt. Virkning og balance skal også testes i en kørende spiludgave.
 
@@ -86,7 +90,7 @@ Hvorfor begynder toldregnskaberne senere end selve tolden? [Prøv opgaven om Hel
 
 ## Art Bible
 
-[Start i OpenWiki](openwiki/grafik/art-bible.md) · [Visuel retning](regler/art-bible.md) · [Motivkatalog](regler/grafik/katalog.md) · [117 handlinger](regler/grafik/handlinger.md) · [Arbejdsgang](regler/grafik/produktion.md) · [Grafikprøver](grafik/proever/README.md)
+[Start i OpenWiki](openwiki/grafik/art-bible.md) · [Visuel retning](regler/art-bible.md) · [Motivkatalog](regler/grafik/katalog.md) · [122 handlinger](regler/grafik/handlinger.md) · [Arbejdsgang](regler/grafik/produktion.md) · [Grafikprøver](grafik/proever/README.md)
 
 Begynd med Sydhavns 64 sekunder. Brug de seks varetegn og anløbsbroen som prøver. De 210 motivfamilier er bestillinger på grafik med varianter. De otte [regler i GDD](gdd/grafik.json) har 24 [beskrevne prøver](kontrol/grafik.md). Kør `python3 -m pdd.grafik` og [PDD-kontrollen](pdd/README.md#art-bible). Den visuelle vurdering i spilklienten står åben.
 
@@ -136,6 +140,6 @@ Vælg **Felttoget om Fyn** i `Danernes-Tidsalder.html`. Åbn Fredericia, hverv s
 
 ## M8 · Striden om Lillebælt
 
-Vælg **Striden om Lillebælt** i `Danernes-Tidsalder.html`. Asger i Jelling og Sigrid i Middelfart bygger gårde, træner soldater og angriber over land og vand. Følg dem i krigsrådet. Flyt hæren mellem dine byer, forsvar ved langhuset eller generobr en mistet by. Saml Jelling, Kolding, Fredericia og Middelfart under din fane inden for en spiltime. Gem undervejs i M8's egen gemmeplads.
+Vælg **Spil nu** i `Danernes-Tidsalder.html`. Asger i Jelling og Sigrid i Middelfart bygger gårde, træner soldater og angriber over land og vand. Følg dem i krigsrådet. Flyt hæren mellem dine byer, forsvar ved langhuset eller generobr en mistet by. Saml Jelling, Kolding, Fredericia og Middelfart under din fane inden for en spiltime. Gem undervejs i M8's egen gemmeplads.
 
 [Spil, byg og test](riget/striden-om-lillebaelt.md) · [Mål og modprøver](riget/maal-m8.md) · [Arbejdsplan i GDD 2.5.0](udvikling/m8/README.md) · [Spilkontrol](kontrol/striden-om-lillebaelt.md) · [Rivalerne i OpenWiki](openwiki/arbejdsgange/striden-om-lillebaelt.md)

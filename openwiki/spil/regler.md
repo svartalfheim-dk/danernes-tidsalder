@@ -5,10 +5,8 @@ description: Følg sekundet der afgør Helsingør, sammenlign tre veje til krone
 tags: [game-design, gdd, pdd, regler, udvikling, erobring, sejr]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T11:33:50.760Z
+    at: 2026-12-25T12:31:30.260Z
 sources:
-  - id: openwiki-source-44095ae6d037688f37347bc6
-    resource: repo://kilder/grafik/opdrag.md
   - id: openwiki-source-334738e561cdd3f8b9ae3131
     resource: repo://kilder/historie/personer.md
   - id: openwiki-source-e8e157b08901bcb62896aeb0
@@ -21,16 +19,18 @@ sources:
     resource: repo://kontrol/grafik.md
   - id: openwiki-source-3905e12a3a05781d60bedd35
     resource: repo://kontrol/historie.md
-  - id: openwiki-source-5d59a3e6321c75b5b4ba25b2
-    resource: repo://kontrol/kroenike.md
   - id: openwiki-source-98b487cde145639f9f2601a9
     resource: repo://kontrol/rust-og-bevy.md
   - id: openwiki-source-7b7d0d441383d47f3ca27c71
     resource: repo://kontrol/spilleregler-1.md
   - id: openwiki-source-6ab86eb73ab5923b7dc91e1b
     resource: repo://pdd/bevyproeve.py
+  - id: openwiki-source-39f366230be95332fd332983
+    resource: repo://pdd/grafik.py
   - id: openwiki-source-e66c9459c0702cf939be4688
     resource: repo://pdd/README.md
+  - id: openwiki-source-23775c3de52f3ab95a13cb8b
+    resource: repo://README.md
   - id: openwiki-source-63aa5933ca7d1e604923a15c
     resource: repo://regler/grafik/handlinger.md
   - id: openwiki-source-bbc162b08c046cab260252fb
@@ -43,7 +43,11 @@ sources:
     resource: repo://riget/tests/levende.cjs
   - id: openwiki-source-f71bfa1fe847752fa158b804
     resource: repo://tests/test_regler.py
-generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
+  - id: openwiki-source-96f27016689ce745c02f7fb8
+    resource: repo://tests/test_spilstart.py
+  - id: openwiki-source-06d9d24afd056a0d2813bc2e
+    resource: repo://udvikling/m86/README.md
+generated: { by: "codex", at: "2026-12-25T12:31:30.260Z" }
 ---
 
 # Regler for Danernes Tidsalder
@@ -58,13 +62,13 @@ generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 2. **Slå handlingen op.** [Handlingskataloget](../../regler/handlinger.md) viser forudsætninger, resultat og modprøve. [GDD](../../gdd.json) forbinder handlingen med regler, scenarier og kilder.
 3. **Prøv at få den til at fejle.** Følg [PDD-vejledningen](../../pdd/README.md). Brug både den forventede situation og en nærliggende fejl. [Prøvesvarene](../../pdd/eksempler.json) angiver de præcise udfald.
 
-Kampen har **111 handlinger, 254 scenarier og 353 eksempler**. [Danernes Krønike](../historie/kroenike.md) har derudover seks handlinger, 20 scenarier og 64 egne eksempler. Hver handling har mindst to eksempler. Et lille regnestykke kan undersøge ét trin, mens et scenarie kan spænde over hele kampen. Opslag i wikien har deres egen [kontrol](../arbejdsgange/gdd-og-pdd.md#kontrol-af-en-henvisning).
+Kampen har **111 handlinger, 254 scenarier og 353 eksempler**. [Danernes Krønike](../historie/kroenike.md) har derudover seks handlinger, 20 scenarier og 64 egne eksempler. Hver af de 117 handlinger i de to sæt har mindst to eksempler. [Vejen til kronen](../arbejdsgange/vejen-til-kronen.md) tilføjer fem klienthandlinger og 18 scenarier med egne browserprøver. Et lille regnestykke kan undersøge ét trin, mens et scenarie kan spænde over hele kampen. Opslag i wikien har deres egen [kontrol](../arbejdsgange/gdd-og-pdd.md#kontrol-af-en-henvisning).
 
 [Kontrolrapporten](../../kontrol/spilleregler-1.md) forbinder oplæggets 14 designvalg og syv grænsetilfælde med de præcise prøver. Begynd med [den første færge](../../kontrol/spilleregler-1.md#et-forløb-fra-første-klik-til-færdig-færge), hvis du vil se et helt forløb uden kamp. Med én skovarbejder, en ledig byggemester ved havnen og de viste ordrer kommer første træ direkte på lageret ved sekund 9. Havnen kan bestilles ved 29. Færgen kan bestilles ved 54 og er færdig ved 64.
 
 ## Fra regel til skærm
 
-I [Art Biblen](../grafik/art-bible.md) har de 117 handlinger hver sin [visuelle kontrol](../grafik/handlinger.md). Ved en overtagelse i Helsingør skal fanen, ejertegnet på kortet og modtageren af tolden stemme med det færdige kampsekund. På den måde kan man opdage en forkert udbetaling, selv om sejrsbanneret viser den rigtige vinder.
+I [Art Biblen](../grafik/art-bible.md) har de 122 handlinger hver sin [visuelle kontrol](../grafik/handlinger.md). Ved en overtagelse i Helsingør skal fanen, ejertegnet på kortet og modtageren af tolden stemme med det færdige kampsekund. På den måde kan man opdage en forkert udbetaling, selv om sejrsbanneret viser den rigtige vinder.
 
 [Otte grafikregler](../grafik/kontrol.md) tilføjer 24 prøvebeskrivelser. De ændrer ingen priser, sejrsbetingelser eller tider i kampen.
 
@@ -147,7 +151,7 @@ Gem startstillingen, ordren, sekundet og begge udfald. Viser prøven `siege.3` e
 
 Sydhavns arbejdspakke afprøver syv andre faste eksempler. De to motorprøver dækker tilsammen 39 af 353. Se [Et levende Danmark](../arbejdsgange/et-levende-danmark.md) for særskilte browserprøver af pause, forsørgelse, animation og lyd.
 
-En lokal kontrol kan sammenligne indsendte svar. En kørende spilmotor og en afprøvning med spillere skal stadig vise, om handlingerne virker i sammenhæng, og om spilleren forstår, hvorfor byen faldt. Se [beslutninger der stadig står åbne](../projekt/beslutninger.md#første-spillerhandling).
+En lokal kontrol kan sammenligne indsendte svar. En kørende spilmotor og en afprøvning med spillere skal stadig vise, om handlingerne virker i sammenhæng, og om spilleren forstår, hvorfor byen faldt. Se [beslutninger der stadig står åbne](../projekt/beslutninger.md#andre-åbne-valg).
 
 [Prototype](prototype.md) · [Kampen om Danmark](riget.md) · [Forside](../quickstart.md)
 

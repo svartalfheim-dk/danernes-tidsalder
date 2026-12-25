@@ -152,6 +152,9 @@ pub(super) fn drift(mut d: ResMut<Dal>) {
                         1
                     };
                     d.lager[j * 2] += ud;
+                    if a.job == Skov {
+                        a.leveret_trae += ud;
+                    }
                     d.rest[j] -= ud;
                     a.arbejde = 0;
                     if d.rest[j] == 0 {

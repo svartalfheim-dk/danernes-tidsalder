@@ -2,31 +2,32 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/arbejdsgange/danmarkskortet.md": {
-      "pageVersion": "sha256:25c4c9566aa150070e0ec971ac810b71f3a48615e8c0ac42e221fa7aee276826",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:f5bd914f12eacf1619910c512d0e839dcb8c06e4d4471cbe03cf474bb560263f",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/arbejdsgange/et-levende-danmark.md": {
-      "pageVersion": "sha256:e4b5e6367876870f589c35d01a4c787b72ad895b04d5424a7e5e52ebb8a1ad3a",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:edbae101cb17663cadf6563ae8acb648aad56040821e430f01589215dfd9c72c",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/arbejdsgange/felttoget-om-fyn.md": {
-      "pageVersion": "sha256:29424eaff258e982cfe0defe7a26536a717653b9faed3e84774b2cc1d0efd5ce",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:4e32ba31d7d0a1c7a1fd83672a71fb6b5a88a9352d03be5c116cb1ac3b08bfdf",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/arbejdsgange/gdd-og-pdd.md": {
-      "sourceFingerprint": "sha256:7c7eb2613593f6812ea8810b43ae0262c8e6eed2c58a4158800cead205ba36e8",
-      "pageVersion": "sha256:15adce866bde23ff182b267fdd130eed328517ac3af93266f733c3c21c6e5990",
+      "pageVersion": "sha256:b80994d4170f665d7a26ae015f33d058eb33fd4517ce1121336e63f208b35883",
       "completedBy": "codex",
-      "completedRunId": "7d351d47-73d7-4ce1-9336-e2be2e5d56d6"
+      "completedRunId": "320d6336-82bd-48bc-992c-d13093f3e4f1",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:3d5a5f67fda0ef2ba990889b2d12cf8727666194ee000582e41d4a3606d00277"
     },
     "/openwiki/arbejdsgange/helsingoer.md": {
       "sourceFingerprint": "sha256:a81f46ff7c2716d8a1adda051c7183bfd75575fab160125378bea2c6afbb4ce6",
@@ -35,55 +36,67 @@
       "completedRunId": "e9b7af1e-6996-4788-a819-58b91dff1ae1"
     },
     "/openwiki/arbejdsgange/kampen-om-kronen.md": {
-      "sourceFingerprint": "sha256:a93b51ef52843ff3d79bdcee89008dea73287a7cc0d0c05d266dea62e8c2382c",
-      "pageVersion": "sha256:c21242c6aa78305acc7e1e936fd95079e9663e9b6b9a21dd715b38f9697b49df",
+      "pageVersion": "sha256:3b9a19ff905c6309970709891f1fd718222bd99ba038d94095630c9a50f16f53",
       "completedBy": "codex",
-      "completedRunId": "2b9b0589-1bc8-421f-b50c-431cd6827982"
+      "completedRunId": "320d6336-82bd-48bc-992c-d13093f3e4f1",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:3d5a5f67fda0ef2ba990889b2d12cf8727666194ee000582e41d4a3606d00277"
     },
     "/openwiki/arbejdsgange/kilder.md": {
-      "sourceFingerprint": "sha256:02c7268686d4a9a56cc6792f6f34608b900bc4e40e7341a6349e9544a3e5a640",
-      "pageVersion": "sha256:06d7d7b4296415f8a19a4ae7727957eef08184fe7452506944a2f92bf6ea0fee",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:69ab366faecd5c53cf9604f76b3aee47a6a4667646151a56acc6ec8469e4faf0",
       "completedBy": "codex",
-      "completedRunId": "9f0e1a34-17ad-4d7d-a09b-0d736af3f591"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/arbejdsgange/slaget-ved-vadet.md": {
-      "pageVersion": "sha256:18dee02ef4145073d32dd4913e6cb0d16cb36bba2664cb493b04ab7e7a9a1ab8",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:6f4b5e0c3a2e1f3f092df379dc32c6a34d610e83bb9b4d1613b2a74fbbeda704",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/arbejdsgange/striden-om-lillebaelt.md": {
-      "pageVersion": "sha256:8d1ed5bf14d28063988c2a2529b338cad388605a05d0739ceec5a874216e9cee",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:865fd819f6438a716ed70e819d99303be799f550132bc855f6aa7b2657a67444",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/arbejdsgange/sydhavn.md": {
-      "sourceFingerprint": "sha256:7c7eb2613593f6812ea8810b43ae0262c8e6eed2c58a4158800cead205ba36e8",
-      "pageVersion": "sha256:378162dedaefbc901b6b4ce3a841e52f478cc78b8e6d19f5a03ce55b7ce54f68",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:719dcc216ab294560c4b444f0317ba4f6a6c328fcb087875d7ba7e6711bb3496",
       "completedBy": "codex",
-      "completedRunId": "7d351d47-73d7-4ce1-9336-e2be2e5d56d6"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
+    },
+    "/openwiki/arbejdsgange/vejen-til-kronen.md": {
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:fbe6bc27eb3d6bdda0fcf2dace4c3b6fd13e7cdbd242900a0b74de46a3c1f2c9",
+      "completedBy": "codex",
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/arbejdsgange/viden-og-magt.md": {
-      "pageVersion": "sha256:433d9d4ea5faa39862a46450c366467892385cad1543cd89cc09c512113d4720",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:c81a42942ebde186b95d9804611b96a35e7539ffd762a5cd1cc4a399ea3cafc0",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/grafik/art-bible.md": {
-      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
-      "pageVersion": "sha256:20d053490ce21efe83b41d7c5a2b3cf2fc9538a54a2f05f1effc617b6d14e010",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:c9093e86f68a0f6990789c62ddcbf773b19e69ac987c6528879ae68f62889fed",
       "completedBy": "codex",
-      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/grafik/handlinger.md": {
-      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
-      "pageVersion": "sha256:819ba814c8f8418cc0bb2462c1b0e41a8c915dbf76c6645c8fdf9b25cb9f0a0c",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:cd521b5ae195751ce876c8597d52bf52e11115d7871f28537808c49b06e6543d",
       "completedBy": "codex",
-      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/grafik/katalog.md": {
       "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
@@ -92,16 +105,18 @@
       "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
     },
     "/openwiki/grafik/kontrol.md": {
-      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
-      "pageVersion": "sha256:70c99b8a271e03bc7ad3f5241b54d543d16ac8b0fc9d6ca8d85ecaab99877e4c",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:ec435e6d92b578d664b16fd53fe9f66a5c121def4cc7349c6aa4ae4fdb284bf7",
       "completedBy": "codex",
-      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/grafik/produktion.md": {
-      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
-      "pageVersion": "sha256:f06c589228856d6e2b1d5ae0991c45d5d1643c20095cb0c11bebd470de7b07c5",
+      "pageVersion": "sha256:6033c59595fc310d48f2a0a2c55e7154fe8ebd984f40ed0ffaa76554de975241",
       "completedBy": "codex",
-      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+      "completedRunId": "320d6336-82bd-48bc-992c-d13093f3e4f1",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:3d5a5f67fda0ef2ba990889b2d12cf8727666194ee000582e41d4a3606d00277"
     },
     "/openwiki/historie/byer.md": {
       "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
@@ -164,23 +179,25 @@
       "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
     },
     "/openwiki/projekt/beslutninger.md": {
-      "sourceFingerprint": "sha256:7c7eb2613593f6812ea8810b43ae0262c8e6eed2c58a4158800cead205ba36e8",
-      "pageVersion": "sha256:b6ec7c6d1ae1af1cba7f60d9b6045935fca9c6c096d730d78d97d2052ba15582",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:730cd01942b25c23a143b9f36cfa2c9de5bff4748724ccc12f462fd450260fb3",
       "completedBy": "codex",
-      "completedRunId": "7d351d47-73d7-4ce1-9336-e2be2e5d56d6"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/projekt/rust-og-bevy.md": {
-      "sourceFingerprint": "sha256:5dfd840a0623a88fe14a183996128603d6cf042e424a64599d31c2973e239f58",
-      "pageVersion": "sha256:4f5548a94ed095e6b78537f20d067f2e826fb7f26a94f3802b7dc4fe0314f07c",
+      "pageVersion": "sha256:296ad1d33ae61d97a7795ddee6b73cb264decacb78338b6ac7c9b763d0d5d701",
       "completedBy": "codex",
-      "completedRunId": "db4675b6-3c07-4090-b1a9-aa18cc256da6"
+      "completedRunId": "320d6336-82bd-48bc-992c-d13093f3e4f1",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:3d5a5f67fda0ef2ba990889b2d12cf8727666194ee000582e41d4a3606d00277"
     },
     "/openwiki/quickstart.md": {
-      "pageVersion": "sha256:82114798d86c228e4d295ba27ff6aa6666501d09ce8990ca8449b11c370393f2",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:30ec43a561985e9aaaeae7ec23bdc0e4ae65bf076852f17377c9a4bf4f47519a",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/research/civilization-fremskridt.md": {
       "sourceFingerprint": "sha256:7cb90f41734f7f4a70facfd485122a911b775f40cd3ba77c9311e100c0a30fce",
@@ -243,17 +260,18 @@
       "completedRunId": "ca5b9af0-b39a-4c83-96a8-ce8ba0b18254"
     },
     "/openwiki/spil/prototype.md": {
-      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
-      "pageVersion": "sha256:aadfcb96e01e806731ba91c34dcd32d0cfff471d3078106ebcf8c78aa441c749",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:c1dfccede89175801bca7de41e4eedafe40dc8cc55b09c2d8ff821cf967fe276",
       "completedBy": "codex",
-      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/spil/regler.md": {
-      "pageVersion": "sha256:873e9e50291d2825d6769748f73456c7815971fb0dc09c46fff42a75cc85cc0c",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:cb00c8c8c0a6f626ee8d086c0b02515a7e1926d17b9df908069b41475413cc37",
       "completedBy": "codex",
-      "completedRunId": "80b70a3c-41a7-4725-a5eb-eb19368030f9",
-      "gitHead": "899097016c84f870860e87043c5c806df50bfe02",
-      "sourceFingerprint": "sha256:7829af331ad421655e52ec258de7b9bf950b03d9bf1783fc50712a603441fe2d"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/spil/riget.md": {
       "sourceFingerprint": "sha256:02c7268686d4a9a56cc6792f6f34608b900bc4e40e7341a6349e9544a3e5a640",
@@ -262,10 +280,11 @@
       "completedRunId": "9f0e1a34-17ad-4d7d-a09b-0d736af3f591"
     },
     "/openwiki/spil/tre-spil.md": {
-      "sourceFingerprint": "sha256:00f81fbaa174529902fb9580ca27125ed3deaadde9837f10f91346adf79eb126",
-      "pageVersion": "sha256:23a498c73b8b7c8b5741d1b5aca97b911e340ebf11f5e5e6c9b1a23c66b53419",
+      "gitHead": "15549429ed3875962804e7b454984d4f3c5c1eb0",
+      "sourceFingerprint": "sha256:e162962714695d72c2e37a5a85c3aaae50bdde1752d3a2d8fe920f3ff335a40f",
+      "pageVersion": "sha256:6882dce5c3dc0ab7a05afde6be43edec663754643d50c1fd67252ef703d81043",
       "completedBy": "codex",
-      "completedRunId": "ca5b9af0-b39a-4c83-96a8-ce8ba0b18254"
+      "completedRunId": "58861175-b33f-4a7f-95b8-86b92c983bf7"
     },
     "/openwiki/spil/vision.md": {
       "sourceFingerprint": "sha256:fd5c42025cd8c6673e309a47ff62569f9bb168018472c15c177c44bbcc9bec86",

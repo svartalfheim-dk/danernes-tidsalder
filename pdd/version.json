@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "revision": "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24",
+  "revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd",
   "filer": {
-    "records.json": "e4a68939aadaa7936c716dcebed27befd2a9c2fff4ec5cdc8e0eb81b19b139e4",
+    "records.json": "352ca4aa1faf50373d7e6dbbeccdcfca82d0250a65f26d85e20107e82a13a5ac",
     "pdd/kontrol.py": "27b2e506a8b921ad850db6e33c425d0976efea392e87f031ec871fe1ac3ed209",
-    "pdd/katalog.py": "0023a54d0f1bb0f104f2c3c4838c278993de2df2f9846a51571f1ecc40525632",
-    "regler/handlinger.md": "a780bdd862d4b801cbf5b7c3eb31eca42e57b555557662231934a513d9316917",
+    "pdd/katalog.py": "0bbca8562d155b00812ce56404527196903d01a742e3727d2cc8544d93001248",
+    "regler/handlinger.md": "40336d24358ac4bd4557a5329bc5124de033b7fecbe0d165e0c1859afbdea45c",
     "kontrol/foer-regelbog/gdd.json": "904e199f1d0fcff2a7b3345e680e69c85f75fd594f1230ec1dd0181faf834a94",
     "kontrol/foer-regelbog/records.json": "66ed685762c55f55f5509446d454e73736025735baaf584d87daa19c2ce1ad9f",
     "kontrol/foer-regelbog/gdd/prototype.json": "ad4383e780fe84852722271d70a15729ae084b01dd8e5afbd0c8d88591cf7fbe",
@@ -27,7 +27,7 @@
     "kontrol/foer-art/snapshot.json": "c1fefb7a9026b529dc9b82ae0578dff3e3b13c2ff96e65f0175db7f6c59e0879",
     "kontrol/foer-art/records.json": "76820871f226f3cef6c9bb2f61d4273f2d1a4a447f534254b731765f5c6dbea7",
     "kontrol/foer-art/pdd/version.json": "b6999c3e47433d922c56043b2bb4fa93f77023525338f81b31ec46e694690511",
-    "pdd/grafik.py": "0b396d5841ec7df23dd32c4e9226af9c122dcbc3fbff955c0671672419e07345",
+    "pdd/grafik.py": "b9c9bf5b14eb6d6a89316f488bf80ca4d839b345731f6510bff36bac3ed56686",
     "kontrol/grafik.md": "8a300ee58eb402fa38d583321e1d6f6b81debf66032a5f39ad85dfbd839681b0",
     "grafik/proever/arbejdsfiler/ressourcer.figcraft": "c60eb355ece4f251b1d090892741000b69a5d67785d452ccea44c592b4aab1de",
     "grafik/proever/arbejdsfiler/ressourcer.vectorcraft": "5f5e7f55c3b75acb77b9674ebf945d46560df2da8694905098303b16d3ece9b0",
@@ -55,6 +55,18 @@
     "sydhavn/proeve.md": "8dea074c0f8aed29882531828c3e995c31be9e5a1f3467e587c52f3a42adfbe0",
     "sydhavn/tests/spil.rs": "b2859dadfede2233c1437cd57a877ec346315525e9cd189af8267f0ed42580a4",
     "sydhavn/tests/browser.cjs": "e1d0f370b6c0a7d65af9828b79ec10d3b2924c0738cdcf7a1a5db6f364cc2087",
-    "kilder/bredformat.md": "02da7e08a197d9a09b054f47813f46e2044a553251429d633f545151aef20910"
+    "kilder/bredformat.md": "02da7e08a197d9a09b054f47813f46e2044a553251429d633f545151aef20910",
+    "pdd/levende.py": "ff942e7edac042fee1587d7d09ddab0f685f51f2c0d68828a121478104e471a0",
+    "kontrol/foer-m86/gdd.json": "b78c24d650fd974ccd56334e72599678cc5d6f717fb76e66e009b29bbed16df1",
+    "kontrol/foer-m86/records.json": "e4a68939aadaa7936c716dcebed27befd2a9c2fff4ec5cdc8e0eb81b19b139e4",
+    "kontrol/foer-m86/snapshot.json": "ab6ecff850c3ce562fa0bfa2d164d150132e8519ef8c93e9f8a6e95535d4d4e9",
+    "kontrol/foer-m86/pdd/version.json": "43088d3477274c84100ed969dc1f97b1e7c7dc770caa25bc08711f365c3b6383",
+    "kontrol/foer-m86/regler/handlinger.md": "a780bdd862d4b801cbf5b7c3eb31eca42e57b555557662231934a513d9316917",
+    "kontrol/foer-m86/pdd/grafik.py": "0b396d5841ec7df23dd32c4e9226af9c122dcbc3fbff955c0671672419e07345",
+    "kontrol/foer-m86/pdd/levende.py": "072d8ed1967a59eefe3ead8e0c6f3f127d29e1b9017c51d85c9ad6c9338f619b",
+    "kontrol/foer-m86/pdd/katalog.py": "0023a54d0f1bb0f104f2c3c4838c278993de2df2f9846a51571f1ecc40525632",
+    "kontrol/foer-m86/pdd/kontrol.py": "27b2e506a8b921ad850db6e33c425d0976efea392e87f031ec871fe1ac3ed209",
+    "udvikling/m86/intro.json": "31c5df87858d89deac4987c3e8102346619f6810fc8810149f459d4e38f9fc30",
+    "riget/tests/M85-Arbejde.json": "b409f4b7b2315bd29feea7fd053b475485fe7a2719b5e3106150dcd98bbd8161"
   }
 }
