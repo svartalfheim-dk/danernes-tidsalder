@@ -1,0 +1,339 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "rule.audio": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Et offentligt varsel, anslag eller udfald kan høres én gang. Slukning, indlæsning og ændret billedhastighed bevarer de samme ordrer og udfald.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Lyd, syn og tidsstyring ved Lillebælt",
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Et offentligt varsel, anslag eller udfald kan høres én gang. Slukning, indlæsning og ændret billedhastighed bevarer de samme ordrer og udfald.",
+        "blocking": true,
+        "verification": [
+          "audio_timing"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "audio_timing": {
+            "kind": "test",
+            "claims": {
+              "action.alerts": [
+                0
+              ],
+              "action.session": [
+                0
+              ],
+              "action.replay": [
+                0
+              ],
+              "action.visibility": [
+                0
+              ],
+              "action.damage": [
+                0
+              ],
+              "action.gather": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Spil Lillebælt med lydklippene i den lokale klient. Kontroller de offentlige afgørelser fra Rust og afspilningerne i Web Audio."
+            ],
+            "outside": [
+              "Der afprøves ingen historisk klanglig rekonstruktion, musik, fysisk højttaler eller netkamp."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.audio.alarm": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et offentligt varsel har fået et nyt nummer. Åbn meldingen og se den igen. Ét horn og én rådgiver med synlig tekst.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Det første varsel",
+      "scenario": {
+        "category": "normal",
+        "given": "Et offentligt varsel har fået et nyt nummer.",
+        "when": "Åbn meldingen og se den igen.",
+        "then": "Ét horn og én rådgiver med synlig tekst."
+      }
+    },
+    "scenario.audio.pause": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Vagtstuen har plads og 48 mad. Planlæg en øksekriger, vent og fortsæt. Intet træk eller kvittering i pause. Først ved fortsæt trækkes 6 mad og 2 træ.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Ordre i pause",
+      "scenario": {
+        "category": "normal",
+        "given": "Vagtstuen har plads og 48 mad.",
+        "when": "Planlæg en øksekriger, vent og fortsæt.",
+        "then": "Intet træk eller kvittering i pause. Først ved fortsæt trækkes 6 mad og 2 træ."
+      }
+    },
+    "scenario.audio.slag": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Kolding er synlig ved 178. Lad næste sekund begynde og gentegn flere gange. Ét smæld og en synlig pil, også når første viste stilling ligger efter strengens slip.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Nyt skud",
+      "scenario": {
+        "category": "normal",
+        "given": "Kolding er synlig ved 178.",
+        "when": "Lad næste sekund begynde og gentegn flere gange.",
+        "then": "Ét smæld og en synlig pil, også når første viste stilling ligger efter strengens slip."
+      }
+    },
+    "scenario.audio.stop": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En bonde hugger træ. Stop bonden før næste udbytte. Både hug og udbytte standser.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Afbryd arbejde",
+      "scenario": {
+        "category": "negative",
+        "given": "En bonde hugger træ.",
+        "when": "Stop bonden før næste udbytte.",
+        "then": "Både hug og udbytte standser."
+      }
+    },
+    "scenario.audio.skjult": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Skud eller fald ved et skjult felt. Opdater den offentlige tilstand. Ingen ny markør, stemme eller våbenlyd fra den skjulte virkning.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Skjult ende",
+      "scenario": {
+        "category": "negative",
+        "given": "Skud eller fald ved et skjult felt.",
+        "when": "Opdater den offentlige tilstand.",
+        "then": "Ingen ny markør, stemme eller våbenlyd fra den skjulte virkning."
+      }
+    },
+    "scenario.audio.gem": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Gamle M8-pil ved sekund 179 indeholder en synlig træffer. Indlæs, vent, fortsæt og tegn igen i samme sekund. Ingen genvist pil og ingen ny kamplyd.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Gammelt skud",
+      "scenario": {
+        "category": "negative",
+        "given": "Gamle M8-pil ved sekund 179 indeholder en synlig træffer.",
+        "when": "Indlæs, vent, fortsæt og tegn igen i samme sekund.",
+        "then": "Ingen genvist pil og ingen ny kamplyd."
+      }
+    },
+    "scenario.audio.tempo": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Kolding ved 162. Forsvar med 4, 20 og 50 opdateringer pr. sekund og slå lyd og bevægelse fra i den sidste prøve. Samme 24 offentlige tilstande. Samme udfald ved 187.",
+      "source_refs": [
+        {
+          "source": "source.audio",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Audio Bible for Danernes Tidsalder / Kontrakt for syn og tid"
+          }
+        }
+      ],
+      "label": "Samme afgørelse",
+      "scenario": {
+        "category": "normal",
+        "given": "Kolding ved 162.",
+        "when": "Forsvar med 4, 20 og 50 opdateringer pr. sekund og slå lyd og bevægelse fra i den sidste prøve.",
+        "then": "Samme 24 offentlige tilstande. Samme udfald ved 187."
+      }
+    }
+  },
+  "edges": [
+    {
+      "id": "edge.rule.audio.constrains.action.alerts",
+      "from": "rule.audio",
+      "relation": "constrains",
+      "to": "action.alerts"
+    },
+    {
+      "id": "edge.rule.audio.constrains.action.session",
+      "from": "rule.audio",
+      "relation": "constrains",
+      "to": "action.session"
+    },
+    {
+      "id": "edge.rule.audio.constrains.action.replay",
+      "from": "rule.audio",
+      "relation": "constrains",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.rule.audio.constrains.action.visibility",
+      "from": "rule.audio",
+      "relation": "constrains",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.rule.audio.constrains.action.damage",
+      "from": "rule.audio",
+      "relation": "constrains",
+      "to": "action.damage"
+    },
+    {
+      "id": "edge.rule.audio.constrains.action.gather",
+      "from": "rule.audio",
+      "relation": "constrains",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.scenario.audio.alarm.exercises.action.alerts",
+      "from": "scenario.audio.alarm",
+      "relation": "exercises",
+      "to": "action.alerts"
+    },
+    {
+      "id": "edge.scenario.audio.alarm.verifies.rule.audio",
+      "from": "scenario.audio.alarm",
+      "relation": "verifies",
+      "to": "rule.audio"
+    },
+    {
+      "id": "edge.scenario.audio.pause.exercises.action.session",
+      "from": "scenario.audio.pause",
+      "relation": "exercises",
+      "to": "action.session"
+    },
+    {
+      "id": "edge.scenario.audio.pause.verifies.rule.audio",
+      "from": "scenario.audio.pause",
+      "relation": "verifies",
+      "to": "rule.audio"
+    },
+    {
+      "id": "edge.scenario.audio.slag.exercises.action.damage",
+      "from": "scenario.audio.slag",
+      "relation": "exercises",
+      "to": "action.damage"
+    },
+    {
+      "id": "edge.scenario.audio.slag.verifies.rule.audio",
+      "from": "scenario.audio.slag",
+      "relation": "verifies",
+      "to": "rule.audio"
+    },
+    {
+      "id": "edge.scenario.audio.stop.exercises.action.gather",
+      "from": "scenario.audio.stop",
+      "relation": "exercises",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.scenario.audio.stop.verifies.rule.audio",
+      "from": "scenario.audio.stop",
+      "relation": "verifies",
+      "to": "rule.audio"
+    },
+    {
+      "id": "edge.scenario.audio.skjult.exercises.action.visibility",
+      "from": "scenario.audio.skjult",
+      "relation": "exercises",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.audio.skjult.verifies.rule.audio",
+      "from": "scenario.audio.skjult",
+      "relation": "verifies",
+      "to": "rule.audio"
+    },
+    {
+      "id": "edge.scenario.audio.gem.exercises.action.replay",
+      "from": "scenario.audio.gem",
+      "relation": "exercises",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.scenario.audio.gem.verifies.rule.audio",
+      "from": "scenario.audio.gem",
+      "relation": "verifies",
+      "to": "rule.audio"
+    },
+    {
+      "id": "edge.scenario.audio.tempo.exercises.action.replay",
+      "from": "scenario.audio.tempo",
+      "relation": "exercises",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.scenario.audio.tempo.verifies.rule.audio",
+      "from": "scenario.audio.tempo",
+      "relation": "verifies",
+      "to": "rule.audio"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 # Filer
 
 - [Saml Danmark](danmarkskortet.md) - Vælg et hjemsted, kryds bælterne og følg en kamp fra én by til atten på det spilbare Danmarkskort.
+- [Et levende Danmark](et-levende-danmark.md) - Prøv den danske rådgiver, stil ordrer i kø under pausen og efterprøv indlæsning og forsørgelse i Lillebælt.
 - [Felttoget om Fyn](felttoget-om-fyn.md) - Før en hær fra Fredericia til tre fynske byer. Se, hvad der sker med folk, forsyninger og bygninger, når Danmarkskortet åbner et slag.
 - [GDD og PDD](gdd-og-pdd.md) - Følg en spilidé fra kilde til regel og se, hvordan en brudt henvisning afsløres i en kopi af projektet.
 - [Hold Helsingør](helsingoer.md) - Vælg landgang eller vadested, forstå belejringsuret og efterprøv anden spilbare prøve i Rust og browseren.

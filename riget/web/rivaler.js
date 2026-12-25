@@ -54,7 +54,7 @@ const rival8 = (() => {
     const a = trussel();
     if (!a) return;
     const t = a.tur,
-      f = t ? Math.min(1, (t.gaaet + del) / t.ben.tid) : 0;
+      f = t ? Math.min(1, (t.gaaet + (liv85.ro ? 0 : del)) / t.ben.tid) : 0;
     let [x, y] = sk(bypunkt[a.fra]);
     if (t) {
       const b = visning.ruter[t.ben.id];
@@ -65,8 +65,20 @@ const rival8 = (() => {
     }
     const u = hold(s * 0.62, 23, 53);
     ring(g, x, y, u * 0.54, a.i ? '#753287' : '#ad3223', '#ffda7c', 2);
-    if (t?.ben.so) billede(g, 0, x, y - u * 0.06, u, 'skibe', 2);
-    else malBrik6(g, 'okse', x, y + u * 0.44, u * 0.98);
+    if (t?.ben.so) {
+      figurer85.aarer(g, x, y, u, del);
+      billede(g, 0, x, y - u * 0.06, u, 'skibe', 2);
+    } else
+      figurer85.mal(
+        g,
+        { slags: 'okse', fjende: true },
+        x,
+        y + u * 0.44,
+        u * 0.95,
+        t && !liv85.ro ? 'gang' : 'hvile',
+        t && !liv85.ro ? Math.floor(del * 8) : 0,
+        5,
+      );
     ring(g, x + u * 0.43, y + u * 0.31, u * 0.27, '#511b0f', '#ffc660', 1);
     g.fillStyle = '#ffefd6';
     g.textAlign = 'center';
@@ -75,6 +87,7 @@ const rival8 = (() => {
     g.fillText(String(a.folk), x + u * 0.43, y + u * 0.32);
   }
   function varsel(a, lokal) {
+    liv85.varsel(a);
     const h = navn(a.til),
       her = r.sted === a.til;
     const oversigt = () => {
@@ -85,6 +98,7 @@ const rival8 = (() => {
     vis(
       h + ' er truet',
       `<div class="top7"><strong>${a.navn} fra ${navn(a.fra)}</strong><span>${a.folk} soldater</span></div>
+ <p><b>Rådgiveren</b> · »${liv85.raad}«</p>
  <p>Angreb om ca. <b>${a.rest} s</b>. Fjenden ${a.ben?.so ? 'går til værftet' : 'drager ud'} om <b>${a.afgang - (lokal ? vad6.data.tid : r.tid)} s</b>. Uret er sat på pause.</p>
  <p>${her ? 'Din hær er i byen. Hverv flere, eller byg og bemand et tårn.' : 'Flyt hæren fra ' + navn(r.sted) + ' til ' + h + ' før fjenden drager ud. Du kan også hverve lokalt, når slaget begynder.'}</p>`,
       [[lokal ? 'Bliv i landsbyen' : 'Bliv på kortet'], ['Vis ' + h, oversigt, null, 'guld']],
@@ -162,6 +176,11 @@ const rival8 = (() => {
           : 'Hæren er tilbage i ' + navn(f.fra) + '.';
       html =
         `<div class="top7"><strong>${navn(f.fra)} → ${by}</strong><span>${ur(a.tid - f.tid)} i kamp</span></div><p>${besked}</p>` +
+        (forsvar
+          ? '<p>Rådgiveren · »' +
+            (a.vundet ? 'Vi holdt stand. Fjenden trækker sig.' : 'Vi har mistet byen.') +
+            '«</p>'
+          : '') +
         rad('Faldne · dine / fjendens', a.tab.join(' / ')) +
         rad(forsvar ? 'Fjendens overtal' : 'Dit overtal', a.ur + ' / 45 s') +
         rad('Træ · mad · sten', a.lager.join(' · '));
@@ -194,6 +213,8 @@ const rival8 = (() => {
  <p><b>Hjælp i tide.</b> Varslet giver dig 24 spilsekunder til at forberede en by. Hæren kan flytte mellem egne byer, hvis den kan nå frem senest ved fjendens afgang. Når et angreb er varslet, må dit næste angreb vente til efter slaget.</p>
  <p><b>Forsvar.</b> Hold torvet ved langhuset på venstre bred. Vælg Hær og Forsvar torvet. Du kan også hverve lokalt. Stop fjendens forsyning eller hold ud i 150 sekunder.</p>
  <p><b>Angreb.</b> Vælg en rival på kortet. Værftet bygger eventuelle færger. Du betaler 4 mad for første portion ved afgang. Bryd værnet og hold overtal af øksekrigere på eller lige ved torvet i 45 forsynede sekunder. Lige styrke nulstiller tiden. Samme regel gælder ved en generobring.</p>
+ <p><b>Hvert minut</b> spiser hele riget én mad pr. påbegyndt gruppe på fire, også under rejsen. Ved mangel får byerne uro og ny uddannelse venter på et fuldt måltid.</p>
+ <p><b>Pause.</b> Planlæg ordrer. Fortsæt for at prøve dem i rækkefølge. Ryd planen eller justér lyd og bevægelse i Menu.</p>
  <p>Rivalerne og kampagnen er opdigtet. Tryk på målbyens bygning for at læse byens historie.</p>`,
       vad6.aaben ? [['Betjening', vad6.hjaelp], ['Tilbage']] : [['Tilbage']],
     );

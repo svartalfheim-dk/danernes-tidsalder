@@ -283,7 +283,8 @@ function slagmark6(kald) {
     const [x0, y0] = punkt(a.p),
       b = foer?.get(a.id);
     const [x1, y1] = b ? punkt(b) : [x0, y0];
-    const frem = s.pause ? 1 : Math.min(1, s.del * 1.35);
+    const ro = d.m8 && liv85.ro;
+    const frem = ro ? 1 : Math.min(1, s.del * 1.35);
     const gaar = b && (b[0] !== a.p[0] || b[1] !== a.p[1]) && frem < 1;
     const vedHus = d.huse.some((h) => samme6(h.p, a.p)) || samme6(a.p, d.torv);
     const v = andre > 1 ? (i * Math.PI * 2) / andre : 0,
@@ -294,16 +295,20 @@ function slagmark6(kald) {
       u = f * (a.slags === 'bonde' ? 1.31 : 1.55) * (andre > 2 ? 0.82 : 1),
       farve = a.fjende ? '#ff7053' : '#59c1fa';
     const job = ['skov', 'sten', 'byg', 'lap', 'mark'].includes(a.job) && !a.vej.length;
-    const aktiv = !s.pause && !d.slut;
-    let slag = d.traef.find((t) => samme6(a.p, t[0]) && t[3] === !!a.fjende);
+    const aktiv = !ro && !d.slut;
+    const slag = s.slag.find((t) => t[4] === a.id);
     const skub = slag ? Math.sin(frem * Math.PI) * u * 0.13 * Math.sign(slag[1][0] - a.p[0]) : 0;
     gulv(g, x, y, u * 0.45, u * 0.19, '#24130075', farve, 1.8);
     if (valgt) ring(x, y, u * 0.54);
     const hop = gaar ? Math.abs(Math.sin(4 * Math.PI * frem)) * u * 0.07 : 0;
     const vender = gaar ? x0 > x1 : a.fjende ? false : true;
-    malBrik6(g, a.slags, x + skub, y + u * 0.06 - hop, u, a.slags === 'bue' ? !vender : vender);
+    if (d.m8) {
+      const ramt = s.slag.some((t) => t[5] === a.id);
+      const pose = figurer85.positur(a, b, slag, ramt, s.del, ro);
+      figurer85.mal(g, a, x, y, u, ...pose);
+    } else malBrik6(g, a.slags, x + skub, y + u * 0.06 - hop, u, a.slags === 'bue' ? !vender : vender);
     if (job && aktiv) {
-      const t = (nu / 1250 + a.id / 3) % 1;
+      const t = d.m8 ? Math.max(0, (s.del - 0.6) / 0.4) : (nu / 1250 + a.id / 3) % 1;
       for (let j = 0; j < 3; j++)
         gulv(
           g,
@@ -311,7 +316,7 @@ function slagmark6(kald) {
           y - u * (0.2 + 0.65 * t * (1 - t) * 2.1 + j * 0.14),
           f * 0.05,
           f * 0.05,
-          'rgba(255,232,152,' + (1 - t) + ')',
+          'rgba(255,232,152,' + (t > 0 ? 1 - t : 0) + ')',
         );
     }
     const haut = y - u * 1.04;
@@ -349,14 +354,15 @@ function slagmark6(kald) {
   function billede(d, s) {
     if (!d) return;
     if (tid !== d.tid || seneste !== d) {
-      foer = sidsteFolk(seneste);
-      if (tid === d.tid) foer = null;
+      if (tid !== d.tid) foer = tid + 1 === d.tid ? sidsteFolk(seneste) : null;
       tid = d.tid;
       seneste = d;
       ny = true;
     }
     syn = s;
-    nu = s.nu;
+    const ro = d.m8 && liv85.ro;
+    nu = ro ? 0 : s.nu;
+    s.slag = d.tid === s.indlaest || ro ? [] : d.traef;
     f = Math.max(15, Math.min(w / 33, h / 18) * 1.02) * z;
     if (ny) bane(d);
     g.drawImage(bag, 0, 0, w, h);
@@ -424,10 +430,17 @@ function slagmark6(kald) {
       grupper.get(id).push(a);
     }
     for (const flok of grupper.values()) flok.forEach((a, i) => mand(a, d, s, flok.length, i));
-    for (const [fra, til, bue, fjende] of d.traef) {
+    if (d.m8 && !ro && d.tid !== s.indlaest && s.del < 0.8) {
+      for (const [p, slags, fjende] of d.fald) {
+        const [x, y] = punkt(p);
+        figurer85.mal(g, { slags, fjende }, x, y, 1.45 * f, 'fald', Math.floor(s.del * 10), fjende ? 5 : 3);
+      }
+    }
+    for (const [fra, til, bue, fjende] of s.slag) {
+      if (d.m8 && s.del < (bue ? 0.25 : 0.38)) continue;
       const [x, y] = punkt(fra),
         [u, v] = punkt(til),
-        t = Math.min(1, s.del * 2.2);
+        t = Math.min(1, d.m8 ? (s.del - 0.25) / 0.29 : s.del * 2.2);
       if (t < 1 && bue) {
         const a = x + t * (u - x),
           b = y + t * (v - y) - f * (0.44 + 0.54 * Math.sin(Math.PI * t));

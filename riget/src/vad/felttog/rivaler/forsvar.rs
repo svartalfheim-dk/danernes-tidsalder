@@ -101,6 +101,7 @@ impl Felttog {
         d.log.clear();
         d.sidst.clear();
         d.traef.clear();
+        d.fald.clear();
         if tabt {
             ryd_ko(d)
         }

@@ -100,7 +100,8 @@ fn egne_betalinger_og_fem_sekunder() {
         assert_eq!(h.trop(), 4);
     }
     assert_eq!(k(&f).ledere[0].by().lager, [18, 22, 4]);
-    assert_eq!(f.dal().lager, [36, 50, 8]);
+    assert_eq!(super::super::tests::historisk(&f).dal().lager, [36, 50, 8]);
+    assert_eq!(f.dal().lager, [36, 48 + 4 - 3, 8]);
     assert_eq!(f.rige().folk.len(), 4);
     // Mangel på mad hindrer march. En flåde kræver også træ til alle færger.
     let m = f.krig.as_mut().unwrap();
@@ -236,7 +237,7 @@ fn anden_rival_betaler_faerger_og_tager_sidste_by() {
     assert!(!f.skridt());
     assert!(f.kortordre("fortsaet", 0, 0).contains("Err"));
     assert_eq!(foer, f.gem());
-    assert!(Felttog::hent(&foer.replace("M8-1", "M8-0")).is_none());
+    assert!(Felttog::hent(&foer.replace("M8.5-1", "M8-0")).is_none());
     samme(&f);
 }
 
@@ -286,7 +287,10 @@ fn tag_middelfart_forsvar_kolding_og_vind_i_jelling() {
     assert!(f.rige().sejr);
     assert_eq!(f.bog.tid, 288);
     assert_eq!(f.rige().folk.len(), 4);
-    assert_eq!(f.dal().lager, [18, 16, 8]);
+    let gammel = super::super::tests::historisk(&f);
+    assert_eq!(gammel.dal().lager, [18, 16, 8]);
+    // 14, 18, 18, 16 mennesker. Tidligere 10, rejse uden betaling, 10, 8.
+    assert_eq!(f.dal().lager, [18, 16 + (3 + 3 + 2) - (4 + 5 + 5 + 4), 8]);
     assert!(
         BYER.iter()
             .all(|&i| f.rige().by[i].egen && k(&f).egne[i] == DIN)
@@ -391,4 +395,123 @@ fn besat_base_har_den_nye_ejers_vagter() {
     f.efter_angreb(7, false);
     assert_eq!(f.vagter[&7][0].id, id);
     assert_eq!(k(&f).egne[7], 3);
+}
+
+const MINUT: &str = include_str!("../../../../tests/M8-minut.json");
+#[test]
+fn samme_maaltid_ved_afgang_ankomst_og_stilstand() {
+    for afgang in [None, Some(48), Some(59)] {
+        let mut f = Felttog::hent(&MINUT.replace("\"tid\":59", "\"tid\":47")).unwrap();
+        if let Some(t) = afgang {
+            vent(&mut f, t);
+            kort(&mut f, "rejse", 4);
+        }
+        vent(&mut f, 59);
+        assert_eq!(f.dal().lager[1], 48);
+        vent(&mut f, 60);
+        assert_eq!(f.dal().lager[1], 45);
+        assert_eq!(f.rige().lager[1], 45);
+        if afgang == Some(48) {
+            assert_eq!(f.rige().sted, 4);
+        }
+        samme(&f);
+    }
+    let mut f = Felttog::hent(MINUT).unwrap();
+    kort(&mut f, "rejse", 4);
+    vent(&mut f, 72);
+    assert_eq!(f.dal().lager[1], 45);
+    samme(&f);
+    assert!(Felttog::hent(&f.gem().replace("\"gammel_til\":59", "\"gammel_til\":73")).is_none());
+}
+#[test]
+fn faerge_og_vaerft_er_ikke_spisepauser() {
+    for tid in [48, 59] {
+        let mut f = Felttog::hent(&MINUT.replace("\"tid\":59", "\"tid\":0")).unwrap();
+        traen(&mut f, 2);
+        vent(&mut f, tid);
+        kort(&mut f, "rejse", 7);
+        let foer = f.dal().lager[1];
+        vent(&mut f, 60);
+        if tid == 48 {
+            assert!(f.rige().tur.unwrap().ben.so)
+        } else {
+            assert!(!f.rige().byggeri.is_empty())
+        }
+        // Betal angrebets fire proviant ved selve afsejlingen.
+        let proviant = if tid == 48 { 4 } else { 0 };
+        assert_eq!(f.dal().lager[1], foer - 4 - proviant);
+        samme(&f);
+    }
+}
+#[test]
+fn sult_i_begge_byer_og_betalt_ko_fortsaetter() {
+    let mut f = Felttog::hent(MINUT).unwrap();
+    kort(&mut f, "landsby", 0);
+    felt(&mut f, "okse", vec![], 13, HJEM);
+    f.dal_mut().lager[1] = 2;
+    vent(&mut f, 60);
+    assert!(f.dal().sult);
+    assert_eq!((f.uro[4], f.uro[5], f.uro[3]), (1, 1, 0));
+    assert_eq!(f.dal().lager[1], 0);
+    f.dal_mut().lager[1] = 10;
+    assert!(f.ordre(r#"{"n":"okse","x":13}"#).contains("Err"));
+    vent(&mut f, 69);
+    assert_eq!(haer(&f).len(), 5);
+    f.krig.as_mut().unwrap().tidligst = 300;
+    vent(&mut f, 120);
+    assert!(!f.dal().sult);
+    assert_eq!(f.dal().lager[1], 6);
+    felt(&mut f, "okse", vec![], 13, HJEM);
+}
+#[test]
+fn offentlige_traeffere_kraever_syn_i_begge_ender() {
+    let mut f = Felttog::hent(include_str!("../../../../tests/M8-pil.json")).unwrap();
+    assert!(
+        f.dal().syn()["traef"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|a| a[2] == true)
+    );
+    samme(&f);
+    let d = f.dal_mut();
+    let skjult = [30, 1];
+    assert!(!d.ser(skjult));
+    d.traef = vec![
+        Traef(skjult, HJEM, true, true, Some(105), Some(14)),
+        Traef(HJEM, skjult, true, false, Some(14), Some(105)),
+        Traef(HJEM, HJEM, false, false, Some(14), Some(16)),
+    ];
+    d.fald = vec![(skjult, Okse, true), (HJEM, Bue, false)];
+    assert_eq!(
+        d.syn()["traef"],
+        json!([[HJEM, HJEM, false, false, 14, 16]])
+    );
+    assert_eq!(d.syn()["fald"], json!([[HJEM, "bue", false]]));
+}
+
+#[test]
+fn rival_betaler_for_tog_og_lokale_en_gang() {
+    let mut f = Felttog::hent(MINUT).unwrap();
+    let k = f.krig.as_mut().unwrap();
+    let h = &mut k.ledere[0];
+    let d = h.by_mut();
+    d.folk.retain(|a| a.slags == Bonde);
+    assert_eq!(d.folk.len(), 4);
+    d.foed(Okse, HJEM, false);
+    let folk = h.udtag();
+    k.tog = Some(Tog {
+        i: 0,
+        til: 4,
+        afgang: 62,
+        folk,
+        sendt: true,
+    });
+    // 4 hjemme og 1 på rejse. De fire tomme mål på kortet tæller ikke igen.
+    h.rige_mut().folk = vec![5; 4];
+    h.by_mut().lager[1] = 7;
+    f.bog.tid = 60;
+    f.dal_mut().rigsforsyning = true;
+    f.forsyn();
+    assert_eq!(f.krig.as_ref().unwrap().ledere[0].by().lager[1], 5);
 }

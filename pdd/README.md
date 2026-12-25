@@ -36,7 +36,7 @@ For eksempel har `siege.3` 44 sekunder på uret og intet madsekund. Dets resulta
 | 1 | Mindst ét svar er forkert, mangler eller har et ukendt id. |
 | 2 | Forkert version, ændret grundlag, ulæseligt svar, gentaget felt eller anden formatfejl. |
 
-Sammenligningen er eksakt, også for forskellen på sand og tallet 1. Feltrækkefølgen i objekter er fri. Lister har en rækkefølge. Sammenligningen viser, om de modtagne svar matcher. Den kan ikke attestere, at en bestemt spilmotor har produceret dem, eller opdage enhver fejl uden for prøverne. I dette projekt er der endnu ingen adapter til en kørende spiludgave. Brug også integrationstest på den færdige motor, og gem versionsbundet evidens gennem en betroet vært.
+Sammenligningen er eksakt, også for forskellen på sand og tallet 1. Feltrækkefølgen i objekter er fri. Lister har en rækkefølge. Sammenligningen viser, om de modtagne svar matcher. Den kan ikke attestere, at en bestemt spilmotor har produceret dem, eller opdage enhver fejl uden for prøverne. Den isolerede Bevy-prøve kører 32 faste eksempler. Sydhavns arbejdspakke kører syv andre. Den integrerede klient har endnu ingen samlet adapter til alle 353. Se [M8.5 og lydtillægget](../udvikling/m85/README.md). Brug også integrationstest på den færdige motor, og gem versionsbundet evidens gennem en betroet vært.
 
 ## Når en regel faktisk skal ændres
 

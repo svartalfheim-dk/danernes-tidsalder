@@ -5,7 +5,7 @@ description: Fra fire bønder til et forsynet østtorv på den lokale taktiske b
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T10:25:43.526Z
+    at: 2026-12-25T11:33:50.760Z
 sources:
   - id: openwiki-source-581397a66be7052158328942
     resource: repo://kontrol/slaget-ved-vadet.md
@@ -23,9 +23,11 @@ sources:
     resource: repo://riget/src/vad/slag.rs
   - id: openwiki-source-7f4f51f7acf864c03c5b2827
     resource: repo://riget/src/vad/tests.rs
+  - id: openwiki-source-710dc56a89b27ee4094c0729
+    resource: repo://riget/web/vad.js
   - id: openwiki-source-b55b61f2a6da9eb1a1e11db4
     resource: repo://udvikling/m6/README.md
-generated: { by: "codex", at: "2026-12-25T10:25:43.526Z" }
+generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 ---
 
 # Slaget ved vadet
@@ -61,5 +63,7 @@ Arbejdsplanen med GDD 2.5.0 har 33 valgte handlinger. Den fælles model omfatter
 Vil du bruge samme styring i flere sammenhængende slag, vælg [Felttoget om Fyn](felttoget-om-fyn.md). Her rejser din hær fra Danmarkskortet med en betalt portion mad. Torvet afgør ejerskabet af målbyen. M6 er fortsat en selvstændig øvelse med egne gemninger.
 
 I [Striden om Lillebælt](striden-om-lillebaelt.md) kan torvet ved dit eget langhus blive belejret. Her tæller uret fjendens overtal. Ram bæreren før levering, eller saml dine øksekrigere på torvet.
+
+Som i [Et levende Danmark](et-levende-danmark.md) kan du nu lægge ordrer i pause. De prøves ved fortsættelse. Kun udførte ordrer gemmes.
 
 [Til forsiden](../quickstart.md) · [Saml Danmark](danmarkskortet.md) · [Viden og magt](viden-og-magt.md) · [Kampen om kronen](kampen-om-kronen.md) · [GDD med PDD](gdd-og-pdd.md)

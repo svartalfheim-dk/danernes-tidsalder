@@ -1,6 +1,11 @@
 use super::*;
 use danernes_tidsalder::arbejde::{Arbejde, Arbejdssted, afslut};
 impl Dal {
+    pub(super) fn maaltid(&mut self, antal: usize) {
+        let pris = antal.div_ceil(4) as u32;
+        self.sult = self.lager[1] < pris;
+        self.lager[1] = self.lager[1].saturating_sub(pris);
+    }
     pub(super) fn betal(&mut self, pris: [u32; 3]) -> Result<(), &'static str> {
         for (i, k) in pris.iter().enumerate() {
             if self.lager[i] < *k {
@@ -215,10 +220,9 @@ pub(super) fn drift(mut d: ResMut<Dal>) {
             _ => "En ny bueskytte er klar.",
         });
     }
-    if d.t.is_multiple_of(60) {
-        let n = d.folk.iter().filter(|f| !f.fjende).count().div_ceil(4) as u32;
-        d.sult = d.lager[1] < n;
-        d.lager[1] = d.lager[1].saturating_sub(n);
+    if !d.rigsforsyning && d.t.is_multiple_of(60) {
+        let antal = d.folk.iter().filter(|f| !f.fjende).count();
+        d.maaltid(antal);
         if d.sult {
             beskeder.push("Madmangel. Uddannelse kræver forsyning ved næste minut.")
         }

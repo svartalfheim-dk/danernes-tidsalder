@@ -585,11 +585,13 @@ function tegn() {
   if (r.tur && !dyst) {
     const t = r.tur,
       linje = visning.ruter[t.ben.id],
-      f = Math.min((t.gaaet + del) / t.ben.tid, 1);
+      f = Math.min((t.gaaet + (fyn7.data?.m8 && liv85.ro ? 0 : del)) / t.ben.tid, 1);
     const [a, b] = sk(punkt(sti(linje), linje.fra === t.ben.fra ? f : 1 - f));
     ring(g, a, b, Math.max(10, s * 0.4), '#083c69', '#ffe48e', 2);
-    if (t.ben.so) billede(g, 0, a, b - s * 0.17, s * 0.97, 'skibe', 2);
-    else {
+    if (t.ben.so) {
+      if (fyn7.data?.m8) figurer85.aarer(g, a, b - s * 0.1, s, del);
+      billede(g, 0, a, b - s * 0.17, s * 0.97, 'skibe', 2);
+    } else {
       g.font = 'bold ' + Math.max(15, s * 0.52) + 'px Georgia';
       g.fillStyle = '#ffdc88';
       g.fillText('⚔', a, b);

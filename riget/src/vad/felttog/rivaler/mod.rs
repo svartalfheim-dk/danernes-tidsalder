@@ -2,6 +2,7 @@
 //! Én varslet rute eller ét slag kan binde spilleren ad gangen.
 use super::*;
 mod forsvar;
+mod forsyning;
 mod raad;
 #[cfg(test)]
 mod tests;
@@ -221,7 +222,7 @@ impl Krig {
 impl Felttog {
     pub(super) fn m8_start() -> Self {
         let mut f = Self::new();
-        f.bog.version = VERSION.into();
+        f.bog.version = LEVENDE.into();
         f.krig = Some(Krig::ny());
         let r = &mut *f.kort.verden.resource_mut::<Rige>();
         r.by[4].egen = true;
@@ -241,6 +242,9 @@ impl Felttog {
         let belejret = self.front.as_ref().map(|f| f.til);
         k.plan(t, fri, belejret);
         let ankomst = k.fremryk(t);
+        for h in &mut k.ledere {
+            h.by_mut().rigsforsyning = self.dal().rigsforsyning;
+        }
         k.arbejde(t + 1, belejret);
         self.krig = Some(k);
         if ankomst {
@@ -298,11 +302,15 @@ impl Felttog {
                 // Bevar den virkelig udbyggede by. Ingen ny startlandsby eller bonuslager.
                 let aktiv = self.dal_mut();
                 let lager = aktiv.lager;
+                let sult = aktiv.sult;
                 let nr = aktiv.nr;
                 let soldater = std::mem::take(&mut aktiv.folk);
                 std::mem::swap(aktiv, h.by_mut());
                 h.by_mut().lager = [0; 3];
                 aktiv.lager = lager;
+                if aktiv.rigsforsyning {
+                    aktiv.sult = sult;
+                }
                 aktiv.nr = nr;
                 ryd_ko(aktiv);
                 aktiv.folk.extend(soldater.into_iter().filter(mobil));
@@ -345,4 +353,5 @@ fn ryd_ko(d: &mut Dal) {
     d.log.clear();
     d.sidst.clear();
     d.traef.clear();
+    d.fald.clear();
 }

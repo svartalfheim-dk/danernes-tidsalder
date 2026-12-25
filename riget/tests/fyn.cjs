@@ -190,7 +190,7 @@ async function kampagne(b, w, h) {
         await fil({
           name: 'forkert.json',
           mimeType: 'application/json',
-          buffer: Buffer.from(buffer.toString().replace('M7-1', 'M7-0')),
+          buffer: Buffer.from(buffer.toString().replace('M7-2', 'M7-0')),
         });
         await p.waitForSelector('#modal[open]');
         assert.match(await p.innerText('#modalnavn'), /Kunne ikke/);
@@ -234,7 +234,8 @@ async function kampagne(b, w, h) {
     else {
       assert.equal(v.slut, 'Fyn er dit');
       assert.equal(v.haer.length, 7);
-      assert.deepEqual(rige.lager.slice(0, 3), [14, 2, 8]);
+      assert.deepEqual(rige.lager.slice(0, 3), [14, 0, 8]);
+      assert.equal(rige.sult, true);
       assert.equal(rige.tab, 3);
       assert.equal(rige.sejr, true);
       await fyn('ud');

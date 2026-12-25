@@ -1,0 +1,88 @@
+#lyd85 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55em;
+  color: #ffedc5;
+}
+#lyd85 label {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(9.6em, 1fr) 2fr 4em;
+  align-items: center;
+  font-weight: 600;
+  min-height: 2.55em;
+  padding: 0 0.35em;
+  border-bottom: 1px solid #d5ab6226;
+}
+#lyd85 button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55em;
+  padding: 0.6em;
+  min-height: 3em;
+}
+#lyd85 button b {
+  color: #b4c9cf;
+}
+#lyd85 button[aria-pressed='true'] {
+  border-color: #cfaa65;
+  background: #154442;
+}
+#lyd85 button[aria-pressed='true'] b {
+  color: #ffdc91;
+}
+#lyd85 output {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #f8cc79;
+}
+#lyd85 input {
+  width: 100%;
+  min-width: 0;
+  accent-color: #edbd6c;
+  cursor: pointer;
+  padding: 0.4em 0;
+  touch-action: pan-y;
+}
+#lyd85 p {
+  grid-column: 1 / -1;
+  margin: 0.25em 0;
+}
+@media (max-height: 430px) {
+  #lyd85 {
+    font-size: 0.92em;
+    gap: 0.22em;
+  }
+  #lyd85 p {
+    font-size: 0.94em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .m8 * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+#lyd85 + .svar {
+  grid-template-columns: 1fr 1fr;
+}
+@media (max-height: 340px) {
+  #modal:has(#lyd85) .over {
+    display: none;
+  }
+  #lyd85 input {
+    height: 29px;
+    padding: 0;
+  }
+  #lyd85 p {
+    margin: 0;
+    font-size: 11px;
+  }
+  #lyd85 {
+    gap: 1px;
+  }
+  #lyd85 label {
+    min-height: 31px;
+  }
+}

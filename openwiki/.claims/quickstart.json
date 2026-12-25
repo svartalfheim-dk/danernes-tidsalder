@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:1e2d63fb912388e273fbdbe5377d269cf75663d3c9f38081a45d70e46eb50381",
+  "pageVersion": "sha256:82114798d86c228e4d295ba27ff6aa6666501d09ce8990ca8449b11c370393f2",
   "claims": [
     {
       "id": "claim_7780cea2f1de4b4982a53a0f8cbfb824",
@@ -25,7 +25,7 @@
       "statement": "Kildenoter bevarer grundlaget for emnesider, der skelner mellem oplysninger fra kilder, fortolkninger og forslag til spillet.",
       "evidence": [
         {
-          "resource": "repo://README.md#L7-L11",
+          "resource": "repo://README.md#L9-L13",
           "version": "repo-lines-v1:sha256:acca66dfb6e54bfff9b3c06f0260270df3f86e951a7c783a9a8d30ec7640ae13:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRmYjI0YjY5OWNiNzNhYmU2NDg5ZTQwNGEyYzE3Y2M3MDJjNWRhZGM5MTM5ZTM5MmZkOTNjMTk1OWZkMTQxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxZmU2ZGQ3MTU5OTI1ZjkwMWVhMzExZGU2ZGY5N2E2MTQ3ZWFjNzA1ZTYzZmMzYjBjZDBlZmViY2M0ZWM2ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWRmMGI0ZDM4ZmE0YzJjNjI4MjQxMjdmYjIyMDUzNTM2ZGVlYTVjNmZmOTg5ZGJkOTA2MGU0OWQyYTU0NmVkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNmY2QyZWE2NGE0N2IwYmM3NGM3MWNiOWJmNDc1ZGIzOGU1MmIwNmFmYWQ0NGYyMWFkMDNhZjAzMTUyYWRhMiJ9"
         },
         {
@@ -39,7 +39,7 @@
       "statement": "GDD forbinder handlinger med deres kilder, og PDD angiver den kontrol og konkrete fejl, der skal afprøves.",
       "evidence": [
         {
-          "resource": "repo://README.md#L13-L21",
+          "resource": "repo://README.md#L15-L23",
           "version": "repo-lines-v1:sha256:ea83550f8ff6b713c097309209e5e95e89434b3ee1996c47a6023cbfc39ea9bf:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGFlOGMwODY3YjQyMTBhOTBjMGUyNmY3YmIyOThjNmI3NDNhYTU5Y2I4NmYxMDUxNWQ0ZjY4MWI4YTE4NWYxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmE3NTZkZmRjMzRhZTQ0OWYwZDJlMDZlMWEzYzMzN2E0OWE4MWYzYTg4ZWZkOGRjY2NkMGYxOGQ2ZTIxNzFkMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzMxMGJmM2QxOWNiNDBlY2QzODU2OTViNTZjMzllMTYwZjUxMDE1NDhmMDJiZTdkMzk3YTBkYWJmYTU1NWE0ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNlOWM3NDIxNzc3ZmQ2MWZjYzU5OTNjMzkzODcyYTVjMTk1MWQ3YjU5OTYwODAyMTRjN2JkN2Y2YTEyNzcwYyJ9"
         },
         {
@@ -67,7 +67,7 @@
       "statement": "Oplæggets forslag, herunder den første version og syv danske mekanikker, er forbundet til modeller og planlagte kontroller.",
       "evidence": [
         {
-          "resource": "repo://README.md#L36-L48",
+          "resource": "repo://README.md#L38-L50",
           "version": "repo-lines-v1:sha256:6e601706d9d50c948bedd227fe94bfd35c28be97293d3fad13edc1dcb3b3bae3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0ZWMxOTRiNmU4Y2NiMDEwNzAxNTY3NWQ2NDg5ZDY0M2EyYzM2OTUwZjAyZjk1YTdlNzc0NTRiMzYzZjdmMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAxODIwMWZmZDM5MDYzNGE3NjdlMWRhYzU2NzAyODE2NmUxMGU4YjNhYWEzN2Q4NGRkMGE0YTYyNTZjOTkyZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkwMzBiYjZhZTI3ZGQxOTAxMGMyMTQzYzFkMDA5NWU1Yzk4NGM1ZTE2MDQ0M2ZhNzU2Y2IyODQyYzFkNmQzODAifQ"
         },
         {
@@ -203,7 +203,7 @@
       "statement": "Kampen omfatter 111 handlinger, 254 scenarier og 353 faste eksempler.",
       "evidence": [
         {
-          "resource": "repo://README.md#L59-L63",
+          "resource": "repo://README.md#L61-L65",
           "version": "repo-lines-v1:sha256:61a57131d1ab71d186b5a26ede26fd0b5c0beaf187049f8d111010a736225f1a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ZhNDk1YTI2NTA2OGMxZTU3YmFhOGNlYzJkZGJjMGI3NWEwOGVhODE5OWNmMTYxOTk2MjlmZTdjMmNhYTc1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODdjY2ZkNDc2ZGRkZTk5MjM5ZjUyYWM1YzI1ZmNlZWRiOTZjN2E4OWYzNDJlNmJkN2EyZTUxOWRlNzIyZTNlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmFhOWMxODc4OTk3NjhlNDZhMjE0MTA4MDY5Njc4YmEwZjE4MDQ1ZjVjMTBmMGY3MGYxNzg4YTYyMTliNmMzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2IxNjM0ZWNmMTM4Y2E3MzhkNTc0YmIzMWE0YmYzY2M1MjQ3YWJlYzc1NzU1MWNhZTI2NWRiYTBmOTJiZTNmYiJ9"
         },
         {
@@ -259,7 +259,7 @@
       "statement": "Projektet har kildenoter om ti personer, landets grænser, hverdagen og baggrunden for syv danske mekanikker.",
       "evidence": [
         {
-          "resource": "repo://README.md#L79-L83",
+          "resource": "repo://README.md#L81-L85",
           "version": "repo-lines-v1:sha256:f799651ccb4c6c29c2fb6fa398fae0d0927c3a5f6f83775f0bceaf05ca63ea55:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2NiYjU3NzkxY2RhZGUyMzQ3NjBiNmY0N2ExYTFlZTAzNDE2N2EwYTRjNTA3OTIyZTQxMTcwMmE1ZDM4NDNjOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDQ4MTRlM2ZhMTBmNTk1ZjMzOTM5ZTVhYjE3ODY1ZjcyN2Y4ZTA4OWZhOGEyMDZkMDU5MjM5MGE3MGMwMTg1ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmVkN2VjZmMwMTJiNmQyMWY5ZmE3ODljNDI4Y2JhNTkyZTcyOThmMjA5ZTU1YmE1ZmZlNzg1YTBkNmU1OWM4OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         },
         {
@@ -299,7 +299,7 @@
       "statement": "Danernes Krønike samler 24 nye opslag og tolv kildeøvelser. Bogens seks handlinger har 20 scenarier og 64 særskilte prøver.",
       "evidence": [
         {
-          "resource": "repo://README.md#L73-L77",
+          "resource": "repo://README.md#L75-L79",
           "version": "repo-lines-v1:sha256:ea8c50523a673731702f3e23c8732530fb94cd19f498fcc77618fee1a3e19d2e:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc0NjY2NjE5OGZhZmNkZDdiNWNhZmU3NGQxYjJlYWU0ZmZhZTkyZjA5N2M3YmJkMTZjZmZjNzRkOGMxMzY4YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTUwMjI0NTJlYTk3NjgzZDJiY2M2NzFmZWFkZDdjODBlNmU1YmIzOTk4ZGVkYTM3OTAxNzJjMWY2YzFkZjMyYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjdmMDYxYzVjMTJmNjJhMGQyODRhOTgwY2E1NTM0MTJmMGU3MzNjYThkYWZkM2FkMWI5MjEzZjc0NGQ0MDAzMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGY4MWExYzA1M2I4YWM2OTlkODBlNTU0MzU0NTI3N2JkZjJiZTVlODc2YWRjYTMxM2RmMmUxYzE1YjVkNmE3NiJ9"
         },
         {
@@ -323,7 +323,7 @@
       "statement": "Art Biblen knytter et katalog med 210 motivfamilier og en arbejdsgang til 117 handlinger. Prøverne er en bro og seks varetegn.",
       "evidence": [
         {
-          "resource": "repo://README.md#L83-L87",
+          "resource": "repo://README.md#L85-L89",
           "version": "repo-lines-v1:sha256:7fa859ed5a79ac300d88f4e3c7686ce6d5570655279c1be1a9bd2a85fd5fae59:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDQ4MTRlM2ZhMTBmNTk1ZjMzOTM5ZTVhYjE3ODY1ZjcyN2Y4ZTA4OWZhOGEyMDZkMDU5MjM5MGE3MGMwMTg1ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjVhMDY4MTkwMWUwNjFlODg3NjcwYzBkNGZhMzllZWUwMzcxZTQ5YzI5MDg0NzU4ZjQzY2JlNGU4MzM1OTM3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTZlOWMxNjdjZjcyODMzOWFmOGY0YTUyNjcyNTFjYjhlYTJkMWQ4NWY3M2E5YjZlOWM3MjUzMTQwYmQxZWVmNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmZkNzQ0YzM5Y2ZiNTA5MTNmNmViMTE0YmNiNDE0NjA4ZjkwZDhjMWE4ODNjYTE1MWQyMDk5N2U1NjdmOTVkYiJ9"
         },
         {
@@ -353,8 +353,8 @@
           "version": "repo-lines-v1:sha256:7bcf2c891b63adb36e9a3e28aa10ed778d8bdd08d4eed3c77f6fcbc0afb8152c:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzcyM2NmZTNhNjJjYmQ3ZDFlYjM0NDA5MTUwMTBhYjU0NWZhNmJlNzBmYzQ1ZDJlMjkxODU5MTI2ODU0NDBlYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTljMzcyM2Y2OTc3NzE1YTU2OGJkNTE2ZWRjN2UzZjNhOGNhYmY2NDM1OGIxYzM0ZjQ4MzdlYTEyYmM2OWNlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODFjYjU2Mzc1NjI0N2ZjNzVkOGI3ZDNhYjM4MTZiZWUzMGNlM2FiODZiZDY4YjMzZWIwZmUwNGY3YWE5MDFlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGMwNmI0MzhlNDY1MzYwZTM2NGYyNTcxNjMyYTEyYTMzYTkyN2EyOGFkNmExMDFkMjcyOTI0NGFkMzExOGE1ZCJ9"
         },
         {
-          "resource": "repo://udvikling/README.md#L1-L18",
-          "version": "repo-lines-v1:sha256:ff9988d74ec5806cc067506eb785f07ab53bef52b7d3ccf20ce228439178ee49:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjNDYyNWMzNjYwMjg3ZWViZDcyN2I3YjM2ZmY2OTQ5OGZiZDE0NGRkMDIxZjZmNzY2NTYzZmM2ZjdhYmYxY2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMjZkZTQwM2Q3OGU4ZDIwZWRmOTI1NzQ0Y2E2OTcyN2MyNjc3ZjdlN2U4ZmU0OWQwN2FlOWFlYmY4YzdkODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1NmZiZTlkMzBiZjM0ZWRiY2JiNzUzNGY5ZTI4MTBiNzFiOGM0MGJjZDc2ZTFjY2M2ZjcyZjE3NmVhYjZlNGEifQ"
+          "resource": "repo://udvikling/README.md#L5-L20",
+          "version": "repo-lines-v1:sha256:95214503503c4bac1b134eabee6acea0e96674894e069ac27e730b69866636be:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzODA4NTU1MDU4MGVmOWViMjhlNjNkYmQ0OTU3ZjkzNDgxN2E0ZTFmZDRkOWNmMmI2NDQ5OTRjM2UwY2I1ZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMjZkZTQwM2Q3OGU4ZDIwZWRmOTI1NzQ0Y2E2OTcyN2MyNjc3ZjdlN2U4ZmU0OWQwN2FlOWFlYmY4YzdkODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3OWEwY2Y4YTg3ZmI0N2VlNjdmMmE5ZDgwMDc3MTM4ODkzM2I5YjM2ZDBiOGZjOTcxNzdlYmVjMWFlNjgyMDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1NmZiZTlkMzBiZjM0ZWRiY2JiNzUzNGY5ZTI4MTBiNzFiOGM0MGJjZDc2ZTFjY2M2ZjcyZjE3NmVhYjZlNGEifQ"
         }
       ]
     },
@@ -451,7 +451,7 @@
       "statement": "I M6 vælger spilleren Slaget ved vadet i hovedspillet og fører fire bønder og en lille vagt frem til et angreb på et forsynet torv.",
       "evidence": [
         {
-          "resource": "repo://README.md#L123-L127",
+          "resource": "repo://README.md#L125-L129",
           "version": "repo-lines-v1:sha256:0da9c40ae0d248bfa5957e32fe6d253cc4537019523826703b4f7b0c9aa35103:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTU0MWY2Mzk1MzAxZjdhNDcwZTRjY2M1ZTE0OTkyNDI2NTUxZmU1MzMxNmJlYTM4ZDE4NzY1NWU0MjdjYjc5MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjRhNGE4MjA4ZGQ1NjQ3M2U4OTZjYTk5YzFlNTU2ZjMyNDdiOWM4NDhjODYxYmVmNWMxMWE5Njc3YmVlODY2MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzU3ZWVjNTIyNDkyNDM4NDBlZGJlYWQwMjgwM2ZjMGQ4MmU1ZmIzMjkzMjBhZjY0YjRkOWU4MTYyMjk1YWUxMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         },
         {
@@ -507,11 +507,11 @@
       "statement": "I Striden om Lillebælt i M8 kan to rivaler selv udvikle deres landsbyer og angribe spillerens byer, som spilleren kan forsvare eller generobre.",
       "evidence": [
         {
-          "resource": "repo://riget/src/vad/felttog/rivaler/tests.rs#L133-L200",
+          "resource": "repo://riget/src/vad/felttog/rivaler/tests.rs#L134-L201",
           "version": "repo-lines-v1:sha256:ed48e0a5c8927480d7974b5759710e964666cc46a192cc3daf12529c75889b34:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxYmVmMTA5MWMzYzc5OTljMjRkYmM0NGVkM2QzZGQ4YTg5OGY0NTljNjhiOTVjMjliYjJmMTQ5ZjRiMjg3MWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwN2MxNGUyMzU1OTczN2IwYzc2ZWMzODI3MjRkMjNkOGFkZGJhNGQ2NGZlYmQ0OThmYjE4NWRhOGE4MWE1YTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmOWFkNDYzYmU3MWM1ZjQyMDk0NmFmYmYwN2QwZmU5ZjVmMTFkYTgyZjFlOTQ5MDNjYzMzOTVkOGMxYTBiMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmOWFkNDYzYmU3MWM1ZjQyMDk0NmFmYmYwN2QwZmU5ZjVmMTFkYTgyZjFlOTQ5MDNjYzMzOTVkOGMxYTBiMzgifQ"
         },
         {
-          "resource": "repo://riget/src/vad/felttog/rivaler/tests.rs#L204-L232",
+          "resource": "repo://riget/src/vad/felttog/rivaler/tests.rs#L205-L233",
           "version": "repo-lines-v1:sha256:58488f1b1f1b838c3c390087f4cba4bc783751c333eb13e522b6f690046709bc:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjMzlkNmVlYTZiN2Q0NzQ0YzcwZTQ4MDQ1YmMxOGFjYWMyYWYxZDk4NjI4NDVhYTc2MTljMjNlNzk1MTlmYWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhNGM3MWY4MDlhYzU1YzBhOWJjNjU3Y2YwOWRiYmU3MDk1Zjk5ZjhmYzFlMDMwOTIwYjY0ZDhhYTk0NTI4YjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmOWFkNDYzYmU3MWM1ZjQyMDk0NmFmYmYwN2QwZmU5ZjVmMTFkYTgyZjFlOTQ5MDNjYzMzOTVkOGMxYTBiMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViZTk2OWI1NDZkMjNmNWU2MzliNDMzOTAxNGIzYWE2MGIwZWQ4NWEwYzRmZThiNTNlYmM1NDcxZmZmZGFkZWQifQ"
         },
         {
@@ -519,10 +519,24 @@
           "version": "repo-lines-v1:sha256:666554ab85a9a21821a838dec13c77efc8f18916f3221c6c08259aa5e4a38d70:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmZmY4NDQ2OGMwZTg4NzI3YjA4NjI1NGM5YjY4ZGUzMzgzNmYxMTI5ZTMyMzk3ODRlNGMxZGM4YzQ4ZjU4MmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyNTc0Y2IyZTg3MmU0YWJmY2RlOGQ5YTUwOWJkYzJiYjM3YjIwMDYwMWY4MmQzMWNlOWFiOWZhMzg2ZmEyZmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkYWRkZmQ3YzI0YTMwMjhlODIxZTQ1ZWU2MGM0YTYzOTcyNWFjMjdjMmY0ODYwNmJlMTUyZGVmMjkwOWE5OGUifQ"
         }
       ]
+    },
+    {
+      "id": "claim_f40c4c552c7744b2acf71326d29b1725",
+      "statement": "M8.5 er udgaven med animeret landsby og lydvalg i Striden om Lillebælt.",
+      "evidence": [
+        {
+          "resource": "repo://riget/et-levende-danmark.md#L1-L31",
+          "version": "repo-lines-v1:sha256:03e7bbb7453f1428ba6b0ff9dac7153f8b18261222285b8415d6d7aa877ee4f4:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkNDNmMzg2NTk2YmRhMDE5NTdhYzAzODhmODRiOTMyZDA4NTYxNmMxOTkxM2Q0ZGFmMWY1MTEwZjBiZTRhMzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViY2M4Yjg1NDAzMmMwZWU0NzU3N2ZiMmJlOTdmMmI5MTg0MWU5OTczMDY4Y2NiNjY4ODIxNjAzNDgzMDZlMTIifQ"
+        },
+        {
+          "resource": "repo://riget/web/magt.js#L106-L118",
+          "version": "repo-lines-v1:sha256:ad8665f7261d6eb59efd9705f34301126d988080497b74405493db0e6bc9a3ce:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5Njk2NzdjNzM4N2JkNzRmODk1OTU5NDNkMDJkZWJmNDkzZWZiMDQyMGQ2ZTIyODhmNDZmZjc5NzZkZTE0MDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwYmI4NGFmNDllMGQ3NmQxNWUxMmM4OGI2Y2I4OTc5YTU3ODg3Mzk1NjUyYzliZmFmYjMxMDlkNGNlYjA5MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1ZjE5NjU1ZjljZjlhOGI1MjkyNjlhYjQzMzRkMGQwZDUwZTI4OTc0NjZlODgyZjZjMTQxZWU1MTU3MTg0OGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNjYmE0Yzk2MjQzOGJkMmY5OTQ1ZWEyMjE1ZmNiZjc5ZjUxZTdlYjk2YjM2ZjM5MjQzOTI2MjRkZWVhMTU4YmMifQ"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-25T10:25:43.526Z"
+    "at": "2026-12-25T11:33:50.760Z"
   }
 }

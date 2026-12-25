@@ -15,6 +15,8 @@ pub(super) use rivaler::FORSVAR;
 mod tests;
 
 const VERSION7: &str = "DT-47df97887cfb89db-M7-1";
+const FYN_NY: &str = "DT-47df97887cfb89db-M7-2";
+const LEVENDE: &str = "DT-47df97887cfb89db-M8.5-1";
 const FYN: [usize; 3] = [7, 8, 9];
 const STARTBY: usize = 5;
 const TIME: u32 = 3600;
@@ -29,6 +31,9 @@ enum Bud {
 #[serde(deny_unknown_fields)]
 struct Bog {
     version: String,
+    // Historiske sekunder til og med denne grænse bruger det gamle regnskab.
+    #[serde(default)]
+    gammel_til: Option<u32>,
     tid: u32,
     ordrer: Vec<(u32, Bud)>,
 }
@@ -60,6 +65,7 @@ pub struct Felttog {
     felt: Vad,
     byer: BTreeMap<usize, Dal>,
     vagter: BTreeMap<usize, Vec<Folk>>,
+    uro: [u32; ANTAL],
     lokal: bool,
     front: Option<Front>,
     rapport: Option<Rapport>,
@@ -214,6 +220,7 @@ impl Felttog {
         let baade = self.rige().tur.map_or(0, |t| t.baade);
         self.kort.sekund.run(&mut self.kort.verden);
         self.fra_kort();
+        self.forsyn();
         let til = self.rige().sted;
         self.dal_mut().t = self.bog.tid;
         let slag = self.kort.verden.resource_mut::<Rige>().slag.take();
@@ -227,15 +234,19 @@ impl Felttog {
         if self.slut.is_some() || self.rapport.is_some() {
             return false;
         }
+        let ny = self.bog.tid >= self.bog.gammel_til.unwrap_or_default();
+        self.dal_mut().rigsforsyning = ny;
         let ankomst = self.rivaltrin();
         self.bog.tid += 1;
         if ankomst {
+            self.forsyn();
             self.indfald(self.bog.tid);
         } else if self.rige().optaget() || !self.rige().byggeri.is_empty() {
             self.rejse();
         } else {
             self.kort.verden.resource_mut::<Rige>().tid = self.bog.tid;
             self.felt.sekund.run(&mut self.felt.verden);
+            self.forsyn();
             if let Some(udfald) = self.dal().slut {
                 self.afgoer(udfald)
             }
@@ -255,10 +266,15 @@ impl Felttog {
             return None;
         }
         let mut f = match b.version.as_str() {
-            VERSION7 => Self::new(),
-            rivaler::VERSION => Self::rivaler(),
+            VERSION7 | FYN_NY => Self::new(),
+            rivaler::VERSION | LEVENDE => Self::rivaler(),
             _ => return None,
         };
+        f.bog.gammel_til = Some(match (b.version.as_str(), b.gammel_til) {
+            (VERSION7 | rivaler::VERSION, None) => b.tid,
+            (FYN_NY | LEVENDE, Some(t)) if t <= b.tid => t,
+            _ => return None,
+        });
         for (t, bud) in b.ordrer {
             if t < f.bog.tid || t > b.tid {
                 return None;
@@ -321,12 +337,14 @@ impl Felttog {
             felt,
             byer: BTreeMap::new(),
             vagter: BTreeMap::new(),
+            uro: [0; ANTAL],
             lokal: false,
             front: None,
             rapport: None,
             slut: None,
             bog: Bog {
-                version: VERSION7.into(),
+                version: FYN_NY.into(),
+                gammel_til: Some(0),
                 tid: 0,
                 ordrer: vec![],
             },
@@ -400,9 +418,9 @@ impl Felttog {
         let base = self.base();
         let mut byer = vec![None; ANTAL];
         for (&i, by) in self.byer.iter().filter(|(i, _)| self.rige().by[**i].egen) {
-            byer[i] = Some(by::oversigt(by));
+            byer[i] = Some(by::oversigt(by, self.uro[i]));
         }
-        byer[base] = Some(by::oversigt(d));
+        byer[base] = Some(by::oversigt(d, self.uro[base]));
         json!({"byer":byer,"haer":tropper,"fyn":self.fyn(),"maal":FYN,"frist":TIME,"m8":self.krig.as_ref().map(|k|k.syn(self.bog.tid)),
                "front":self.front,"rapport":self.rapport,"slut":self.slut,"fase":self.fase()})
         .to_string()

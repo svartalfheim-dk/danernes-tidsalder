@@ -111,6 +111,8 @@ function ordre(type) {
 function skiftPause() {
   if (modal.open || !bred() || kamp() || r.sejr) return;
   pause = !pause;
+  if (fyn7.aaben && !pause) plan85.udfoer();
+  liv85.ramme();
   if (fyn7.aaben) aktiv = true;
   sidst = performance.now();
   if (dyst) visDyst();
@@ -132,6 +134,7 @@ function kortformat() {
   indret();
 }
 function klokke(t) {
+  liv85.ramme();
   const dt = hold((t - sidst) / 1000, 0, 1);
   sidst = t;
   if (vad6.aaben) {

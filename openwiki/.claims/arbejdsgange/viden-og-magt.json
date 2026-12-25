@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:d6aeab885b5d55bd76594395695f16d509f588228c1a987335afc8b34086e20b",
+  "pageVersion": "sha256:433d9d4ea5faa39862a46450c366467892385cad1543cd89cc09c512113d4720",
   "claims": [
     {
       "id": "claim_4e9780879d184cafb50f8e6245d6c9d4",
-      "statement": "M3 og M4 ligger i samme lokale spil som M5, M6, M7, M8, Saml Danmark og Hold Helsingør. Spillet standser i højformat.",
+      "statement": "M3 og M4 ligger i samme lokale spil som M5–M8.5, Saml Danmark og Hold Helsingør. Spillet standser i højformat.",
       "evidence": [
         {
           "resource": "repo://riget/tests/magt.cjs#L255-L277",
@@ -16,7 +16,7 @@
         },
         {
           "resource": "repo://riget/web/magt.js#L101-L164",
-          "version": "repo-lines-v1:sha256:817f21de9d38e4e9fb3028ee6f85521563de0a289e8b2b67d1e868efc89b30bd:eyJzZWxlY3RlZExpbmVDb3VudCI6NjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMDQ0ZTc4YjM4M2NhYzY4ZGM2NGNjNTExNTc5Yzg0NWVkM2E2M2RiMDdkYjA3NGU0ZjE4OWRmNjgzN2UxYjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4NjJjNGVkMzc0NjVlNGQ2ZWUyMjRmNDhhOWIxZjdkMTVlNDlmMmUzYTEwZGNhNWE3YWY3ZmNhNmU0YTllZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRhNjZhYzllOWJmZGEzYjIwYTRmNTg1N2IwMDJmMzMxOWY0ZGVjOTc1MmM4NDc0YjM0ODExY2Y4YTU4ZjViOGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBiOTFhN2UzYWNlMmEyNzE2MzJiYmIyYTk5MTE2MTdhMzFiNDllOGZlM2RjZDk0NjA1OTM0Y2Q0OTYyYWQ5ODIifQ"
+          "version": "repo-lines-v1:sha256:6f7f6864d6a57317fc1273a76ed4db85c27c6e762fb1ccd749874fbde90ac460:eyJzZWxlY3RlZExpbmVDb3VudCI6NjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMDQ0ZTc4YjM4M2NhYzY4ZGM2NGNjNTExNTc5Yzg0NWVkM2E2M2RiMDdkYjA3NGU0ZjE4OWRmNjgzN2UxYjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4NjJjNGVkMzc0NjVlNGQ2ZWUyMjRmNDhhOWIxZjdkMTVlNDlmMmUzYTEwZGNhNWE3YWY3ZmNhNmU0YTllZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRhNjZhYzllOWJmZGEzYjIwYTRmNTg1N2IwMDJmMzMxOWY0ZGVjOTc1MmM4NDc0YjM0ODExY2Y4YTU4ZjViOGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBiOTFhN2UzYWNlMmEyNzE2MzJiYmIyYTk5MTE2MTdhMzFiNDllOGZlM2RjZDk0NjA1OTM0Y2Q0OTYyYWQ5ODIifQ"
         }
       ]
     },
@@ -205,6 +205,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-25T10:25:43.526Z"
+    "at": "2026-12-25T11:33:50.760Z"
   }
 }

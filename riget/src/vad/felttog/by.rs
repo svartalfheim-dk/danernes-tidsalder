@@ -6,7 +6,7 @@ pub(super) fn mobil(a: &Folk) -> bool {
     !a.fjende && a.slags != Bonde && a.job != Vagt
 }
 
-pub(super) fn oversigt(d: &Dal) -> serde_json::Value {
+pub(super) fn oversigt(d: &Dal, uro: u32) -> serde_json::Value {
     let huse: Vec<_> = d
         .huse
         .iter()
@@ -14,6 +14,7 @@ pub(super) fn oversigt(d: &Dal) -> serde_json::Value {
         .collect();
     json!({
         "huse": huse,
+        "uro": uro,
         "folk": d.folk.iter().filter(|a| !a.fjende && !mobil(a)).count(),
         "vagt": d.folk.iter().filter(|a| a.garnison()).count(),
         "rest": d.rest
@@ -189,6 +190,7 @@ impl Felttog {
         d.mad = 0;
         d.sidst.clear();
         d.traef.clear();
+        d.fald.clear();
         d.slut = None;
         d.log.clear();
         let r = &mut *self.kort.verden.resource_mut::<Rige>();

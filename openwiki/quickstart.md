@@ -5,7 +5,7 @@ description: Spil Striden om Lillebælt, Felttoget om Fyn, Slaget ved vadet, Kam
 tags: [project, knowledge, decisions, gdd, pdd]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T10:25:43.526Z
+    at: 2026-12-25T11:33:50.760Z
 sources:
   - id: openwiki-source-8037e2358a2c4f9b2c722a11
     resource: repo://AGENTS.md
@@ -87,6 +87,8 @@ sources:
     resource: repo://regler/rust-og-bevy.md
   - id: openwiki-source-1bc3253f5f89690904ad6468
     resource: repo://regler/spilleregler.md
+  - id: openwiki-source-e84186ea7c2217f4a9f27374
+    resource: repo://riget/et-levende-danmark.md
   - id: openwiki-source-b280dfd742ed457e5d830799
     resource: repo://riget/felttoget-om-fyn.md
   - id: openwiki-source-e0aa4237b9801aae6ea1e85c
@@ -103,6 +105,8 @@ sources:
     resource: repo://riget/striden-om-lillebaelt.md
   - id: openwiki-source-6111479a03fbbfe8d32d6aa5
     resource: repo://riget/viden-og-magt.md
+  - id: openwiki-source-30bb9c1231b9d51437b47f2e
+    resource: repo://riget/web/magt.js
   - id: openwiki-source-d1de425bb86cc00546a718da
     resource: repo://sydhavn/README.md
   - id: openwiki-source-f71bfa1fe847752fa158b804
@@ -115,12 +119,14 @@ sources:
     resource: repo://udvikling/m7/README.md
   - id: openwiki-source-9a3f4f9d659e8a416e997f98
     resource: repo://udvikling/README.md
-generated: { by: "codex", at: "2026-12-25T10:25:43.526Z" }
+generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 ---
 
 # Danernes Tidsalder
 
 **Ét land. Mange herskere. Én krone.** [Læs hele oplægget Danmarks Herredømme](spil/vision.md). Det foreslår et isometrisk strategispil i realtid om at samle Danmark. [Mikkels første beskeder](../kilder/projektstart.md) fastlægger projektnavn og arbejdsform. Forslagene til spillet er åbne for afprøvning.
+
+**[M8.5 · Et levende Danmark](arbejdsgange/et-levende-danmark.md)** er den aktuelle udgave af Lillebælt. Hør hornet og rådgiveren, se skovhuggeren og før hæren i et animeret forsvar. Brug **Menu → Lyd og bevægelse**. [Prøv en gemt scene](../riget/et-levende-danmark.md) · [Audio Bible](../regler/audio-bible.md) · [GDD og PDD](../udvikling/m85/README.md).
 
 **[Spil Striden om Lillebælt](arbejdsgange/striden-om-lillebaelt.md)** i `Danernes-Tidsalder.html` i bredformat. M8 lader Asger og Sigrid udvikle deres egne landsbyer og sende hære mod dine byer. Flyt hæren til Kolding i tide, eller prøv at generobre byen. [Åbn vejledningen](../riget/striden-om-lillebaelt.md), [se arbejdsplanen med GDD 2.5.0](../udvikling/m8/README.md) eller [følg gennemspilningerne](../kontrol/striden-om-lillebaelt.md).
 

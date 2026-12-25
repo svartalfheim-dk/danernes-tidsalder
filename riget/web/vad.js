@@ -96,16 +96,30 @@ const vad6 = (() => {
     panel();
   }
   function laes() {
+    const foer = d?.tid;
     d = JSON.parse(k.vis());
+    if (d.tid !== foer) s.spillet = new Set();
     s.valgte = mine().map((a) => a.id);
     if (!s.valgte.length && !valgtHus()) fortryd();
     if (s.grunde) s.grunde = JSON.parse(k.grunde());
   }
   function send(n, f = {}) {
-    const res = JSON.parse(k.ordre(JSON.stringify({ n, v: s.valgte, ...f })));
+    const data = JSON.stringify({ n, v: s.valgte, ...f });
+    if (s.pause) {
+      s.ko = false;
+      fortryd();
+      panel();
+      svar(plan85.tilfoej(() => udfoer(data)));
+      return true;
+    }
+    return udfoer(data) === true;
+  }
+  function udfoer(data) {
+    const res = JSON.parse(k.ordre(data));
+    liv85.ordre(!res.Err);
     if (res.Err) {
       svar(res.Err, true);
-      return false;
+      return res.Err;
     }
     if (!s.aktiv) sidst = performance.now();
     s.ko = false;
@@ -460,7 +474,8 @@ const vad6 = (() => {
   function menu6() {
     opslag(
       'Slaget ved vadet',
-      '<p>Klokken er standset. Et nyt slag eller et skift af kampform afslutter den aktuelle kamp.</p><div class="starter">' +
+      '<p>Klokken er standset. Kun udførte ordrer gemmes.</p><div class="starter">' +
+        plan85.menu +
         knap('gem', 'Gem slag', 'På denne enhed', 'guld') +
         knap('download', 'Hent kopi', 'Gem som fil') +
         (gemt() ? knap('hent', 'Fortsæt gemt slag') : '') +
@@ -564,6 +579,9 @@ const vad6 = (() => {
     else if (n === 'pause') {
       s.pause = s.aktiv && !s.pause;
       s.aktiv = true;
+      if (!s.pause) plan85.udfoer();
+      if (!k) return;
+      liv85.ramme();
       sidst = performance.now();
     } else return send(n);
     panel();
@@ -595,6 +613,7 @@ const vad6 = (() => {
     }
   }
   function luk() {
+    plan85.ryd();
     el('spil').inert = !bred();
     if (!d?.m7) k?.free();
     k = d = null;
@@ -611,6 +630,7 @@ const vad6 = (() => {
       aktiv: !!f,
       pause: syv ? syv.pause : !!f,
       nu: 0,
+      spillet: new Set(),
       del: 0,
       hus: 0,
       valgte: f ? [] : [5],
@@ -621,6 +641,7 @@ const vad6 = (() => {
     };
     fortryd();
     laes();
+    s.indlaest = d.tid;
     if (syv) {
       s.tempo = Math.min(syv.tempo, 8);
       if (d.forsvar && !haer().length) s.hus = d.huse.find((h) => h.slags === 'vagtstue')?.id || 1;
@@ -665,25 +686,29 @@ const vad6 = (() => {
       if (s.del >= 1 - 1e-8) {
         const t = d.tid;
         while (s.del >= 1 - 1e-8) {
+          const varslet = d.m8?.trussel?.nr;
+          const landsby = d.m8 && !d.m7.maal;
+          liv85.slag(d, s);
           if (k.tik() === false && d.m7) return fyn7.udfald();
-          if (d.m8 && !d.m7.maal) {
+          laes();
+          s.del = Math.max(0, s.del - 1);
+          if (landsby) {
             if (k.forsvar()) return fyn7.indfald();
-            if (!d.m8.trussel && k.alarm()) {
+            if (d.m8.trussel && d.m8.trussel.nr !== varslet) {
               s.del = 0;
-              laes();
               panel();
               return rival8.varsel(d.m8.trussel, true);
             }
           }
-          s.del = Math.max(0, s.del - 1);
         }
-        laes();
+        liv85.slag(d, s);
         panel();
         if (d.slut) return slut();
         if (d.log[0]?.[0] > t) svar(d.log[0][1]);
         return;
       }
     }
+    liv85.slag(d, s);
     kort.billede(d, s);
   }
   document.addEventListener('click', (e) => {

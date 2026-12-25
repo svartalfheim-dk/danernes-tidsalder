@@ -168,6 +168,11 @@ struct Fil {
     tid: u32,
     ordrer: Vec<(u32, Ordre)>,
 }
+// Fra og til, bue, fjende, angriber og eventuelt ramt person.
+// Id skelner mellem flere krigere på samme felt. Et tårn har ingen våbenarm.
+#[derive(Serialize)]
+struct Traef(P, P, bool, bool, Option<u32>, Option<u32>);
+
 #[derive(Resource)]
 struct Dal {
     t: u32,
@@ -180,12 +185,15 @@ struct Dal {
     lager: [u32; 3],
     rest: [u32; 2],
     sult: bool,
+    // I nye felttog afregner riget alle byer samlet efter arbejdstrinnet.
+    rigsforsyning: bool,
     ur: u32,
     mad: u32,
     slut: Option<&'static str>,
     tab: [u32; 2],
     log: VecDeque<(u32, String)>,
-    traef: Vec<(P, P, bool, bool)>,
+    traef: Vec<Traef>,
+    fald: Vec<(P, Type, bool)>,
     sidst: Vec<(u32, Type, P, u32)>,
     boelge: usize,
 }
@@ -205,12 +213,14 @@ impl Dal {
             lager: [20, 36, 2],
             rest: [160, 120],
             sult: false,
+            rigsforsyning: false,
             ur: 0,
             mad: 0,
             slut: None,
             tab: [0, 0],
             log: VecDeque::new(),
             traef: vec![],
+            fald: vec![],
             sidst: vec![],
             boelge: 0,
         };
@@ -302,8 +312,14 @@ impl Dal {
             .iter()
             .filter(|h| h.slags != Vaern && h.liv > 0)
             .collect();
-        json!({"tid":self.t,"folk":folk,"fjender":synlige,"sidst":self.sidst,"huse":huse,"vaern":vaern,"lager":self.lager,"rest":self.rest,
- "sult":self.sult,"antal":self.antal(),"loft":self.loft(),"mad":self.mad,"ur":self.ur,"slut":self.slut,"log":self.log,"traef":self.traef,
+        let synlige_slag: Vec<_> = self
+            .traef
+            .iter()
+            .filter(|t| self.ser(t.0) && self.ser(t.1))
+            .collect();
+        let fald: Vec<_> = self.fald.iter().filter(|(p, _, _)| self.ser(*p)).collect();
+        json!({"tid":self.t,"folk":folk,"fjender":synlige,"fald":fald,"sidst":self.sidst,"huse":huse,"vaern":vaern,"lager":self.lager,"rest":self.rest,
+ "sult":self.sult,"antal":self.antal(),"loft":self.loft(),"mad":self.mad,"ur":self.ur,"slut":self.slut,"log":self.log,"traef":synlige_slag,
  "tab":self.tab,"tog":TOG.get(self.boelge),"boelge":self.boelge,"hjem":HJEM,"torv":TORV,"skov":SKOV,"brud":BRUD,"frist":FRIST,"pas":PAS})
     }
     fn giv(&mut self, o: &Ordre) -> Svar {

@@ -111,7 +111,7 @@ function spilvalg() {
       valgknap(
         'rivaler',
         'Striden om Lillebælt',
-        'To rivaler ruster sig · Forsvar Kolding og Fredericia',
+        'M8.5 · Et levende Danmark · Forsvar Kolding og Fredericia',
         'skjold',
         'hovedvalg front8',
         'rivalspil',

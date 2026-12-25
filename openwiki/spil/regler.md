@@ -5,7 +5,7 @@ description: Følg sekundet der afgør Helsingør, sammenlign tre veje til krone
 tags: [game-design, gdd, pdd, regler, udvikling, erobring, sejr]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-24T19:12:10.525Z
+    at: 2026-12-25T11:33:50.760Z
 sources:
   - id: openwiki-source-44095ae6d037688f37347bc6
     resource: repo://kilder/grafik/opdrag.md
@@ -39,9 +39,11 @@ sources:
     resource: repo://regler/rust-og-bevy.md
   - id: openwiki-source-1bc3253f5f89690904ad6468
     resource: repo://regler/spilleregler.md
+  - id: openwiki-source-9d5654750b59ea15e864a929
+    resource: repo://riget/tests/levende.cjs
   - id: openwiki-source-f71bfa1fe847752fa158b804
     resource: repo://tests/test_regler.py
-generated: { by: "codex", at: "2026-12-24T19:12:10.525Z" }
+generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 ---
 
 # Regler for Danernes Tidsalder
@@ -142,6 +144,8 @@ Den vigtigste [modprøve ved Helsingør](../projekt/rust-og-bevy.md#prøven-i-he
 ## Hvis en prøve fejler
 
 Gem startstillingen, ordren, sekundet og begge udfald. Viser prøven `siege.3` et byskifte, hvor der mangler mad, kan fejlen ses i ét sekund. Sammenhold svaret med [tidsreglen](../../regler/spilleregler.md#10--torv-forsyning-og-ejerskab) og [kontrolplanen](../../records.json). Ved et nyt designvalg skal den tidligere version bevares, og ændringen skal have sin egen modprøve.
+
+Sydhavns arbejdspakke afprøver syv andre faste eksempler. De to motorprøver dækker tilsammen 39 af 353. Se [Et levende Danmark](../arbejdsgange/et-levende-danmark.md) for særskilte browserprøver af pause, forsørgelse, animation og lyd.
 
 En lokal kontrol kan sammenligne indsendte svar. En kørende spilmotor og en afprøvning med spillere skal stadig vise, om handlingerne virker i sammenhæng, og om spilleren forstår, hvorfor byen faldt. Se [beslutninger der stadig står åbne](../projekt/beslutninger.md#første-spillerhandling).
 

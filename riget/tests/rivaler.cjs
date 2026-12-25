@@ -186,7 +186,8 @@ async function kampagne(b, w, h) {
   assert.equal(v.m8.antal, 4);
   assert.equal(v.haer.length, 4);
   assert.equal(rige.sejr, true);
-  assert.deepEqual(rige.lager.slice(0, 3), [18, 16, 8]);
+  // De fire måltider koster tilsammen 18. Den gamle log betalte kun 8.
+  assert.deepEqual(rige.lager.slice(0, 3), [18, 16 + 8 - 18, 8]);
   await foto('Vundet-' + w);
   await fyn('ud');
   assert.ok(await p.isVisible('#rivalspil'));

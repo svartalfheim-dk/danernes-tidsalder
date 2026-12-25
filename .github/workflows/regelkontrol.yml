@@ -73,3 +73,7 @@ jobs:
         run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/fyn.cjs
       - name: Forsvar og generobr Kolding, og afgør Striden om Lillebælt
         run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/rivaler.cjs
+      - name: Kontrollér M8.5 med og uden lyd og bevægelse
+        run: |
+          python3 -m pdd.levende
+          NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/levende.cjs

@@ -5,7 +5,7 @@ description: Vælg et hjemsted, kryds bælterne og følg en kamp fra én by til 
 tags: [gameplay, map, history, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T10:25:43.526Z
+    at: 2026-12-25T11:33:50.760Z
 sources:
   - id: openwiki-source-b1543105bd7c869c661dbe64
     resource: repo://kontrol/danmarkskort.md

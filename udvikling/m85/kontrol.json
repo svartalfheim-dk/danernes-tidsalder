@@ -1,0 +1,32 @@
+{
+  "format": "gdd-records/0.2",
+  "project_id": "project.danernes-tidsalder",
+  "records": {
+    "check.audio-m85": {
+      "kind": "check",
+      "description": "Kør riget med cargo test og den selvstændige HTML-fil med riget/tests/levende.cjs. Udelad synsfilter eller indlæsningsmærke i en kopi og forvent afvist prøve.",
+      "scope": [
+        "rule.audio",
+        "scenario.audio.alarm",
+        "scenario.audio.pause",
+        "scenario.audio.slag",
+        "scenario.audio.stop",
+        "scenario.audio.skjult",
+        "scenario.audio.gem",
+        "scenario.audio.tempo"
+      ],
+      "method": "audio_timing",
+      "required_environment": [
+        "rust",
+        "bevy_ecs",
+        "client"
+      ],
+      "negative_controls": [
+        "scenario.audio.stop",
+        "scenario.audio.skjult",
+        "scenario.audio.gem"
+      ],
+      "spec_revision": "sha256:cd1a47f8c4012e532cbf6e7a28fef5aa1b31dac4e2f7984b2507ec4ef503baf3"
+    }
+  }
+}

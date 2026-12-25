@@ -1,4 +1,16 @@
 use super::*;
+// Kør præcis samme log til det sidste arkiverede sekund med de gamle regler.
+pub(super) fn historisk(f: &Felttog) -> Felttog {
+    let mut b: Bog = serde_json::from_str(&f.gem()).unwrap();
+    b.gammel_til = None;
+    b.version = if f.krig.is_some() {
+        rivaler::VERSION
+    } else {
+        VERSION7
+    }
+    .into();
+    Felttog::gendan(b).unwrap()
+}
 fn kort(f: &mut Felttog, n: &str, x: usize) {
     f.bud(Bud::Kort {
         n: n.into(),
@@ -109,7 +121,11 @@ fn tag_fyn_og_genoptag_mellem_udsnit() {
     assert!(f.rige().sejr);
     assert_eq!(f.rige().folk.len(), 7);
     assert_eq!(f.rige().tab, 3);
-    assert_eq!(f.dal().lager, [14, 2, 8]);
+    assert_eq!(historisk(&f).dal().lager, [14, 2, 8]);
+    // t=240 og 300. 21 og 19 personer kræver 6 og 5 mad. Kun 3 og 4 på lager.
+    assert_eq!(f.dal().lager, [14, 0, 8]);
+    assert!(f.dal().sult);
+    assert_eq!(f.uro[5], 2);
     let foer = status(&f);
     assert!(f.kortordre("rejse", 10, 0).contains("Err"));
     assert_eq!(status(&f), foer);
@@ -213,7 +229,7 @@ fn landsbyen_arbejder_en_gang_og_vagten_bliver() {
 fn tab_af_langhus_og_afvist_fil() {
     let mut f = Felttog::new();
     ankom(&mut f, 7);
-    assert!(Felttog::hent(&f.gem().replace("M7-1", "M6-1")).is_none());
+    assert!(Felttog::hent(&f.gem().replace("M7-2", "M6-1")).is_none());
     assert!(Felttog::hent(&f.gem().replace("rejse", "tilbagetog")).is_none());
     assert!(Felttog::hent(&f.gem().replace("\"tid\":6", "\"tid\":3601")).is_none());
     // Send hæren uden for landsbyen og lad angrebet nå langhuset.

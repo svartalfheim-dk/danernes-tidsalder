@@ -1,5 +1,7 @@
 # Danernes Tidsalder
 
+**M8.5 · [Et levende Danmark](riget/et-levende-danmark.md)** er den aktuelle spilbare udgave. Vælg **Striden om Lillebælt** og åbn **Menu → Lyd og bevægelse**. [Audio Bible](regler/audio-bible.md) · [Mål og modprøver](riget/maal-m85.md) · [GDD 2.5.0 og PDD](udvikling/m85/README.md) · [Prøveresultater](kontrol/et-levende-danmark.md)
+
 [Spil Striden om Lillebælt](riget/striden-om-lillebaelt.md) · [Spil Felttoget om Fyn](riget/felttoget-om-fyn.md) · [Spil Slaget ved vadet](riget/slaget-ved-vadet.md) · [Spil Kampen om kronen](riget/kampen-om-kronen.md) · [Spil Viden på kysten og Rivaliserende kongeriger](riget/viden-og-magt.md) · [Spil Saml Danmark](riget/README.md) · [Spil Hold Helsingør](helsingoer/README.md) · [Spil Fra skov til skib](sydhavn/README.md) · [Udvikling](#begynd-udviklingen-i-sydhavn) · [Læs spilleregler 1](regler/spilleregler.md) · [Slå en handling og dens modprøve op](regler/handlinger.md) · [Åbn OpenWiki](openwiki/quickstart.md) · [Se beslutningerne](openwiki/projekt/beslutninger.md) · [Udforsk GDD-grafen](gdd-graph.md)
 
 **Danernes Tidsalder** er et isometrisk strategispil i realtid om at samle Danmark. [Rust og Bevy](openwiki/projekt/rust-og-bevy.md) er det valgte fundament. [Projektets første beskeder](kilder/projektstart.md) fastlægger navnet og arbejdsformen. [Danmarks Herredømme](openwiki/spil/vision.md) er det oprindelige oplæg. [Spilleregler 1](regler/spilleregler.md) er den faste arbejdsversion for udvikling og kontrol.

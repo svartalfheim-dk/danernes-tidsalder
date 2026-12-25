@@ -5,7 +5,7 @@ description: Forsvar Kolding og Fredericia, følg rivalernes egne landsbyer og l
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T10:25:43.526Z
+    at: 2026-12-25T11:33:50.760Z
 sources:
   - id: openwiki-source-1541f48d73dbac1e2c64e765
     resource: repo://kontrol/striden-om-lillebaelt.md
@@ -25,14 +25,18 @@ sources:
     resource: repo://riget/striden-om-lillebaelt.md
   - id: openwiki-source-fe37b3b26e9e2f002b2a1b6a
     resource: repo://riget/web/fyn.js
+  - id: openwiki-source-090e129016a8c56e388a6104
+    resource: repo://riget/web/liv.js
   - id: openwiki-source-a39194e454da6bb75446c035
     resource: repo://riget/web/rivaler.js
-generated: { by: "codex", at: "2026-12-25T10:25:43.526Z" }
+generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 ---
 
 # Striden om Lillebælt
 
 [Spil, byg og test](../../riget/striden-om-lillebaelt.md) · [Mål før kode](../../riget/maal-m8.md) · [GDD 2.5.0 og PDD](../../udvikling/m8/README.md) · [Spilkontrol](../../kontrol/striden-om-lillebaelt.md)
+
+**M8.5 · [Et levende Danmark](et-levende-danmark.md)** tilføjer blandt andet dansk rådgiver, horn og animeret forsvar. Hele riget spiser hvert minut. Brug **Menu → Lyd og bevægelse** i kampagnen.
 
 Vælg **Striden om Lillebælt** i `Danernes-Tidsalder.html` i bredformat. Du har Kolding og Fredericia. Tag også Jelling og Middelfart inden en spiltime. Du taber, hvis begge startbyer går tabt. Asger og Sigrid er opdigtede høvdinge. Byerne, den fælles slagmark og priserne er valgt til spillet. De historiske opslag på kortet skal læses særskilt.
 

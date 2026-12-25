@@ -5,7 +5,7 @@ description: Nå tidlig middelalder fra Sydhavn, eller før to hære mod tre and
 tags: [gameplay, rts, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T10:25:43.526Z
+    at: 2026-12-25T11:33:50.760Z
 sources:
   - id: openwiki-source-5b614f54db952f39f1d75d9d
     resource: repo://kontrol/kampen-om-kronen.md
@@ -31,14 +31,14 @@ sources:
     resource: repo://riget/viden-og-magt.md
   - id: openwiki-source-30bb9c1231b9d51437b47f2e
     resource: repo://riget/web/magt.js
-generated: { by: "codex", at: "2026-12-25T10:25:43.526Z" }
+generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 ---
 
 # Viden og magt
 
 [Spillevejledning](../../riget/viden-og-magt.md) · [Mål og modprøver](../../riget/maal.md) · [Resultater og målinger](../../kontrol/viden-og-magt.md)
 
-Åbn **Danernes-Tidsalder.html** på pc, tablet eller telefon i bredformat. Fra startskærmen kan du vælge M3, M4, [Striden om Lillebælt](striden-om-lillebaelt.md), [Felttoget om Fyn](felttoget-om-fyn.md), [Slaget ved vadet](slaget-ved-vadet.md), [Kampen om kronen](kampen-om-kronen.md), [Saml Danmark](danmarkskortet.md) eller [Hold Helsingør](helsingoer.md). Hvis du vender skærmen på højkant, standser spillet.
+Åbn **Danernes-Tidsalder.html** på pc, tablet eller telefon i bredformat. Fra startskærmen kan du vælge M3, M4, [Striden om Lillebælt](striden-om-lillebaelt.md) med [Et levende Danmark](et-levende-danmark.md), [Felttoget om Fyn](felttoget-om-fyn.md), [Slaget ved vadet](slaget-ved-vadet.md), [Kampen om kronen](kampen-om-kronen.md), [Saml Danmark](danmarkskortet.md) eller [Hold Helsingør](helsingoer.md). Hvis du vender skærmen på højkant, standser spillet.
 
 ## M3 · Hvad vil du vide først?
 

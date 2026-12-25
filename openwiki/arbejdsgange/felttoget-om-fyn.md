@@ -5,7 +5,7 @@ description: Før en hær fra Fredericia til tre fynske byer. Se, hvad der sker 
 tags: [gameplay, rts, campaign, rust, bevy, browser]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-25T10:25:43.526Z
+    at: 2026-12-25T11:33:50.760Z
 sources:
   - id: openwiki-source-33ed6478c64ea09396d61547
     resource: repo://kontrol/felttoget-om-fyn.md
@@ -15,11 +15,13 @@ sources:
     resource: repo://riget/src/vad/felttog/by.rs
   - id: openwiki-source-7843909290fb5ff18e03577a
     resource: repo://riget/src/vad/felttog/mod.rs
+  - id: openwiki-source-dd8e349270685b50a370653a
+    resource: repo://riget/src/vad/felttog/rivaler/forsyning.rs
   - id: openwiki-source-70c00174bbf5d40340faa18a
     resource: repo://riget/src/vad/felttog/tests.rs
   - id: openwiki-source-fe37b3b26e9e2f002b2a1b6a
     resource: repo://riget/web/fyn.js
-generated: { by: "codex", at: "2026-12-25T10:25:43.526Z" }
+generated: { by: "codex", at: "2026-12-25T11:33:50.760Z" }
 ---
 
 # Felttoget om Fyn
@@ -45,6 +47,8 @@ Læs mere om [ruter og vinter](danmarkskortet.md) og om [ordrerne på den lokale
 [Felttoget i Rust](../../riget/src/vad/felttog/mod.rs) vælger, hvad Bevy skal afvikle i det næste spilsekund. Under rejse kører rute og værft. Ellers arbejder den aktive landsby, også mens du ser kortet. Når slaget åbner, er afgangsbyen stadig bagland. [Byovergangen](../../riget/src/vad/felttog/by.rs) flytter de mobile personer og lageret eller sender dem tilbage. Først derefter kommer beretningen. En ny kvittering kan ikke fordele de samme varer eller soldater igen.
 
 **Menu → Gem felttog** bruger en særskilt plads. **Hent kopi** giver en fil med regelversion, tid og godkendte ordrer. Ved indlæsning genskaber spillet kampen frem til det gemte sekund. Et ugyldigt forløb må ikke erstatte det åbne spil.
+
+Siden [Et levende Danmark](et-levende-danmark.md) spiser alle folk i riget ved hvert minutskifte, også når værftet arbejder eller hæren sejler. En gammel fil beholder sit regnskab til og med det gemte sekund.
 
 ## Sådan efterprøves forbindelsen
 

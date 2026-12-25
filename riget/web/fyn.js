@@ -22,6 +22,8 @@ const fyn7 = (() => {
   }
   function luk() {
     if (!k) return;
+    liv85.slut();
+    plan85.ryd();
     if (vad6.aaben) vad6.luk();
     k.free();
     k = v = null;
@@ -55,6 +57,7 @@ const fyn7 = (() => {
     el('lagvalg').setAttribute('aria-pressed', 'true');
     laes();
     document.body.classList.toggle('m8', !!v.m8);
+    liv85.begynd(v.m8);
     el('fyn7').setAttribute('aria-label', v.m8 ? rival8.titel : 'Felttoget om Fyn');
     maal = r.tur?.ben.til ?? r.vej[0]?.til ?? v.rapport?.front.til ?? naeste();
     valgt = vej(valg);
@@ -112,6 +115,7 @@ const fyn7 = (() => {
   }
   function udfald() {
     kortTilbage();
+    liv85.udfald(v.rapport, v.m8?.forsvaret);
     pause = false;
     maal = v.rapport?.front.til ?? r.sted;
     valg = 0;
@@ -120,9 +124,21 @@ const fyn7 = (() => {
     center(maal);
     rapport();
   }
-  function ordre(n, hus = false) {
-    const a = JSON.parse(k.kortordre(n, maal, valg));
-    if (a.Err) return vad6.aaben ? vad6.svar(a.Err, true) : sig(a.Err, true);
+  function ordre(n, hus = false, by = maal, rute = valg) {
+    const besked = vad6.aaben ? vad6.svar : sig;
+    if (vad6.aaben ? vad6.pause : pause) {
+      if (n === 'rejse' || n === 'tilbagetog' || n === 'stop') {
+        return besked(plan85.tilfoej(() => ordre(n, hus, by, rute)));
+      }
+      if (plan85.antal && (n === 'kort' || n === 'landsby'))
+        return besked('Fortsæt med planen, eller ryd den i Menu først.');
+    }
+    const a = JSON.parse(k.kortordre(n, by, rute));
+    if (n === 'rejse' || n === 'tilbagetog' || n === 'stop') liv85.ordre(!a.Err);
+    if (a.Err) {
+      besked(a.Err, true);
+      return a.Err;
+    }
     if (n === 'tilbagetog') return udfald();
     if (n === 'kort') return kortTilbage();
     if (n === 'landsby') {
@@ -383,6 +399,7 @@ const fyn7 = (() => {
       'Felthæren i ' + navn(r.sted),
       rad('Tid tilbage', ur(v.frist - r.tid)) +
         rad('Hjemme i byen', b.folk + ' personer · ' + b.vagt + ' på vagt') +
+        rad('Uro fra madmangel', b.uro) +
         rad('Færger ved kaj', r.by[r.sted].baade) +
         '<h3>Bygninger</h3>' +
         b.huse
@@ -485,7 +502,9 @@ const fyn7 = (() => {
     opslag(
       v.m8 ? rival8.titel : 'Felttoget om Fyn',
       rad(sted, v.m8 ? v.m8.antal + ' af 4 byer' : v.fyn + ' af 3 byer') +
-        '<p>Uret står stille. Du har én lokal gemmeplads til denne kampagne. Hent en kopi, hvis du vil bevare flere.</p><div class="starter">' +
+        '<p>Uret står stille. Gemmer du nu, følger kun udførte ordrer med. Du har én lokal gemmeplads.</p><div class="starter">' +
+        plan85.menu +
+        (v.m8 ? knap('lyd', 'Lyd og bevægelse', 'Styr lyde og animationer') : '') +
         (k.forsvar()
           ? knap('raad8', 'Krigsråd')
           : slag
@@ -514,6 +533,7 @@ const fyn7 = (() => {
     if (modal.open) modal.close();
     if (n.startsWith('by')) return vaelg(Number(n.slice(2)));
     if (n === 'send') return afgang();
+    if (n === 'lyd') return liv85.indstil();
     if (n === 'rute') return ruter();
     if (n === 'historie') return historien();
     if (n === 'folk') return folk();

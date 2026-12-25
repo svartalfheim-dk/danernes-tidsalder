@@ -1,5 +1,7 @@
 # Start udviklingen af Danernes Tidsalder
 
+**Aktuelt · [M8.5 · Et levende Danmark](m85/README.md)**. [Spil Lillebælt](../riget/et-levende-danmark.md) og følg [afprøvningen](../kontrol/et-levende-danmark.md). Forløbet nedenfor dokumenterer den første integration i Sydhavn.
+
 **Sydhavn · spilprøve M1**  
 [Fra skov til skib](../sydhavn/README.md) er spilbar i bredformat. De to pakker i [M1a](../kontrol/m1a/status.md) er integreret. Spilprøven bruger dem i den samme simulation i browser og Rust-prøver.
 

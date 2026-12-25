@@ -3,6 +3,7 @@ pub(super) fn indfald(mut d: ResMut<Dal>) {
     let d = &mut *d;
     d.t += 1;
     d.traef.clear();
+    d.fald.clear();
     if let Some(t) = TOG
         .get(d.boelge)
         .and_then(|tid| d.start.map(|start| start + tid))
@@ -101,7 +102,14 @@ pub(super) fn kamp(mut d: ResMut<Dal>) {
         };
         slag.push(i);
         if !a.fjende || d.ser(a.p) {
-            d.traef.push((a.p, til, a.slags == Bue, a.fjende));
+            d.traef.push(Traef(
+                a.p,
+                til,
+                a.slags == Bue,
+                a.fjende,
+                Some(a.id),
+                maal.map(|(_, b)| b.id),
+            ));
         }
     }
     for i in slag {
@@ -119,7 +127,7 @@ pub(super) fn kamp(mut d: ResMut<Dal>) {
             .min_by_key(|(_, b)| (afstand(h.p, b.p), b.id))
         {
             skade[j] += 4 - u32::from(b.slags == Okse);
-            d.traef.push((h.p, b.p, true, false));
+            d.traef.push(Traef(h.p, b.p, true, false, None, Some(b.id)));
             d.huse[i].klar = d.t + 2;
             break;
         }
@@ -131,6 +139,7 @@ pub(super) fn kamp(mut d: ResMut<Dal>) {
             a.saaret = d.t;
             if a.liv == 0 {
                 d.tab[usize::from(a.fjende)] += 1;
+                d.fald.push((a.p, a.slags, a.fjende));
                 if a.proviant {
                     nyt.push("Bæreren faldt. Send mere mad fra vestbredden.")
                 }
