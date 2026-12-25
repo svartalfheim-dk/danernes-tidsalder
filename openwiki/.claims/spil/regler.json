@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:483b3ed5a3bf77de52602cdd74f810f7b00fc305ef1d9d0f0176d91adb3f5867",
+  "claims": [
+    {
+      "id": "claim_e1825519f0004f37b7128ba5bf387768",
+      "statement": "Spilleregler 1 fastlægger arbejdsgrundlaget. Nye designværdier skal afprøves.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/regelgrundlag.md#L9-L17",
+          "version": "repo-lines-v1:sha256:993cc531214e7f769f7eae307f03b1edf521bdb6568486fdba297eadbf998176:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQxZmYyZjgxYjBiMTk3OWIzNDI5NGE5ZjhjMTEzY2M3ZDFjYjRkNzcwZmI3ZTZlNGViOWFhZTcxYTAxZjZjYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTI0ODUwOGNjMTI2NzYzN2Y4YmQ5Mzc4YmU1OWU0NWZhMGZlNjgwNWY0NDQ3MjczYjQ5MTljM2U5YTIxZDM3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcyZjViYzcyZjA0ZDRlMGZkMTdjNDZjNDJkMDM5NDk4MWNmNTIyOGMxZjRmMjdiNThjYTE3ZjE4ZWQxOWEwYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L3-L9",
+          "version": "repo-lines-v1:sha256:5b984421af1aac2a91a64fccdb7376e6bf3488bcaa4f9d1141fbcca7623447c9:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjEzMTlmYThiN2FlMjRjOGI4ZGQzNjA3ZDhkOWM0YmNkOGVmMzM2M2E2MDFmOGFkMmI1YTYyM2Q1NmJkZjcxOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzBmNDMyZWJlZjllNmVlNWMwYzgyOGE5ODg4N2IzM2VkZTYxODc0YWQ5Yzg4ZjY3OGRiMmNjYmU0NGRhN2MzOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzFjNDgxNDYzYTM2YjI2MGM0NDJiOWE0ZDRhZjg3ZGZkYTgwYWU5YzlmMjJjZGRjNDc0MDljNWNhZjkzZTg5MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODFkNDM2MzM4ODQwMTIwMDMzYWU1NmJkYjQ4YTM1NzcwNjJiNDRjYThlMmE4YjZmNDY1MTgyNzdmYWY3NjE2OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_27f48718ce9544cca548226dfda49376",
+      "statement": "Scenariets udtrykkelige undtagelse går forud for særreglen, som går forud for fællesreglen.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L321-L326",
+          "version": "repo-lines-v1:sha256:fe6682ae02c90a04e5122e17a93001f1406181893e7efedcd005e6fb65e417cb:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjg5ODg4MmNmZTU2NmJkNGFhYTc4YmE1OThmMWNhZTAxMGViNWU2NTU1ZjU1NmVmOTcxOWY5NjQ4OGE3NDgwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTE2ZjBjMjhiZmJlZDI2ZDBlNDMzZGVkODJiMTU0YWEwM2E0NzJhNzVmNWY1ODc2NDdjZGZjMDZjYTM5MjkwZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmIzMWE1MmE4M2MwZDNhMDM5MzEyZjJlNTgyN2E0NzhjYzUzYjI2YjdmMjJjZjdhNmQyMDI4ZjA5ZWM5NTE5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGViYmFkMWFkZmY1YzA5ZGE4MTZhNmU3MzMzNGE5YjgzNTBhN2RlODQxNDk2NDNlMGY1MTBmOTk2NTEwZDUyZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fbb86147eecd4171be6783a91358d178",
+      "statement": "De 111 kamphandlinger har 254 scenarier og 353 eksempler. Hver handling har mindst to forskellige prøver med en modprøve i kontrolplanen.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/kroenike.md#L5-L9",
+          "version": "repo-lines-v1:sha256:03d3b7dd4bb0ad4a3a29403054e9a81835795cac919f6ee73f641a4fa99e7557:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGI2ZTUzMWJiMzI5NDJjMzM4ODM2ZjIyNzA0MDBhZmY0ZTg5M2NlNjViZTk2ZGRjZjUwMjZkOWI5MjdmM2E5YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODFhMjI5ZDg3OGNiOWE0NGQyODNkNWE3OTNiYWM3YzMwODUwMDc1MmY2YzFkNWMwZTgyMDFkMWVmOWU3NjEzMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWQ0MDZlMjc5YjhlYTMwN2M4MmFjYjhiYzkwMTA2YTZiNzFlOGRlMjRmNTgzMGY0ZGYwMDM0YWQ4Yzg5MGFkNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTBkNzJmNDQ1NGJiYzRkMzAwYzQ0MGI4OWIwMzUzYmE4YThjOTJkNGFlMTczNzNjNWE4NzQ5MzIwZGNjZTFjNSJ9"
+        },
+        {
+          "resource": "repo://kontrol/rust-og-bevy.md#L7-L13",
+          "version": "repo-lines-v1:sha256:6b8efc40ce09258533d89bb8bb3af271bd53b0b476ff209f002a76beeab391fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGI2MDdhZTI0YjRiZGYxNTQyYjYwOGMzMTMxODlkNWM3YWFlNWE4OWUyM2FkYmYwYmEzNmRiNGQxYmMzZjJkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ViZTNjYzljYzdkZGNhOTJkODg2YTNkOGMxYzdkMjAzYjQ2ZWJhOGJlZDRiZDkxYzAwNjlhMzliMGU0ZTJlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGRmYjI4YWU1ODE5MmRiYzU3NGZkMWNhMjUxNjlmYjVkM2IzYjRjMzJkOTg5NjI2MTRlYTQyMWU5MjRhMTliYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGUwOGFjMTExYTgxZTM2NjhlNGY3YzllMDg0MDk1NDQxYmUwODUzMjg2ODcxZTQ3NzNkODNmYzI2NjY0MTIzOSJ9"
+        },
+        {
+          "resource": "repo://tests/test_regler.py#L104-L116",
+          "version": "repo-lines-v1:sha256:6cf22d828ba45fd43618d1eb5be9895ccee39427004909a1e6ab6eb6951396d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxOWYyMWU4Nzk3ZTc3NTI2NDJkYTI0MzVjYzMyMWZlZDM0MjY3ZjA3ZjM1OWFjYjZhM2JiODg1ZTM4NjMwMDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiZTU1MTY1NzhlZWMyODY4MjY0OTE2MTU0ZTQ4MTViYjVlNTRhNGM0ZTNjNTQ1Njk3MjYwODhmZDc3YThlOTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkNTEyNDYzOWM4NWY1NGY2OTAyOTY1YWU5ZWFkNzkwYmY0YmMzOWY5Y2JlMjRiZDgwZWZjODNmM2JjNmQ2MzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3NTIwOWRkMDMxNjIwYjM0N2M1YjFjNWVlM2Y1YzIzNGJmNzk4ZDY0MWZlM2IzYWI2ODhjNDEwYzA2Y2UwMWYifQ"
+        },
+        {
+          "resource": "repo://tests/test_regler.py#L77-L102",
+          "version": "repo-lines-v1:sha256:0027ff7cedb4de6ea0a99c311d09d64f42181aa59b5098e7fcc53f8110df5919:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0MzlkMWE5YWNjNjAzYzc4OWViZTZkZmEzNTA3MjQ1ZmQ0NWM0MGI2ODMxYWNkMjViNGExYzAwMjc0NGRiNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmOGUxODlmNzAyMDU3YjIwYzk1MzU2OTY4M2JlMzI0N2FkYTIxOGE1MTY1ZjczY2U3OTY5NjI0MzhlOWRiMDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQxOTNlZWEyZTE3MDAwNjc1MDJhMTZjNTk3NzQ4ZTc4NjFhN2Q3N2FlZTQxMWQ5MTNhYTdkOTA5YWIyZjU0ZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3NjFjM2M3YjNiY2FjMzI0OTY5NzliODk5NTZkYzNiNDMzMjU1NTgzNjk3NTIxNzNjOWMwMDljMjVmN2M1OTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3187ddf0e6ed40fdb9705a2cbcc5838a",
+      "statement": "I Hold Helsingør afgøres en gyldig passage ved sekund 600 inden fristen.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L188-L190",
+          "version": "repo-lines-v1:sha256:e490dc2cb79ea075fa1308f299375b5aaf9720872724fbc58c1a4fbf48598507:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTIwMWU4YjMwMTdkYjM3NGYxZWRiYjE2Y2QxNWFhNjY0MjFhMTcxZmY1ODk0OWEzZDRjZTI4YzU2MDg1MzQxMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY2ZWFjZDQ5MGI0NWVlYWZjYzQwMmEwYjY0MmYwYjY2ZDA1NjI3MTE5MGI4Y2ZmOGU1M2RiNjViMjNiM2YzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDE2ZjA3M2RkNjhkZjQwOTNmYjVhOTBhZGIwNmI0ODQxMDQyM2I0Nzk1ZDllYWI4MTE5YmEyNGIxYzY4OTAzMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzdjZTQ4M2Y3NGQzYThmYzVhOTNhNDRmMDhhNzQ1ZTBkZmQ1MDZjNGNkYzNkOGE0NDhmNjM0M2ZiZjRmMDA4NCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L46-L51",
+          "version": "repo-lines-v1:sha256:97f59323c5a0d21a5fa0c7ae72e15654b6ca41c20223e8b9f943262390fb0f16:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzBjOWQwMzE1NTZlOWMzN2U5NDExYjlkNWQ2NmU3M2E2ZWM3MzQ1YWQ5OTY0MDdkZDQ1ZTE0ZTU4ZTBiNTkxNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTY1ODhlZWJjOTBjNjU1MDY4ZjUyODc4YjUwMDEyMzgyZmI4NWMyY2M2MTQzYTNiNjEwNTBmMjY5NmZjNTJkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWM0ODg2OWI3MDFkMDdhZTg1YWE1OTAwNjAxYTY2ZWEzZTBmMTJjMTY5N2RmNmQ4YTEzYzI4Mzk1NTBkYTg1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzAwYmJhZjUyNWZmZWJiY2QyYjAxZDc4ZDU3OGU3MzAxZjcwNzNkYTU4MWIwY2I4N2VlZDIyMWJkOGVjYjViMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9e4e72837ba7489e9e656c4cd7ee6769",
+      "statement": "44 optjente sekunder kan med overtal blive til en erobring med mad eller en pause uden mad. Ved lige mange fodfolk nulstilles uret.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L192-L201",
+          "version": "repo-lines-v1:sha256:8eb13d62bbf948a57392e1d8b20737bd0b58ef1ceb7af1b201e6853cc19396bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyY2VmYWIzNGM1NmJiNmE4MGNmNTg4MDEwOTljZTEyMWVjYzAwMDgyZjMzN2IwMjUzNTI5ZWNlZWQ1ZGI3MmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4YWMyYzYzMGZiMjcyNTdmYzM0ODQ4YWJkZmU5ZTE3OGE1NjM5MTNiYTMzOGNjN2EwMTFkOTA3MWI3NjQ0MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlOTdjNzIxY2UzNzcxYWVjNjA0NThiNWQxMzlmMjkwNGJhYmRjNDVhMGVlNjYyY2ZiYzcxZjE4ZmMwMjZhM2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3ZDk1ZmIyZTUwMTY4Nzk0NmZhYzZlMDgyNmUxNjdmMThmMDljNzJkZGM0YjJhMzc0MWY5NGIyNWNhOWZmZGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d8f86bde11304a489596b87b7411054b",
+      "statement": "To fodfolk eller en varelast fylder færgen. Fire mad rækker til 60 forsyningssekunder på torvet.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L172-L176",
+          "version": "repo-lines-v1:sha256:5f1ac2ff61afccb2af7441880a19239505e61033792f2b7f8f875bd2acbea2fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTM4Y2VhNTI1YjA0Zjg1YzcwNzJmYjY5MjFmYTFiNjVmNDYxNWQ3OWY2OGU4NDY5NWM5NzRjMTY2NDE1MzU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODdiZDFmYjgwZGFiMWY1ZDc5NmNlN2M1NjhjMzcwZmE4ZTBhNzg0MTFjZDNlN2NjZGNkZDgxM2JkODZlNmFmMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzEzYjFhM2ZjZmM1NTYxNWE3NTllODcxYjQ3MmQyZDE2ZjM0MDIwMWQ0M2YyODI5MzRlYzRhY2E4MDI0NDk0ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODVjNzMyMzYxNDkzN2E0NDY2NGU2YzRmNzc3MjUzOTc5NDA5NDhlMmRmNjUwNGNjZTIyY2Q0NTJjYWUxOWNkOCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L196-L199",
+          "version": "repo-lines-v1:sha256:8b2211553a74f83559968042fa67fa90696c9af65d3d527f5cc91bc3d095e626:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTMyZTNjMGYyMmYzOWM0N2MzY2MyODMxNDg0OTI1YTVlOTAyNTRkZjY2MmJlNmQ4OWFmNGI5YzA2YTlmNzgyYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmJmYzFjMWZjNDJjMzdiYzU2OTgzZmEyYmEzMjAwZDNiMzE0MGJjMGIxNDRkYzc5M2NlM2I1NmZiZGRjNGE4YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmE2ODQxMGVhYzU5MzA3OWMwYWMyOTZkMzQ0MWIxNzRhODg2YjNjMDM4OGNkNWJlOTkwMzkwNTI1NTEwMmRhYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTI4OTVjZDFiNjdiMDA4ZDQwMWU0ZDBhYzIwZTRkM2Y5ODM4OTU0MzMwMWI5OTVjNzk1NWM4ZjdhNmZlZWIxMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b3f74c67fb0946c09387d887d6373a43",
+      "statement": "Kamp går forud for losning. Byen skifter ejer inden tolden afregnes og sejren afgøres.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L26-L36",
+          "version": "repo-lines-v1:sha256:5f75dd66f7a7f0300ca586b1e6c281c8e10a7329d17150a65b4b0c52c91eddb9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzZTZmNTIzZDc4NWQ2MjdkY2JjNzc2NGM3MzI2YzM3ZmQxYTAyODliZjExOTYyZjhkOGFiNDUyYTU4MmU1MGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MmEwMjBmNzUyZWJiNmIxYjg0NTU5YzZjMGI0MWM5YTE1MTVjMmU1MTI5MDMyYWMzNjhmZTY0ZDA1MTEwNmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyOGMwODE0YzliYzkxNGI4OTQyMDEzYjUwNmRkM2M3MmUxYWVlMTQ4NmFjODRjMGM2NjQxYjRlOTI1NzA4NjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2OTBhYTU5M2Y4Yzg5ODUwNmFiMjY4ZjY5NjQ2YmU1NWJjNDhjZDllNDYyOWI1YzQwMDIxYjg2YWJkZjI3NWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3178612d9cc44d979b0d193c616cae0b",
+      "statement": "En afgiftspligtig direkte rejse på seks sølv kan give to i told og fire til købmanden ved aflevering. Gentagelse og forlis ved passagen giver ingen ny told.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L184-L190",
+          "version": "repo-lines-v1:sha256:4cbedbe516a79f161bc3df38cbfe17327fad0772fa8d9c38cf2d719d4ccf8d25:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWFkNWZhNTIyNDFmZmVlYWEzNWQ1Yjk4MDcwMjBhYzZiODBlMmQzNmNkOGJhZDkwNDRmMjYxMWI4YzIzNjQxMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY2ZWFjZDQ5MGI0NWVlYWZjYzQwMmEwYjY0MmYwYjY2ZDA1NjI3MTE5MGI4Y2ZmOGU1M2RiNjViMjNiM2YzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmU3NDkwMGVmYzlmOWIzODY4ZTgwMWJkNTZlZmFkNzE5YWRhNGEwMGYyMWU4ZTk4ZDMyOGQ0MGM4N2M5NGY2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzdjZTQ4M2Y3NGQzYThmYzVhOTNhNDRmMDhhNzQ1ZTBkZmQ1MDZjNGNkYzNkOGE0NDhmNjM0M2ZiZjRmMDA4NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f74fd987f42647a6bc587295d0184e86",
+      "statement": "Samme losning kan opfylde flere særskilte formål én gang hver. Første gyldige sølevering giver op til 15 arbejdssekunder til Søkort.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L182-L186",
+          "version": "repo-lines-v1:sha256:178bd8fd762254768286a1969f1059424c935868cdc89a72d64233d1f0c6e4a0:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTJiNWU1YjE1NDNiOGVmZGU5MmM2ZjdjYTVlNWYxNjg2NmNlM2UyY2JkZjdmZGU5MTkyYjkyOTJjODgwOGQzZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGU5MzY0OGZlZTlmNzhhYjFiMTQ1ZjU4NDk0MWNjZWZiMTJmYjRlM2Y5NjBmYjQ5MDk2ZDM4OTA2ZTYwMmE4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDdhZGNiNWM3N2E1MDQ0NzgwYzVmN2Q0NjE5Njg4MjA5NGU4OGU4NjhlOGZiYmQ3YjQ1ZmI0OWY2M2UwZmRkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDJjNWRkYzAyNTU0N2FmZTBjYzQwMDFjMTNmNzZjZjc1ZjFhMDY1NDU1ZDJiYzViMzk3MzI5NGQwNjA2MGU0NCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L237-L239",
+          "version": "repo-lines-v1:sha256:19eb7191cc2d5cbe35d02db178a0952dd51177bd1a30ba54a21ea6b68b8f341a:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQ3NTg0YTkwMjk2ZjY3OGQ3YzZmMTkxMDk3NGY2NWY3M2Y4YjRlYWE5NjQ2YTY3MGQ0MzFhODBlMzQ4MDRlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjU4OTgxYmFjYWVkMWIxZGFkYzMxYjk0MzQzYzYxYTdiMmRmNjRmZDk4MjZlYzAwZjY1NDBkODY4YmJhYzZkMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmUwOGM0MTkxNTA1NmVmZjkwOWRlZmUyNzQ1YjdmZmJjMDBlZTgzYmJmNDM4N2M0NmQyZWE2NjNhNzViNWM0YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTcxMjdlZjg1NDA0NjQ0YjRkN2Y3ODNkYTIzOTEwY2RlOGNiNjVlODVhMGI5ZGE0M2Q5N2NlZjE1ZjBiYmEyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6717731eb4794a1aa7f392d095814d83",
+      "statement": "I version 1 kræver et aldersskift projekter i to grene i samme alder og særskilt betaling. Militær styrke og point er utilstrækkelige.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L203-L214",
+          "version": "repo-lines-v1:sha256:31e74951aa82f3aa2fd77b68b0ce725763df9fcf2ebff11fa66092f6e850f84c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhMGE4OTJkNGEyYWE1MGNlYzYwOTYwY2QxODAyYjIzZDIwMmFlZGUxMGM1NzQ5OTMyOTNhMjNlN2M0YjAwNDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlZmUyNmM2NTRjNjhkMjU0NDNkMmNjZDc0MjEzOGUwOGRlNTAwODE3ODFhMTdmMjhmZWVkMTRjYTA1YzM4YjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyODk1Y2QxYjY3YjAwOGQ0MDFlNGQwYWMyMGU0ZDNmOTgzODk1NDMzMDFiOTk1Yzc5NTVjOGY3YTZmZWViMTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRlNmU5ZjA0ODk0ZjQ2M2EwOGFjNzc3MzFhNTBhNDYxNjE4MWJkMjk0ZmQwN2I1YzRjZWEzMDhkYTgzOGU0NjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3e4057942e504ceb84e8867249b41919",
+      "statement": "En erobring giver ingen stemme. Et brud ved valgfristen kan fjerne et af tre nødvendige tilsagn.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L197-L201",
+          "version": "repo-lines-v1:sha256:ffa1aea93d0ff941b675f167bf4c9efc13a866ad101cdeab83a1d25694808b07:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTc0MGFlNjMwMzQzZDY1OTFjZTQxNjEwM2Q5OWRjZjBmZWE4OGUzMmM2NGVjNjVkOGQ0OTU2Njk3ZDNhZDA0YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhhYzJjNjMwZmIyNzI1N2ZjMzQ4NDhhYmRmZTllMTc4YTU2MzkxM2JhMzM4Y2M3YTAxMWQ5MDcxYjc2NDQyNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmE4N2UwOWQ5NGNlMDY1Mjg0OGRlODg4ZmFlMDgzMDlhZGVlNDUzZjQ2M2RjNzQ5YTM3ZmY2MGJmZDE4YWRmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDdkOTVmYjJlNTAxNjg3OTQ2ZmFjNmUwODI2ZTE2N2YxOGYwOWM3MmRkYzRiMmEzNzQxZjk0YjI1Y2E5ZmZkZCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L249-L255",
+          "version": "repo-lines-v1:sha256:fc63ecf34841a16bdf207bfb044d1e146e067c9a7299c561d6382d6c7dd5ee81:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDcwODEwYmIxNGNmMTY1MjU1NzI2YTAwODhlYzM5ZjY3NDAzZTk4ZGNjNjE2YTczNmQ4YTBiNzNkNmI3Zjc2MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWMwNGQyOTI4ZWI3NTM5M2VjMWZlYzViYzllZTFkNzE0OWY4OTZjMmQwNDUxZGVkMzdhNTUxZjZiMGNjZjE1ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RmZGIyYjY0NWVmZjMyMzFlYTYwM2RjYzhmNmQ1OWE3ZmY0MGJjNTY0YWJlNjNhZjI1N2MwZGViZTcwNDI2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWRkZDIxNjA3YWE2NjU4YmNlYzMxYTlhZmQ5ZjgyZDY0YTk5NjAxYTIxMDZmYmYzOGY5MmM3ZTU1MGEzODY3MCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L299-L301",
+          "version": "repo-lines-v1:sha256:d2422582193ed0cbdc2c27fa54610b79384c215626164ac9e83d5e424bf14d5a:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjZjYjUxYjVkYTk2M2JmMjBjMjdjMzYxYjM3YjBmODkzOTk2YWUyZTFkYmFhMTY0MzYyY2YyZGE5MTVjMGE0MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjk1NzVkMjYzZGExY2QwODZlZDZlMWFkZWRkY2Q3M2IwN2EzMDExZTlhMDg4YTBjMWZiNDg5NzhkN2M4MzdhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDA4NTRjMGU2NTYzMzE5OTM4NmJkM2YwY2ZlNzVlMDJjMzkxNTUzNTRjNDI0ODg5NmE2NWY4NzQ5OTJhYTNkMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODhhNTAwYWU3NGM3ZTExMTFiNGJkMDg5YzM5MWFkNjhiODE1NmI4YmMzZGU4YmM2NjU5MzBmODM3NDhmMTFkNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0a63c106314844529751f742fa06a9a8",
+      "statement": "Kampen om kronen afgøres med 90 sekunders varsel via fire nøglebyer, gentagne leveringer på tre ruter med pant eller tre tilsagn. Saml Danmark kræver alle 18 byer samtidigt.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L291-L305",
+          "version": "repo-lines-v1:sha256:6e6f4a6d908d2e56206f45c88d3add54991fce29af6c70ea9df371db168e2c42:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMjk3ZGZhYmI3MjY0ZjRjNmRhN2Y5NTQ4MGE4MDAxYjZhNGQxODRlYmUzYTFlOWY2M2JiNGQyZDE2MTA0MjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyNmMyY2U2MWM3NWViZmZlNWYwNTFmNmQ5MGE2M2ZhY2Q3MDI3MmMyMzU4OGFmN2VjMTk3NTQzZjA4NGM0MDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjczNWJhZDUwNjc5MDBjNmE4ZDlkMTg2MmVmZDZjOGQ4YzkyNjEwNjI0ZDZkZjEzNTg4MGIwOWE0ZDNjZWFhYjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk0OGYwZTRiNDg2MmY4MjM1YjRmMDg2NmU4MzNlYjRjNTg5YjQ0ODJkZmIwOTg5MmQzY2Y3NzM5YzM5MjUwN2YifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5339219b132e40398e0ebcaa6c7b30cb",
+      "statement": "Den lokale sammenligning af svar kan ikke alene dokumentere den kørende spiludgave. En ændring kræver at det tidligere udfald bevares.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/README.md#L29-L45",
+          "version": "repo-lines-v1:sha256:5f0335dc77c19254c49dffb9d3a8d569f32216cdc3f6aa0b905228c88042816d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MTNlYzBiODM1ODk4ZDMxZmZjZDM2NWE0ZjA5MTExZjQzZGE1YTA4NGE2NTZhYjhjNGEyMjQxZDU4OGFhMTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhNDAyOTViMDg3MWYyZjQyMmM0MzI3MWJlN2M1NzY2MGQ2ZGIwOTY3Zjk2ZDRiYTc3ODYyYmM3NTlmZTQ1MzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjNjBjZDU3NjkyYjFiZjkzZjM3ZTZiZmUyMDlhMTJjMDRjNTNmOTk2Mjc3NDUxNTE4ZmU0MjRiNTI0MGFlMjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlODUwMmM5NzExM2M3M2YxZTI5Mzc2NWU1MzUxNmEyOTI1YjEyOGI5OGEzY2Q4ZTU1ZjNjYjUzYjQ1MzZmNGMifQ"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L321-L326",
+          "version": "repo-lines-v1:sha256:fe6682ae02c90a04e5122e17a93001f1406181893e7efedcd005e6fb65e417cb:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjg5ODg4MmNmZTU2NmJkNGFhYTc4YmE1OThmMWNhZTAxMGViNWU2NTU1ZjU1NmVmOTcxOWY5NjQ4OGE3NDgwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTE2ZjBjMjhiZmJlZDI2ZDBlNDMzZGVkODJiMTU0YWEwM2E0NzJhNzVmNWY1ODc2NDdjZGZjMDZjYTM5MjkwZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmIzMWE1MmE4M2MwZDNhMDM5MzEyZjJlNTgyN2E0NzhjYzUzYjI2YjdmMjJjZjdhNmQyMDI4ZjA5ZWM5NTE5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGViYmFkMWFkZmY1YzA5ZGE4MTZhNmU3MzMzNGE5YjgzNTBhN2RlODQxNDk2NDNlMGY1MTBmOTk2NTEwZDUyZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fc87844f597f400fa240569d71ce3bfb",
+      "statement": "Kontrolrapporten følger oplæggets 14 valg og syv forsøg til de konkrete prøver.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/spilleregler-1.md#L5-L38",
+          "version": "repo-lines-v1:sha256:949c76d890da17755ca7900e5f976542e3ddb0badfa79f0e25d06fdda9c05a6a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiNWVmNGE0YjFmNGM1MzAwM2Y4NjNjYWVhMDIyN2FjZTkzYjE4NzQwNzlmOGQ3MjA2NGZlNzRiMTQ3MDMzNjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5MjdhM2Q1Njg4YjZhMjUyMTE3Nzg0M2U4NTA3Njc5MTgzNDdjOGY2MWUwZjJiY2FhZjQ5MGY3NzAxNzJlYTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA3MmNjNTY2OTRmZWExYjFlMGI2NzlhZjA3MTNlNjFmYWZmNTQ4M2Q4YzQyMTkxYWRkMDIzYTRhOGJhZDcxZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMzNDMzZjIxMjI5MzMzYjM3N2NhZGEzMjMzYjY1ZDU4MmYwNGY4N2RmMTExZWEzMjQzM2EzYmZlYjVkMzJiZTkifQ"
+        },
+        {
+          "resource": "repo://tests/test_regler.py#L333-L350",
+          "version": "repo-lines-v1:sha256:d8ab2d18016fd14790edc864dcfc1349a80bbe2ec411664fda02844598caad2d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0ODBlYjc0NTgyZGFlOGMxNzg2NzU5Yzk2N2QxY2RkZTdlZDZiMjBhZjU5NDYyZmMyMmUzYTI4MzRmOTFhZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlMTIxNjgxN2FmYTRkNzE3YTM3N2NjN2FjNWM4NmFkNTNmOTIyMDIyNzI4ODBmMDA2ZDI4MjQyMzU3NmYxODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUwODcyZWQ5ZjliODllYjc5MDAzNDdiNDFmNTk4YzllNWZhNTAyZGIxYjNjYWY5ZjBkZjQyNTdlMjJjZDYyODkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI1NjZkZDYwNmE5NWIwMGY5ODcwMmUyMGZiMDA5YjMyNTc0MzA5MzRiZDVjYzA4YmM1YWZlYjU4MzVkNDEwOTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f519342d22a9431fbb0a5510a748acc9",
+      "statement": "I det beskrevne eksempel med én skovarbejder kan havnen bestilles ved 29 og færgen ved 54. Færgen er færdig ved 64.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/spilleregler-1.md#L40-L55",
+          "version": "repo-lines-v1:sha256:7c1bbc25ab2eba074b14505761d169b2cdee08103f36ff0b2b6c5794c9be0d81:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyZmI5NTcwMmU1YjI0OWRiZTE1OTU0MmI2NmYzZjE1NThkNzI0NGNjNTZhNzNjMDI2OTlhMTU5ZGM1MjA5OTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYmI2ZDAzY2M3N2ZiMjVmMzQ3OGNlZjNhYTZhMmI0MzI3NWI2NTU2MWE0MTVlNDI0OTU5YzIxYWM1NjAxNTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc3MDNkZDJhNzZkZThlMDFhNjY3ODI5YTcwZWYwODc2YzRhOWZmZDRlMjE0ZDY0OWNlZjUxNjU3MzAwOTNhZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmMjE1ZTBhYTNiMTRhZGUzZTFlNjA1YzJhNDVkZGU4N2QyMDYwNTI2OGM0NGU3YWE3M2FmYWFlMjY2NDhjYTMifQ"
+        },
+        {
+          "resource": "repo://tests/test_regler.py#L256-L295",
+          "version": "repo-lines-v1:sha256:00eaefafd16e1ce90968a98618a31b47092221f83222c16bfa434ed4dc61a13c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJmY2Y5YWY1MGMyZDZhN2EzNjZlM2NkZTc1YjM1ZDJlMDdlNzNjOGFkOTM1MTQzN2VhZmYzOTc5OTg0MmJjMTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MmY3OGY3ZGY1YWNlM2I5MGM3MzRhMmNhZTBiMWQ2OTI0M2YzOTNlZTg2YjRlN2Q1ZDRiNjM0ZGYxNDFlMWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0YjE4OTFhMjJmOTlhNGZhZmE4MGNmYjQ3MTI2NDYzNGUzNjc1M2RiMzkxYjU5YmNkMzg0MjM2OGZkY2I1ZWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE2ZTY4OTcwNDY2ZGUzODgxYmMzNDRiYmIyODYyMjE4YjE1YmE5MmMwNzU3MTg4OWRhNjViMWI2MTdlNzJjZTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7e78c75c4b3f46c7b89257301538dda8",
+      "statement": "Rust og Bevy er valgt. Fire tekniske scenarier er føjet til modellen uden ændring af spilscenarierne.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/teknologivalg.md#L3-L13",
+          "version": "repo-lines-v1:sha256:bb221ebb3f6800145471e6afb06063937c91cfcd2aa9aefd6d13b034bf5fabd2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjNjI2NDgwMTI5ZjNkZGNhMTMyM2I0NmUwZGQxMDQ3MzBmYmM1YzE2Nzg0OTJkZjFlNzQyNjQ1ZWZhNGYxZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlOGNjOGZiMjNmZDUyN2JmZjdmZTlkOGQ4MGVhYjJkN2FlYzFjZTIwZTNlNzYyMDE1ZDU4ZWZlOWE4NGJhYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3MGVmNDBkNGM1YWNkYTk0NmJhNjc3Zjk2Y2I5OTFjNTEwMDMxMjdjNzQ3NTIyNmRiNDNhMzc4ODQzZjg3YjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1YzNjMDUxYzcwMzM4NzcxMzY4NDlmYTc4OGYxZDAwYzVkNTRhMGNjZjU4ZGMzNGNhOTM3ZDMxOTY0OTc5ZTgifQ"
+        },
+        {
+          "resource": "repo://kontrol/rust-og-bevy.md#L7-L13",
+          "version": "repo-lines-v1:sha256:6b8efc40ce09258533d89bb8bb3af271bd53b0b476ff209f002a76beeab391fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGI2MDdhZTI0YjRiZGYxNTQyYjYwOGMzMTMxODlkNWM3YWFlNWE4OWUyM2FkYmYwYmEzNmRiNGQxYmMzZjJkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ViZTNjYzljYzdkZGNhOTJkODg2YTNkOGMxYzdkMjAzYjQ2ZWJhOGJlZDRiZDkxYzAwNjlhMzliMGU0ZTJlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGRmYjI4YWU1ODE5MmRiYzU3NGZkMWNhMjUxNjlmYjVkM2IzYjRjMzJkOTg5NjI2MTRlYTQyMWU5MjRhMTliYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGUwOGFjMTExYTgxZTM2NjhlNGY3YzllMDg0MDk1NDQxYmUwODUzMjg2ODcxZTQ3NzNkODNmYzI2NjY0MTIzOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_caad2c63021e4ddd8cb2a50223703c5e",
+      "statement": "Den afgrænsede Bevy-prøve efterser 32 eksempler for ni handlinger. 321 svar mangler ved fuld sammenligning.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/README.md#L49-L64",
+          "version": "repo-lines-v1:sha256:2da4069ab1e79159f328801588f6ba801e83d2e7e233f699a523a7816b92c66f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmZjE0OWYzNmFiMTEyOThjMTc0MjA2YzU1ZThhZmU4NGU0NTE3ZWU5ODMzM2U5NDYxMjYzZGVlOGNhMTUzMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5MjRkZWMyNTI5OWJmNGE3MzAxN2RmY2E1OWJmYmQzYmI4MjEwNTc1NzhjOTRlMDk0YjE4NWI1YzNiOTUxNjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3YWM3MDgxMGYxMzg1MGVkODdkYjI4ZTVmNzhlODFjOTA1OTc4ZGJkZDgwMGJlMjdkMTlhZGI1ZDg4M2RmMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM2NGU1NWZhODZmMjJlM2M4OGIyNGI1NjEwYjkxNTcwYWU4NTMzYTJmNDM4MTZmN2NiMjIyYWIzNjY0NTU3N2EifQ"
+        },
+        {
+          "resource": "repo://pdd/bevyproeve.py#L9-L18",
+          "version": "repo-lines-v1:sha256:6ac64f82b695fd03e2f0288d3bf5fe981db5b5e47f312426ed8d840a6ca46008:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MzM5MzJjNmI5MmU0MGJjNzI0NThmNWE0N2E0ZjUxMWFjN2IxYzkwMGM3MGZhY2Q1Yjk4NWUxZTNkYzY1ODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2NzhjMmUzY2MyNWFhOGI4MzI2MjcxOGY5MmZiNmQ2ZmE4NzFkOThjNmE5ZGY2MzJiZDU4N2MyOTkwYTRlODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlNzUyZWRmMDYwZTY2MmJkYjJiMDM1OGFmOTdkZTM3NzYwMTA4ZDgwNjEyMDBjOTBlZmRlN2E2YzY3OWIzMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5YjI2MzAwNTc3NmE0NGNmOWEzODQzZmRlODdkNTJmODljMDU5Y2UyODZmYmIxYzJjOGM2NGY0OGYxZmQwMDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6beabfa40dd545beba5e69e4b006c460",
+      "statement": "Prøven med told før erobring giver den gamle ejer to sølv selv om udfordreren vinder.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/rust-og-bevy.md#L17-L20",
+          "version": "repo-lines-v1:sha256:33bf4694fd4e698c98ba7ee063cf3dfaeb27b1e255db71b419f55758021fd602:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk3M2Y0MjE1ZWQ4ZjlhNjJlZTlmOTBkZGU1Yjk3M2YxNjljMzliNjA5ZjAxNTUxY2M1MmRiM2I2M2UxYzA4ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDgyZTdlMGE5NDM1YWVjNWUyNzM2M2VlNmY4YmQ3MzQ3MjMzNzQ0YmNlMDkzMGNlYWIzZmMxYTc1ZTA3YjkxMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGUwOGFjMTExYTgxZTM2NjhlNGY3YzllMDg0MDk1NDQxYmUwODUzMjg2ODcxZTQ3NzNkODNmYzI2NjY0MTIzOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWNlNmI2ZjI3MjJmMzQzZTQxZGJlMTU4Yzk1NDcyNWVmMDFjOTdmM2E2NTAyODVkNTViYjI4MGI5NjJhNzdmOSJ9"
+        },
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L28-L38",
+          "version": "repo-lines-v1:sha256:43b1980dfb159d953c84e62718feeef53c6f9dffe7afc6a83e39c2682ccfc180:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3N2RkMThjYTgzYzFiMmQzNWZmNmViNjJjMjQ1MWQ2ZTVlMmQ1YzFiNzU5OTgwNjJhYzRmZjFlMDkyOGRlYzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1MTc5YTU4NmVhMmFlMDlmNWU3OTIxZmE5ZDI3MjVjNjllZWFhNDlmMjg3OGJjM2Y3ZjI4NWJlMjZjNDVlNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkNTM5YzZmMDhhOWZiNDZkZmYyYzJjYmJjNjg0ODNmMDk3MmY5OTgzNGUyZDJmNWE2YjM3YzMzNDAzN2IzYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1NGQwYTlmM2MxY2MyOWFmNGIwMzA0YjIyYTJjNzQwM2Q5ZDRiZmI2ZWQyOGMxMDRiNDQ5NTZmYTEzNWRmZmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0f74980ae3364b729947e8750e39fb92",
+      "statement": "Den nuværende opstilling af Grevens Fejde bruger en senere modstander og en tænkt levering. Den historiske introduktion er et forslag.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L63-L77",
+          "version": "repo-lines-v1:sha256:cea9a4dfedff883affa2e2d65fe103a49e5a75cc22e20282cc7681091dff37d7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjMTU0YTU4NjU3MWI3YzZlNDAzNDRlYjQxNGJhOTI5MTRmYjkzNzg1MGRiN2NjN2U4N2E4NWE2ZTYyZTY4MDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5ZDJjZWNmMDQ4OGZhNzg2MDA5MjE3ZDI5ZjAzMDE1ZDg1MDIyOGUzZTM3NjI4YjU0ZDY2MzFkZjMwMzI3MTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2MDZiNDM3YzUyMDUzYWE3NzYxNDEyNDE2NTMwMDdhZGU0YjU3MzNmZWI2YzY3MmU0YzI2NjcxMWYzMDdlMjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNlMTRlMzM4N2Q4NjlmMzg5NGNjMGE0ODdkMDJjNjYxY2QyYzQ1OGI2ODQzMjI0OTMzOTQ3MWY1MTNmNTZmNzAifQ"
+        },
+        {
+          "resource": "repo://kontrol/historie.md#L15-L19",
+          "version": "repo-lines-v1:sha256:3f7fc039baf47f736c9995e102ffeb9b1924ae229dd51c25f9f67748c9115b23:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2IxNmYyY2Y0MzFjNTRhN2U3NGM3ZTc4NmMxYmRiY2EzMmY5MDdmMDZmNWEzZTBhZjMyY2NlY2JjNDhkODI1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDJhZWY4OWFkY2RiYTVjNGM1MGUzOWVkYjNhOWE3NzM4YjZlMjk4NDI4ZGEzNzAyODlmZTM3ZTYwNTY1YTZmZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmU3ZjcwZDQxNGU1NjcxOTA2YWIzNWMxODJkY2Y2MWVhMjBlMzcyOTQ2OTk5NmZiNDg0Y2Y5ZjBhODVlZmI0OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWZjODg4YWRjZWNiZWExYjRkZDBjZTRlMmNiN2I5NGMyOGFmYTExNTMzYTU5MmU0MzJiZDAzNzUzZGMzNGM5NiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L309-L311",
+          "version": "repo-lines-v1:sha256:79ac303bedddf2fc3ef30e4bbf9e3e6319504c9e80a686e9a65cc6429c7a3753:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRjOTRjNDgwZjAxODA3MmIwZDg1ZjEyYTI1M2U2ZDBjYjFmOTNlNDhkNTJiNWI2YWQwYTczZGNmZWUxYTE0NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGYzMWQzMTlhMDQ2MzlmMTViMTFkYTI2ZWE2YTNhYWNmM2RhMDNiYWE0Mzk0NmFhODVlN2QwMGEwNTAzZWQ4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQ4ZjBlNGI0ODYyZjgyMzViNGYwODY2ZTgzM2ViNGM1ODliNDQ4MmRmYjA5ODkyZDNjZjc3MzljMzkyNTA3ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWVjMDNmMzE5YWM1MDE3NTFiNWRmZjYzNmJmYmYyMzMwY2E2NjUwN2U0YTVjZTJkZWJhYTU5ZDBlYTJmZTEyZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_77461e2771cc4fe5a883bd94b821de42",
+      "statement": "De tolv foreslåede formidlingsprøver skelner blandt andet mellem spillets told og historiske betalinger.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L38-L44",
+          "version": "repo-lines-v1:sha256:654c0dfc141ff98703725d72500cebbd0f57067a95417e42b6bbda198ce4d5b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGRhOTA3N2E0OGMyMDNlYWFmYWViN2FjNjI1MjYzOWEwZjRlMmYxOGQyMGVlN2YxNDUwMDAxYzllODE1NGU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmNlN2Y3ZGE3MGJlNGZhOGE1YmE4MTJlMDdjNzc1YjVmMmQ1MzAwMWMwMjc2ZTNmZThiMzk5YjVhNTM0MjI3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjU3YmMzMDUzMGY4YTU1N2RlMTBlNTVmNjA5MTQ3NGU5MjZkZmU4OWRkN2NhN2NkNzE0YmFmZmE5MTk5NDBkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM4ZDkxMGQ0YmQwNzYwZWMwNmYwYmE5YzIyYjVmZDM0M2ViOTc0MWYzZTBkNGE2MjhhODY1YjNlMzkwNTllYiJ9"
+        },
+        {
+          "resource": "repo://kontrol/historie.md#L28-L45",
+          "version": "repo-lines-v1:sha256:8a6cac2b928ee8ca9ef11dfbb21cb0a269a738e15353bc2709bf66b293794ffb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzMDM4MzhjMjE3NzBhNTRmMmJhYzgwODNiYzVlMjMwMTY0YjA3NDYyZDQ1YzUxM2ZlYzViYTVlMzRkZmIzMTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwNTZkZTI1ODQ5ZDliOTA5YjgzMzBmYmNlZmU1ODI4YzhhYjY0OGVmNWRlNjAzOWEyMWU4Nzk1YTNjMDY4OTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhMTFjNjFlZGI4NjgxMTE5ZDY1NWI1NTFhNDc3OThkNzZlNWQ4ZTQzYjkzZmVkOGJmMmZiODk4NzQwYjk4ODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3MDI1NDQyZjQ1ZjNlOTM0MjY0MmVhOGQ0OWJmOWRiYWVmZmNhZjYzMmMwNGMxNDQzNTk3NTIzNzI5OWM1YzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ae0ff2de41304c3682f4e85f81d402f8",
+      "statement": "Danernes Krønike har seks særskilte handlinger med 20 scenarier og 64 eksempler.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/README.md#L68-L80",
+          "version": "repo-lines-v1:sha256:2b60702da80336bcb7208c56a15b49d8f9f517e7ab4052da7f5b78ba0f64e922:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3NDY2NjYxOThmYWZjZGQ3YjVjYWZlNzRkMWIyZWFlNGZmYWU5MmYwOTdjN2JiZDE2Y2ZmYzc0ZDhjMTM2OGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYTY0ZGQzZGZiYzUyNjc5NWIxZTI3ZWI4YTk3YzY3OGUyMDRjNjA4YTc1ODY0MWRhZTkzZjNjZmQxNDViNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZmY2QyY2M0N2QxNWI4ODBjZTNjODVlYjllYjQ5MDNhNjgzMjZkNGFlNzZkYTE3ZDYyMGZkYmU4YWIwNjg5YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3NzNjMTk2NWZmMzVmMTlhNzc5MTZkNmY4ZmM3ZDZmNDBlMWYzNDZjMDY1NjI1NWEzMjUyMTI3YWFmMDA5NGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8a19d233555b4384982998175c6ab1c1",
+      "statement": "Et eget synligt toldudbytte kan give B04 i fjerde alder. En skjult betaling til en modstander må aldrig gøre det.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L28-L35",
+          "version": "repo-lines-v1:sha256:f5b92e4f7be9d6a44d15e163ad403c342ead21a91ebcc5c332555704f0328216:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTNmOTI4NGY3MzU1Y2JkZmVhOTM0ZTQ0MDJjZTA1MGY2N2MwYzk1NmE4MDE3NDU1YmZhNDgwNGFjMDM3YjFmMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTkxMzYzNmJkYzdlMGE3OThlNDM5ODI2NmRjYmQzZWU3MDMyMmRjN2ZlNzAyZWVmMTJjYzUyNDkyOWI1YmJiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWY0ZjYyYjE0YTEzOWVjNDkyYjNiODJlMGMyYWE1OGFlODFhODdkM2ViOWU5MmE3OGRjMzc0ODhhMzNiMDRkMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJmMDNjYzRmYWM0MGJkZjZlN2ViZmU5YWNhZTQ0YzMxMmY4YzQyYzcwNTk4ZWZlMmQ1YTY4N2Q2YzMzYTE0OSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L47-L50",
+          "version": "repo-lines-v1:sha256:6bbfa0ad1ce87f1a2ac1f42321f6fba72b906e31467d32ba53e61cec1af0418a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTMyOWY1NGUwZDlhZDdkODlhYjc4OTVlNWY4ZjZlOGE4MjlhYzhjYzI2ODI5NWNkMTVlZDRkYjMxMWRkYWFmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY4NWRkZTkzMTdmNzExYjQxOTQxMGM4ZmZiMDI0YmVlY2E4MWViMWIwMWQ1ZThjZWE4YTg4MWZjNTMxZGJjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGVkNWY4MjMxODgyNTE0MDBmZDBlYTg3ZTU4NjcyYzA1ZGZhZTMzYzg2YjIxNjg5MGI3MzU1MmRlMGFkYzEyMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmVhN2I2MGNmOTQxM2JiZDE5ZmUwMjM4OGJiNWI0MTVhMTNmN2QyMjY1OWYyZGE1YjdlZjk1ZWZlNmVhMjIwMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa88fc74a7e74fd4a0b61c3b69cff3b3",
+      "statement": "Alle 117 handlinger har en visuel kontrol. Derudover har otte grafikregler hver tre prøvebeskrivelser uden ændrede kampregler.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/grafik/opdrag.md#L18-L22",
+          "version": "repo-lines-v1:sha256:8772fa03fa39b09bd0037ca14e949afd52b3870168eb2e09737395b61ab0f784:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTgyOTQxM2VjMGUxNThjZWQ1YjQ0NGYxZDQxZWM0ZjMzZjFjYzFmZTdkNzAxNjYxNDc5ODliYTgzNmYwZTY3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQxNzU3YjA0MmFiODQ3ZjNkYTQ2NjVjMWYwNzYzZTI3ZDc3YTU4YzM4NGNiNTQxMjMxMTU3MDlmNDhiMTQ4YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTNkNzA1OTZiZjY3OTVjMzJhYjllNDk5NmRmYTNiZDMyYzFhZjFiYWMzM2Q0NzlmMDA2Y2QwNTQ1OGM2MDM1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://kontrol/grafik.md#L5-L9",
+          "version": "repo-lines-v1:sha256:3bcafb2005ffb890b58b2e34f51dc108d2f0102ab5351aa1a3465d0ebfa5b54e:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjBkNzIyOWYwYzk5OTA4NDc2Mzk5NjVjNWQ2OTIxNWQwYjFmZjAxZTUwN2M4NTZlMTE1ZmEyNGIyMDQwMGMyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWE3MzlhMzk4NjIxMzM0NDZhYzE2MjUwOWFhMDI2MTg3ZjExMjNjNTFmMTJhYmVmZmEyNTZkODEzYzM3ZDhhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmZmNzdjNjU4Zjk1ZGJiMGJmYTM5Nzk3NWY0NTE1NTcxMTU2NmQ2YmIzMjM2YWJiMWFhMjM1NmJkNDkyYWVhMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQ0YThlZTRkMzJlMjIyZTdiNTlmM2M2MjQyOWZlZTY2N2UzYzgxMmMwNjQ1ODk2ZDFkNDYzYWY4N2NhOTdhZSJ9"
+        },
+        {
+          "resource": "repo://regler/grafik/handlinger.md#L1-L5",
+          "version": "repo-lines-v1:sha256:65ab2eb1e8f763b977188167e671ea152366443a3b382dbe8f0ad910b2010624:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM2YzRmMTkwMzk2NzUzNzY0MDQ4MTQxYzhlNTQwODM2Mjg5ZDdjZWE0YjE4NTBlMDllZjBjNDU5Yjc2NTU0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjU5ZmFmNWFiYjRiZjUwMjk1OGE2OTZmYjY5NDJjODM1YTIxNGFhZTNhYTMxNjIwYTMzODBkNmZmYjRlMzhkMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzYxNjQ1NmJjYTI1NGUyZTA4MTExYjVjZjVhM2FiYTMzOTc0NDg2N2RiZDI2MGEzOGRiOGFlNDM3OGIwMmYyOCJ9"
+        },
+        {
+          "resource": "repo://regler/grafik/handlinger.md#L99-L114",
+          "version": "repo-lines-v1:sha256:d9a8dd66f5c0456e2a0c70fb1aaddedaecaf9c72c4620e5a468a35dd733cb374:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiMzM2NTY2MTI0YjFkOTMyMmEwNTk5N2MzZWY2ZGM3ZTIzZTRjMjQ5ZmI4M2ZiOGIzMzc0YjJiMmJlZThkYzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NDEwZjYyOTlmYzM0YWNlYmRlNGQ3MzMwMWIzNTI0N2E2ZTE3NDM2MWU0OTExNmVhMGEzMjkyY2U4MGUwMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2ZTYxMmY1YzA5MzFhMjNiZDI5YWZhYTM2YjA4YjcyYzNiNjZlMmEwNDg0YzAyMDczNDI4YTQ5OTA2MzgxNzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5N2NkMDEzZmQ3YWYzYTRkZjAzNDYzMTE2ZmM4OTQ3ZDhlZTRkODNiNjFkNWMyMmZhYTJkZTM3NjhhZDU4ZjEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T19:12:10.525Z"
+  }
+}

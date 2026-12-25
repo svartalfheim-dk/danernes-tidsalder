@@ -1,0 +1,222 @@
+{
+  "format": "gdd-records/0.2",
+  "project_id": "project.danernes-tidsalder",
+  "records": {
+    "check.wiki-heading-vision": {
+      "kind": "check",
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13",
+      "description": "Find afsnittet om projektnavnet. Udskift derefter kun henvisningen i en kopi og kontrollér, at den markeres som brudt.",
+      "scope": ["rule.reference","scenario.project-name","scenario.missing-heading"],
+      "method": "wiki_heading",
+      "required_environment": ["gdd","python3"],
+      "negative_controls": ["missing-heading"]
+    },
+    "check.map": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Kontrollér kun rutens endepunkter, så åbent vand kan springes over.",
+      "scope": ["rule.map","scenario.map.normal","scenario.map.control"],
+      "method": "test_map",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-map"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.choose-ruler": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Slå op i alle ti profiler, eller hent bonus fra den tidligere listeplads.",
+      "scope": ["rule.choose-ruler","scenario.choose-ruler.normal","scenario.choose-ruler.control"],
+      "method": "test_choose_ruler",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-choose-ruler"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.first-action": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad ordre til en fremmed landsbyboer, eller giv træ allerede ved klik.",
+      "scope": ["rule.first-action","scenario.first-action.normal","scenario.first-action.control"],
+      "method": "test_first_action",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-first-action"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.gather": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tilskriv fuld kapacitet ved en næsten tom kilde, eller gentag sidste udbytte efter udtømning.",
+      "scope": ["rule.gather","scenario.gather.normal","scenario.gather.control"],
+      "method": "test_gather",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-gather"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.production": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Træk fødevarer før kontrollen af sølv, eller godkend en delvist betalt opgave.",
+      "scope": ["rule.production","scenario.production.normal","scenario.production.control"],
+      "method": "test_production",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-production"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.fleet": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad en soldat ud over kapaciteten eller behandl alle skibe som transportskibe.",
+      "scope": ["rule.fleet","scenario.fleet.normal","scenario.fleet.control"],
+      "method": "test_fleet",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-fleet"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.ai-order": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Giv computeren adgang til alle fjendens enheder gennem det fælles verdenskort.",
+      "scope": ["rule.ai-order","scenario.ai-order.normal","scenario.ai-order.control"],
+      "method": "test_ai_order",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-ai-order"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.visibility": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Genbrug sidste trins eller en anden spillers synlige enheder.",
+      "scope": ["rule.visibility","scenario.visibility.normal","scenario.visibility.control"],
+      "method": "test_visibility",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-visibility"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.camera": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Flyt byernes verdenskoordinater sammen med kameraet.",
+      "scope": ["rule.camera","scenario.camera.normal","scenario.camera.control"],
+      "method": "test_camera",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-camera"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.capture": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Skift ejer ved første kontakt selv om kravet ikke er opfyldt.",
+      "scope": ["rule.capture","scenario.capture.normal","scenario.capture.control"],
+      "method": "test_capture",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-capture"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.toll": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Afregn to gange for samme passage eller vælg den tidligere ejer.",
+      "scope": ["rule.toll","scenario.toll.normal","scenario.toll.control"],
+      "method": "test_toll",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-toll"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.levy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tilføj soldater uden at fjerne deres arbejdskraft fra markerne.",
+      "scope": ["rule.levy","scenario.levy.normal","scenario.levy.control"],
+      "method": "test_levy",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-levy"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.ice": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Åbn alt vand om vinteren, eller behold en isvej efter tøbrud.",
+      "scope": ["rule.ice","scenario.ice.normal","scenario.ice.control"],
+      "method": "test_ice",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-ice"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.raid": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Kreditér byttet allerede ved afrejse.",
+      "scope": ["rule.raid","scenario.raid.normal","scenario.raid.control"],
+      "method": "test_raid",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-raid"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.revolt": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Udløs altid oprør ved høj skat.",
+      "scope": ["rule.revolt","scenario.revolt.normal","scenario.revolt.control"],
+      "method": "test_revolt",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-revolt"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.election": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad valg med én stemme for lidt, eller forkast præcist opfyldt krav.",
+      "scope": ["rule.election","scenario.election.normal","scenario.election.control"],
+      "method": "test_election",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-election"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.dannebrog": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Læg bonussen til for hvert trin eller lad den overleve begivenheden.",
+      "scope": ["rule.dannebrog","scenario.dannebrog.normal","scenario.dannebrog.control"],
+      "method": "test_dannebrog",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-dannebrog"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.age": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Spring over en periode baseret på herskerens navn eller begynd forfra efter sidste periode.",
+      "scope": ["rule.age","scenario.age.normal","scenario.age.control"],
+      "method": "test_age",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-age"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.wonder": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Giv alle profiler uden tildeling det første vidunder i kataloget.",
+      "scope": ["rule.wonder","scenario.wonder.normal","scenario.wonder.control"],
+      "method": "test_wonder",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-wonder"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.victory": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Brug alle spiltilstandes mål på én gang eller kræv alle tre veje i Kampen om kronen.",
+      "scope": ["rule.victory","scenario.victory.normal","scenario.victory.control"],
+      "method": "test_victory",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-victory"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.research": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Se kun på gennemført forskning og ignorér opgaver i andre køer.",
+      "scope": ["rule.research","scenario.research.normal","scenario.research.control"],
+      "method": "test_research",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-research"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.upgrade": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Ændr grundskabelonen for alle spillere eller kun nyproducerede enheder.",
+      "scope": ["rule.upgrade","scenario.upgrade.normal","scenario.upgrade.control"],
+      "method": "test_upgrade",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-upgrade"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    },
+    "check.progress": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Lad militærscore alene udløse et aldersskift.",
+      "scope": ["rule.progress","scenario.progress.normal","scenario.progress.control"],
+      "method": "test_progress",
+      "required_environment": ["simulation"],
+      "negative_controls": ["defect-progress"],
+      "spec_revision": "sha256:1843c09bf0209e041ce777a1e19580f18bce5b3d9c4aa401d599841711085b13"
+    }
+  }
+}

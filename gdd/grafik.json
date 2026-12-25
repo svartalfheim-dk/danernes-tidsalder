@@ -1,0 +1,1892 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "rule.art-catalog": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Motiver, perioder og ophav",
+      "description": "Vis kun tilladte kombinationer af type, tidsalder og hersker. Enhver variant skal kunne føres til sin bestilling, sit belæg og sit ophav.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Tidsaldre og kildevalg"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Herskere og vidundere"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Steder på kortet"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Kilder og billedvalg"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 13 · Herskere og vidundere"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.art-wiki",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible / Fra skov til skib"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Vis kun tilladte kombinationer af type, tidsalder og hersker. Enhver variant skal kunne føres til sin bestilling, sit belæg og sit ophav.",
+        "blocking": true,
+        "verification": [
+          "art_catalog"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_catalog": {
+            "kind": "test",
+            "claims": {
+              "action.age": [
+                0
+              ],
+              "action.wonder": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Brug alle ti profilers tildelinger og en kendt og en ukendt bygningsfase. Læs kildenoten uafhængigt af tegningen."
+            ],
+            "outside": [
+              "Faglig vurdering af de enkelte rekonstruktioner kræver kildelæsning. Tildeling i spillet er ikke et udsagn om bygherre."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-catalog.profil": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Den valgte hersker",
+      "description": "To spillere vælger hver sin profil. Skift mellem profilerne og åbn deres vidundere. Hver får kun sit tildelte motiv og navn. Et tidsspring fremgår som et spilvalg.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Tidsaldre og kildevalg"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Herskere og vidundere"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "To spillere vælger hver sin profil.",
+        "when": "Skift mellem profilerne og åbn deres vidundere.",
+        "then": "Hver får kun sit tildelte motiv og navn. Et tidsspring fremgår som et spilvalg."
+      }
+    },
+    "scenario.art-catalog.alder": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "En gård overlever",
+      "description": "En ældre gård står ved siden af en ny grund. Gå én godkendt tidsalder frem. Nye muligheder vises med den rette periodes tegn. Den eksisterende gård har stadig sin plads og rolle.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Tidsaldre og kildevalg"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Herskere og vidundere"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "En ældre gård står ved siden af en ny grund.",
+        "when": "Gå én godkendt tidsalder frem.",
+        "then": "Nye muligheder vises med den rette periodes tegn. Den eksisterende gård har stadig sin plads og rolle."
+      }
+    },
+    "scenario.art-catalog.kilde": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Et senere tårn i Jelling",
+      "description": "En tegning bruger en senere byggeetape i et billede af Haralds tid. Tilbyd tegningen som en sikker historisk gengivelse uden belæg for fasen. Den afvises ved gennemgang. En dateret kilde eller en tydeligt markeret fortolkning skal med, før varianten frigives.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Tidsaldre og kildevalg"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Herskere og vidundere"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "En tegning bruger en senere byggeetape i et billede af Haralds tid.",
+        "when": "Tilbyd tegningen som en sikker historisk gengivelse uden belæg for fasen.",
+        "then": "Den afvises ved gennemgang. En dateret kilde eller en tydeligt markeret fortolkning skal med, før varianten frigives."
+      }
+    },
+    "rule.art-camera": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Kort, mål og dybde",
+      "description": "Det samme synlige mål skal kunne vælges efter zoom og panorering. Tegnerækkefølgen må aldrig flytte mål eller skabe en vej.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Kamera og placering"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Terræn og vand"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 03 · Ordrer, bevægelse og oplysninger"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Det samme synlige mål skal kunne vælges efter zoom og panorering. Tegnerækkefølgen må aldrig flytte mål eller skabe en vej.",
+        "blocking": true,
+        "verification": [
+          "art_camera"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_camera": {
+            "kind": "test",
+            "claims": {
+              "action.camera": [
+                0,
+                1
+              ],
+              "action.commands": [
+                0
+              ],
+              "action.map": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Brug samme kamp og kendte verdenspositioner ved zoom 0,5, 1 og 3. Gem klik og valgt id."
+            ],
+            "outside": [
+              "En hjælperude er et tegnemål. Kontrollen fastlægger hverken kortets fysiske skala eller en ny rejsetid."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-camera.anker": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Zoom omkring bonden",
+      "description": "En bonde er valgt ved kanten af havnen. Zoom ind og ud om bondens fodpunkt og panorér væk og tilbage. Det samme mål er valgt. Den målte kampposition og lagret er uændrede.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Kamera og placering"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Terræn og vand"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "En bonde er valgt ved kanten af havnen.",
+        "when": "Zoom ind og ud om bondens fodpunkt og panorér væk og tilbage.",
+        "then": "Det samme mål er valgt. Den målte kampposition og lagret er uændrede."
+      }
+    },
+    "scenario.art-camera.overlap": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "To personer foran et tag",
+      "description": "To egne figurer har samme fodpunkt ved kajen. Vælg hver af dem med listen, mens taget dækker dele af motivet. Antal er to. Valgringen følger kun det valgte id og taget tager ingen klik.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Kamera og placering"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Terræn og vand"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "To egne figurer har samme fodpunkt ved kajen.",
+        "when": "Vælg hver af dem med listen, mens taget dækker dele af motivet.",
+        "then": "Antal er to. Valgringen følger kun det valgte id og taget tager ingen klik."
+      }
+    },
+    "scenario.art-camera.vej": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "En falsk forbindelse",
+      "description": "Bornholm virker tæt på fastlandet i en lille visning. Prøv en ren landrute over vand både på kort og minikort. Intet lag lover en lovlig landvej til øen. Ordren får samme svar ved alle zoomtrin.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Kamera og placering"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Terræn og vand"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Bornholm virker tæt på fastlandet i en lille visning.",
+        "when": "Prøv en ren landrute over vand både på kort og minikort.",
+        "then": "Intet lag lover en lovlig landvej til øen. Ordren får samme svar ved alle zoomtrin."
+      }
+    },
+    "rule.art-orders": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Fra skov til skib",
+      "description": "Vis tid, lager, betaling og arbejdsfase fra samme afsluttede tilstand. Et afslag skal bevare lager, kø og grund og forklare årsagen.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Arkitektur og byggesæt"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 04 · Arbejde og seks varer"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 05 · Byggeri, produktion og forbedringer"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Planlæg efter en scene"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Vis tid, lager, betaling og arbejdsfase fra samme afsluttede tilstand. Et afslag skal bevare lager, kø og grund og forklare årsagen.",
+        "blocking": true,
+        "verification": [
+          "art_orders"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_orders": {
+            "kind": "test",
+            "claims": {
+              "action.gather": [
+                0,
+                1
+              ],
+              "action.production": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Brug de otte kontrolpunkter for Sydhavn og to særskilte forsøg med en ordre ét sekund for tidligt. Ingen rabat."
+            ],
+            "outside": [
+              "Forløbet er en arbejdsprøve. Det fastlægger ikke, hvilken første handling spilleren skal møde i det udgivne spil."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-orders.hug": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Første levering",
+      "description": "Skoven har 60 træ og lageret 3. Send en bonde fra start og se ved 0, 4, 8 og 9. Gang, ankomst og arbejde er forskellige. Lageret viser 3, 3, 3 og 5. Skoven har 58 efter leveringen.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Arkitektur og byggesæt"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Skoven har 60 træ og lageret 3.",
+        "when": "Send en bonde fra start og se ved 0, 4, 8 og 9.",
+        "then": "Gang, ankomst og arbejde er forskellige. Lageret viser 3, 3, 3 og 5. Skoven har 58 efter leveringen."
+      }
+    },
+    "scenario.art-orders.faerge": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Havnen får en færge",
+      "description": "Arbejdet fortsætter uden afbrydelser til 54. Bestil havnen ved 29 og færgen ved 54. Se også ved 41 og 64. Lageret viser 1, 5, 1 og 1. Havn klar ved 41. Kun én færdig færge ved 64 og 40 træ tilbage i skoven.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Arkitektur og byggesæt"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Arbejdet fortsætter uden afbrydelser til 54.",
+        "when": "Bestil havnen ved 29 og færgen ved 54. Se også ved 41 og 64.",
+        "then": "Lageret viser 1, 5, 1 og 1. Havn klar ved 41. Kun én færdig færge ved 64 og 40 træ tilbage i skoven."
+      }
+    },
+    "scenario.art-orders.tidlig": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Køb før dækning",
+      "description": "Gentag forløbet i to separate forsøg. Bestil havn ved 28 i første forsøg og færge ved 53 efter korrekt havn i andet. Lageret beholder henholdsvis 11 og 9 træ. Vis mangel på ét træ. Ingen byggeplads eller køplads til den afviste ordre.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Arkitektur og byggesæt"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Gentag forløbet i to separate forsøg.",
+        "when": "Bestil havn ved 28 i første forsøg og færge ved 53 efter korrekt havn i andet.",
+        "then": "Lageret beholder henholdsvis 11 og 9 træ. Vis mangel på ét træ. Ingen byggeplads eller køplads til den afviste ordre."
+      }
+    },
+    "rule.art-motion": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Animation og virkning",
+      "description": "Et billedskift kan vise et udført slag, et hug eller en standsning. Kun simulationens resultat må ændre spillets tilstand.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Bevægelse og virkning"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Bevægelse og pakning"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Virkninger og fælles tegn"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 06 · Styrker, slag og reparation"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Et billedskift kan vise et udført slag, et hug eller en standsning. Kun simulationens resultat må ændre spillets tilstand.",
+        "blocking": true,
+        "verification": [
+          "art_motion"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_motion": {
+            "kind": "test",
+            "claims": {
+              "action.commands": [
+                0
+              ],
+              "action.damage": [
+                0
+              ],
+              "action.gather": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Afspil samme log ved lav og høj billedhastighed og med bevægelse slået fra. Gem hændelses-id, aktivt klip og mål."
+            ],
+            "outside": [
+              "Klip og antal billeder er arbejdsforslag. Der kræves hverken en fast billedhastighed eller en særlig filtype."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-motion.slag": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Ét lovligt træf",
+      "description": "Et kendt mål bliver ramt én gang. Afspil både med alle billeder og med et spring over anslaget. Livstallet ændrer sig én gang med samme beløb. Et vedvarende tegn kan læses uden animation.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Bevægelse og virkning"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Bevægelse og pakning"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Et kendt mål bliver ramt én gang.",
+        "when": "Afspil både med alle billeder og med et spring over anslaget.",
+        "then": "Livstallet ændrer sig én gang med samme beløb. Et vedvarende tegn kan læses uden animation."
+      }
+    },
+    "scenario.art-motion.stop": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Afbrudt arbejde",
+      "description": "Bonden er midt i det første hug uden en afsluttet levering. Send stop før levering. Afspil klippet færdigt i en kontrolkopi. Kampen og lageret er ens. Stop tegnes med stabilt fodpunkt. Klippet må ikke udløse en levering.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Bevægelse og virkning"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Bevægelse og pakning"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Bonden er midt i det første hug uden en afsluttet levering.",
+        "when": "Send stop før levering. Afspil klippet færdigt i en kontrolkopi.",
+        "then": "Kampen og lageret er ens. Stop tegnes med stabilt fodpunkt. Klippet må ikke udløse en levering."
+      }
+    },
+    "scenario.art-motion.rest": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Et gammelt projektil",
+      "description": "Et indlæst klip rummer en tidligere afsluttet træffer. Genbrug billedkilden og send samme visuelle afslutning to gange. Der må ikke komme ny skade, ekstra hændelse eller et hængende projektil. En ekstra skade skal få prøven til at fejle.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Bevægelse og virkning"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Bevægelse og pakning"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Et indlæst klip rummer en tidligere afsluttet træffer.",
+        "when": "Genbrug billedkilden og send samme visuelle afslutning to gange.",
+        "then": "Der må ikke komme ny skade, ekstra hændelse eller et hængende projektil. En ekstra skade skal få prøven til at fejle."
+      }
+    },
+    "rule.art-sight": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Tåge og offentlige oplysninger",
+      "description": "Alle lag og valgmuligheder skal bygge på det samme tilladte udsnit. Et skjult mål må ikke genkendes på sine følgevirkninger.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Syn og hemmeligheder"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Søfart og last"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 03 · Ordrer, bevægelse og oplysninger"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Alle lag og valgmuligheder skal bygge på det samme tilladte udsnit. Et skjult mål må ikke genkendes på sine følgevirkninger.",
+        "blocking": true,
+        "verification": [
+          "art_sight"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_sight": {
+            "kind": "test",
+            "claims": {
+              "action.alerts": [
+                0
+              ],
+              "action.sight": [
+                0
+              ],
+              "action.visibility": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Brug to observerede forløb med samme kendte tilstand og samme tegnetid. Ændr kun en skjult båd. Gem både billeder og det, som kan vælges."
+            ],
+            "outside": [
+              "En offentlig oplysning om et vidunder giver ingen yderligere adgang til byen. En sidst kendt observation må bevares efter reglerne."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-sight.minde": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Det tomme sted",
+      "description": "Et skib er observeret og kommer uden for syn. Lad det sejle videre, og observer dernæst det gamle sted, som nu er tomt. Kun en dateret observation står ved det gamle sted indtil det nye udsyn. Intet levende mål kan vælges på markøren.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Syn og hemmeligheder"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Søfart og last"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Et skib er observeret og kommer uden for syn.",
+        "when": "Lad det sejle videre, og observer dernæst det gamle sted, som nu er tomt.",
+        "then": "Kun en dateret observation står ved det gamle sted indtil det nye udsyn. Intet levende mål kan vælges på markøren."
+      }
+    },
+    "scenario.art-sight.offentlig": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Offentligt vidunder",
+      "description": "En modstander bygger et annonceret vidunder uden for syn. Åbn varslet, kortet, hjælpen og fokuslisten. Kun det offentlige sted og den tilladte fremdrift vises. Ingen arbejder kan vælges.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Syn og hemmeligheder"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Søfart og last"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "En modstander bygger et annonceret vidunder uden for syn.",
+        "when": "Åbn varslet, kortet, hjælpen og fokuslisten.",
+        "then": "Kun det offentlige sted og den tilladte fremdrift vises. Ingen arbejder kan vælges."
+      }
+    },
+    "scenario.art-sight.skum": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Skjult kølvand",
+      "description": "Den ene af to ellers ens scener indeholder et ukendt skib. Sammenlign verden, lys, minikort, markør, hjælp og fokus. Tilføj derefter et forkert skumspor i kontrolkopien. Originalerne er ens for spilleren. Kopien med skumsporet skal afsløre fejlen, selv hvis selve skibet er skjult.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Syn og hemmeligheder"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Søfart og last"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Den ene af to ellers ens scener indeholder et ukendt skib.",
+        "when": "Sammenlign verden, lys, minikort, markør, hjælp og fokus. Tilføj derefter et forkert skumspor i kontrolkopien.",
+        "then": "Originalerne er ens for spilleren. Kopien med skumsporet skal afsløre fejlen, selv hvis selve skibet er skjult."
+      }
+    },
+    "rule.art-interface": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Ikoner, ejerskab og afslag",
+      "description": "Spilleren skal kunne skelne formål, ejer, tilstand og næste lovlige valg med og uden farver. Varetype og beløb skal følges ad i alle paneler.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Billedsprog og læsbarhed"
+          }
+        },
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Materialer og lager"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Skærme og betjening"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 08 · Færger, last og blokader"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Spilleren skal kunne skelne formål, ejer, tilstand og næste lovlige valg med og uden farver. Varetype og beløb skal følges ad i alle paneler.",
+        "blocking": true,
+        "verification": [
+          "art_interface"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_interface": {
+            "kind": "test",
+            "claims": {
+              "action.commands": [
+                0
+              ],
+              "action.economy-view": [
+                0
+              ],
+              "action.load": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Brug seks forskellige mængder, spillermærker fra fire spillere og et neutralt tegn. Prøv i gråtoner, med tekstforstørrelse og med tastatur."
+            ],
+            "outside": [
+              "Arbejdspaletten og billedstørrelserne kan justeres. En teknisk filprøve erstatter ikke en aflæsning i kamp."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-interface.lager": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Seks varer",
+      "description": "Lagerrækken indeholder seks forskellige værdier og en kendt reservation. Læs rækken med de tre ikonstørrelser, skift derefter til økonomivinduet. Træ, mad, sten, sølv, sild og øl ligger i samme orden. Disponibelt og bundet holdes adskilt.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Billedsprog og læsbarhed"
+          }
+        },
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Lagerrækken indeholder seks forskellige værdier og en kendt reservation.",
+        "when": "Læs rækken med de tre ikonstørrelser, skift derefter til økonomivinduet.",
+        "then": "Træ, mad, sten, sølv, sild og øl ligger i samme orden. Disponibelt og bundet holdes adskilt."
+      }
+    },
+    "scenario.art-interface.ikon": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Tegn uden farve",
+      "description": "Egne, neutrale og fremmede enheder står samlet på skift foran vand, skov og sne. Bed en person vælge den egne enhed og give den en lovlig ordre i gråtoner. Form og ramme er tilstrækkelige. Kun den egne enhed får ordren. Gem første svar og eventuel forveksling.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Billedsprog og læsbarhed"
+          }
+        },
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Egne, neutrale og fremmede enheder står samlet på skift foran vand, skov og sne.",
+        "when": "Bed en person vælge den egne enhed og give den en lovlig ordre i gråtoner.",
+        "then": "Form og ramme er tilstrækkelige. Kun den egne enhed får ordren. Gem første svar og eventuel forveksling."
+      }
+    },
+    "scenario.art-interface.last": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Last uden plads",
+      "description": "En færge har fuld last. En anden person står på kajen. Vælg endnu en ombordstigning med tastatur og med markør i to ens forløb. Vis samme afvisning og årsag. Personen bliver på kajen. Hverken lastfelter eller passagertal ændres.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Billedsprog og læsbarhed"
+          }
+        },
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "En færge har fuld last. En anden person står på kajen.",
+        "when": "Vælg endnu en ombordstigning med tastatur og med markør i to ens forløb.",
+        "then": "Vis samme afvisning og årsag. Personen bliver på kajen. Hverken lastfelter eller passagertal ændres."
+      }
+    },
+    "rule.art-history": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Billeder i Danernes Krønike",
+      "description": "Skeln mellem spillerens udfald og den historiske forklaring. Et opslag må først afsløre svaret efter aktivt valg. Alle nødvendige forklaringer skal kunne læses lokalt.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Illustrationer til Danernes Krønike"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Ikoner, paneler og historiebilleder"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 17 · Danernes Krønike"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Skeln mellem spillerens udfald og den historiske forklaring. Et opslag må først afsløre svaret efter aktivt valg. Alle nødvendige forklaringer skal kunne læses lokalt.",
+        "blocking": true,
+        "verification": [
+          "art_history"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_history": {
+            "kind": "test",
+            "claims": {
+              "action.chronicle-frame": [
+                0,
+                1
+              ],
+              "action.chronicle-read": [
+                0,
+                1
+              ],
+              "action.chronicle-source": [
+                0,
+                1
+              ]
+            },
+            "assumptions": [
+              "Gennemgå alle 36 opslag i begge faser, også uden net. Brug B04 som konkret prøve og den alternative ramme til Grevens Fejde."
+            ],
+            "outside": [
+              "Der bedømmes ikke fagligt belæg ud fra motivets udseende alene. En tydelig kildehenvisning er ingen ret til at kopiere et billede."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-history.svar": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Told ad en anden vej",
+      "description": "B04 er åbent uden svar. Se kortet og læs billedteksten. Vælg derefter svar. Først ses de to sejlruter. Dernæst følger Nyborg og 1560 med forbeholdet om spillets toldmodel. Kampen ændres ikke.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Illustrationer til Danernes Krønike"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "B04 er åbent uden svar.",
+        "when": "Se kortet og læs billedteksten. Vælg derefter svar.",
+        "then": "Først ses de to sejlruter. Dernæst følger Nyborg og 1560 med forbeholdet om spillets toldmodel. Kampen ændres ikke."
+      }
+    },
+    "scenario.art-history.lokal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "En lukket forbindelse",
+      "description": "Grevens Fejde er valgt og nettet er utilgængeligt. Se rammen med opslag slået fra. Åbn dernæst et kendt opslag i bogen og vælg kilden. Den alternative ramme bevares. Kildenoten er stadig læselig og intet netbesøg er påkrævet.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Illustrationer til Danernes Krønike"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Grevens Fejde er valgt og nettet er utilgængeligt.",
+        "when": "Se rammen med opslag slået fra. Åbn dernæst et kendt opslag i bogen og vælg kilden.",
+        "then": "Den alternative ramme bevares. Kildenoten er stadig læselig og intet netbesøg er påkrævet."
+      }
+    },
+    "scenario.art-history.tekst": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Skjult svar i hjælpefeltet",
+      "description": "Svaret er lukket. I en fejlkopi ligger svaret i den alternative tekst. Gennemgå billede, billednavn, hjælpetekst og oplæsningsrækkefølge før svar. Fejlkopien forkastes. Der er intet afslørende felt i den rigtige visning. Et ukendt opslag giver ingen af de to illustrationer.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Brugerflade og Krønike"
+          }
+        },
+        {
+          "source": "source.art-catalog",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Katalog over spillets grafik / Illustrationer til Danernes Krønike"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "Svaret er lukket. I en fejlkopi ligger svaret i den alternative tekst.",
+        "when": "Gennemgå billede, billednavn, hjælpetekst og oplæsningsrækkefølge før svar.",
+        "then": "Fejlkopien forkastes. Der er intet afslørende felt i den rigtige visning. Et ukendt opslag giver ingen af de to illustrationer."
+      }
+    },
+    "rule.art-delivery": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Leverance og uafhængig simulation",
+      "description": "En model skal have en sporbar SolidCraft-kilde og kontrolleret eksport. Klienten skal bevare simulationens resultat ved ventetid, manglende billeder og genafspilning.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Omfang og godkendelse"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Modellér i SolidCraft"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Fra fil til Bevy"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Gennemgang og ændring"
+          }
+        },
+        {
+          "source": "source.art-map",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra handling til billede / 15 · Kampagner, computer og flere spillere"
+          }
+        },
+        {
+          "source": "source.art-input",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valget af en Art Bible / Mikkels beslutning"
+          }
+        },
+        {
+          "source": "source.art-sketch",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Danernes Tidsalder · Fra skov til skib / Den første anløbsbro"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "En model skal have en sporbar SolidCraft-kilde og kontrolleret eksport. Klienten skal bevare simulationens resultat ved ventetid, manglende billeder og genafspilning.",
+        "blocking": true,
+        "verification": [
+          "art_delivery"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "art_delivery": {
+            "kind": "test",
+            "claims": {
+              "action.camera": [
+                0,
+                1
+              ],
+              "action.replay": [
+                0
+              ],
+              "action.tick": [
+                0
+              ],
+              "action.visibility": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Brug samme revision, start, ordrer og gemte tilstand. Gem tegnevalg og sammenlign uafhængigt af simulationen. Brug mindst én bro med kendt mål."
+            ],
+            "outside": [
+              "Uden en fungerende spilklient er der kun grundlag for dokument- og filkontrol. Endelig platform og ydelsesbudget afventer målinger."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.art-delivery.bro": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Kajen fra kilde til spil",
+      "description": "B04 bruger broens 46 dele som arbejdsprøve. Kontrollér et kendt mål i SolidCraft og eksporten. Sammenlign billedark og GLB med samme fodpunkt ved kajen. 2.368 mm svarer til 2,368 m i modellen. Valg, retning og lag stemmer i de to visninger. Gem afvigelser før frigivelse.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Omfang og godkendelse"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Modellér i SolidCraft"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "B04 bruger broens 46 dele som arbejdsprøve.",
+        "when": "Kontrollér et kendt mål i SolidCraft og eksporten. Sammenlign billedark og GLB med samme fodpunkt ved kajen.",
+        "then": "2.368 mm svarer til 2,368 m i modellen. Valg, retning og lag stemmer i de to visninger. Gem afvigelser før frigivelse."
+      }
+    },
+    "scenario.art-delivery.tid": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Et forsinket billede",
+      "description": "En ordrelog og en gemt, afsluttet tilstand er låst. Afspil uden vindue og med forsinket indlæsning. Genoptag også fra den gemte tilstand. Hvert afsluttet kampsekund har samme tilstand og id’er. Ingen ekstra betaling eller forsvundet ordre ved indlæsning.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Omfang og godkendelse"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Modellér i SolidCraft"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "En ordrelog og en gemt, afsluttet tilstand er låst.",
+        "when": "Afspil uden vindue og med forsinket indlæsning. Genoptag også fra den gemte tilstand.",
+        "then": "Hvert afsluttet kampsekund har samme tilstand og id’er. Ingen ekstra betaling eller forsvundet ordre ved indlæsning."
+      }
+    },
+    "scenario.art-delivery.mangel": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "En manglende fil",
+      "description": "En kendt synlig færge mangler sit billede. En anden færge er hemmelig. Fremtving manglen og prøv valg, genindlæsning og endnu et kampsekund. Synlig færge får et typeikon og kan vælges. Den skjulte giver hverken opslag eller reserveikon. Kørsel fortsætter. Manglen spærrer udgivelsen.",
+      "source_refs": [
+        {
+          "source": "source.art",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Art Bible for Danernes Tidsalder / Omfang og godkendelse"
+          }
+        },
+        {
+          "source": "source.art-work",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra skitse til godkendt spilgrafik / Modellér i SolidCraft"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "En kendt synlig færge mangler sit billede. En anden færge er hemmelig.",
+        "when": "Fremtving manglen og prøv valg, genindlæsning og endnu et kampsekund.",
+        "then": "Synlig færge får et typeikon og kan vælges. Den skjulte giver hverken opslag eller reserveikon. Kørsel fortsætter. Manglen spærrer udgivelsen."
+      }
+    }
+  },
+  "edges": [
+    {
+      "id": "edge.rule.art-catalog.constrains.action.age",
+      "from": "rule.art-catalog",
+      "relation": "constrains",
+      "to": "action.age"
+    },
+    {
+      "id": "edge.rule.art-catalog.constrains.action.wonder",
+      "from": "rule.art-catalog",
+      "relation": "constrains",
+      "to": "action.wonder"
+    },
+    {
+      "id": "edge.scenario.art-catalog.profil.exercises.action.wonder",
+      "from": "scenario.art-catalog.profil",
+      "relation": "exercises",
+      "to": "action.wonder"
+    },
+    {
+      "id": "edge.scenario.art-catalog.profil.verifies.rule.art-catalog",
+      "from": "scenario.art-catalog.profil",
+      "relation": "verifies",
+      "to": "rule.art-catalog"
+    },
+    {
+      "id": "edge.scenario.art-catalog.alder.exercises.action.age",
+      "from": "scenario.art-catalog.alder",
+      "relation": "exercises",
+      "to": "action.age"
+    },
+    {
+      "id": "edge.scenario.art-catalog.alder.verifies.rule.art-catalog",
+      "from": "scenario.art-catalog.alder",
+      "relation": "verifies",
+      "to": "rule.art-catalog"
+    },
+    {
+      "id": "edge.scenario.art-catalog.kilde.exercises.action.age",
+      "from": "scenario.art-catalog.kilde",
+      "relation": "exercises",
+      "to": "action.age"
+    },
+    {
+      "id": "edge.scenario.art-catalog.kilde.exercises.action.wonder",
+      "from": "scenario.art-catalog.kilde",
+      "relation": "exercises",
+      "to": "action.wonder"
+    },
+    {
+      "id": "edge.scenario.art-catalog.kilde.verifies.rule.art-catalog",
+      "from": "scenario.art-catalog.kilde",
+      "relation": "verifies",
+      "to": "rule.art-catalog"
+    },
+    {
+      "id": "edge.rule.art-camera.constrains.action.camera",
+      "from": "rule.art-camera",
+      "relation": "constrains",
+      "to": "action.camera"
+    },
+    {
+      "id": "edge.rule.art-camera.constrains.action.commands",
+      "from": "rule.art-camera",
+      "relation": "constrains",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.rule.art-camera.constrains.action.map",
+      "from": "rule.art-camera",
+      "relation": "constrains",
+      "to": "action.map"
+    },
+    {
+      "id": "edge.scenario.art-camera.anker.exercises.action.camera",
+      "from": "scenario.art-camera.anker",
+      "relation": "exercises",
+      "to": "action.camera"
+    },
+    {
+      "id": "edge.scenario.art-camera.anker.verifies.rule.art-camera",
+      "from": "scenario.art-camera.anker",
+      "relation": "verifies",
+      "to": "rule.art-camera"
+    },
+    {
+      "id": "edge.scenario.art-camera.overlap.exercises.action.camera",
+      "from": "scenario.art-camera.overlap",
+      "relation": "exercises",
+      "to": "action.camera"
+    },
+    {
+      "id": "edge.scenario.art-camera.overlap.exercises.action.commands",
+      "from": "scenario.art-camera.overlap",
+      "relation": "exercises",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.scenario.art-camera.overlap.verifies.rule.art-camera",
+      "from": "scenario.art-camera.overlap",
+      "relation": "verifies",
+      "to": "rule.art-camera"
+    },
+    {
+      "id": "edge.scenario.art-camera.vej.exercises.action.map",
+      "from": "scenario.art-camera.vej",
+      "relation": "exercises",
+      "to": "action.map"
+    },
+    {
+      "id": "edge.scenario.art-camera.vej.verifies.rule.art-camera",
+      "from": "scenario.art-camera.vej",
+      "relation": "verifies",
+      "to": "rule.art-camera"
+    },
+    {
+      "id": "edge.rule.art-orders.constrains.action.gather",
+      "from": "rule.art-orders",
+      "relation": "constrains",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.rule.art-orders.constrains.action.production",
+      "from": "rule.art-orders",
+      "relation": "constrains",
+      "to": "action.production"
+    },
+    {
+      "id": "edge.scenario.art-orders.hug.exercises.action.gather",
+      "from": "scenario.art-orders.hug",
+      "relation": "exercises",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.scenario.art-orders.hug.verifies.rule.art-orders",
+      "from": "scenario.art-orders.hug",
+      "relation": "verifies",
+      "to": "rule.art-orders"
+    },
+    {
+      "id": "edge.scenario.art-orders.faerge.exercises.action.production",
+      "from": "scenario.art-orders.faerge",
+      "relation": "exercises",
+      "to": "action.production"
+    },
+    {
+      "id": "edge.scenario.art-orders.faerge.exercises.action.gather",
+      "from": "scenario.art-orders.faerge",
+      "relation": "exercises",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.scenario.art-orders.faerge.verifies.rule.art-orders",
+      "from": "scenario.art-orders.faerge",
+      "relation": "verifies",
+      "to": "rule.art-orders"
+    },
+    {
+      "id": "edge.scenario.art-orders.tidlig.exercises.action.production",
+      "from": "scenario.art-orders.tidlig",
+      "relation": "exercises",
+      "to": "action.production"
+    },
+    {
+      "id": "edge.scenario.art-orders.tidlig.verifies.rule.art-orders",
+      "from": "scenario.art-orders.tidlig",
+      "relation": "verifies",
+      "to": "rule.art-orders"
+    },
+    {
+      "id": "edge.rule.art-motion.constrains.action.commands",
+      "from": "rule.art-motion",
+      "relation": "constrains",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.rule.art-motion.constrains.action.damage",
+      "from": "rule.art-motion",
+      "relation": "constrains",
+      "to": "action.damage"
+    },
+    {
+      "id": "edge.rule.art-motion.constrains.action.gather",
+      "from": "rule.art-motion",
+      "relation": "constrains",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.scenario.art-motion.slag.exercises.action.damage",
+      "from": "scenario.art-motion.slag",
+      "relation": "exercises",
+      "to": "action.damage"
+    },
+    {
+      "id": "edge.scenario.art-motion.slag.verifies.rule.art-motion",
+      "from": "scenario.art-motion.slag",
+      "relation": "verifies",
+      "to": "rule.art-motion"
+    },
+    {
+      "id": "edge.scenario.art-motion.stop.exercises.action.commands",
+      "from": "scenario.art-motion.stop",
+      "relation": "exercises",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.scenario.art-motion.stop.exercises.action.gather",
+      "from": "scenario.art-motion.stop",
+      "relation": "exercises",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.scenario.art-motion.stop.verifies.rule.art-motion",
+      "from": "scenario.art-motion.stop",
+      "relation": "verifies",
+      "to": "rule.art-motion"
+    },
+    {
+      "id": "edge.scenario.art-motion.rest.exercises.action.damage",
+      "from": "scenario.art-motion.rest",
+      "relation": "exercises",
+      "to": "action.damage"
+    },
+    {
+      "id": "edge.scenario.art-motion.rest.verifies.rule.art-motion",
+      "from": "scenario.art-motion.rest",
+      "relation": "verifies",
+      "to": "rule.art-motion"
+    },
+    {
+      "id": "edge.rule.art-sight.constrains.action.alerts",
+      "from": "rule.art-sight",
+      "relation": "constrains",
+      "to": "action.alerts"
+    },
+    {
+      "id": "edge.rule.art-sight.constrains.action.sight",
+      "from": "rule.art-sight",
+      "relation": "constrains",
+      "to": "action.sight"
+    },
+    {
+      "id": "edge.rule.art-sight.constrains.action.visibility",
+      "from": "rule.art-sight",
+      "relation": "constrains",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.art-sight.minde.exercises.action.sight",
+      "from": "scenario.art-sight.minde",
+      "relation": "exercises",
+      "to": "action.sight"
+    },
+    {
+      "id": "edge.scenario.art-sight.minde.verifies.rule.art-sight",
+      "from": "scenario.art-sight.minde",
+      "relation": "verifies",
+      "to": "rule.art-sight"
+    },
+    {
+      "id": "edge.scenario.art-sight.offentlig.exercises.action.alerts",
+      "from": "scenario.art-sight.offentlig",
+      "relation": "exercises",
+      "to": "action.alerts"
+    },
+    {
+      "id": "edge.scenario.art-sight.offentlig.exercises.action.visibility",
+      "from": "scenario.art-sight.offentlig",
+      "relation": "exercises",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.art-sight.offentlig.verifies.rule.art-sight",
+      "from": "scenario.art-sight.offentlig",
+      "relation": "verifies",
+      "to": "rule.art-sight"
+    },
+    {
+      "id": "edge.scenario.art-sight.skum.exercises.action.visibility",
+      "from": "scenario.art-sight.skum",
+      "relation": "exercises",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.art-sight.skum.exercises.action.sight",
+      "from": "scenario.art-sight.skum",
+      "relation": "exercises",
+      "to": "action.sight"
+    },
+    {
+      "id": "edge.scenario.art-sight.skum.verifies.rule.art-sight",
+      "from": "scenario.art-sight.skum",
+      "relation": "verifies",
+      "to": "rule.art-sight"
+    },
+    {
+      "id": "edge.rule.art-interface.constrains.action.commands",
+      "from": "rule.art-interface",
+      "relation": "constrains",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.rule.art-interface.constrains.action.economy-view",
+      "from": "rule.art-interface",
+      "relation": "constrains",
+      "to": "action.economy-view"
+    },
+    {
+      "id": "edge.rule.art-interface.constrains.action.load",
+      "from": "rule.art-interface",
+      "relation": "constrains",
+      "to": "action.load"
+    },
+    {
+      "id": "edge.scenario.art-interface.lager.exercises.action.economy-view",
+      "from": "scenario.art-interface.lager",
+      "relation": "exercises",
+      "to": "action.economy-view"
+    },
+    {
+      "id": "edge.scenario.art-interface.lager.verifies.rule.art-interface",
+      "from": "scenario.art-interface.lager",
+      "relation": "verifies",
+      "to": "rule.art-interface"
+    },
+    {
+      "id": "edge.scenario.art-interface.ikon.exercises.action.commands",
+      "from": "scenario.art-interface.ikon",
+      "relation": "exercises",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.scenario.art-interface.ikon.verifies.rule.art-interface",
+      "from": "scenario.art-interface.ikon",
+      "relation": "verifies",
+      "to": "rule.art-interface"
+    },
+    {
+      "id": "edge.scenario.art-interface.last.exercises.action.load",
+      "from": "scenario.art-interface.last",
+      "relation": "exercises",
+      "to": "action.load"
+    },
+    {
+      "id": "edge.scenario.art-interface.last.verifies.rule.art-interface",
+      "from": "scenario.art-interface.last",
+      "relation": "verifies",
+      "to": "rule.art-interface"
+    },
+    {
+      "id": "edge.rule.art-history.constrains.action.chronicle-frame",
+      "from": "rule.art-history",
+      "relation": "constrains",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.rule.art-history.constrains.action.chronicle-read",
+      "from": "rule.art-history",
+      "relation": "constrains",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.rule.art-history.constrains.action.chronicle-source",
+      "from": "rule.art-history",
+      "relation": "constrains",
+      "to": "action.chronicle-source"
+    },
+    {
+      "id": "edge.scenario.art-history.svar.exercises.action.chronicle-read",
+      "from": "scenario.art-history.svar",
+      "relation": "exercises",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.art-history.svar.verifies.rule.art-history",
+      "from": "scenario.art-history.svar",
+      "relation": "verifies",
+      "to": "rule.art-history"
+    },
+    {
+      "id": "edge.scenario.art-history.lokal.exercises.action.chronicle-source",
+      "from": "scenario.art-history.lokal",
+      "relation": "exercises",
+      "to": "action.chronicle-source"
+    },
+    {
+      "id": "edge.scenario.art-history.lokal.exercises.action.chronicle-frame",
+      "from": "scenario.art-history.lokal",
+      "relation": "exercises",
+      "to": "action.chronicle-frame"
+    },
+    {
+      "id": "edge.scenario.art-history.lokal.verifies.rule.art-history",
+      "from": "scenario.art-history.lokal",
+      "relation": "verifies",
+      "to": "rule.art-history"
+    },
+    {
+      "id": "edge.scenario.art-history.tekst.exercises.action.chronicle-read",
+      "from": "scenario.art-history.tekst",
+      "relation": "exercises",
+      "to": "action.chronicle-read"
+    },
+    {
+      "id": "edge.scenario.art-history.tekst.verifies.rule.art-history",
+      "from": "scenario.art-history.tekst",
+      "relation": "verifies",
+      "to": "rule.art-history"
+    },
+    {
+      "id": "edge.rule.art-delivery.constrains.action.camera",
+      "from": "rule.art-delivery",
+      "relation": "constrains",
+      "to": "action.camera"
+    },
+    {
+      "id": "edge.rule.art-delivery.constrains.action.replay",
+      "from": "rule.art-delivery",
+      "relation": "constrains",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.rule.art-delivery.constrains.action.tick",
+      "from": "rule.art-delivery",
+      "relation": "constrains",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.rule.art-delivery.constrains.action.visibility",
+      "from": "rule.art-delivery",
+      "relation": "constrains",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.art-delivery.bro.exercises.action.camera",
+      "from": "scenario.art-delivery.bro",
+      "relation": "exercises",
+      "to": "action.camera"
+    },
+    {
+      "id": "edge.scenario.art-delivery.bro.verifies.rule.art-delivery",
+      "from": "scenario.art-delivery.bro",
+      "relation": "verifies",
+      "to": "rule.art-delivery"
+    },
+    {
+      "id": "edge.scenario.art-delivery.tid.exercises.action.tick",
+      "from": "scenario.art-delivery.tid",
+      "relation": "exercises",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.scenario.art-delivery.tid.exercises.action.replay",
+      "from": "scenario.art-delivery.tid",
+      "relation": "exercises",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.scenario.art-delivery.tid.verifies.rule.art-delivery",
+      "from": "scenario.art-delivery.tid",
+      "relation": "verifies",
+      "to": "rule.art-delivery"
+    },
+    {
+      "id": "edge.scenario.art-delivery.mangel.exercises.action.tick",
+      "from": "scenario.art-delivery.mangel",
+      "relation": "exercises",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.scenario.art-delivery.mangel.exercises.action.visibility",
+      "from": "scenario.art-delivery.mangel",
+      "relation": "exercises",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.art-delivery.mangel.verifies.rule.art-delivery",
+      "from": "scenario.art-delivery.mangel",
+      "relation": "verifies",
+      "to": "rule.art-delivery"
+    }
+  ]
+}

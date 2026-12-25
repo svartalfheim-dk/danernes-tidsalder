@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12272e">
+<title>Danernes Tidsalder · Felttoget om Fyn</title>
+<link rel="icon" href="data:,">
+<style>@@CSS@@</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="people" viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 15 0v2zM17 4q6 4 0 7m2 3q4 1 3 7h-2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8L7 20Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h3v16H6zm9 0h3v16h-3z" fill="currentColor"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M3 9a9 9 0 1 1 1 9m-1-15v6h6"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.5Q12 12 12 14m0 3v.2"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m10 5h-5M2 12h5m5 5v5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M5 22V3m0 1q4-3 8-1t7 0v11q-3 2-7 0t-8 1z" fill="currentColor"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="m12 2-7 9h3l-5 7h18l-5-7h3zM12 18v4"/></symbol>
+<symbol id="anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M12 9v12m-5-10h10M2 14q10 15 20 0m-4 1 4-2v5M6 15l-4-2v5"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8M5 9v12h14V9M10 21v-7h4v7"/></symbol>
+<symbol id="hold" viewBox="0 0 24 24"><path d="M5 5h14v14H5Z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" stroke-width="3"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M2 4q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1zM12 5v15"/></symbol>
+<symbol id="sværd" viewBox="0 0 24 24"><path d="M5 19 21 3l-1 5L8 20m11-1L3 3l1 5 12 12M4 13l7 7M20 13l-7 7M3 21l3-3m15 3-3-3"/></symbol>
+<symbol id="skib" viewBox="0 0 24 24"><path d="M11 3v12M8 5l-5 8h5zM14 4l6 9h-6zM2 16q3 7 11 5 6 0 9-5Z"/></symbol>
+<symbol id="returikon" viewBox="0 0 24 24"><path d="M3 10h11q6 0 6 5t-6 5H8M10 3l-7 7 7 7"/></symbol>
+<symbol id="skjold" viewBox="0 0 24 24"><path d="M3 4Q8 4 12 2q4 2 9 2v7q0 7-9 11-9-4-9-11Z"/><path d="M12 4v15"/></symbol>
+</svg>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="krone" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M4 23h24v3H4ZM2 9l8 6 6-10 6 10 8-6-3 12H5Z"/><circle fill="currentColor" cx="16" cy="4" r="1.8"/><circle fill="currentColor" cx="2" cy="8" r="1.5"/><circle fill="currentColor" cx="30" cy="8" r="1.5"/><path stroke="none" fill="#75502b" d="m16 12 2.5 4-2.5 3-2.5-3Z"/></symbol></svg>
+<div hidden><img id="jord" alt="" src="@@png-jord@@"><img id="steder" alt="" src="@@png-steder@@"><img id="skibe" alt="" src="@@png-skibe@@"></div>
+<img hidden id="kystland" alt="" src="@@png-kystland@@">
+<img hidden id="ress6" alt="" src="@@png-lager@@">
+<img hidden id="eng6" alt="" src="@@png-vadet@@">
+<img hidden id="ark6" alt="" src="@@png-landsby@@">
+<input hidden type="file" id="indlaes" accept=".json,application/json">
+<div id="spil">
+<header><div id="titel">
+    <svg viewBox="0 0 60 58" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <path d="M29 5v32M30 4l15 3-15 4zM12 14h32q-6 10 2 17H14q5-8-2-17Z" fill="currentColor"/>
+      <path d="M19 15q5 9 1 15m7-15q5 9 1 15m7-15q4 9 1 15" stroke="#142932" stroke-width="4"/>
+      <path d="M5 30c-6-2-3-9 2-6 6 4-3 13 14 14h18q11 0 13-9l-3-1 2-6 6 5-2 2c-2 15-12 17-26 17-12 0-19-2-22-12Z" fill="currentColor"/>
+      <path d="M8 50q5-3 10 0t11 0 11 0 10 0M18 54q5-2 11 0t11 0"/>
+    </svg>
+    <span>Danernes<br><em>Tidsalder</em></span>
+  </div>
+
+  <button id="lager" title="Se rigets seks varer og indtægter" aria-label="Lager og indtægter"></button>
+  <div id="uret"><svg><use href="#clock"/></svg><b id="tid">00:00</b></div>
+  <nav>
+    <button id="tempo" title="Hastighed">1×</button>
+    <button id="pauseknap" aria-label="Pause" title="Pause (mellemrum)"><svg><use href="#pause"/></svg></button>
+    <button id="regler" aria-label="Spilvejledning"><svg><use href="#help"/></svg></button>
+    <button id="menu"><span>☰</span> Menu</button>
+  </nav>
+</header>
+<main>
+<section id="scene">
+  <canvas id="verden" aria-label="Danmark med atten byer. Vælg en by på kortet eller i bylisten."></canvas>
+  <div id="maerker"></div>
+  <div id="kystvalg" hidden>
+    <button id="syd" data-spil="trae">Sydhavn</button>
+    <button id="handelshavn" data-spil="sild">Handelsbyen</button>
+    <button id="nord" data-spil="stilling">Helsingør</button>
+  </div>
+  <div id="banner" hidden></div>
+  <div id="frister5" hidden></div>
+  <button data-fyn="raad8" id="alarm8" hidden></button>
+  <div id="lag">
+   <button id="lagvalg" title="Vis eller skjul ruter"><i class="land"></i><span>Land</span><i class="so"></i><span>Sø</span><i class="handel"></i><span>Handel</span></button>
+   <button id="byliste"><svg><use href="#house"/></svg>Byliste</button>
+   <button id="tingknap" data-spil="k-0" hidden><svg><use href="#krone"/></svg>Kronrådet</button>
+  </div>
+  <div id="kamera">
+   <button id="ud" aria-label="Zoom ud"><svg><use href="#minus"/></svg></button>
+   <button id="midt" title="Hele riget" aria-label="Hele riget"><svg><use href="#target"/></svg></button>
+   <button id="ind" aria-label="Zoom ind"><svg><use href="#cross"/></svg></button>
+  </div>
+  <button id="saeson"><span id="aarstid"></span></button>
+  <canvas id="mini" aria-label="Minikort"></canvas>
+  <div id="signal" role="status" hidden></div>
+  <button id="fortsaet" hidden>▶ Fortsæt spillet</button>
+</section>
+<aside id="fyn7" hidden aria-label="Felttoget om Fyn">
+ <div id="faner7"></div>
+ <div id="ledere8" hidden></div>
+ <div id="lejr7">
+  <div class="over">Din base <i></i><span id="kaj7"></span></div>
+  <button data-fyn="landsby" id="landsby7"><span><small>Åbn landsby</small><b id="by7"></b></span><canvas width="170" height="140" id="hus7"></canvas></button>
+  <button data-fyn="folk" id="styrke7"></button>
+  <button data-fyn="folk" id="tropper7" aria-label="Vis soldaternes liv og byens bygninger"></button>
+ </div>
+ <div id="maal7">
+  <div class="over">Rejsemål <i></i></div>
+  <button data-fyn="historie" id="sted7"><canvas width="145" height="145" id="motiv7"></canvas><span><small id="ejer7"></small><b id="navn7"></b></span></button>
+  <button data-fyn="rute" id="rute7"></button>
+  <p id="raad7"></p>
+ </div>
+ <div id="send7"><progress id="gang7" hidden max="1"></progress><button id="angrib7" class="guld" data-fyn="send"></button></div>
+</aside>
+<aside id="enkelt">
+ <div id="sejr">
+   <div class="over"><svg><use href="#flag"/></svg> Danmark <i></i><span id="antal"></span></div>
+   <h1>Saml Danmark</h1>
+   <progress max="18" id="landbar" value="1"></progress>
+ </div>
+ <button id="dinby" title="Begynd en kamp med en anden hersker">
+    <i class="rude"></i><span><small id="hersker"></small><b id="hjem"></b></span><strong id="trop"></strong>
+ </button>
+ <div class="to">
+  <button id="hverv"><svg><use href="#sværd"/></svg><span><b>Hverv</b><small id="pris">2 træ · 6 mad</small></span></button>
+  <button id="skov"><svg><use href="#leaf"/></svg><span><b id="job">Hent træ</b><small id="udbytte">+2 pr. 5 s</small></span></button>
+ </div>
+ <div id="linje"></div>
+ <div id="rejse">
+  <button id="bynavn" title="Byens historie og forbindelser">
+   <canvas id="motiv" width="160" height="160"></canvas>
+   <span><small id="hvor"></small><b id="maal"></b></span><svg><use href="#book"/></svg>
+  </button>
+  <div id="status"></div>
+  <button id="rute"><span id="vej"></span><strong>›</strong></button>
+  <p id="raad"></p>
+  <progress id="frem" value="0" max="1" hidden></progress>
+ </div>
+ <div id="bund">
+  <button id="afsted" class="guld"></button>
+  <button id="liste">Skift mål</button>
+ </div>
+</aside>
+<aside id="dyst" hidden>
+  <button id="maalbog" data-spil="stilling"></button>
+  <button id="viden" data-spil="trae"></button>
+  <div id="kystpanel" hidden>
+    <div id="grene"></div>
+    <button class="guld" id="samling" data-spil="raad"></button>
+    <div id="kaj"></div>
+  </div>
+  <div id="landpanel" hidden>
+    <div id="grupper"></div>
+    <button id="enhed" data-spil="folk"></button>
+    <div id="kald"></div>
+    <div id="noeglebyer"></div>
+    <button id="stedbog" data-spil="bog"></button>
+    <div id="besked"></div>
+    <button class="guld" id="fremad"></button>
+  </div>
+</aside>
+</main></div>
+<section id="vad6" hidden aria-label="Slaget ved vadet">
+ <div id="top6"></div>
+ <div id="mark6">
+  <canvas id="flade6" tabindex="0" aria-label="Slagmark. Træk en ramme om egne folk. Højreklik giver en ordre."></canvas>
+  <canvas id="mini6" hidden width="330" height="190" aria-label="Minikort. Tryk for at flytte udsnittet."></canvas>
+  <div id="valg6"></div><button id="trussel6" data-vad="trussel"></button>
+  <div id="greb6"></div><div id="svar6" role="status" hidden></div>
+  <button id="fort6" class="guld" data-vad="pause" hidden>Fortsæt spillet</button>
+ </div>
+ <div id="side6"><div id="maal6"></div><div id="felt6"></div><div id="raad6"></div></div>
+</section>
+<dialog id="modal" aria-labelledby="modalnavn">
+ <form method="dialog"><button id="luk" aria-label="Luk"><svg><use href="#close"/></svg></button></form>
+ <div class="over">Danernes Tidsalder <i></i></div>
+ <h2 id="modalnavn"></h2><div id="indhold"></div>
+</dialog>
+<section id="slag" hidden><button id="tilbage">‹ Danmarkskort</button><iframe title="Hold Helsingør" id="bane" allow="fullscreen"></iframe></section>
+<section id="vend" aria-labelledby="vendtitel">
+  <img id="vendland" alt="">
+  <div class="ramme">
+    <svg viewBox="0 0 80 74" aria-hidden="true">
+      <g transform="rotate(-32 37 37)" stroke-width="3">
+        <rect x="17" y="12" width="32" height="52" rx="5"/>
+        <path d="M29 58h8"/>
+      </g>
+      <path d="M46 9a29 29 0 0 1 25 25m-8-7 8 8 6-10" stroke-width="3"/>
+    </svg>
+    <div class="etiket">Danernes Tidsalder</div>
+    <h2 id="vendtitel">Vend skærmen</h2>
+    <p>Spillet kræver bredformat. Vend enheden på langs, eller gør vinduet bredere.</p>
+    <span id="ventestatus"></span>
+  </div>
+</section>
+<div id="venter">Gør Danmark klar …</div>
+<noscript>Slå JavaScript til for at spille.</noscript>
+<script>@@BINDGEN@@</script>
+<script>
+"use strict";
+try {
+  wasm_bindgen.initSync({module:Uint8Array.from(atob('@@WASM@@'), x=>x.charCodeAt(0))});
+} catch(error) {
+  document.getElementById('venter').textContent = 'Åbn den gemte HTML-fil i en browser med WebAssembly.';
+  throw error;
+}
+const kyst=@@kyst@@,byer=@@byer@@;
+@@kort@@
+@@faner@@
+@@magt@@
+@@krone@@
+@@eng@@
+@@vad@@
+@@fyn@@
+@@rivaler@@
+@@spil@@
+function aabnBane(){return new TextDecoder().decode(Uint8Array.from(atob('@@KAMP@@'),b=>b.charCodeAt(0))).replaceAll('BILLEDE-kystland',el('kystland').src).replaceAll('BILLEDE-skibe',el('skibe').src)}
+</script>
+</body></html>

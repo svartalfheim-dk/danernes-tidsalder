@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3467ca57d967620e9a15e952a1b151219c6f15d3184ecfd496e40708d3c956ee",
+  "claims": [
+    {
+      "id": "claim_43a4d81ec83a44459fbf192ec708616d",
+      "statement": "I Rise of Nations påvirker militær forskning kapaciteten for en hær, mens spilleren fortsat skal producere og flytte tropperne.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L1-L6",
+          "version": "repo-lines-v1:sha256:2a5e0d942be23c16a36277cbc8d936eee21a4e253401e39ae3fa0936b8d97d70:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFjYTlhODljMzU0NzBhZWUwNjFhNTMyYmUwMjM3ZGYzNjBlMTJjMTQxY2QxOTU0YWMzYmRiNDczNGM4NWYwMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjQyNDJmOTY3NDQ5MmMxMTcyZTk1MzJkZDg1ZDY1MGYzNTFlOWQ5OGEzNzRkOGMwMDE3MmQzZjFkZmU2MzFiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7752740815624b4c9f39382f6df2f8b3",
+      "statement": "Grundmanualens almindelige forløb fra første alder kræver først to og dernæst fire yderligere trin pr. aldersskift, hvilket giver 26 trin til ottende alder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L7-L26",
+          "version": "repo-lines-v1:sha256:d622ac02551670df4902d723d34b86eb65ec02e616cd2dcc5c95b820f4ad9751:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5ODBiYTBjNDRmZDZkNGI1MTU5YWZlYmZjYjE0ODI1ZGQ0NjhlZjFjZDllYjRlY2ExNjgwZDg5ZmEyYTZjYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3N2IyNmUyZmVkNjNkZDgyMTFlMmZhODhkYzI0OTM0ZTQ2YzU2NThmYThkMGEwNDMxZDFhMTA3NjkzMWI5YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExNmVjNzJkZjcxNDA1YWFlNDE0OGQxNzQyNzBhYjVmNjkxNTJjMzg4MzA3NGVmZTc5NDAzZjU0MzFkMmI3MDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fbc67fdd952742e0999dfab4d2cc0151",
+      "statement": "Biblioteket har fire almindelige forskningsgrene med syv trin i hver, og nogle muligheder forudsætter yderligere lokale investeringer.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L27-L42",
+          "version": "repo-lines-v1:sha256:203b76b94ede17703175fb14b57f2284792551e5cc18dac47ba3f05cfe4a01a9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwOTMwNjliODBhN2M5YTU5YTI2MTBiZWMwZDhkMjk5ZDNjM2RkNjZhMWRjOTUxOGY1ZGFiMThhNDI4OGY0M2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNlZmUzODliZmY2Mjc5M2NlOGFiNGY5NTE1MGMxMDg0ZjdlYTA4ZjkxN2Q4ZWQwYTAyYTBjOWY3OGY2ODE0MTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlZWE2YTQ5Y2NhODgwOTg3ZjAyODYzOWVlOTU0MDU2ZmQ3YzkwNmVkYzUzNTRjNWFiNTdlMzQwNzI3ZDdlZGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7174db8c652d4a3fb9aeec9418e61364",
+      "statement": "Fire slutteknologier kan ændre forsvar, sejrsfrister, økonomiske grænser eller produktionstid efter den almindelige forskning.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L43-L53",
+          "version": "repo-lines-v1:sha256:ea54761d297747b99c9c16aa29bfb6dda1305b6ff22a19ff189d304d7df81128:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1NGU3YWQxMjhiZmFiNjRhMTUwOWM3MTY5MDhmMDAyNGExZTJmNDYzNDYwMDJjMmNjMzE0ZmYzOTQ0NWY3ZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5MzEzZjVlZWQ2NzQ3NjRlZTE4NWNhNmYyYzcwYzgzZDU2ZTlmMTg2MWZiMTMxNzlkMzI0NDQxYWM5NmZiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkYzg3NDViMTYzZmU2ZDM2ZDI5MjFlNDBhZDA5N2Y4NGMyYzMwMTczYjY3OGFkZWRmNThiOTFmN2M2ZjE3YWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e0afa782bf244af7a6a68a158bd0dfa2",
+      "statement": "Thrones & Patriots tilbyder seks styreformer i tre par, der ændrer både rigets fordele og den særlige leder i felten.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L54-L68",
+          "version": "repo-lines-v1:sha256:225caa50a66e9bf86ee1287be108d04a16a99785b3174f130cc56e40cf2e056a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmMzg3MzUxNjJhMjYwMzA2MzY2ZTk3NjI1MDQ4M2RiMjRkMGI3NjBlMzNhMWZhNzQ2ZGVhYTcyZTQyZWZhMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiZTEwMGY2ZjA3NzkzZGFkMzcyMzc2OGJhNDRkZGNjNDE4MTdjYmIzMGE3M2FjOTRlZGFkZDEwZmM4ODQ1OWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNlOTU3MjM1NjMzYzQzNDdkZGQ3YmM1YzIwZTQ3OTI1ZTMwNzIyZmI0MTMxZjQwMzdmZWQ1YTJiY2JmMWE3MGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_486725a8ac1f4f588a3e86a5cec03298",
+      "statement": "De 24 profiler sammenligner en forskel og et modtræk for hver af de 18 oprindelige og seks yderligere nationer.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L69-L99",
+          "version": "repo-lines-v1:sha256:70bcfcb2303142597fbf0bda33df34a4a2d410c6b95ba723cb6d10f06f547b02:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5NGNjNTBjMWQxYTlhNDYwM2YyNGJjYTM3YjEyNzI1ZDczNzE1NWQ5ZjMzMzJlYWMxOWE1ZTRlMjE2NGZlZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzNDcxMDZmZWJhOGI1ZjRiMjE5YmI4ZWUxZDM4MWVjMzUwMGQwNzUyZDFhODRiNGRlMjE0MGE5N2QxOTYyYzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlMjJlYTViNzllNTE4OWQxZmVmOWI5ZDJhYzMyMTQyYTZlNGI4ZTI4ODc4ZTA1YzE5NWE0OTYzNGUyZGI1MDkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1d9cfdead3a0452998e135df5c03c3e6",
+      "statement": "Udvidelsens tre nye vidundere viser forskellige virkninger på økonomi, konsekvenser af tab af en hovedstad og forsvar.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L100-L104",
+          "version": "repo-lines-v1:sha256:febac13e4f4f33b2099605b57067115341ad1f16f500c93b5750efdbdeedff98:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWY4MjgyYTQyNTNiN2Q4MjM0NWRmZjEyN2EzMWFhNWNlNjYzZDZlNDM2ZjAyYzJhNTU3ODU1NDRhOTdhZjBhNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDAxOWFiMmM3NTY3ZTM1ZTViYjg4OTAzMTJhNjFmMGIzNDcwYTlhMmZiM2JiY2VhZTU1N2FkNzc5NzQyMTNhOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDY4ZTM0ZThmYzllZGI4MWJjNjI2MGFlYzcwM2YxMjlmZjk5OTFhYTFhYjA2ODA0ZjZiZmZlZjkzMWM1ZWZiNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bd1e3a5f40df4e2c83955a044d605439",
+      "statement": "I Rise of Nations producerer lærde viden, som ikke kan købes på markedet.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations-fremskridt.md#L7-L12",
+          "version": "repo-lines-v1:sha256:f7787e7deac77b1566d798e66d358cb79a7c73a8cb2d35599a6a09e5ceec9f34:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk4MGJhMGM0NGZkNmQ0YjUxNTlhZmViZmNiMTQ4MjVkZDQ2OGVmMWNkOWViNGVjYTE2ODBkODlmYTJhNmNhOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzI5NTJjOTE4ZDcyMDhiZTA2YTc2N2Q2YWU2YWU3NDRkZjliZjI1NDBjODQyMmI4MDE2ODg1ZTQ1OGE1ZmIwYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTc3YjI2ZTJmZWQ2M2RkODIxMWUyZmE4OGRjMjQ5MzRlNDZjNTY1OGZhOGQwYTA0MzFkMWExMDc2OTMxYjljOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzI2NGIyYWVmNDIzODdjOTdhYWZjNGM2ODkyOGYzMGFkOWI3Y2MzNWMwYzhjN2JkZTJlNmY4MmQzMjBmYzgyMiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:03:53.315Z"
+  }
+}

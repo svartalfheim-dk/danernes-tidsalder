@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:20d053490ce21efe83b41d7c5a2b3cf2fc9538a54a2f05f1effc617b6d14e010",
+  "claims": [
+    {
+      "id": "claim_f3c5b7798a9a4c8298445b13ba83e753",
+      "statement": "Sydhavns grafikprøve følger betaling ved 29 og 54, færdig havn ved 41 og færge ved 64. De tidlige køb prøves hver for sig.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L11-L28",
+          "version": "repo-lines-v1:sha256:29482f8e6bcdf15c614a22308532e94dafdcb2b7dbe855fc4a85ebaafd0e87ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkY2IzNzY1ZmIzODYyMzFkN2IwZGExMjNjMTgxODUwMTg1YjJiZTQyNDE0MTg0NDY1ZDNlZWRiNGIyNmFiY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkNmViZGFlNDU2Njg3NjE2YTI0YjZmZTYzYjRlZjBmNjE1MjgxZTI5OGE5ZWQ0ZTczMmRjMTA3MmMxNWZhYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4OTVkNjhlMDBlYWQ1ODgzMjZlM2VlYjc4Y2QwYTEzNmM2Njk5Mjc0YWI3ZWZiMmFlZGQxODA2NzZhMmM4ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2MzYyNTg5OGM1Mzc2NTE1OWI3YmM5ZDVkZDQ4NWJiYjM5MDY1MWM1MmMxNjkxODE1MzBjYTE1OTNmMjU3OWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1a5f988d641a42fd8a07e5345e004a91",
+      "statement": "Paletten og kameravinklen er arbejdsvalg. Formen, ejertegnet og holdepunktet skal hjælpe spilleren ved forskellige zoomtrin.",
+      "evidence": [
+        {
+          "resource": "repo://regler/art-bible.md#L24-L45",
+          "version": "repo-lines-v1:sha256:5e61ebcbb559be27469426b0d49e6921a6def42cd1ef6c0f3b7405940a61bd56:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMTBkMmU0NDExOTg4MDI1N2QzZTYzNzJjODA0YjgxOTA5MWY2MGFmYzM0MzM0MzhlNjdhZTZiYWZiY2MzMDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiNmRmODVkMDdjYjY0YmUzYWVlODQ2MzgyOTQzMDdiMDZhNjdiOGQ2ODczYWFkODA0Mzk0MWJjZWY1MjI2NWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlYjJiZTE3ODQ5ZGUwZmU5NWFkYTM3NDU2YTkxYWQyYmIyZWExZDMwNGQzNDBhZDAzOWRlZTM3ZjExMmUwZDUifQ"
+        },
+        {
+          "resource": "repo://regler/art-bible.md#L6-L12",
+          "version": "repo-lines-v1:sha256:4465fa463979551e1bd1820e8e04043304730a59a5355ee7c9ede06d06ac0779:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWViYWE2NTRkMjFiNjVkYTlhZThiMzg2OWM1YzkyY2YxZGFkNzJjZDA0YmYwMzE2NjQyYjNiZTFjMjA1NjJlNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzhjOWVmNWNkNDA3YjVhZTY2ZGYxMDY0NzQwZWNmZDNkYWI2YjY4YTAzYjBjZWI4YTBiYWRkYWRlYmE4OTk4YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTkzMThmNzc1NzFmYjE3MzEwNDczNGU0NDM2ODMyN2JiZTExYWY4ZWYyOWNiOGI2OWY4NmUzZGQzNWYwM2U0NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzA4MzE4NjAyMTJjYmFhNDA2NTRlYWMwMGY3OTQ0MWI0MGMyYTMwYTc2NTA2YmJhMGQyZDgyZDRmMWRlNTgyZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_77d1d871fc5f43d7aaccc1570b61c92f",
+      "statement": "Aldre ændrer tilgængelige former. Valg af historisk fase kræver et selvstændigt kildevalg, og Krøniken deler billedet i spørgsmål og svar.",
+      "evidence": [
+        {
+          "resource": "repo://regler/art-bible.md#L47-L58",
+          "version": "repo-lines-v1:sha256:7474a9ad510a0134a6ba4b458d23a49cffef7ac8b2e35a674b4e1a0dcc4a5d9c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFlZTBlYzRlOTMwYTRjMmQzMGVmNTMxM2Y2MWY4Y2QwYzEyMmIwYzk5MzNlNmIxN2M1ZTlmZDE3YWIwNzlhMWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwYzM3NTNlMTg4MGFiMjYyZDBkODIzZmMwMDc5NDk3YTdlZjU5NjQ3YjM1ZDU2NTEyZjcxYjhhODcyMTkzMTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxY2UxNGE5MDU3Y2ExY2NlNGZkNWIzOTMyMzMyZTAxZTZkYjU0ZTRhMjc3NTFmN2JiNWM4Y2EwYmQxNDZiMDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2NTJmM2YyN2JmMTcxODhhNDJhN2IyNTg1ZmRiYmVjMmQ1NTM3NTg1N2RmOWQ0ZmQxZThlZjFhOTIwNjFmMTkifQ"
+        },
+        {
+          "resource": "repo://regler/art-bible.md#L94-L96",
+          "version": "repo-lines-v1:sha256:bd3876cc5d13744f07d24a3b1175c2025c4c8da7d3b90ba728e68417e85a1a73:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmY3NTc5MzU4MTcxN2JiOWFiMGU5Njg1M2UxZjFhMjI4NDQxY2MzMDQ3YWY3NGM4N2ZhOTVlZDhkNDZlM2NmMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM5MzA0YWM0ZmFiZDcxYTg5Y2IzZTcyZWFiNzQ1NzcwNGU1ZTM1ZmRlZGI3NmEzZmY2NmZjN2M1NDY0ZGNmZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzMwZDA3MzVkYmNhMmY4OWE2YjkzMzE4NGViNTc0Yjk5NTg5ODAxZTk4YjQxNjI3YzU3YmFhZDk3MjAzMjRjZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjA0YjU3NTk2MTczMzAzOTM1Y2RhYTAzOTFiY2JmNDFkMGJiNTZmMmQ3ODgxOGMyMzljZGJmMmY2YzM2ZDRhMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d810b11eb32c4c19a8faa8ac1988c38a",
+      "statement": "Prøverne har seks originale varetegn og en anløbsbro. De er ikke frigivet til klienten.",
+      "evidence": [
+        {
+          "resource": "repo://grafik/proever/README.md#L5-L17",
+          "version": "repo-lines-v1:sha256:ccb309f5e39ff163795c26677b5d6c69e08c78d0704acd6b307e02b210437b85:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYjdhNjliZWNmYTE2MDZmOGM4ZDg0ZTIyODNjYzBlZDhlOTdlOTRjY2Q0OGQwZDk4MGYwNzY5MmM5MzA3NjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkY2EzMDFiNzA5NzAyNThmMTc5ZWYxMGZkNDMwNjVkNGVkZGU0MTI3ZTgyZTFjMGY5NzUxYmIwYWM5ZjgxMjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ2OWUyNzAzZWQ2ZDQ0OTcyZDE5NmE4OWY2MGI5ZTI0NTkzMTU5ZjAwZjMzZjc2YTdhZjMzOTc2Nzc4MzUwZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBjNzlmNjA4N2FjNDgyOGMwMTM1NGQ1NGZlYzNmN2MzMjI1NjdiZTgxMjQzZWZjYmFiYTU3NWNjN2M5ZmVlOWIifQ"
+        },
+        {
+          "resource": "repo://kilder/grafik/opdrag.md#L7-L15",
+          "version": "repo-lines-v1:sha256:7b544616b6431e2d05b2c8722128ae7b4401f5381dc8ea210cdc3d4034551dc1:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODM4YTQ1NGUyMTViZjNkMTIyOGE0ZTg0NmU4NzRiZThlOTMwOTVlMjFiZTVhMmU0MzZjNGUwNDZjOWNkNjQzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmJhNzBmOTIyZWVhZDg2ZDEwZTlkN2JjM2ViZWZhNDdlZmVmMzFhMzMyNmVhNDI3ZTY2YTQyOTcxMGJjZjhiYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDNjNWUzZTU2OTMxZDkzYzhhZGI1ODVlM2FkODk0ZWM3MzRmYzlkNDI2NWJhZTdiYzdkMzUyNWY0NGZlNTA4MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTY1ZTgxZjIwNWE0ZjFmYWJiNDFhZDFlOTUzMTkzYjI4MjcxOTQwYzliNTI2ZTkzMTI3MmQ0NTYxZDE1ZmE3NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e7c8ade2d00143d1b1ec480a122dffc8",
+      "statement": "Grafikken er opdelt i 210 familier og koblet til 111 kamphandlinger og seks boghandlinger.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/handlinger.md#L1-L5",
+          "version": "repo-lines-v1:sha256:65ab2eb1e8f763b977188167e671ea152366443a3b382dbe8f0ad910b2010624:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM2YzRmMTkwMzk2NzUzNzY0MDQ4MTQxYzhlNTQwODM2Mjg5ZDdjZWE0YjE4NTBlMDllZjBjNDU5Yjc2NTU0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjU5ZmFmNWFiYjRiZjUwMjk1OGE2OTZmYjY5NDJjODM1YTIxNGFhZTNhYTMxNjIwYTMzODBkNmZmYjRlMzhkMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzYxNjQ1NmJjYTI1NGUyZTA4MTExYjVjZjVhM2FiYTMzOTc0NDg2N2RiZDI2MGEzOGRiOGFlNDM3OGIwMmYyOCJ9"
+        },
+        {
+          "resource": "repo://regler/grafik/katalog.md#L5-L16",
+          "version": "repo-lines-v1:sha256:b25f89a93301b2bb8ab27824a874b109c51fe30df8e238864965402c0b92a7be:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmY2UxN2ZkODgwZDFkZTFjYjNiYmZlYjE2YWUyY2U3MGU1NmZlYTdmNWEzMGUwY2E4ZTZmNDRhOWU3ZTYzMDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0MTFjZWE0MzIwMWJhMjIyZWZiYjU3MDRhYWM3YjBkNDliOWUzNjRlNzVlMDI4YjlkMDMwNGQyOTVmYjQ4YzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhNWUxODBmOWM4NzQ4MzQwYzgyODJkOTg1ZWJkYWE0N2E4NjYzZTIwMjgwMjQxNGVhYzg3OTA1MTk4ZDY4YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhNDNhMTYwMzlmNWIzNjk5YTE4MGEzMzczZTUwZTY3ZTQ3NGRjOWNjMGE0OGZhZjM5ODg0NjVjMGZhN2QxMGUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T19:12:10.525Z"
+  }
+}

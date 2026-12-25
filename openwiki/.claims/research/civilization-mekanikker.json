@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:60c7cd5c513156dfbe1716fcfc2036c30afc7ce42f4f9a231b31e74f943f15ee",
+  "claims": [
+    {
+      "id": "claim_57c7871ff9ec40cfb8de4d7544c06ff0",
+      "statement": "Kortlægningen har 224 opslag med VI som hovedspil, herunder særskilt mærkede spiltilstande, strategier og nedslag i de seks andre hovedspil.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L1-L28",
+          "version": "repo-lines-v1:sha256:2431fc3847ce139bbe10ab43032ce981274138d3f7f02e4b433ad80f20f9acfc:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwYmFkNzYxYTAxMGY2MmU3MjY0ZDEwMDVkYjE2N2E4MWEwYzg0MmU4NmNmYjZhNjVmMzYyMzJiMjk4YmQyMTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIxNjU4Y2VhZWJiZmU3ZTE4MzZiNWQzM2VmMDAyNzhlNzM4M2ZhMjQ3ODFiYmRmNmFjMzEzYzY3NDQ4YzdhM2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7104060ae9f241958e9995a79fef00ee",
+      "statement": "Tempo, geografiske startvilkår og valg af tilladte sejrsformer påvirker værdien af en åbningsplan.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L29-L45",
+          "version": "repo-lines-v1:sha256:4e93cca71a0b0c89552a8631316a2d12f28a6f98ed9443b6ece7264c687fd299:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyOWY3NWRkZWMxZTVkNjI3MjE3Njc1NmNkZTUwNDhiOWMwOGJhNmUzYmMyMDQwODg5ZmRiMzQ1NWM3MmJhMGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiMWY1ZDZjODA5YWFjOTNiNzQxOTVmYTFmZmRiNjc1MGEyMTA0MjdjNDZiYjU1YTZjN2QxMTVkOGUwYmQ1OWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRkZGE1NTllMGZlZGU4NjM0NDNjZjU1Y2Q1MzVhZmEyNGE2NzJjNjRmZTJkNGY1NGI3ODFlZjA3NGY1MGNmZTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2eb5f46712f447b88f90c73f94957bbe",
+      "statement": "Udforskning og aktuelt udsyn giver forskellig adgang til information om et kendt område.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L46-L64",
+          "version": "repo-lines-v1:sha256:ae69e811f2bfa614e62f4dc33a8db7cb805d2fdd35706ed688a1abf42302bb94:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2NDQxMjJjMTI2N2RmM2MwZjM1MWQwZjU1YWU3NWE1ODUxZTFkNWQyOWZjMjg3OTAxMzc1NDdmNDUzMjZlNjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyNzk2MjFiZmM4NmJmZDRkNDZkMWE5MzQ2MWMyNjI4NGRlYmEwOGQwZTE5NzMwYWIzMjMwMWEzN2MyOWM5Y2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4YzdkYmRkZjNhNzYzZWFiNjkzMTFiOTAyYmI5Zjg2MmE1MzVmZDYzMjNhNjRlOTZjNGRlZjFlZWUyNWI3YmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3f00c3a5eb6b4d8a9b1141a1a1b74781",
+      "statement": "Boligkapacitet og fødeoverskud kan hver især begrænse byens vækst.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L65-L84",
+          "version": "repo-lines-v1:sha256:f0a730d22780a2a3959b6c0b8e5ef2fa454992d514b89b90176423ba82a96277:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkMzhlNTE1MWViNTMzMjgxMGI2YjcyN2M0NTUyYjQxYzYwNThjNWEyOTJiYzc1MzhlYTliMTc5MTUxODA2ZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkMzAyMmE2NWVkNzNhYThkMDc0OWRjM2RmNjU5ZWZhN2YwM2FkMTY2YzkyZDc5OWI4ZGM0YTYyMDA5YzY3NmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA0NDQ0MjViODE2OGU1OTM4NjM1OTkxNzQzZTc1MmIzNzEwMDhlNWQ2OTAzMTUxNTA1OTc1ODM2ZTcxMTZhOTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3a1a7ae324914c60b6eb47473e10166b",
+      "statement": "Distrikter på kortet bruger plads og kan ændre udbytte alt efter nabofelterne.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L85-L104",
+          "version": "repo-lines-v1:sha256:4ae4f909f22b3d424a1dc98b82af68dcc09977bd390621487d2ea222b8f49e65:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0MTUxZWYzODIzZDdlOTgzZjBkM2YxMzFiMWU3NDVkNmZlYjhiMzRmZDQ4YTA0NDk4YjY5OWJkNmVhYmQ3MTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiYTIyNmZiOTI4MjQ4OTE2OWI4MDJiNWViZDEwNmRjNmNkZjEwZDY1NDIyYWI5OWNjNWJlMzc3MDRiYzg2MTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmZTBjNmRkY2VmNmM4ZmJjY2Q3ZmE0OTE0OWNiZDUzNTRhZWYwZDQxODRjNmJkZWI0ZTBhMTU2YTQ0ZTk1MzQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_86c483540e624f2d9c9bb654a2380b4a",
+      "statement": "Handel kan bruges til egne byers udvikling eller til indtægt udefra, og ruter kan plyndres.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L105-L123",
+          "version": "repo-lines-v1:sha256:886b60819ea89f5f95c1cfaaf14779b6f8d28fb121707ec4a3a981a3b2bc5693:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3ZmFhYjM2NzZlMTY3ZjdjM2Y4YzY2MzU1ZTVjOTMxZTkzZjQ4ZGI1YTU5ZDUzNTg3ZGRkZGNmM2Q1ZGUzOTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkMzliNTllNmEzNzQ5NzQxMWZkOTUwYmM4NTg2YmUxNDIwMWZhOTU0MTAwNzJjMGE4MjdmZDIyNjg2NWIwZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4NjVkOTc4YTdkNjdhZjU0Njc3Mjg5ZTM1YzQzNTRiNzIyNDZlNmIwN2VlNWZhYTdjN2M3ZDM2YWM2YTA4MjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_14c78749a5db440b9ef4baa11c10633a",
+      "statement": "Videnskab og kultur driver to udviklingsforløb, hvor konkrete handlinger kan udløse henholdsvis Eureka og Inspiration.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L124-L143",
+          "version": "repo-lines-v1:sha256:1e9ce4bd759f87ca827d57a3ae5ea2dba4243fa212c15a5c5260ed27f391e68b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhNThjNzM4YWMxMmYxMWVmYmQwMzE5MTgxNjc0MmM3Y2NmMTRlYjdhNGUzOGRlZmNhN2ZlNWIxZDUzNTQ4ZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiMTM3MmM1M2VhOTcwNzdiYTllMmZhNmM5MjMzNDc1YzcyNzM2ZWExYjI4ZDJlYzVlOWEzZmJiY2JlOWExZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY0ODYyODc3MTRlZWYxYzFjYmVjMGFjNzRlZGIyOWUzODEwODg5OWIwZDZjYjBjNjAxZjgzMjE3N2EzNzQ2MGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4d06618ef2294346bdf9780a26533ee6",
+      "statement": "Turisme og hjemlig kultur har forskellige roller i konkurrencen om en kultursejr.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L144-L165",
+          "version": "repo-lines-v1:sha256:40ea48ca4da305ef6d93128408487c7c6ef2793f913115fd164500233d350109:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwMGY4OWIxYWYzNGNmYjgxNzAzNGRkY2IwNzE3NWU3MjIwZDkzOWNmY2YxODBhZTBlYzI5ZDlhNTRhYmVhMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmZTQ1Zjc1YzdhZDU2MGIyY2JjMmFjMjIyZDAzNTMyYTg0YzYxZWJiZjViZTE0ZjFlYWNlMDhlZjA0YzJiNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllNDdmYzk5MTlmOGE5MGZhZWJmNGUwNmM4ZDBjZmE0YmM0Yjc2OGZjYTQxMDQ3MDhjNTc2OWMwYTg0MDJlMTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_64a1079484d94d1787fc3e6679fd69bf",
+      "statement": "En soldats personlige erfaring, forfremmelser og materielopgraderinger er forskellige veje til styrke.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L166-L188",
+          "version": "repo-lines-v1:sha256:420a84f411173d617483fb5e7d12ced01f9b56ac967af6167e5c42bf5168ee04:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjMjA3MjJhZDE1YjVlYWZhYWNmNTU2OTRjZTA2ZjViNWRmNWM1NDVkY2Y3NGMwMGRlM2Y5Mzg2ZGUzMjFjMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEyNzkwMjE4M2FjZGZjZjUzN2E3MzRmYTk2YTUwNjc2MDM3MjRjNjZmMmJjNzQ3MjhkYTZiYWI1Y2NiNzY1ODIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkNDljM2U1ZWY1MTBhZDQ4Nzg2NjQ1ZmY0MjdiYzNiNDUzMThiNzg3NDI5NDhjN2UxNzc5MTZiY2I1Yjc2YTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9bd48fb5234243edaaf8da11068c26cd",
+      "statement": "Afskæring kan standse heling af en belejret by, mens indtagelse kræver en egnet enhed.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L189-L207",
+          "version": "repo-lines-v1:sha256:5c262bf5eb2cebc29cffb23650b6ef1b438fe5e29ce82fd6423a62ec7f9b2a18:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhZDBhZGQxNGY2MzZhMjJmNjFhZjU0ZmFjZDk5YTVkYmZhMGJlMTc3ZmUyYWY3MTAxYmE3YTc5ODA2Zjk4ZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM4NWRmYTdiNDg0ZWM1ZTM4NjJmM2E5NmY3MmQ0MGU3YzJjZTUzMzYzM2E1ODFkMzNkOTAyMTczMWU5YmUwZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg4ODZhYmM1MWYxM2M1Y2EyYzJkMzY3M2M5MzlhNjBiMjk1MWVjNzdmNzRmYTFlOTQ1NjlmZjEyMmM3MmJjZjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a488e2dfc56c44c2bd40f859e4214b1c",
+      "statement": "Flere magter kan opnå fordele ved den samme bystat, selv om overherredømmet kræver en klar føring.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L208-L230",
+          "version": "repo-lines-v1:sha256:a4f4e3da6d0183f810daaad6e9f61e75a231a370a4e93563ab9f8e815944c949:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2NTBmYzk1NTI3ZTk0Yzg2ZGE0ZTRhMmQ2M2JmMTgzY2VjOTRhNmI0MWM3YTRhZDYxYzA0NjY5YTI1Zjg2ZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiM2ZlMjZlZjcxYjZhODdlM2UyMGQyOWM0Nzk1NzRhOWYzM2RmZDE3MWU5ODhiMTg4ZjQxYzA2ZWFkY2NjNTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQzMjYzYzRmYTYyZjljMGU2MTQ2NjEyNDYzY2UwZjlmNzRhNDMyMmQxMzk2NDczN2MzMmY0ZTFiYzZmY2YxOTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9ec503e3884d405e847aba852a2f3816",
+      "statement": "Rise and Fall repræsenterer loyalitet særskilt fra militær besættelse og giver mulighed for frie byer.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L231-L248",
+          "version": "repo-lines-v1:sha256:fe68365ce809149675130981456527d7dcbc9031f98b11fc5f551107c113e23f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyNzI0OGM0ZTA2ODRiZGUzMmY1YWU1ZWFlZGY3ZWQ3ZWI0ZmIwMzMyMWMzMjc4OGFmMWRlOGM4OWY1YjI1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzM2YzYmUxMGI0YjRiZTBiNzQ5ZGQ4MTJhY2M5MzU1YWExYjk4NDBhN2FmNTA5M2E1NTAzMjIzZjgwMWY3ZGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmYTU4MTEwNzkyMDgzZmU3ZmE3YTRjMDdjYmRjZjczYmJlOWNhOWZmZWVlODE3NTkyOWMwYzE3OGI2NmMwNjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9dcdd6a7f7604182ac42ebeba8830475",
+      "statement": "I Gathering Storm kan vedtagelser og bestemte bedrifter give point til en diplomatisk sejr.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L249-L267",
+          "version": "repo-lines-v1:sha256:aa7dc1b0514649d337ecbdae0a00bf9f8458a95cdb9f73b585ab49fc87707c7a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNDg1ZTMyZTc5MTQ4YzM5NDY5ZWY3YWFjMTZlMmRjOWNiYzYyYTQzNDBmMDA3MzI3YjliZjVhNjAwYzRkOGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0ZTVkZmE4YmE1YmY3MmQ5YzMzOTZhMTBkOTEzM2ViNGZhZDBkYzhhYzc2YjQxYzk3NWYzOWQ5NzA5ZTIzNjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiZTVmNTdkZmE0Y2FmYzNmOTBkMjYxMmU4ZTM4OWYwMzhhYWVmNTgzNDIzODg1MzhhYmY5ZmIzZDliODdiN2EifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_90b8f81c44ea45f8a2ee872d5841e03a",
+      "statement": "Videnskabssejrens slutmål i grundspillet adskiller sig fra slutmålet i Gathering Storm.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L268-L284",
+          "version": "repo-lines-v1:sha256:1a85bd7555766e983b7316fcabdd3d9e4d31977d4e46d692e7f5e7f1319c9848:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxOGI4M2QyZDVjNjE4YTM0MGY5YmUzNTI1ZmZmZmZiNTk1YTJmMTNiODliNmE4NjhmMWFkYTEyNzlmZjgyMWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzMWI2ZGY5OWNhZTYzOTBmNjQ0Y2RkMmZmNTAyNTRmNzQxOWQ1ZTFhNzk5ZGJhMWRhOGRlZTExYzU1ODBhNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhMTMyNTU3NTQ4MGJkOGUzZTk0YWJjZDJjYzYzNzYxZDUwNmE4NTk3YmY1NTQ3MTBlYWQzOGRlNTg0ZDRmM2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_52adfb0d7d234bb8916bc3256023bf38",
+      "statement": "De otte tilstande C166 til C173 er valgfri ændringer af reglerne i Civilization VI.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L285-L299",
+          "version": "repo-lines-v1:sha256:027218d1a0daecb7675ab3d5d219701c03545c134d28eaa9dfc54eb25dd22b72:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MTZlZTYyZDFkN2VhNTlhYzc2Mzk1NWI2MDAwNWZlM2YyNzY4YWQ0ZDRjMzRkMWQ5NGY2ODcxM2QzYzJkMjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjNDNkNDVmNzM0ODlkY2YwNmIxNmZhMDIzMzEyNWVmNGRiY2U1OGMyNTBjZGYxYWYxYmU2ZGQ1NTZhMTQ3Y2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyNmM4NmNjZmI1NjQ4NDY4OTExMzE0YWEzZjkyMGZkYzI4NTUyZTU1ZDNmZDIwNzBlYTNhMTFiMDljZGYyMTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4cfc9dc25c494bb8a623041aa9878219",
+      "statement": "Civilization IV kan omsætte en valgt andel af handel til forskning, mens V bl.a. lader kultur finansiere politikker.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L300-L322",
+          "version": "repo-lines-v1:sha256:e4863f4e70d64c45c9af68d992f9521753f043aad938bf97cd9de903bdd8b049:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3YWMxZDhhYjE4YTMzMzdjMWVjNmMyM2UxMTBkOGY1MDcyYjk0YzhmOGE5MjliNzUyNTY3MDIwZDY3OTAwNTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3NGJjZWUxYmRkYTgyNjkwM2Q2OGQwNTgyOGExYmE4MDk0ZTBhNGJhMDEyOTQ5MzNmMWE2MzVmY2Y3M2U5MTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllNzczNmZiZmE3MjdhMDUxNWRkOTJiMjMwNjRjMjE4MGYzYWQ3NTMzYTBiMDE3ZWY1ZTdjYWM2ZGFjMzQ3MzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c7afdec977a74c408e008ead7b433b11",
+      "statement": "Kataloget skelner mellem faste spilregler og mulige strategier, herunder at reservere jord eller skifte sejrsvej.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L323-L340",
+          "version": "repo-lines-v1:sha256:3e332e910cf52ff063332b75af3fe5cb466808a4a68a90263a83df69d3ef75de:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5MzVhMTk4NjAzZmVhZGE5NjAwNmJhNWFiOGI1M2U0NmIyZWVmMWMwYzliOTQzYjMyYThiMjI3YTYwNzA0NjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjczNjdhYTMwOGMxMmViYTY2ZDVlMGFhOWZiYTUyMWIwOTZkMDkxMGVlNzUxY2U5N2U3YzNkMmMzYzQ4MGQwMmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3OTlhZTg4YTc0OGFjMjhjZmYzMmRlYzc4MzM0OTc2M2JhYmEyMTllNTYzMzg5NmEyYzliZjAwMWFjZDMwMjIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2a4acc66a4f448c8b35a7d3a84d328ae",
+      "statement": "I de tidlige udgaver findes eksempler på fordeling af handel, lokalt varebehov og modstand efter et magtskifte.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L341-L388",
+          "version": "repo-lines-v1:sha256:2fb3cb1796512d04bf438747b1dee917a1a46493a8a7a71c57922c02c7a4b416:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4N2ZlMDk0NDIzMDBjNjczZjI2ZTc1OGVhODkwNjI1NjYzMWEwMzk3MmM2OTAyYzQ1ZGIyOTY5NjgxODQ0MGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1MmQzMmVkYjZlNzM1YzVhNDZhZDhhMWEyYzFlMWI5NGYzODI5ZWY2Zjk4MzZiODYzNTg1NGFiZmVlNzkyYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQxOGIyZmYzNzhiODljYjM0NzMwMzJjMzc3NzQwZDcxNzZmNjg3NzhiMWViMTQ4YzA3YWU2ZGI5ZDBkZjljM2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a0d730cf7c6e403f85f5aad3f2269207",
+      "statement": "I Civilization II kan en karavane bruges til handel eller til et større byggeri.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L360-L373",
+          "version": "repo-lines-v1:sha256:e1e3367c912ecc695e4944c52137de29f8d8354ae05bec1a6f189a3b6c5ac405:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyM2E1MjUwMzU4OWY5ZWQ5NDg5MWM0NmNkMTZiYzhmYjVkMGQyYjYxMjkxNGJmZjY2YWRiOTMzZmQyYzZkMGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhYTQ3YmE3OWQ3NWVkM2IyYzgzZjgwOTg4NDE0NzBmODgwMjBmYWM5MDY4MjllMTdhMzZkMzlmZTliMDI4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiMmI4ODdmMjIxY2Y1NjJmNGM0NjZlNjFkZjE4MWI1ZDYwMWE4MjBiZDVlYjcxYTE1ZmE5NWU2YmQ3NDljZmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgzNTM4NTFkN2I4MzdmMjlkOGQzZTUyZGYyYmU3MDQ4M2JjNjk0MjNhMzU0MjA1OGIwNmJlNzRjNDM3ZWY4ZDQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cd03ec6fa40d4afb9d631026f1822d1e",
+      "statement": "I Civilization III kan modstand mod besættelse ophøre, mens det tidligere tilhørsforhold fortsat får betydning.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L375-L388",
+          "version": "repo-lines-v1:sha256:08354703a348995f5184cdd09d8e428c0f3a564391c3c312fdeca86b55c31585:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFlODQ0ZDk4NDA2NzI4NWFhNWM3YmE5MmVlMTliZWY2MWUyNDNlN2Y0ODkwYWYwYzIzNWZjNDNhNTIzMjMzYTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1MmQzMmVkYjZlNzM1YzVhNDZhZDhhMWEyYzFlMWI5NGYzODI5ZWY2Zjk4MzZiODYzNTg1NGFiZmVlNzkyYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjOWU4MGQyZTI3NTMxMWM3ZjY4YjI1Njk2ZmZlNzM3MTBhNmMwZjAyNGVjZWNhOWNiYTU2M2U4NjljZTY5MjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:09:10.899Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format": "gdd-code-snapshot/0.1",
+  "files": {
+    "Cargo.lock": "9873b074cdf7aed6eadc1dbd777728cdd4981a3279781b3eafc877a5aad3305f",
+    "Cargo.toml": "2c450d17df9d7f1a5cc83eb7cc4e7f1921d9105c9fb9bef84d8ffa14ce19797b",
+    "byg.py": "825e5e9fe1368700b829cecfd9a443e264046965c577c25a0d78d081b0f06a42",
+    "src/lib.rs": "719c9b89ec796f80f08f7d1ed4e2cd9ad6120a0bcf32ea5135bf7c9f0ea89bd0",
+    "wasm.toml": "25aa0d0e25fb9e54a2522591a9b3cbe19863f5a1b443efdfc8da7c8f1e11d455",
+    "web/magt.js": "9a2e0d0f079929bd4ff0f13911f86eb201803a058175d6f122314b32337d8a87",
+    "web/spil.css": "eaad39c6d47e19798d23d65f3f73ac91bf57b34aa858273f8d83bf35b2ea9469",
+    "web/spil.html": "b78ec78020607ff26aff3ee4b28834f9a961c716a6f301a9302bcaed72ee3a00",
+    "web/spil.js": "f6336ad64c9ab83200327be74f21056eed71020cade9ddf663dcc339c1564ee1"
+  },
+  "revision": "sha256:f10c686f38ca3a6e1b81607a0d7757c0451924060f1d5d942ab139a83fc5fec3"
+}

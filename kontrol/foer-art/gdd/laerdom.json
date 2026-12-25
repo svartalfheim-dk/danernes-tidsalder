@@ -1,0 +1,2861 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.ch11": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "11 · Forskning, projekter og tidsaldre",
+      "description": "Handlinger i Forskning, projekter og tidsaldre. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        }
+      ]
+    },
+    "action.study": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Lærd og forskningskø",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/202"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/203"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/204"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/205"}}
+      ],
+      "description": "Reservér én lærd og fuld pris ved gyldig bestilling. Højst én pr. by og to i landet, én i prøverne.",
+      "behavior": "Reservér én lærd og fuld pris ved gyldig bestilling. Højst én pr. by og to i landet, én i prøverne.",
+      "contract": {
+        "input": {"project":{"type":"string","min_length":1},"site":{"type":"integer","minimum":0}},
+        "context": {
+          "active": {"type":"integer","minimum":0},
+          "limit": {"type":"integer","minimum":0},
+          "price": {"type":"integer","minimum":0},
+          "silver": {"type":"integer","minimum":0},
+          "known": {"type":"boolean"},
+          "free": {"type":"boolean"},
+          "qualified": {"type":"boolean"}
+        },
+        "output": {"type":"object","properties":{"started":{"type":"boolean"},"balance":{"type":"integer","minimum":0}},"required":["started","balance"]},
+        "errors": {},
+        "preconditions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+        "postconditions": ["Reservér én lærd og fuld pris ved gyldig bestilling. Højst én pr. by og to i landet, én i prøverne."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.study.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Anden by har allerede Søkort i gang.","scenarios":["scenario.study.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.study.simultaneous"]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.study.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["study.1","study.2","study.3","study.4"]}}
+    },
+    "rule.study": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Reservér én lærd og fuld pris ved gyldig bestilling. Højst én pr. by og to i landet, én i prøverne.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/202"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/203"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/204"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/205"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Reservér én lærd og fuld pris ved gyldig bestilling. Højst én pr. by og to i landet, én i prøverne.",
+        "blocking": true,
+        "verification": ["test_study"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_study": {
+            "kind": "test",
+            "claims": {"action.study":[0]},
+            "assumptions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+            "outside": ["Enkeltprøven dækker lærd og forskningskø. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.study.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Søkort ved første havn med præcis 20 sølv, ledig lærd. Start projektet. Én aktiv opgave og nul sølv.",
+      "scenario": {"category":"normal","given":"Søkort ved første havn med præcis 20 sølv, ledig lærd.","when":"Start projektet.","then":"Én aktiv opgave og nul sølv."}
+    },
+    "scenario.study.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Søkort ved første havn med præcis 20 sølv, ledig lærd. Ændr forsøget. Anden by har allerede Søkort i gang. Start projektet. Ingen ny bestilling trods ledig lærd.",
+      "scenario": {
+        "category": "negative",
+        "given": "Søkort ved første havn med præcis 20 sølv, ledig lærd. Ændr forsøget. Anden by har allerede Søkort i gang.",
+        "when": "Start projektet.",
+        "then": "Ingen ny bestilling trods ledig lærd."
+      }
+    },
+    "scenario.study.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To byer har hver en lærd og tilsammen 40 sølv. Bestil Søkort to steder samtidig. Én reservation og 20 sølv tilbage.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "To byer har hver en lærd og tilsammen 40 sølv.",
+        "when": "Bestil Søkort to steder samtidig.",
+        "then": "Én reservation og 20 sølv tilbage."
+      }
+    },
+    "action.breakthrough": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Første sikre levering",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/206"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/207"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/208"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/209"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/210"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/211"}}
+      ],
+      "description": "Giv én gang 15 til L1 op til 60. Gem retten, hvis projektet ikke arbejder endnu. Senere ture kan ikke gentage fordelen.",
+      "behavior": "Giv én gang 15 til L1 op til 60. Gem retten, hvis projektet ikke arbejder endnu. Senere ture kan ikke gentage fordelen.",
+      "contract": {
+        "input": {"journey":{"type":"integer","minimum":0}},
+        "context": {
+          "qualifies": {"type":"boolean"},
+          "taken": {"type":"boolean"},
+          "finished": {"type":"boolean"},
+          "progress": {"type":"integer","minimum":0},
+          "active": {"type":"boolean"}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"progress":{"type":"integer","minimum":0},"saved":{"type":"boolean"},"taken":{"type":"boolean"}},
+          "required": ["progress","saved","taken"]
+        },
+        "errors": {},
+        "preconditions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+        "postconditions": ["Giv én gang 15 til L1 op til 60. Gem retten, hvis projektet ikke arbejder endnu. Senere ture kan ikke gentage fordelen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.breakthrough.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Prøv først en dublet af 17 og så en ny tur 18 efter tilskrivning.","scenarios":["scenario.breakthrough.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.breakthrough.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {
+        "danernes.version": {"chapter":11,"origin":"regelbog","cases":["breakthrough.1","breakthrough.2","breakthrough.3","breakthrough.4","breakthrough.5","breakthrough.6"]}
+      }
+    },
+    "rule.breakthrough": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Giv én gang 15 til L1 op til 60. Gem retten, hvis projektet ikke arbejder endnu. Senere ture kan ikke gentage fordelen.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/206"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/207"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/208"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/209"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/210"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/211"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Giv én gang 15 til L1 op til 60. Gem retten, hvis projektet ikke arbejder endnu. Senere ture kan ikke gentage fordelen.",
+        "blocking": true,
+        "verification": ["test_breakthrough"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_breakthrough": {
+            "kind": "test",
+            "claims": {"action.breakthrough":[0]},
+            "assumptions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+            "outside": ["Enkeltprøven dækker første sikre levering. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.breakthrough.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "20 arbejde på Søkort og første gyldige levering 17. Tilskriv leveringens fordel uden et nyt arbejdssekund. 35 og brugt ret.",
+      "scenario": {
+        "category": "normal",
+        "given": "20 arbejde på Søkort og første gyldige levering 17.",
+        "when": "Tilskriv leveringens fordel uden et nyt arbejdssekund.",
+        "then": "35 og brugt ret."
+      }
+    },
+    "scenario.breakthrough.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "20 arbejde på Søkort og første gyldige levering 17. Ændr forsøget. Prøv først en dublet af 17 og så en ny tur 18 efter tilskrivning. Tilskriv leveringens fordel uden et nyt arbejdssekund. Begge aflæsninger bliver 35.",
+      "scenario": {
+        "category": "negative",
+        "given": "20 arbejde på Søkort og første gyldige levering 17. Ændr forsøget. Prøv først en dublet af 17 og så en ny tur 18 efter tilskrivning.",
+        "when": "Tilskriv leveringens fordel uden et nyt arbejdssekund.",
+        "then": "Begge aflæsninger bliver 35."
+      }
+    },
+    "scenario.breakthrough.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To forskellige gyldige leveringer finder sted ved 20 aktive arbejdssekunder. Bogfør begge genveje uden nyt arbejde. Samlet fremskridt er 35.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "To forskellige gyldige leveringer finder sted ved 20 aktive arbejdssekunder.",
+        "when": "Bogfør begge genveje uden nyt arbejde.",
+        "then": "Samlet fremskridt er 35."
+      }
+    },
+    "action.scholar": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Pause og genoptagelse",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/212"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/213"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/214"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/215"}}
+      ],
+      "description": "Tilskriv kun aktive arbejdssekunder og én gemt ret op til projektets pris i tid. Bevar resten ved afbrydelse.",
+      "behavior": "Tilskriv kun aktive arbejdssekunder og én gemt ret op til projektets pris i tid. Bevar resten ved afbrydelse.",
+      "contract": {
+        "input": {"elapsed":{"type":"integer","minimum":0}},
+        "context": {
+          "done": {"type":"integer","minimum":0},
+          "total": {"type":"integer","minimum":0},
+          "staffed": {"type":"boolean"},
+          "operational": {"type":"boolean"},
+          "saved": {"type":"integer","minimum":0}
+        },
+        "output": {"type":"object","properties":{"done":{"type":"integer","minimum":0},"complete":{"type":"boolean"}},"required":["done","complete"]},
+        "errors": {},
+        "preconditions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+        "postconditions": ["Tilskriv kun aktive arbejdssekunder og én gemt ret op til projektets pris i tid. Bevar resten ved afbrydelse."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Havnen er tabt og arbejdet pauset.","scenarios":["scenario.scholar.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["scholar.1","scholar.2","scholar.3","scholar.4"]}}
+    },
+    "rule.scholar": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Tilskriv kun aktive arbejdssekunder og én gemt ret op til projektets pris i tid. Bevar resten ved afbrydelse.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/212"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/213"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/214"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/215"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Tilskriv kun aktive arbejdssekunder og én gemt ret op til projektets pris i tid. Bevar resten ved afbrydelse.",
+        "blocking": true,
+        "verification": ["test_scholar"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_scholar": {
+            "kind": "test",
+            "claims": {"action.scholar":[0]},
+            "assumptions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+            "outside": ["Enkeltprøven dækker pause og genoptagelse. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.scholar.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Projektet har 55 af 60, en gemt fordel på 15 og en lærd ved havnen. Genoptag arbejdet. Færdig ved 60 uden overførsel.",
+      "scenario": {
+        "category": "normal",
+        "given": "Projektet har 55 af 60, en gemt fordel på 15 og en lærd ved havnen.",
+        "when": "Genoptag arbejdet.",
+        "then": "Færdig ved 60 uden overførsel."
+      }
+    },
+    "scenario.scholar.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Projektet har 55 af 60, en gemt fordel på 15 og en lærd ved havnen. Ændr forsøget. Havnen er tabt og arbejdet pauset. Genoptag arbejdet. Stadig 55, fordelen er gemt.",
+      "scenario": {
+        "category": "negative",
+        "given": "Projektet har 55 af 60, en gemt fordel på 15 og en lærd ved havnen. Ændr forsøget. Havnen er tabt og arbejdet pauset.",
+        "when": "Genoptag arbejdet.",
+        "then": "Stadig 55, fordelen er gemt."
+      }
+    },
+    "action.advance": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "To grene og betaling",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/216"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/217"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/218"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/219"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/220"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/221"}}
+      ],
+      "description": "Kræv to forskellige færdige grene i den aktuelle alder, ledigt råd og hele den særskilte pris. Afvis efter IV.",
+      "behavior": "Kræv to forskellige færdige grene i den aktuelle alder, ledigt råd og hele den særskilte pris. Afvis efter IV.",
+      "contract": {
+        "input": {"period":{"type":"integer","minimum":0},"completed":{"type":"array","items":{"type":"string","min_length":1}}},
+        "context": {"food":{"type":"integer","minimum":0},"silver":{"type":"integer","minimum":0},"busy":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"accepted":{"type":"boolean"},"paidFood":{"type":"integer","minimum":0},"paidSilver":{"type":"integer","minimum":0}},
+          "required": ["accepted","paidFood","paidSilver"]
+        },
+        "errors": {},
+        "preconditions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+        "postconditions": ["Kræv to forskellige færdige grene i den aktuelle alder, ledigt råd og hele den særskilte pris. Afvis efter IV."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"K1 optræder to gange og T1 mangler.","scenarios":["scenario.advance.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.advance.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["advance.1","advance.2","advance.3","advance.4","advance.5","advance.6"]}}
+    },
+    "rule.advance": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Kræv to forskellige færdige grene i den aktuelle alder, ledigt råd og hele den særskilte pris. Afvis efter IV.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/216"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/217"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/218"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/219"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/220"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/221"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kræv to forskellige færdige grene i den aktuelle alder, ledigt råd og hele den særskilte pris. Afvis efter IV.",
+        "blocking": true,
+        "verification": ["test_advance"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_advance": {
+            "kind": "test",
+            "claims": {"action.advance":[0]},
+            "assumptions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+            "outside": ["Enkeltprøven dækker to grene og betaling. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.advance.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "K1 og T1 færdige, 60 mad og 20 sølv ved rådet. Bestil overgang fra I. Begge beløb bruges og uret starter på nul.",
+      "scenario": {
+        "category": "normal",
+        "given": "K1 og T1 færdige, 60 mad og 20 sølv ved rådet.",
+        "when": "Bestil overgang fra I.",
+        "then": "Begge beløb bruges og uret starter på nul."
+      }
+    },
+    "scenario.advance.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "K1 og T1 færdige, 60 mad og 20 sølv ved rådet. Ændr forsøget. K1 optræder to gange og T1 mangler. Bestil overgang fra I. Afvis uden betaling.",
+      "scenario": {
+        "category": "negative",
+        "given": "K1 og T1 færdige, 60 mad og 20 sølv ved rådet. Ændr forsøget. K1 optræder to gange og T1 mangler.",
+        "when": "Bestil overgang fra I.",
+        "then": "Afvis uden betaling."
+      }
+    },
+    "action.council": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Rådets tidskrav",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/222"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/223"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/224"}}
+      ],
+      "description": "Højst ét trin efter 45 aktive betalte sekunder. Et tabt råd bevarer tid uden ny betaling.",
+      "behavior": "Højst ét trin efter 45 aktive betalte sekunder. Et tabt råd bevarer tid uden ny betaling.",
+      "contract": {
+        "input": {"seconds":{"type":"integer","minimum":0}},
+        "context": {"time":{"type":"integer","minimum":0},"paid":{"type":"boolean"},"functioning":{"type":"boolean"},"period":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"time":{"type":"integer","minimum":0},"age":{"type":"integer","minimum":0}},"required":["time","age"]},
+        "errors": {},
+        "preconditions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+        "postconditions": ["Højst ét trin efter 45 aktive betalte sekunder. Et tabt råd bevarer tid uden ny betaling."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Intet fungerende råd.","scenarios":["scenario.council.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["council.1","council.2","council.3"]}}
+    },
+    "rule.council": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Højst ét trin efter 45 aktive betalte sekunder. Et tabt råd bevarer tid uden ny betaling.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/222"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/223"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/224"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Højst ét trin efter 45 aktive betalte sekunder. Et tabt råd bevarer tid uden ny betaling.",
+        "blocking": true,
+        "verification": ["test_council"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_council": {
+            "kind": "test",
+            "claims": {"action.council":[0]},
+            "assumptions": ["Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen."],
+            "outside": ["Enkeltprøven dækker rådets tidskrav. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.council.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Alder II, betalt og 44 sekunder, rådet virker. Behandl ét sekund. Alder III med nyt ur nul.",
+      "scenario": {"category":"normal","given":"Alder II, betalt og 44 sekunder, rådet virker.","when":"Behandl ét sekund.","then":"Alder III med nyt ur nul."}
+    },
+    "scenario.council.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Alder II, betalt og 44 sekunder, rådet virker. Ændr forsøget. Intet fungerende råd. Behandl ét sekund. Alder II med 44 sekunder.",
+      "scenario": {
+        "category": "negative",
+        "given": "Alder II, betalt og 44 sekunder, rådet virker. Ændr forsøget. Intet fungerende råd.",
+        "when": "Behandl ét sekund.",
+        "then": "Alder II med 44 sekunder."
+      }
+    },
+    "action.project-k1": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "K1 · Bavner",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/225"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/226"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/227"}}
+      ],
+      "description": "Første synlige fjendtlige landgang pr. tur giver nærmeste egen by en stedfæstet alarm i 10 sekunder. Skjult landgang giver ingen alarm.",
+      "behavior": "Første synlige fjendtlige landgang pr. tur giver nærmeste egen by en stedfæstet alarm i 10 sekunder. Skjult landgang giver ingen alarm.",
+      "contract": {
+        "input": {"landing":{"type":"boolean"},"seen":{"type":"boolean"},"first":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"display":{"type":"boolean"}},"required":["display"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet K1. Anlæg ved forskning er tårn eller havn."
+        ],
+        "postconditions": ["Første synlige fjendtlige landgang pr. tur giver nærmeste egen by en stedfæstet alarm i 10 sekunder. Skjult landgang giver ingen alarm."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Landgangen ligger uden for syn.","scenarios":["scenario.project-k1.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-k1.1","project-k1.2","project-k1.3"]}}
+    },
+    "rule.project-k1": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Første synlige fjendtlige landgang pr. tur giver nærmeste egen by en stedfæstet alarm i 10 sekunder. Skjult landgang giver ingen alarm.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/225"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/226"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/227"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Første synlige fjendtlige landgang pr. tur giver nærmeste egen by en stedfæstet alarm i 10 sekunder. Skjult landgang giver ingen alarm.",
+        "blocking": true,
+        "verification": ["test_project_k1"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_k1": {
+            "kind": "test",
+            "claims": {"action.project-k1":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet K1. Anlæg ved forskning er tårn eller havn."
+            ],
+            "outside": ["Enkeltprøven dækker k1 · bavner. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-k1.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En fjende lander inden for syn for første gang på tur 5. Brug Bavner efter færdiggørelse. Ét varsel på ti sekunder.",
+      "scenario": {
+        "category": "normal",
+        "given": "En fjende lander inden for syn for første gang på tur 5.",
+        "when": "Brug Bavner efter færdiggørelse.",
+        "then": "Ét varsel på ti sekunder."
+      }
+    },
+    "scenario.project-k1.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En fjende lander inden for syn for første gang på tur 5. Ændr forsøget. Landgangen ligger uden for syn. Brug Bavner efter færdiggørelse. Ingen besked, ingen afsløring.",
+      "scenario": {
+        "category": "negative",
+        "given": "En fjende lander inden for syn for første gang på tur 5. Ændr forsøget. Landgangen ligger uden for syn.",
+        "when": "Brug Bavner efter færdiggørelse.",
+        "then": "Ingen besked, ingen afsløring."
+      }
+    },
+    "scenario.project-k1.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En fjende lander inden for syn for første gang på tur 5. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for K1. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "En fjende lander inden for syn for første gang på tur 5. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for K1.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-t1": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "T1 · Ledingsliste",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/228"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/229"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/230"}}
+      ],
+      "description": "Vælg en hel gårdgruppe i én by og indkald eller hjemsend alle dens egnede medlemmer med én ordre. Vis forskellen i næste høst før klik. Ingen ekstra mennesker.",
+      "behavior": "Vælg en hel gårdgruppe i én by og indkald eller hjemsend alle dens egnede medlemmer med én ordre. Vis forskellen i næste høst før klik. Ingen ekstra mennesker.",
+      "contract": {
+        "input": {"farmers":{"type":"array","items":{"type":"integer","minimum":0}},"available":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"selected":{"type":"array","items":{"type":"integer","minimum":0}},"delta":{"type":"integer","minimum":0}},
+          "required": ["selected","delta"]
+        },
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet T1. Anlæg ved forskning er gård."
+        ],
+        "postconditions": [
+          "Vælg en hel gårdgruppe i én by og indkald eller hjemsend alle dens egnede medlemmer med én ordre. Vis forskellen i næste høst før klik. Ingen ekstra mennesker."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Den fjerde er på vej hjem.","scenarios":["scenario.project-t1.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-t1.1","project-t1.2","project-t1.3"]}}
+    },
+    "rule.project-t1": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Vælg en hel gårdgruppe i én by og indkald eller hjemsend alle dens egnede medlemmer med én ordre. Vis forskellen i næste høst før klik. Ingen ekstra mennesker.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/228"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/229"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/230"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vælg en hel gårdgruppe i én by og indkald eller hjemsend alle dens egnede medlemmer med én ordre. Vis forskellen i næste høst før klik. Ingen ekstra mennesker.",
+        "blocking": true,
+        "verification": ["test_project_t1"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_t1": {
+            "kind": "test",
+            "claims": {"action.project-t1":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet T1. Anlæg ved forskning er gård."
+            ],
+            "outside": ["Enkeltprøven dækker t1 · ledingsliste. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-t1.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre egnede på gårde i én by og én på rejse. Brug Ledingsliste efter færdiggørelse. Tre vælges, næste høst reduceres med seks.",
+      "scenario": {
+        "category": "normal",
+        "given": "Tre egnede på gårde i én by og én på rejse.",
+        "when": "Brug Ledingsliste efter færdiggørelse.",
+        "then": "Tre vælges, næste høst reduceres med seks."
+      }
+    },
+    "scenario.project-t1.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre egnede på gårde i én by og én på rejse. Ændr forsøget. Den fjerde er på vej hjem. Brug Ledingsliste efter færdiggørelse. Den fjerde indkaldes ikke og giver ingen høst.",
+      "scenario": {
+        "category": "negative",
+        "given": "Tre egnede på gårde i én by og én på rejse. Ændr forsøget. Den fjerde er på vej hjem.",
+        "when": "Brug Ledingsliste efter færdiggørelse.",
+        "then": "Den fjerde indkaldes ikke og giver ingen høst."
+      }
+    },
+    "scenario.project-t1.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre egnede på gårde i én by og én på rejse. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for T1. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Tre egnede på gårde i én by og én på rejse. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for T1.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-s1": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "S1 · Færgeleje",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/231"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/232"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/233"}}
+      ],
+      "description": "Aktivér én gentagen rute pr. færge mellem to navngivne havne. Uden projekt kræves ny afgang hver gang.",
+      "behavior": "Aktivér én gentagen rute pr. færge mellem to navngivne havne. Uden projekt kræves ny afgang hver gang.",
+      "contract": {
+        "input": {"full":{"type":"boolean"},"open":{"type":"boolean"},"recalled":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"repeat":{"type":"boolean"}},"required":["repeat"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet S1. Anlæg ved forskning er havn."
+        ],
+        "postconditions": ["Aktivér én gentagen rute pr. færge mellem to navngivne havne. Uden projekt kræves ny afgang hver gang."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Lasten mangler én sild.","scenarios":["scenario.project-s1.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-s1.1","project-s1.2","project-s1.3"]}}
+    },
+    "rule.project-s1": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Aktivér én gentagen rute pr. færge mellem to navngivne havne. Uden projekt kræves ny afgang hver gang.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/231"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/232"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/233"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Aktivér én gentagen rute pr. færge mellem to navngivne havne. Uden projekt kræves ny afgang hver gang.",
+        "blocking": true,
+        "verification": ["test_project_s1"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_s1": {
+            "kind": "test",
+            "claims": {"action.project-s1":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet S1. Anlæg ved forskning er havn."
+            ],
+            "outside": ["Enkeltprøven dækker s1 · færgeleje. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-s1.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Færgen er hjemme, last er klar og ruten er åben. Brug Færgeleje efter færdiggørelse. Ny tur med nyt id.",
+      "scenario": {"category":"normal","given":"Færgen er hjemme, last er klar og ruten er åben.","when":"Brug Færgeleje efter færdiggørelse.","then":"Ny tur med nyt id."}
+    },
+    "scenario.project-s1.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Færgen er hjemme, last er klar og ruten er åben. Ændr forsøget. Lasten mangler én sild. Brug Færgeleje efter færdiggørelse. Vent uden delvis betaling.",
+      "scenario": {
+        "category": "negative",
+        "given": "Færgen er hjemme, last er klar og ruten er åben. Ændr forsøget. Lasten mangler én sild.",
+        "when": "Brug Færgeleje efter færdiggørelse.",
+        "then": "Vent uden delvis betaling."
+      }
+    },
+    "scenario.project-s1.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Færgen er hjemme, last er klar og ruten er åben. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for S1. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Færgen er hjemme, last er klar og ruten er åben. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for S1.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-l1": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "L1 · Søkort",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/234"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/235"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/236"}}
+      ],
+      "description": "Vis forventet ankomst som oprundet resterende vejlængde delt med fart, og markér kendte hindringer. Ingen fartgevinst eller afsløring af skjulte styrker.",
+      "behavior": "Vis forventet ankomst som oprundet resterende vejlængde delt med fart, og markér kendte hindringer. Ingen fartgevinst eller afsløring af skjulte styrker.",
+      "contract": {
+        "input": {"remaining":{"type":"integer","minimum":0},"speed":{"type":"integer","minimum":0},"known":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"eta":{"type":"integer","minimum":0},"show":{"type":"boolean"}},"required":["eta","show"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet L1. Anlæg ved forskning er havn."
+        ],
+        "postconditions": [
+          "Vis forventet ankomst som oprundet resterende vejlængde delt med fart, og markér kendte hindringer. Ingen fartgevinst eller afsløring af skjulte styrker."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Et fjendtligt skib er uset på ruten.","scenarios":["scenario.project-l1.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-l1.1","project-l1.2","project-l1.3"]}}
+    },
+    "rule.project-l1": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Vis forventet ankomst som oprundet resterende vejlængde delt med fart, og markér kendte hindringer. Ingen fartgevinst eller afsløring af skjulte styrker.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/234"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/235"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/236"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vis forventet ankomst som oprundet resterende vejlængde delt med fart, og markér kendte hindringer. Ingen fartgevinst eller afsløring af skjulte styrker.",
+        "blocking": true,
+        "verification": ["test_project_l1"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_l1": {
+            "kind": "test",
+            "claims": {"action.project-l1":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet L1. Anlæg ved forskning er havn."
+            ],
+            "outside": ["Enkeltprøven dækker l1 · søkort. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-l1.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En kendt åben rute har 11 tilbage, fart to. Brug Søkort efter færdiggørelse. Vis seks sekunder.",
+      "scenario": {"category":"normal","given":"En kendt åben rute har 11 tilbage, fart to.","when":"Brug Søkort efter færdiggørelse.","then":"Vis seks sekunder."}
+    },
+    "scenario.project-l1.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En kendt åben rute har 11 tilbage, fart to. Ændr forsøget. Et fjendtligt skib er uset på ruten. Brug Søkort efter færdiggørelse. Tiden er stadig seks og skibet afsløres ikke.",
+      "scenario": {
+        "category": "negative",
+        "given": "En kendt åben rute har 11 tilbage, fart to. Ændr forsøget. Et fjendtligt skib er uset på ruten.",
+        "when": "Brug Søkort efter færdiggørelse.",
+        "then": "Tiden er stadig seks og skibet afsløres ikke."
+      }
+    },
+    "scenario.project-l1.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En kendt åben rute har 11 tilbage, fart to. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for L1. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "En kendt åben rute har 11 tilbage, fart to. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for L1.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-k2": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "K2 · Vagtplan",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/237"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/238"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/239"}}
+      ],
+      "description": "Send en afløser til én besat garnisonsplads. Den gamle vagt frigives først, når den nye når frem. Aflys ved tab af bygning.",
+      "behavior": "Send en afløser til én besat garnisonsplads. Den gamle vagt frigives først, når den nye når frem. Aflys ved tab af bygning.",
+      "contract": {
+        "input": {"enRoute":{"type":"boolean"},"arrived":{"type":"boolean"},"captured":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"release":{"type":"boolean"}},"required":["release"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet K2. Anlæg ved forskning er vagtstue."
+        ],
+        "postconditions": ["Send en afløser til én besat garnisonsplads. Den gamle vagt frigives først, når den nye når frem. Aflys ved tab af bygning."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Afløseren er stadig på vej.","scenarios":["scenario.project-k2.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-k2.1","project-k2.2","project-k2.3"]}}
+    },
+    "rule.project-k2": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Send en afløser til én besat garnisonsplads. Den gamle vagt frigives først, når den nye når frem. Aflys ved tab af bygning.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/237"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/238"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/239"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Send en afløser til én besat garnisonsplads. Den gamle vagt frigives først, når den nye når frem. Aflys ved tab af bygning.",
+        "blocking": true,
+        "verification": ["test_project_k2"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_k2": {
+            "kind": "test",
+            "claims": {"action.project-k2":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet K2. Anlæg ved forskning er vagtstue."
+            ],
+            "outside": ["Enkeltprøven dækker k2 · vagtplan. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-k2.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En afløser ankommer til egen besat plads. Brug Vagtplan efter færdiggørelse. Den tidligere vagt kan forlade sin post.",
+      "scenario": {
+        "category": "normal",
+        "given": "En afløser ankommer til egen besat plads.",
+        "when": "Brug Vagtplan efter færdiggørelse.",
+        "then": "Den tidligere vagt kan forlade sin post."
+      }
+    },
+    "scenario.project-k2.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En afløser ankommer til egen besat plads. Ændr forsøget. Afløseren er stadig på vej. Brug Vagtplan efter færdiggørelse. Behold den oprindelige vagt.",
+      "scenario": {
+        "category": "negative",
+        "given": "En afløser ankommer til egen besat plads. Ændr forsøget. Afløseren er stadig på vej.",
+        "when": "Brug Vagtplan efter færdiggørelse.",
+        "then": "Behold den oprindelige vagt."
+      }
+    },
+    "scenario.project-k2.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En afløser ankommer til egen besat plads. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for K2. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "En afløser ankommer til egen besat plads. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for K2.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-t2": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "T2 · Tingfred",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/240"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/241"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/242"}}
+      ],
+      "description": "Med modtagerens accept forlænges ét endnu åbent hjælpeløfte med 30 sekunder én gang. Kan ikke genoplive et udløbet løfte.",
+      "behavior": "Med modtagerens accept forlænges ét endnu åbent hjælpeløfte med 30 sekunder én gang. Kan ikke genoplive et udløbet løfte.",
+      "contract": {
+        "input": {"open":{"type":"boolean"},"accepted":{"type":"boolean"},"used":{"type":"boolean"},"expires":{"type":"integer","minimum":0}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"expires":{"type":"integer","minimum":0}},"required":["expires"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet T2. Anlæg ved forskning er langhus."
+        ],
+        "postconditions": ["Med modtagerens accept forlænges ét endnu åbent hjælpeløfte med 30 sekunder én gang. Kan ikke genoplive et udløbet løfte."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Der er allerede givet 30 ekstra sekunder.","scenarios":["scenario.project-t2.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-t2.1","project-t2.2","project-t2.3"]}}
+    },
+    "rule.project-t2": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Med modtagerens accept forlænges ét endnu åbent hjælpeløfte med 30 sekunder én gang. Kan ikke genoplive et udløbet løfte.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/240"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/241"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/242"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Med modtagerens accept forlænges ét endnu åbent hjælpeløfte med 30 sekunder én gang. Kan ikke genoplive et udløbet løfte.",
+        "blocking": true,
+        "verification": ["test_project_t2"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_t2": {
+            "kind": "test",
+            "claims": {"action.project-t2":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet T2. Anlæg ved forskning er langhus."
+            ],
+            "outside": ["Enkeltprøven dækker t2 · tingfred. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-t2.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Åbent og accepteret løfte til 80. Brug Tingfred efter færdiggørelse. Frist 110.",
+      "scenario": {"category":"normal","given":"Åbent og accepteret løfte til 80.","when":"Brug Tingfred efter færdiggørelse.","then":"Frist 110."}
+    },
+    "scenario.project-t2.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Åbent og accepteret løfte til 80. Ændr forsøget. Der er allerede givet 30 ekstra sekunder. Brug Tingfred efter færdiggørelse. Fristen flyttes ikke igen.",
+      "scenario": {
+        "category": "negative",
+        "given": "Åbent og accepteret løfte til 80. Ændr forsøget. Der er allerede givet 30 ekstra sekunder.",
+        "when": "Brug Tingfred efter færdiggørelse.",
+        "then": "Fristen flyttes ikke igen."
+      }
+    },
+    "scenario.project-t2.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Åbent og accepteret løfte til 80. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for T2. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Åbent og accepteret løfte til 80. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for T2.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-s2": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "S2 · Sildemarked",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/243"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/244"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/245"}}
+      ],
+      "description": "Åbn eksport af 2 sild til en godkendt fremmed køber. Betal først ved gyldig tur efter kapitel 09.",
+      "behavior": "Åbn eksport af 2 sild til en godkendt fremmed køber. Betal først ved gyldig tur efter kapitel 09.",
+      "contract": {
+        "input": {"herring":{"type":"integer","minimum":0},"buyer":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"accepted":{"type":"boolean"}},"required":["accepted"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet S2. Anlæg ved forskning er havn."
+        ],
+        "postconditions": ["Åbn eksport af 2 sild til en godkendt fremmed køber. Betal først ved gyldig tur efter kapitel 09."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Kun én sild er tilgængelig.","scenarios":["scenario.project-s2.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-s2.1","project-s2.2","project-s2.3"]}}
+    },
+    "rule.project-s2": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Åbn eksport af 2 sild til en godkendt fremmed køber. Betal først ved gyldig tur efter kapitel 09.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/243"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/244"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/245"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Åbn eksport af 2 sild til en godkendt fremmed køber. Betal først ved gyldig tur efter kapitel 09.",
+        "blocking": true,
+        "verification": ["test_project_s2"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_s2": {
+            "kind": "test",
+            "claims": {"action.project-s2":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet S2. Anlæg ved forskning er havn."
+            ],
+            "outside": ["Enkeltprøven dækker s2 · sildemarked. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-s2.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To sild og en aftalt aftager i anden havn. Brug Sildemarked efter færdiggørelse. Eksport kan påbegyndes uden øjeblikkelig betaling.",
+      "scenario": {
+        "category": "normal",
+        "given": "To sild og en aftalt aftager i anden havn.",
+        "when": "Brug Sildemarked efter færdiggørelse.",
+        "then": "Eksport kan påbegyndes uden øjeblikkelig betaling."
+      }
+    },
+    "scenario.project-s2.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To sild og en aftalt aftager i anden havn. Ændr forsøget. Kun én sild er tilgængelig. Brug Sildemarked efter færdiggørelse. Ingen eksport eller debitering.",
+      "scenario": {
+        "category": "negative",
+        "given": "To sild og en aftalt aftager i anden havn. Ændr forsøget. Kun én sild er tilgængelig.",
+        "when": "Brug Sildemarked efter færdiggørelse.",
+        "then": "Ingen eksport eller debitering."
+      }
+    },
+    "scenario.project-s2.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To sild og en aftalt aftager i anden havn. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for S2. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "To sild og en aftalt aftager i anden havn. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for S2.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-l2": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "L2 · Årbog",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/246"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/247"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/248"}}
+      ],
+      "description": "Gem seneste observerede handelssejlads ved et bemandet eget tårn i 120 sekunder. Vis tidspunkt og retning uden nutidsposition.",
+      "behavior": "Gem seneste observerede handelssejlads ved et bemandet eget tårn i 120 sekunder. Vis tidspunkt og retning uden nutidsposition.",
+      "contract": {
+        "input": {"observed":{"type":"integer","minimum":0},"now":{"type":"integer","minimum":0},"staffed":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"show":{"type":"boolean"}},"required":["show"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet L2. Anlæg ved forskning er tårn."
+        ],
+        "postconditions": ["Gem seneste observerede handelssejlads ved et bemandet eget tårn i 120 sekunder. Vis tidspunkt og retning uden nutidsposition."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Tiden er nu 130.","scenarios":["scenario.project-l2.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-l2.1","project-l2.2","project-l2.3"]}}
+    },
+    "rule.project-l2": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Gem seneste observerede handelssejlads ved et bemandet eget tårn i 120 sekunder. Vis tidspunkt og retning uden nutidsposition.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/246"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/247"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/248"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Gem seneste observerede handelssejlads ved et bemandet eget tårn i 120 sekunder. Vis tidspunkt og retning uden nutidsposition.",
+        "blocking": true,
+        "verification": ["test_project_l2"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_l2": {
+            "kind": "test",
+            "claims": {"action.project-l2":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet L2. Anlæg ved forskning er tårn."
+            ],
+            "outside": ["Enkeltprøven dækker l2 · årbog. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-l2.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Bemandet ved observation 10 og nu 129. Brug Årbog efter færdiggørelse. Vis historisk tidspunkt og retning.",
+      "scenario": {
+        "category": "normal",
+        "given": "Bemandet ved observation 10 og nu 129.",
+        "when": "Brug Årbog efter færdiggørelse.",
+        "then": "Vis historisk tidspunkt og retning."
+      }
+    },
+    "scenario.project-l2.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Bemandet ved observation 10 og nu 129. Ændr forsøget. Tiden er nu 130. Brug Årbog efter færdiggørelse. Slet observationen.",
+      "scenario": {
+        "category": "negative",
+        "given": "Bemandet ved observation 10 og nu 129. Ændr forsøget. Tiden er nu 130.",
+        "when": "Brug Årbog efter færdiggørelse.",
+        "then": "Slet observationen."
+      }
+    },
+    "scenario.project-l2.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Bemandet ved observation 10 og nu 129. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for L2. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Bemandet ved observation 10 og nu 129. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for L2.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-k3": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "K3 · Borgtjeneste",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/249"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/250"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/251"}}
+      ],
+      "description": "Hold én ekstra madportion i reserve ved hver egen borg. Koster 4 mad ved fyldning. Én lokal fodstyrke kan tage den med i stedet for at trække fra lageret.",
+      "behavior": "Hold én ekstra madportion i reserve ved hver egen borg. Koster 4 mad ved fyldning. Én lokal fodstyrke kan tage den med i stedet for at trække fra lageret.",
+      "contract": {
+        "input": {"food":{"type":"integer","minimum":0},"reserve":{"type":"boolean"},"owned":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"food":{"type":"integer","minimum":0},"reserve":{"type":"boolean"}},"required":["food","reserve"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet K3. Anlæg ved forskning er ridderborg eller slot."
+        ],
+        "postconditions": [
+          "Hold én ekstra madportion i reserve ved hver egen borg. Koster 4 mad ved fyldning. Én lokal fodstyrke kan tage den med i stedet for at trække fra lageret."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Reserven er fuld før ordren.","scenarios":["scenario.project-k3.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-k3.1","project-k3.2","project-k3.3"]}}
+    },
+    "rule.project-k3": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Hold én ekstra madportion i reserve ved hver egen borg. Koster 4 mad ved fyldning. Én lokal fodstyrke kan tage den med i stedet for at trække fra lageret.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/249"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/250"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/251"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Hold én ekstra madportion i reserve ved hver egen borg. Koster 4 mad ved fyldning. Én lokal fodstyrke kan tage den med i stedet for at trække fra lageret.",
+        "blocking": true,
+        "verification": ["test_project_k3"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_k3": {
+            "kind": "test",
+            "claims": {"action.project-k3":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet K3. Anlæg ved forskning er ridderborg eller slot."
+            ],
+            "outside": ["Enkeltprøven dækker k3 · borgtjeneste. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-k3.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En tom borgreserve med fire mad. Brug Borgtjeneste efter færdiggørelse. Én reserve og nul mad til fri brug.",
+      "scenario": {
+        "category": "normal",
+        "given": "En tom borgreserve med fire mad.",
+        "when": "Brug Borgtjeneste efter færdiggørelse.",
+        "then": "Én reserve og nul mad til fri brug."
+      }
+    },
+    "scenario.project-k3.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En tom borgreserve med fire mad. Ændr forsøget. Reserven er fuld før ordren. Brug Borgtjeneste efter færdiggørelse. Behold de fire mad.",
+      "scenario": {
+        "category": "negative",
+        "given": "En tom borgreserve med fire mad. Ændr forsøget. Reserven er fuld før ordren.",
+        "when": "Brug Borgtjeneste efter færdiggørelse.",
+        "then": "Behold de fire mad."
+      }
+    },
+    "scenario.project-k3.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En tom borgreserve med fire mad. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for K3. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "En tom borgreserve med fire mad. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for K3.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-t3": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "T3 · Købstadsbrev",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/252"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/253"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/254"}}
+      ],
+      "description": "Knyt én ledig stemme til en skattegaranti på højst 1 i den pågældende ejede købstad. Udløber ved tab af byen eller første forhøjelse over 1.",
+      "behavior": "Knyt én ledig stemme til en skattegaranti på højst 1 i den pågældende ejede købstad. Udløber ved tab af byen eller første forhøjelse over 1.",
+      "contract": {
+        "input": {"owned":{"type":"boolean"},"rate":{"type":"integer","minimum":0},"free":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"supports":{"type":"boolean"}},"required":["supports"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet T3. Anlæg ved forskning er købstad."
+        ],
+        "postconditions": ["Knyt én ledig stemme til en skattegaranti på højst 1 i den pågældende ejede købstad. Udløber ved tab af byen eller første forhøjelse over 1."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Høj skat indføres.","scenarios":["scenario.project-t3.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-t3.1","project-t3.2","project-t3.3"]}}
+    },
+    "rule.project-t3": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Knyt én ledig stemme til en skattegaranti på højst 1 i den pågældende ejede købstad. Udløber ved tab af byen eller første forhøjelse over 1.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/252"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/253"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/254"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Knyt én ledig stemme til en skattegaranti på højst 1 i den pågældende ejede købstad. Udløber ved tab af byen eller første forhøjelse over 1.",
+        "blocking": true,
+        "verification": ["test_project_t3"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_t3": {
+            "kind": "test",
+            "claims": {"action.project-t3":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet T3. Anlæg ved forskning er købstad."
+            ],
+            "outside": ["Enkeltprøven dækker t3 · købstadsbrev. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-t3.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En egen købstad har ledigt mandat og normal skat. Brug Købstadsbrev efter færdiggørelse. Garantien kan sikre byens støtte.",
+      "scenario": {
+        "category": "normal",
+        "given": "En egen købstad har ledigt mandat og normal skat.",
+        "when": "Brug Købstadsbrev efter færdiggørelse.",
+        "then": "Garantien kan sikre byens støtte."
+      }
+    },
+    "scenario.project-t3.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En egen købstad har ledigt mandat og normal skat. Ændr forsøget. Høj skat indføres. Brug Købstadsbrev efter færdiggørelse. Byens særlige støtte falder.",
+      "scenario": {
+        "category": "negative",
+        "given": "En egen købstad har ledigt mandat og normal skat. Ændr forsøget. Høj skat indføres.",
+        "when": "Brug Købstadsbrev efter færdiggørelse.",
+        "then": "Byens særlige støtte falder."
+      }
+    },
+    "scenario.project-t3.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En egen købstad har ledigt mandat og normal skat. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for T3. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "En egen købstad har ledigt mandat og normal skat. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for T3.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-s3": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "S3 · Konvoj",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/255"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/256"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/257"}}
+      ],
+      "description": "Knyt ét krigsskib til én til tre færger med samme vej. Brug den langsomstes fart. Tab af eskorte ophæver gruppen og giver ingen skjoldvirkning.",
+      "behavior": "Knyt ét krigsskib til én til tre færger med samme vej. Brug den langsomstes fart. Tab af eskorte ophæver gruppen og giver ingen skjoldvirkning.",
+      "contract": {
+        "input": {"ships":{"type":"integer","minimum":0},"speeds":{"type":"array","items":{"type":"integer","minimum":0}},"sameRoute":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"valid":{"type":"boolean"},"speed":{"type":"integer","minimum":0}},"required":["valid","speed"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet S3. Anlæg ved forskning er havn."
+        ],
+        "postconditions": ["Knyt ét krigsskib til én til tre færger med samme vej. Brug den langsomstes fart. Tab af eskorte ophæver gruppen og giver ingen skjoldvirkning."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Fire færger ønsker samme eskorte.","scenarios":["scenario.project-s3.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-s3.1","project-s3.2","project-s3.3"]}}
+    },
+    "rule.project-s3": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Knyt ét krigsskib til én til tre færger med samme vej. Brug den langsomstes fart. Tab af eskorte ophæver gruppen og giver ingen skjoldvirkning.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/255"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/256"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/257"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Knyt ét krigsskib til én til tre færger med samme vej. Brug den langsomstes fart. Tab af eskorte ophæver gruppen og giver ingen skjoldvirkning.",
+        "blocking": true,
+        "verification": ["test_project_s3"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_s3": {
+            "kind": "test",
+            "claims": {"action.project-s3":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet S3. Anlæg ved forskning er havn."
+            ],
+            "outside": ["Enkeltprøven dækker s3 · konvoj. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-s3.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To færger med fart to og eskorte med fart tre. Brug Konvoj efter færdiggørelse. Godkend med fart to.",
+      "scenario": {"category":"normal","given":"To færger med fart to og eskorte med fart tre.","when":"Brug Konvoj efter færdiggørelse.","then":"Godkend med fart to."}
+    },
+    "scenario.project-s3.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To færger med fart to og eskorte med fart tre. Ændr forsøget. Fire færger ønsker samme eskorte. Brug Konvoj efter færdiggørelse. Afvis samlet.",
+      "scenario": {
+        "category": "negative",
+        "given": "To færger med fart to og eskorte med fart tre. Ændr forsøget. Fire færger ønsker samme eskorte.",
+        "when": "Brug Konvoj efter færdiggørelse.",
+        "then": "Afvis samlet."
+      }
+    },
+    "scenario.project-s3.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To færger med fart to og eskorte med fart tre. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for S3. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "To færger med fart to og eskorte med fart tre. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for S3.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-l3": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "L3 · Landmåling",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/258"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/259"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/260"}}
+      ],
+      "description": "Ved placering af borg vises egne gårde med en åben sammenhængende landvej på højst 24. Isveje markeres midlertidigt. Ingen automatisk levering.",
+      "behavior": "Ved placering af borg vises egne gårde med en åben sammenhængende landvej på højst 24. Isveje markeres midlertidigt. Ingen automatisk levering.",
+      "contract": {
+        "input": {"distance":{"type":"integer","minimum":0},"owned":{"type":"boolean"},"connected":{"type":"boolean"},"ice":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"display":{"type":"boolean"},"temporary":{"type":"boolean"}},"required":["display","temporary"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet L3. Anlæg ved forskning er langhus."
+        ],
+        "postconditions": ["Ved placering af borg vises egne gårde med en åben sammenhængende landvej på højst 24. Isveje markeres midlertidigt. Ingen automatisk levering."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Afstand 25.","scenarios":["scenario.project-l3.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-l3.1","project-l3.2","project-l3.3"]}}
+    },
+    "rule.project-l3": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ved placering af borg vises egne gårde med en åben sammenhængende landvej på højst 24. Isveje markeres midlertidigt. Ingen automatisk levering.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/258"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/259"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/260"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ved placering af borg vises egne gårde med en åben sammenhængende landvej på højst 24. Isveje markeres midlertidigt. Ingen automatisk levering.",
+        "blocking": true,
+        "verification": ["test_project_l3"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_l3": {
+            "kind": "test",
+            "claims": {"action.project-l3":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet L3. Anlæg ved forskning er langhus."
+            ],
+            "outside": ["Enkeltprøven dækker l3 · landmåling. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-l3.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En egen mark har sammenhængende landvej på 24. Brug Landmåling efter færdiggørelse. Vis den som mulig forsyning.",
+      "scenario": {
+        "category": "normal",
+        "given": "En egen mark har sammenhængende landvej på 24.",
+        "when": "Brug Landmåling efter færdiggørelse.",
+        "then": "Vis den som mulig forsyning."
+      }
+    },
+    "scenario.project-l3.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En egen mark har sammenhængende landvej på 24. Ændr forsøget. Afstand 25. Brug Landmåling efter færdiggørelse. Marken skjules i borgens visning.",
+      "scenario": {
+        "category": "negative",
+        "given": "En egen mark har sammenhængende landvej på 24. Ændr forsøget. Afstand 25.",
+        "when": "Brug Landmåling efter færdiggørelse.",
+        "then": "Marken skjules i borgens visning."
+      }
+    },
+    "scenario.project-l3.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En egen mark har sammenhængende landvej på 24. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for L3. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "En egen mark har sammenhængende landvej på 24. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for L3.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-k4": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "K4 · Kystbatteri",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/261"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/262"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/263"}}
+      ],
+      "description": "Tillad bygning af batteri på ét valgt udgående søstykke. Kan ikke dreje mod land. Nyt skudfelt kræver 10 sekunder uden skud.",
+      "behavior": "Tillad bygning af batteri på ét valgt udgående søstykke. Kan ikke dreje mod land. Nyt skudfelt kræver 10 sekunder uden skud.",
+      "contract": {
+        "input": {"atCoast":{"type":"boolean"},"sea":{"type":"boolean"},"turning":{"type":"integer","minimum":0}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"canFire":{"type":"boolean"}},"required":["canFire"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet K4. Anlæg ved forskning er havn."
+        ],
+        "postconditions": ["Tillad bygning af batteri på ét valgt udgående søstykke. Kan ikke dreje mod land. Nyt skudfelt kræver 10 sekunder uden skud."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Ni sekunder er gået af ny retning.","scenarios":["scenario.project-k4.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-k4.1","project-k4.2","project-k4.3"]}}
+    },
+    "rule.project-k4": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Tillad bygning af batteri på ét valgt udgående søstykke. Kan ikke dreje mod land. Nyt skudfelt kræver 10 sekunder uden skud.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/261"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/262"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/263"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Tillad bygning af batteri på ét valgt udgående søstykke. Kan ikke dreje mod land. Nyt skudfelt kræver 10 sekunder uden skud.",
+        "blocking": true,
+        "verification": ["test_project_k4"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_k4": {
+            "kind": "test",
+            "claims": {"action.project-k4":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet K4. Anlæg ved forskning er havn."
+            ],
+            "outside": ["Enkeltprøven dækker k4 · kystbatteri. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-k4.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et opført batteri peger mod lovlig søkant og er færdigt med at dreje. Brug Kystbatteri efter færdiggørelse. Tillad skud efter almindelige krav.",
+      "scenario": {
+        "category": "normal",
+        "given": "Et opført batteri peger mod lovlig søkant og er færdigt med at dreje.",
+        "when": "Brug Kystbatteri efter færdiggørelse.",
+        "then": "Tillad skud efter almindelige krav."
+      }
+    },
+    "scenario.project-k4.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et opført batteri peger mod lovlig søkant og er færdigt med at dreje. Ændr forsøget. Ni sekunder er gået af ny retning. Brug Kystbatteri efter færdiggørelse. Intet skud endnu.",
+      "scenario": {
+        "category": "negative",
+        "given": "Et opført batteri peger mod lovlig søkant og er færdigt med at dreje. Ændr forsøget. Ni sekunder er gået af ny retning.",
+        "when": "Brug Kystbatteri efter færdiggørelse.",
+        "then": "Intet skud endnu."
+      }
+    },
+    "scenario.project-k4.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et opført batteri peger mod lovlig søkant og er færdigt med at dreje. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for K4. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Et opført batteri peger mod lovlig søkant og er færdigt med at dreje. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for K4.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-t4": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "T4 · Håndfæstning",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/264"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/265"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/266"}}
+      ],
+      "description": "Ved indkaldelse til valg kan kandidaten binde sin skat i alle byer til højst den aktuelle sats i hver by. Ét ledigt adelsmandat kan love støtte under dette vilkår efter optællingen ved indkaldelse. Brud før valget fjerner det.",
+      "behavior": "Ved indkaldelse til valg kan kandidaten binde sin skat i alle byer til højst den aktuelle sats i hver by. Ét ledigt adelsmandat kan love støtte under dette vilkår efter optællingen ved indkaldelse. Brud før valget fjerner det.",
+      "contract": {
+        "input": {
+          "before": {"type":"integer","minimum":0},
+          "current": {"type":"integer","minimum":0},
+          "extraFree": {"type":"boolean"},
+          "initialSupport": {"type":"integer","minimum":0}
+        },
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"kept":{"type":"boolean"},"eligible":{"type":"boolean"}},"required":["kept","eligible"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet T4. Anlæg ved forskning er råd."
+        ],
+        "postconditions": [
+          "Ved indkaldelse til valg kan kandidaten binde sin skat i alle byer til højst den aktuelle sats i hver by. Ét ledigt adelsmandat kan love støtte under dette vilkår efter optællingen ved indkaldelse. Brud før valget fjerner det."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Kun to tilsagn før indkaldelse.","scenarios":["scenario.project-t4.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-t4.1","project-t4.2","project-t4.3"]}}
+    },
+    "rule.project-t4": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ved indkaldelse til valg kan kandidaten binde sin skat i alle byer til højst den aktuelle sats i hver by. Ét ledigt adelsmandat kan love støtte under dette vilkår efter optællingen ved indkaldelse. Brud før valget fjerner det.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/264"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/265"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/266"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ved indkaldelse til valg kan kandidaten binde sin skat i alle byer til højst den aktuelle sats i hver by. Ét ledigt adelsmandat kan love støtte under dette vilkår efter optællingen ved indkaldelse. Brud før valget fjerner det.",
+        "blocking": true,
+        "verification": ["test_project_t4"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_t4": {
+            "kind": "test",
+            "claims": {"action.project-t4":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet T4. Anlæg ved forskning er råd."
+            ],
+            "outside": ["Enkeltprøven dækker t4 · håndfæstning. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-t4.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre tilsagn og ledigt mandat ved indkaldelse. Skat uændret. Brug Håndfæstning efter færdiggørelse. Et ekstra mandat kan tilknyttes.",
+      "scenario": {
+        "category": "normal",
+        "given": "Tre tilsagn og ledigt mandat ved indkaldelse. Skat uændret.",
+        "when": "Brug Håndfæstning efter færdiggørelse.",
+        "then": "Et ekstra mandat kan tilknyttes."
+      }
+    },
+    "scenario.project-t4.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre tilsagn og ledigt mandat ved indkaldelse. Skat uændret. Ændr forsøget. Kun to tilsagn før indkaldelse. Brug Håndfæstning efter færdiggørelse. Intet ekstra mandat eller valg.",
+      "scenario": {
+        "category": "negative",
+        "given": "Tre tilsagn og ledigt mandat ved indkaldelse. Skat uændret. Ændr forsøget. Kun to tilsagn før indkaldelse.",
+        "when": "Brug Håndfæstning efter færdiggørelse.",
+        "then": "Intet ekstra mandat eller valg."
+      }
+    },
+    "scenario.project-t4.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre tilsagn og ledigt mandat ved indkaldelse. Skat uændret. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for T4. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Tre tilsagn og ledigt mandat ved indkaldelse. Skat uændret. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for T4.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-s4": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "S4 · Toldbod",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/267"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/268"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/269"}}
+      ],
+      "description": "Helsingørs ejer kan registrere én navngiven fritaget partner ad gangen. Frivillig opkrævning kræver en synlig bryd-ordre. Ophør bryder det tilsvarende løfte før valg.",
+      "behavior": "Helsingørs ejer kan registrere én navngiven fritaget partner ad gangen. Frivillig opkrævning kræver en synlig bryd-ordre. Ophør bryder det tilsvarende løfte før valg.",
+      "contract": {
+        "input": {"owned":{"type":"boolean"},"partner":{"type":"integer","minimum":0},"passing":{"type":"integer","minimum":0},"revoked":{"type":"boolean"}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"exempt":{"type":"boolean"}},"required":["exempt"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet S4. Anlæg ved forskning er havn."
+        ],
+        "postconditions": [
+          "Helsingørs ejer kan registrere én navngiven fritaget partner ad gangen. Frivillig opkrævning kræver en synlig bryd-ordre. Ophør bryder det tilsvarende løfte før valg."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Partner 8 passerer på en anden rejse.","scenarios":["scenario.project-s4.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-s4.1","project-s4.2","project-s4.3"]}}
+    },
+    "rule.project-s4": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Helsingørs ejer kan registrere én navngiven fritaget partner ad gangen. Frivillig opkrævning kræver en synlig bryd-ordre. Ophør bryder det tilsvarende løfte før valg.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/267"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/268"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/269"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Helsingørs ejer kan registrere én navngiven fritaget partner ad gangen. Frivillig opkrævning kræver en synlig bryd-ordre. Ophør bryder det tilsvarende løfte før valg.",
+        "blocking": true,
+        "verification": ["test_project_s4"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_s4": {
+            "kind": "test",
+            "claims": {"action.project-s4":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet S4. Anlæg ved forskning er havn."
+            ],
+            "outside": ["Enkeltprøven dækker s4 · toldbod. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-s4.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ejeren har fritaget partner 7. Partner 7 passerer. Brug Toldbod efter færdiggørelse. Ingen told, markér passagen.",
+      "scenario": {
+        "category": "normal",
+        "given": "Ejeren har fritaget partner 7. Partner 7 passerer.",
+        "when": "Brug Toldbod efter færdiggørelse.",
+        "then": "Ingen told, markér passagen."
+      }
+    },
+    "scenario.project-s4.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ejeren har fritaget partner 7. Partner 7 passerer. Ændr forsøget. Partner 8 passerer på en anden rejse. Brug Toldbod efter færdiggørelse. Ingen fritagelse til 8.",
+      "scenario": {
+        "category": "negative",
+        "given": "Ejeren har fritaget partner 7. Partner 7 passerer. Ændr forsøget. Partner 8 passerer på en anden rejse.",
+        "when": "Brug Toldbod efter færdiggørelse.",
+        "then": "Ingen fritagelse til 8."
+      }
+    },
+    "scenario.project-s4.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ejeren har fritaget partner 7. Partner 7 passerer. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for S4. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Ejeren har fritaget partner 7. Partner 7 passerer. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for S4.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "action.project-l4": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "L4 · Søopmåling",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/270"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/271"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/272"}}
+      ],
+      "description": "Et eget skib, som står stille ved en kendt kyst i 10 sekunder, kan som lods markere en alternativ åben søvej i 60 sekunder. Ruten følger eksisterende kanter og undgår det valgte toldsnit. Ved manglende alternativ gives afslag.",
+      "behavior": "Et eget skib, som står stille ved en kendt kyst i 10 sekunder, kan som lods markere en alternativ åben søvej i 60 sekunder. Ruten følger eksisterende kanter og undgår det valgte toldsnit. Ved manglende alternativ gives afslag.",
+      "contract": {
+        "input": {"stationary":{"type":"integer","minimum":0},"alternate":{"type":"boolean"},"markedAge":{"type":"integer","minimum":0}},
+        "context": {"completed":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"visible":{"type":"boolean"}},"required":["visible"]},
+        "errors": {},
+        "preconditions": [
+          "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+          "Virkning kræver afsluttet L4. Anlæg ved forskning er havn."
+        ],
+        "postconditions": [
+          "Et eget skib, som står stille ved en kendt kyst i 10 sekunder, kan som lods markere en alternativ åben søvej i 60 sekunder. Ruten følger eksisterende kanter og undgår det valgte toldsnit. Ved manglende alternativ gives afslag."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Ingen alternativ åben søvej.","scenarios":["scenario.project-l4.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":11,"origin":"regelbog","cases":["project-l4.1","project-l4.2","project-l4.3"]}}
+    },
+    "rule.project-l4": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Et eget skib, som står stille ved en kendt kyst i 10 sekunder, kan som lods markere en alternativ åben søvej i 60 sekunder. Ruten følger eksisterende kanter og undgår det valgte toldsnit. Ved manglende alternativ gives afslag.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/270"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/271"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/272"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Et eget skib, som står stille ved en kendt kyst i 10 sekunder, kan som lods markere en alternativ åben søvej i 60 sekunder. Ruten følger eksisterende kanter og undgår det valgte toldsnit. Ved manglende alternativ gives afslag.",
+        "blocking": true,
+        "verification": ["test_project_l4"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_project_l4": {
+            "kind": "test",
+            "claims": {"action.project-l4":[0]},
+            "assumptions": [
+              "Brug den valgte spillers aktive by, alder og forskningshistorik. En færdiggjort teknologi kan ikke bestilles igen.",
+              "Virkning kræver afsluttet L4. Anlæg ved forskning er havn."
+            ],
+            "outside": ["Enkeltprøven dækker l4 · søopmåling. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.project-l4.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Lodsen står stille ti sekunder og der findes en alternativ vej. Brug Søopmåling efter færdiggørelse. Vis vejen i 60 sekunder.",
+      "scenario": {
+        "category": "normal",
+        "given": "Lodsen står stille ti sekunder og der findes en alternativ vej.",
+        "when": "Brug Søopmåling efter færdiggørelse.",
+        "then": "Vis vejen i 60 sekunder."
+      }
+    },
+    "scenario.project-l4.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Lodsen står stille ti sekunder og der findes en alternativ vej. Ændr forsøget. Ingen alternativ åben søvej. Brug Søopmåling efter færdiggørelse. Afvis uden at opfinde en ny kant.",
+      "scenario": {
+        "category": "negative",
+        "given": "Lodsen står stille ti sekunder og der findes en alternativ vej. Ændr forsøget. Ingen alternativ åben søvej.",
+        "when": "Brug Søopmåling efter færdiggørelse.",
+        "then": "Afvis uden at opfinde en ny kant."
+      }
+    },
+    "scenario.project-l4.locked": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Lodsen står stille ti sekunder og der findes en alternativ vej. Projektet er endnu ikke færdigt. Anmod om den særlige virkning for L4. Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Lodsen står stille ti sekunder og der findes en alternativ vej. Projektet er endnu ikke færdigt.",
+        "when": "Anmod om den særlige virkning for L4.",
+        "then": "Blokér særvirkningen uden at ændre grundreglen eller trække en ny pris."
+      }
+    },
+    "entity.research": {
+      "kind": "entity",
+      "label": "Forskning pr. rige",
+      "description": "Forskning pr. rige. Beregn næste tilstand efter den angivne fase i kapitel 01.",
+      "fields": {
+        "owner": {"type":"integer","minimum":0},
+        "project": {"type":"string","min_length":1},
+        "scholar": {"type":"integer","minimum":0},
+        "site": {"type":"integer","minimum":0},
+        "elapsed": {"type":"integer","minimum":0},
+        "paid": {"type":"boolean"},
+        "bonusTaken": {"type":"boolean"},
+        "finished": {"type":"boolean"}
+      },
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Fire tidsaldre og seksten projekter"}
+        }
+      ],
+      "maturity": "specified"
+    }
+  },
+  "edges": [
+    {"id":"edge.action.age.member_of.community.ch11","from":"action.age","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.research.member_of.community.ch11","from":"action.research","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.progress.member_of.community.ch11","from":"action.progress","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.study.owned_by.component.game","from":"action.study","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.study.member_of.community.ch11","from":"action.study","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.study.depends_on.action.research","from":"action.study","relation":"depends_on","to":"action.research"},
+    {"id":"edge.action.study.depends_on.action.priority","from":"action.study","relation":"depends_on","to":"action.priority"},
+    {"id":"edge.rule.study.constrains.action.study","from":"rule.study","relation":"constrains","to":"action.study"},
+    {"id":"edge.scenario.study.normal.exercises.action.study","from":"scenario.study.normal","relation":"exercises","to":"action.study"},
+    {"id":"edge.scenario.study.normal.verifies.rule.study","from":"scenario.study.normal","relation":"verifies","to":"rule.study"},
+    {"id":"edge.scenario.study.control.exercises.action.study","from":"scenario.study.control","relation":"exercises","to":"action.study"},
+    {"id":"edge.scenario.study.control.verifies.rule.study","from":"scenario.study.control","relation":"verifies","to":"rule.study"},
+    {"id":"edge.scenario.study.simultaneous.exercises.action.study","from":"scenario.study.simultaneous","relation":"exercises","to":"action.study"},
+    {"id":"edge.scenario.study.simultaneous.verifies.rule.study","from":"scenario.study.simultaneous","relation":"verifies","to":"rule.study"},
+    {"id":"edge.action.breakthrough.owned_by.component.game","from":"action.breakthrough","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.breakthrough.member_of.community.ch11","from":"action.breakthrough","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.breakthrough.depends_on.action.delivery","from":"action.breakthrough","relation":"depends_on","to":"action.delivery"},
+    {"id":"edge.rule.breakthrough.constrains.action.breakthrough","from":"rule.breakthrough","relation":"constrains","to":"action.breakthrough"},
+    {
+      "id": "edge.scenario.breakthrough.normal.exercises.action.breakthrough",
+      "from": "scenario.breakthrough.normal",
+      "relation": "exercises",
+      "to": "action.breakthrough"
+    },
+    {
+      "id": "edge.scenario.breakthrough.normal.verifies.rule.breakthrough",
+      "from": "scenario.breakthrough.normal",
+      "relation": "verifies",
+      "to": "rule.breakthrough"
+    },
+    {
+      "id": "edge.scenario.breakthrough.control.exercises.action.breakthrough",
+      "from": "scenario.breakthrough.control",
+      "relation": "exercises",
+      "to": "action.breakthrough"
+    },
+    {
+      "id": "edge.scenario.breakthrough.control.verifies.rule.breakthrough",
+      "from": "scenario.breakthrough.control",
+      "relation": "verifies",
+      "to": "rule.breakthrough"
+    },
+    {
+      "id": "edge.scenario.breakthrough.simultaneous.exercises.action.breakthrough",
+      "from": "scenario.breakthrough.simultaneous",
+      "relation": "exercises",
+      "to": "action.breakthrough"
+    },
+    {
+      "id": "edge.scenario.breakthrough.simultaneous.verifies.rule.breakthrough",
+      "from": "scenario.breakthrough.simultaneous",
+      "relation": "verifies",
+      "to": "rule.breakthrough"
+    },
+    {"id":"edge.action.scholar.owned_by.component.game","from":"action.scholar","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.scholar.member_of.community.ch11","from":"action.scholar","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.scholar.depends_on.action.study","from":"action.scholar","relation":"depends_on","to":"action.study"},
+    {"id":"edge.action.scholar.depends_on.action.breakthrough","from":"action.scholar","relation":"depends_on","to":"action.breakthrough"},
+    {"id":"edge.rule.scholar.constrains.action.scholar","from":"rule.scholar","relation":"constrains","to":"action.scholar"},
+    {"id":"edge.scenario.scholar.normal.exercises.action.scholar","from":"scenario.scholar.normal","relation":"exercises","to":"action.scholar"},
+    {"id":"edge.scenario.scholar.normal.verifies.rule.scholar","from":"scenario.scholar.normal","relation":"verifies","to":"rule.scholar"},
+    {"id":"edge.scenario.scholar.control.exercises.action.scholar","from":"scenario.scholar.control","relation":"exercises","to":"action.scholar"},
+    {"id":"edge.scenario.scholar.control.verifies.rule.scholar","from":"scenario.scholar.control","relation":"verifies","to":"rule.scholar"},
+    {"id":"edge.action.advance.owned_by.component.game","from":"action.advance","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.advance.member_of.community.ch11","from":"action.advance","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.advance.depends_on.action.scholar","from":"action.advance","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.rule.advance.constrains.action.advance","from":"rule.advance","relation":"constrains","to":"action.advance"},
+    {"id":"edge.scenario.advance.normal.exercises.action.advance","from":"scenario.advance.normal","relation":"exercises","to":"action.advance"},
+    {"id":"edge.scenario.advance.normal.verifies.rule.advance","from":"scenario.advance.normal","relation":"verifies","to":"rule.advance"},
+    {"id":"edge.scenario.advance.control.exercises.action.advance","from":"scenario.advance.control","relation":"exercises","to":"action.advance"},
+    {"id":"edge.scenario.advance.control.verifies.rule.advance","from":"scenario.advance.control","relation":"verifies","to":"rule.advance"},
+    {"id":"edge.action.council.owned_by.component.game","from":"action.council","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.council.member_of.community.ch11","from":"action.council","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.council.depends_on.action.advance","from":"action.council","relation":"depends_on","to":"action.advance"},
+    {"id":"edge.action.council.depends_on.action.progress","from":"action.council","relation":"depends_on","to":"action.progress"},
+    {"id":"edge.action.council.depends_on.action.age","from":"action.council","relation":"depends_on","to":"action.age"},
+    {"id":"edge.rule.council.constrains.action.council","from":"rule.council","relation":"constrains","to":"action.council"},
+    {"id":"edge.scenario.council.normal.exercises.action.council","from":"scenario.council.normal","relation":"exercises","to":"action.council"},
+    {"id":"edge.scenario.council.normal.verifies.rule.council","from":"scenario.council.normal","relation":"verifies","to":"rule.council"},
+    {"id":"edge.scenario.council.control.exercises.action.council","from":"scenario.council.control","relation":"exercises","to":"action.council"},
+    {"id":"edge.scenario.council.control.verifies.rule.council","from":"scenario.council.control","relation":"verifies","to":"rule.council"},
+    {"id":"edge.action.project-k1.owned_by.component.world","from":"action.project-k1","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-k1.member_of.community.ch11","from":"action.project-k1","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-k1.depends_on.action.scholar","from":"action.project-k1","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-k1.depends_on.action.visibility","from":"action.project-k1","relation":"depends_on","to":"action.visibility"},
+    {"id":"edge.rule.project-k1.constrains.action.project-k1","from":"rule.project-k1","relation":"constrains","to":"action.project-k1"},
+    {"id":"edge.scenario.project-k1.normal.exercises.action.project-k1","from":"scenario.project-k1.normal","relation":"exercises","to":"action.project-k1"},
+    {"id":"edge.scenario.project-k1.normal.verifies.rule.project-k1","from":"scenario.project-k1.normal","relation":"verifies","to":"rule.project-k1"},
+    {
+      "id": "edge.scenario.project-k1.control.exercises.action.project-k1",
+      "from": "scenario.project-k1.control",
+      "relation": "exercises",
+      "to": "action.project-k1"
+    },
+    {"id":"edge.scenario.project-k1.control.verifies.rule.project-k1","from":"scenario.project-k1.control","relation":"verifies","to":"rule.project-k1"},
+    {"id":"edge.scenario.project-k1.locked.exercises.action.project-k1","from":"scenario.project-k1.locked","relation":"exercises","to":"action.project-k1"},
+    {"id":"edge.scenario.project-k1.locked.verifies.rule.project-k1","from":"scenario.project-k1.locked","relation":"verifies","to":"rule.project-k1"},
+    {"id":"edge.action.project-t1.owned_by.component.economy","from":"action.project-t1","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.project-t1.member_of.community.ch11","from":"action.project-t1","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-t1.depends_on.action.scholar","from":"action.project-t1","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-t1.depends_on.action.levy","from":"action.project-t1","relation":"depends_on","to":"action.levy"},
+    {"id":"edge.rule.project-t1.constrains.action.project-t1","from":"rule.project-t1","relation":"constrains","to":"action.project-t1"},
+    {"id":"edge.scenario.project-t1.normal.exercises.action.project-t1","from":"scenario.project-t1.normal","relation":"exercises","to":"action.project-t1"},
+    {"id":"edge.scenario.project-t1.normal.verifies.rule.project-t1","from":"scenario.project-t1.normal","relation":"verifies","to":"rule.project-t1"},
+    {
+      "id": "edge.scenario.project-t1.control.exercises.action.project-t1",
+      "from": "scenario.project-t1.control",
+      "relation": "exercises",
+      "to": "action.project-t1"
+    },
+    {"id":"edge.scenario.project-t1.control.verifies.rule.project-t1","from":"scenario.project-t1.control","relation":"verifies","to":"rule.project-t1"},
+    {"id":"edge.scenario.project-t1.locked.exercises.action.project-t1","from":"scenario.project-t1.locked","relation":"exercises","to":"action.project-t1"},
+    {"id":"edge.scenario.project-t1.locked.verifies.rule.project-t1","from":"scenario.project-t1.locked","relation":"verifies","to":"rule.project-t1"},
+    {"id":"edge.action.project-s1.owned_by.component.world","from":"action.project-s1","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-s1.member_of.community.ch11","from":"action.project-s1","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-s1.depends_on.action.scholar","from":"action.project-s1","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-s1.depends_on.action.voyage","from":"action.project-s1","relation":"depends_on","to":"action.voyage"},
+    {"id":"edge.rule.project-s1.constrains.action.project-s1","from":"rule.project-s1","relation":"constrains","to":"action.project-s1"},
+    {"id":"edge.scenario.project-s1.normal.exercises.action.project-s1","from":"scenario.project-s1.normal","relation":"exercises","to":"action.project-s1"},
+    {"id":"edge.scenario.project-s1.normal.verifies.rule.project-s1","from":"scenario.project-s1.normal","relation":"verifies","to":"rule.project-s1"},
+    {
+      "id": "edge.scenario.project-s1.control.exercises.action.project-s1",
+      "from": "scenario.project-s1.control",
+      "relation": "exercises",
+      "to": "action.project-s1"
+    },
+    {"id":"edge.scenario.project-s1.control.verifies.rule.project-s1","from":"scenario.project-s1.control","relation":"verifies","to":"rule.project-s1"},
+    {"id":"edge.scenario.project-s1.locked.exercises.action.project-s1","from":"scenario.project-s1.locked","relation":"exercises","to":"action.project-s1"},
+    {"id":"edge.scenario.project-s1.locked.verifies.rule.project-s1","from":"scenario.project-s1.locked","relation":"verifies","to":"rule.project-s1"},
+    {"id":"edge.action.project-l1.owned_by.component.world","from":"action.project-l1","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-l1.member_of.community.ch11","from":"action.project-l1","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-l1.depends_on.action.scholar","from":"action.project-l1","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-l1.depends_on.action.waypoint","from":"action.project-l1","relation":"depends_on","to":"action.waypoint"},
+    {"id":"edge.rule.project-l1.constrains.action.project-l1","from":"rule.project-l1","relation":"constrains","to":"action.project-l1"},
+    {"id":"edge.scenario.project-l1.normal.exercises.action.project-l1","from":"scenario.project-l1.normal","relation":"exercises","to":"action.project-l1"},
+    {"id":"edge.scenario.project-l1.normal.verifies.rule.project-l1","from":"scenario.project-l1.normal","relation":"verifies","to":"rule.project-l1"},
+    {
+      "id": "edge.scenario.project-l1.control.exercises.action.project-l1",
+      "from": "scenario.project-l1.control",
+      "relation": "exercises",
+      "to": "action.project-l1"
+    },
+    {"id":"edge.scenario.project-l1.control.verifies.rule.project-l1","from":"scenario.project-l1.control","relation":"verifies","to":"rule.project-l1"},
+    {"id":"edge.scenario.project-l1.locked.exercises.action.project-l1","from":"scenario.project-l1.locked","relation":"exercises","to":"action.project-l1"},
+    {"id":"edge.scenario.project-l1.locked.verifies.rule.project-l1","from":"scenario.project-l1.locked","relation":"verifies","to":"rule.project-l1"},
+    {"id":"edge.action.project-k2.owned_by.component.world","from":"action.project-k2","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-k2.member_of.community.ch11","from":"action.project-k2","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-k2.depends_on.action.scholar","from":"action.project-k2","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-k2.depends_on.action.waypoint","from":"action.project-k2","relation":"depends_on","to":"action.waypoint"},
+    {"id":"edge.rule.project-k2.constrains.action.project-k2","from":"rule.project-k2","relation":"constrains","to":"action.project-k2"},
+    {"id":"edge.scenario.project-k2.normal.exercises.action.project-k2","from":"scenario.project-k2.normal","relation":"exercises","to":"action.project-k2"},
+    {"id":"edge.scenario.project-k2.normal.verifies.rule.project-k2","from":"scenario.project-k2.normal","relation":"verifies","to":"rule.project-k2"},
+    {
+      "id": "edge.scenario.project-k2.control.exercises.action.project-k2",
+      "from": "scenario.project-k2.control",
+      "relation": "exercises",
+      "to": "action.project-k2"
+    },
+    {"id":"edge.scenario.project-k2.control.verifies.rule.project-k2","from":"scenario.project-k2.control","relation":"verifies","to":"rule.project-k2"},
+    {"id":"edge.scenario.project-k2.locked.exercises.action.project-k2","from":"scenario.project-k2.locked","relation":"exercises","to":"action.project-k2"},
+    {"id":"edge.scenario.project-k2.locked.verifies.rule.project-k2","from":"scenario.project-k2.locked","relation":"verifies","to":"rule.project-k2"},
+    {"id":"edge.action.project-t2.owned_by.component.game","from":"action.project-t2","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.project-t2.member_of.community.ch11","from":"action.project-t2","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-t2.depends_on.action.scholar","from":"action.project-t2","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-t2.depends_on.action.treaty","from":"action.project-t2","relation":"depends_on","to":"action.treaty"},
+    {"id":"edge.rule.project-t2.constrains.action.project-t2","from":"rule.project-t2","relation":"constrains","to":"action.project-t2"},
+    {"id":"edge.scenario.project-t2.normal.exercises.action.project-t2","from":"scenario.project-t2.normal","relation":"exercises","to":"action.project-t2"},
+    {"id":"edge.scenario.project-t2.normal.verifies.rule.project-t2","from":"scenario.project-t2.normal","relation":"verifies","to":"rule.project-t2"},
+    {
+      "id": "edge.scenario.project-t2.control.exercises.action.project-t2",
+      "from": "scenario.project-t2.control",
+      "relation": "exercises",
+      "to": "action.project-t2"
+    },
+    {"id":"edge.scenario.project-t2.control.verifies.rule.project-t2","from":"scenario.project-t2.control","relation":"verifies","to":"rule.project-t2"},
+    {"id":"edge.scenario.project-t2.locked.exercises.action.project-t2","from":"scenario.project-t2.locked","relation":"exercises","to":"action.project-t2"},
+    {"id":"edge.scenario.project-t2.locked.verifies.rule.project-t2","from":"scenario.project-t2.locked","relation":"verifies","to":"rule.project-t2"},
+    {"id":"edge.action.project-s2.owned_by.component.economy","from":"action.project-s2","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.project-s2.member_of.community.ch11","from":"action.project-s2","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-s2.depends_on.action.scholar","from":"action.project-s2","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-s2.depends_on.action.delivery","from":"action.project-s2","relation":"depends_on","to":"action.delivery"},
+    {"id":"edge.rule.project-s2.constrains.action.project-s2","from":"rule.project-s2","relation":"constrains","to":"action.project-s2"},
+    {"id":"edge.scenario.project-s2.normal.exercises.action.project-s2","from":"scenario.project-s2.normal","relation":"exercises","to":"action.project-s2"},
+    {"id":"edge.scenario.project-s2.normal.verifies.rule.project-s2","from":"scenario.project-s2.normal","relation":"verifies","to":"rule.project-s2"},
+    {
+      "id": "edge.scenario.project-s2.control.exercises.action.project-s2",
+      "from": "scenario.project-s2.control",
+      "relation": "exercises",
+      "to": "action.project-s2"
+    },
+    {"id":"edge.scenario.project-s2.control.verifies.rule.project-s2","from":"scenario.project-s2.control","relation":"verifies","to":"rule.project-s2"},
+    {"id":"edge.scenario.project-s2.locked.exercises.action.project-s2","from":"scenario.project-s2.locked","relation":"exercises","to":"action.project-s2"},
+    {"id":"edge.scenario.project-s2.locked.verifies.rule.project-s2","from":"scenario.project-s2.locked","relation":"verifies","to":"rule.project-s2"},
+    {"id":"edge.action.project-l2.owned_by.component.world","from":"action.project-l2","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-l2.member_of.community.ch11","from":"action.project-l2","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-l2.depends_on.action.scholar","from":"action.project-l2","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-l2.depends_on.action.sight","from":"action.project-l2","relation":"depends_on","to":"action.sight"},
+    {"id":"edge.rule.project-l2.constrains.action.project-l2","from":"rule.project-l2","relation":"constrains","to":"action.project-l2"},
+    {"id":"edge.scenario.project-l2.normal.exercises.action.project-l2","from":"scenario.project-l2.normal","relation":"exercises","to":"action.project-l2"},
+    {"id":"edge.scenario.project-l2.normal.verifies.rule.project-l2","from":"scenario.project-l2.normal","relation":"verifies","to":"rule.project-l2"},
+    {
+      "id": "edge.scenario.project-l2.control.exercises.action.project-l2",
+      "from": "scenario.project-l2.control",
+      "relation": "exercises",
+      "to": "action.project-l2"
+    },
+    {"id":"edge.scenario.project-l2.control.verifies.rule.project-l2","from":"scenario.project-l2.control","relation":"verifies","to":"rule.project-l2"},
+    {"id":"edge.scenario.project-l2.locked.exercises.action.project-l2","from":"scenario.project-l2.locked","relation":"exercises","to":"action.project-l2"},
+    {"id":"edge.scenario.project-l2.locked.verifies.rule.project-l2","from":"scenario.project-l2.locked","relation":"verifies","to":"rule.project-l2"},
+    {"id":"edge.action.project-k3.owned_by.component.economy","from":"action.project-k3","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.project-k3.member_of.community.ch11","from":"action.project-k3","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-k3.depends_on.action.scholar","from":"action.project-k3","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-k3.depends_on.action.supply","from":"action.project-k3","relation":"depends_on","to":"action.supply"},
+    {"id":"edge.rule.project-k3.constrains.action.project-k3","from":"rule.project-k3","relation":"constrains","to":"action.project-k3"},
+    {"id":"edge.scenario.project-k3.normal.exercises.action.project-k3","from":"scenario.project-k3.normal","relation":"exercises","to":"action.project-k3"},
+    {"id":"edge.scenario.project-k3.normal.verifies.rule.project-k3","from":"scenario.project-k3.normal","relation":"verifies","to":"rule.project-k3"},
+    {
+      "id": "edge.scenario.project-k3.control.exercises.action.project-k3",
+      "from": "scenario.project-k3.control",
+      "relation": "exercises",
+      "to": "action.project-k3"
+    },
+    {"id":"edge.scenario.project-k3.control.verifies.rule.project-k3","from":"scenario.project-k3.control","relation":"verifies","to":"rule.project-k3"},
+    {"id":"edge.scenario.project-k3.locked.exercises.action.project-k3","from":"scenario.project-k3.locked","relation":"exercises","to":"action.project-k3"},
+    {"id":"edge.scenario.project-k3.locked.verifies.rule.project-k3","from":"scenario.project-k3.locked","relation":"verifies","to":"rule.project-k3"},
+    {"id":"edge.action.project-t3.owned_by.component.game","from":"action.project-t3","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.project-t3.member_of.community.ch11","from":"action.project-t3","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-t3.depends_on.action.scholar","from":"action.project-t3","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-t3.depends_on.action.mandate","from":"action.project-t3","relation":"depends_on","to":"action.mandate"},
+    {"id":"edge.rule.project-t3.constrains.action.project-t3","from":"rule.project-t3","relation":"constrains","to":"action.project-t3"},
+    {"id":"edge.scenario.project-t3.normal.exercises.action.project-t3","from":"scenario.project-t3.normal","relation":"exercises","to":"action.project-t3"},
+    {"id":"edge.scenario.project-t3.normal.verifies.rule.project-t3","from":"scenario.project-t3.normal","relation":"verifies","to":"rule.project-t3"},
+    {
+      "id": "edge.scenario.project-t3.control.exercises.action.project-t3",
+      "from": "scenario.project-t3.control",
+      "relation": "exercises",
+      "to": "action.project-t3"
+    },
+    {"id":"edge.scenario.project-t3.control.verifies.rule.project-t3","from":"scenario.project-t3.control","relation":"verifies","to":"rule.project-t3"},
+    {"id":"edge.scenario.project-t3.locked.exercises.action.project-t3","from":"scenario.project-t3.locked","relation":"exercises","to":"action.project-t3"},
+    {"id":"edge.scenario.project-t3.locked.verifies.rule.project-t3","from":"scenario.project-t3.locked","relation":"verifies","to":"rule.project-t3"},
+    {"id":"edge.action.project-s3.owned_by.component.world","from":"action.project-s3","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-s3.member_of.community.ch11","from":"action.project-s3","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-s3.depends_on.action.scholar","from":"action.project-s3","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-s3.depends_on.action.voyage","from":"action.project-s3","relation":"depends_on","to":"action.voyage"},
+    {"id":"edge.rule.project-s3.constrains.action.project-s3","from":"rule.project-s3","relation":"constrains","to":"action.project-s3"},
+    {"id":"edge.scenario.project-s3.normal.exercises.action.project-s3","from":"scenario.project-s3.normal","relation":"exercises","to":"action.project-s3"},
+    {"id":"edge.scenario.project-s3.normal.verifies.rule.project-s3","from":"scenario.project-s3.normal","relation":"verifies","to":"rule.project-s3"},
+    {
+      "id": "edge.scenario.project-s3.control.exercises.action.project-s3",
+      "from": "scenario.project-s3.control",
+      "relation": "exercises",
+      "to": "action.project-s3"
+    },
+    {"id":"edge.scenario.project-s3.control.verifies.rule.project-s3","from":"scenario.project-s3.control","relation":"verifies","to":"rule.project-s3"},
+    {"id":"edge.scenario.project-s3.locked.exercises.action.project-s3","from":"scenario.project-s3.locked","relation":"exercises","to":"action.project-s3"},
+    {"id":"edge.scenario.project-s3.locked.verifies.rule.project-s3","from":"scenario.project-s3.locked","relation":"verifies","to":"rule.project-s3"},
+    {"id":"edge.action.project-l3.owned_by.component.world","from":"action.project-l3","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-l3.member_of.community.ch11","from":"action.project-l3","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-l3.depends_on.action.scholar","from":"action.project-l3","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-l3.depends_on.action.map","from":"action.project-l3","relation":"depends_on","to":"action.map"},
+    {"id":"edge.rule.project-l3.constrains.action.project-l3","from":"rule.project-l3","relation":"constrains","to":"action.project-l3"},
+    {"id":"edge.scenario.project-l3.normal.exercises.action.project-l3","from":"scenario.project-l3.normal","relation":"exercises","to":"action.project-l3"},
+    {"id":"edge.scenario.project-l3.normal.verifies.rule.project-l3","from":"scenario.project-l3.normal","relation":"verifies","to":"rule.project-l3"},
+    {
+      "id": "edge.scenario.project-l3.control.exercises.action.project-l3",
+      "from": "scenario.project-l3.control",
+      "relation": "exercises",
+      "to": "action.project-l3"
+    },
+    {"id":"edge.scenario.project-l3.control.verifies.rule.project-l3","from":"scenario.project-l3.control","relation":"verifies","to":"rule.project-l3"},
+    {"id":"edge.scenario.project-l3.locked.exercises.action.project-l3","from":"scenario.project-l3.locked","relation":"exercises","to":"action.project-l3"},
+    {"id":"edge.scenario.project-l3.locked.verifies.rule.project-l3","from":"scenario.project-l3.locked","relation":"verifies","to":"rule.project-l3"},
+    {"id":"edge.action.project-k4.owned_by.component.world","from":"action.project-k4","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-k4.member_of.community.ch11","from":"action.project-k4","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-k4.depends_on.action.scholar","from":"action.project-k4","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-k4.depends_on.action.target","from":"action.project-k4","relation":"depends_on","to":"action.target"},
+    {"id":"edge.rule.project-k4.constrains.action.project-k4","from":"rule.project-k4","relation":"constrains","to":"action.project-k4"},
+    {"id":"edge.scenario.project-k4.normal.exercises.action.project-k4","from":"scenario.project-k4.normal","relation":"exercises","to":"action.project-k4"},
+    {"id":"edge.scenario.project-k4.normal.verifies.rule.project-k4","from":"scenario.project-k4.normal","relation":"verifies","to":"rule.project-k4"},
+    {
+      "id": "edge.scenario.project-k4.control.exercises.action.project-k4",
+      "from": "scenario.project-k4.control",
+      "relation": "exercises",
+      "to": "action.project-k4"
+    },
+    {"id":"edge.scenario.project-k4.control.verifies.rule.project-k4","from":"scenario.project-k4.control","relation":"verifies","to":"rule.project-k4"},
+    {"id":"edge.scenario.project-k4.locked.exercises.action.project-k4","from":"scenario.project-k4.locked","relation":"exercises","to":"action.project-k4"},
+    {"id":"edge.scenario.project-k4.locked.verifies.rule.project-k4","from":"scenario.project-k4.locked","relation":"verifies","to":"rule.project-k4"},
+    {"id":"edge.action.project-t4.owned_by.component.game","from":"action.project-t4","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.project-t4.member_of.community.ch11","from":"action.project-t4","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-t4.depends_on.action.scholar","from":"action.project-t4","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-t4.depends_on.action.mandate","from":"action.project-t4","relation":"depends_on","to":"action.mandate"},
+    {"id":"edge.rule.project-t4.constrains.action.project-t4","from":"rule.project-t4","relation":"constrains","to":"action.project-t4"},
+    {"id":"edge.scenario.project-t4.normal.exercises.action.project-t4","from":"scenario.project-t4.normal","relation":"exercises","to":"action.project-t4"},
+    {"id":"edge.scenario.project-t4.normal.verifies.rule.project-t4","from":"scenario.project-t4.normal","relation":"verifies","to":"rule.project-t4"},
+    {
+      "id": "edge.scenario.project-t4.control.exercises.action.project-t4",
+      "from": "scenario.project-t4.control",
+      "relation": "exercises",
+      "to": "action.project-t4"
+    },
+    {"id":"edge.scenario.project-t4.control.verifies.rule.project-t4","from":"scenario.project-t4.control","relation":"verifies","to":"rule.project-t4"},
+    {"id":"edge.scenario.project-t4.locked.exercises.action.project-t4","from":"scenario.project-t4.locked","relation":"exercises","to":"action.project-t4"},
+    {"id":"edge.scenario.project-t4.locked.verifies.rule.project-t4","from":"scenario.project-t4.locked","relation":"verifies","to":"rule.project-t4"},
+    {"id":"edge.action.project-s4.owned_by.component.economy","from":"action.project-s4","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.project-s4.member_of.community.ch11","from":"action.project-s4","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-s4.depends_on.action.scholar","from":"action.project-s4","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-s4.depends_on.action.toll","from":"action.project-s4","relation":"depends_on","to":"action.toll"},
+    {"id":"edge.rule.project-s4.constrains.action.project-s4","from":"rule.project-s4","relation":"constrains","to":"action.project-s4"},
+    {"id":"edge.scenario.project-s4.normal.exercises.action.project-s4","from":"scenario.project-s4.normal","relation":"exercises","to":"action.project-s4"},
+    {"id":"edge.scenario.project-s4.normal.verifies.rule.project-s4","from":"scenario.project-s4.normal","relation":"verifies","to":"rule.project-s4"},
+    {
+      "id": "edge.scenario.project-s4.control.exercises.action.project-s4",
+      "from": "scenario.project-s4.control",
+      "relation": "exercises",
+      "to": "action.project-s4"
+    },
+    {"id":"edge.scenario.project-s4.control.verifies.rule.project-s4","from":"scenario.project-s4.control","relation":"verifies","to":"rule.project-s4"},
+    {"id":"edge.scenario.project-s4.locked.exercises.action.project-s4","from":"scenario.project-s4.locked","relation":"exercises","to":"action.project-s4"},
+    {"id":"edge.scenario.project-s4.locked.verifies.rule.project-s4","from":"scenario.project-s4.locked","relation":"verifies","to":"rule.project-s4"},
+    {"id":"edge.action.project-l4.owned_by.component.world","from":"action.project-l4","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.project-l4.member_of.community.ch11","from":"action.project-l4","relation":"member_of","to":"community.ch11"},
+    {"id":"edge.action.project-l4.depends_on.action.scholar","from":"action.project-l4","relation":"depends_on","to":"action.scholar"},
+    {"id":"edge.action.project-l4.depends_on.action.waypoint","from":"action.project-l4","relation":"depends_on","to":"action.waypoint"},
+    {"id":"edge.rule.project-l4.constrains.action.project-l4","from":"rule.project-l4","relation":"constrains","to":"action.project-l4"},
+    {"id":"edge.scenario.project-l4.normal.exercises.action.project-l4","from":"scenario.project-l4.normal","relation":"exercises","to":"action.project-l4"},
+    {"id":"edge.scenario.project-l4.normal.verifies.rule.project-l4","from":"scenario.project-l4.normal","relation":"verifies","to":"rule.project-l4"},
+    {
+      "id": "edge.scenario.project-l4.control.exercises.action.project-l4",
+      "from": "scenario.project-l4.control",
+      "relation": "exercises",
+      "to": "action.project-l4"
+    },
+    {"id":"edge.scenario.project-l4.control.verifies.rule.project-l4","from":"scenario.project-l4.control","relation":"verifies","to":"rule.project-l4"},
+    {"id":"edge.scenario.project-l4.locked.exercises.action.project-l4","from":"scenario.project-l4.locked","relation":"exercises","to":"action.project-l4"},
+    {"id":"edge.scenario.project-l4.locked.verifies.rule.project-l4","from":"scenario.project-l4.locked","relation":"verifies","to":"rule.project-l4"},
+    {"id":"edge.action.progress.depends_on.action.advance","from":"action.progress","relation":"depends_on","to":"action.advance"},
+    {"id":"edge.entity.research.owned_by.component.game","from":"entity.research","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.study.reads.entity.research","from":"action.study","relation":"reads","to":"entity.research"},
+    {"id":"edge.action.breakthrough.reads.entity.research","from":"action.breakthrough","relation":"reads","to":"entity.research"},
+    {"id":"edge.action.scholar.reads.entity.research","from":"action.scholar","relation":"reads","to":"entity.research"},
+    {"id":"edge.action.advance.reads.entity.research","from":"action.advance","relation":"reads","to":"entity.research"},
+    {"id":"edge.action.council.reads.entity.research","from":"action.council","relation":"reads","to":"entity.research"}
+  ]
+}

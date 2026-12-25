@@ -1,0 +1,294 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "rule.bevy": {
+      "kind": "rule",
+      "maturity": "specified",
+      "label": "Rust og Bevy som fundament",
+      "description": "Kernen i Rust og Bevy ECS ejer spillets tid, byer, betalinger og resultater. Klienten viser den tilladte stilling og sender ordrer.",
+      "source_refs": [
+        {
+          "source": "source.motor",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Rust og Bevy i Danernes Tidsalder / Fundament"
+          }
+        },
+        {
+          "source": "source.motor",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Rust og Bevy i Danernes Tidsalder / Et kampsekund"
+          }
+        },
+        {
+          "source": "source.engine-choice",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Valg af Rust og Bevy / Mikkels beslutning"
+          }
+        }
+      ],
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "Rust og Bevy ECS skal kunne afvikle spillets kampsekunder uden vindue. Resultatet skal følge den samme faste rækkefølge med og uden grafik og ved genafspilning.",
+        "blocking": true,
+        "verification": [
+          "bevy_core"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "bevy_core": {
+            "kind": "test",
+            "claims": {
+              "action.tick": [
+                0
+              ],
+              "action.siege": [
+                0
+              ],
+              "action.settle": [
+                0
+              ],
+              "action.mission": [
+                0
+              ],
+              "action.replay": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Kontrollér Rust-kilde og låst Bevy-afhængighed. Kør den samme integrerede kerne med faste spil-id’er, regelrevision, starttilstand, ordretider og passage-id’er.",
+              "Brug en separat sammenligning af spiltilstand og alle 353 svar. Kontrollér både grafikfri og grafisk afvikling samt indlæsning."
+            ],
+            "outside": [
+              "Den særskilte prøve i pdd/bevy dækker kun ni handlinger og slutsekundet. Den godkender ikke den integrerede motor.",
+              "Billedhastighed, faktisk netværk, Rune, valg af udgivelsesplatform og balance afprøves separat."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.bevy.headless": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Samme Rust-kerne uden grafik",
+      "description": "Den integrerede simulation i Rust har en låst Bevy-afhængighed. Start uden vindue og grafikenhed. Afspil alle 353 eksempler uden facit i motoren. Bevy ECS afvikler de samme regler som klienten. Alle svar matcher revision og forventning. Et påkrævet vindue eller en særskilt testsimulation er en fejl.",
+      "source_refs": [
+        {
+          "source": "source.motor",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Rust og Bevy i Danernes Tidsalder / Fundament"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "architecture",
+        "given": "Den integrerede simulation i Rust har en låst Bevy-afhængighed.",
+        "when": "Start uden vindue og grafikenhed. Afspil alle 353 eksempler uden facit i motoren.",
+        "then": "Bevy ECS afvikler de samme regler som klienten. Alle svar matcher revision og forventning. Et påkrævet vindue eller en særskilt testsimulation er en fejl."
+      }
+    },
+    "scenario.bevy.order": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Helsingør skifter ejer inden told",
+      "description": "Ved sekund 599 har A to mod én, nedbrudt værn, 44 optjente sekunder og ét forsyningssekund. B ejer Helsingør. Afslut sekundet med en gyldig passage fra den neutrale købmand. Gentag med omvendt oprettelsesorden. A overtager før afregningen, modtager 2, købmanden har 4 tilbage, og A vinder i begge gennemløb. Sult pauser uret på 44. Lige styrke nulstiller det.",
+      "source_refs": [
+        {
+          "source": "source.motor",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Rust og Bevy i Danernes Tidsalder / Modprøver i Helsingør"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "normal",
+        "given": "Ved sekund 599 har A to mod én, nedbrudt værn, 44 optjente sekunder og ét forsyningssekund. B ejer Helsingør.",
+        "when": "Afslut sekundet med en gyldig passage fra den neutrale købmand. Gentag med omvendt oprettelsesorden.",
+        "then": "A overtager før afregningen, modtager 2, købmanden har 4 tilbage, og A vinder i begge gennemløb. Sult pauser uret på 44. Lige styrke nulstiller det."
+      }
+    },
+    "scenario.bevy.wrong-order": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Told til forkert ejer",
+      "description": "A erobrer Helsingør i samme sekund som en afgiftspligtig passage. Flyt toldafregningen foran byskiftet i en isoleret kopi. Kontrollen skal afvise afregningen til B, selv hvis A stadig vinder og beløbet er rigtigt.",
+      "source_refs": [
+        {
+          "source": "source.motor",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Rust og Bevy i Danernes Tidsalder / Modprøver i Helsingør"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "negative",
+        "given": "A erobrer Helsingør i samme sekund som en afgiftspligtig passage.",
+        "when": "Flyt toldafregningen foran byskiftet i en isoleret kopi.",
+        "then": "Kontrollen skal afvise afregningen til B, selv hvis A stadig vinder og beløbet er rigtigt."
+      }
+    },
+    "scenario.bevy.replay": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "label": "Afspilning uden ekstra opdateringer",
+      "description": "Samme udgangsstilling og tidsstemplede ordrer findes samt en gemt tilstand ved 599. Variér billedfrekvens, sæt solo på pause, genindlæs og gentag. Genlever passage-id i en separat afregningsprøve. Stillingen er ens pr. kampsekund. Ved pause forbliver uret i ro. Betaling sker højst én gang. En fremmed regelversion afvises.",
+      "source_refs": [
+        {
+          "source": "source.motor",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Rust og Bevy i Danernes Tidsalder / Genafspilning og grænser"
+          }
+        }
+      ],
+      "scenario": {
+        "category": "architecture",
+        "given": "Samme udgangsstilling og tidsstemplede ordrer findes samt en gemt tilstand ved 599.",
+        "when": "Variér billedfrekvens, sæt solo på pause, genindlæs og gentag. Genlever passage-id i en separat afregningsprøve.",
+        "then": "Stillingen er ens pr. kampsekund. Ved pause forbliver uret i ro. Betaling sker højst én gang. En fremmed regelversion afvises."
+      }
+    }
+  },
+  "edges": [
+    {
+      "id": "edge.rule.bevy.constrains.component.game",
+      "from": "rule.bevy",
+      "relation": "constrains",
+      "to": "component.game"
+    },
+    {
+      "id": "edge.rule.bevy.constrains.action.tick",
+      "from": "rule.bevy",
+      "relation": "constrains",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.rule.bevy.constrains.action.siege",
+      "from": "rule.bevy",
+      "relation": "constrains",
+      "to": "action.siege"
+    },
+    {
+      "id": "edge.rule.bevy.constrains.action.settle",
+      "from": "rule.bevy",
+      "relation": "constrains",
+      "to": "action.settle"
+    },
+    {
+      "id": "edge.rule.bevy.constrains.action.mission",
+      "from": "rule.bevy",
+      "relation": "constrains",
+      "to": "action.mission"
+    },
+    {
+      "id": "edge.rule.bevy.constrains.action.replay",
+      "from": "rule.bevy",
+      "relation": "constrains",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.scenario.bevy.headless.exercises.action.tick",
+      "from": "scenario.bevy.headless",
+      "relation": "exercises",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.scenario.bevy.headless.verifies.rule.bevy",
+      "from": "scenario.bevy.headless",
+      "relation": "verifies",
+      "to": "rule.bevy"
+    },
+    {
+      "id": "edge.scenario.bevy.order.exercises.action.tick",
+      "from": "scenario.bevy.order",
+      "relation": "exercises",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.scenario.bevy.order.exercises.action.siege",
+      "from": "scenario.bevy.order",
+      "relation": "exercises",
+      "to": "action.siege"
+    },
+    {
+      "id": "edge.scenario.bevy.order.exercises.action.settle",
+      "from": "scenario.bevy.order",
+      "relation": "exercises",
+      "to": "action.settle"
+    },
+    {
+      "id": "edge.scenario.bevy.order.exercises.action.mission",
+      "from": "scenario.bevy.order",
+      "relation": "exercises",
+      "to": "action.mission"
+    },
+    {
+      "id": "edge.scenario.bevy.order.verifies.rule.bevy",
+      "from": "scenario.bevy.order",
+      "relation": "verifies",
+      "to": "rule.bevy"
+    },
+    {
+      "id": "edge.scenario.bevy.wrong-order.exercises.action.siege",
+      "from": "scenario.bevy.wrong-order",
+      "relation": "exercises",
+      "to": "action.siege"
+    },
+    {
+      "id": "edge.scenario.bevy.wrong-order.exercises.action.settle",
+      "from": "scenario.bevy.wrong-order",
+      "relation": "exercises",
+      "to": "action.settle"
+    },
+    {
+      "id": "edge.scenario.bevy.wrong-order.exercises.action.mission",
+      "from": "scenario.bevy.wrong-order",
+      "relation": "exercises",
+      "to": "action.mission"
+    },
+    {
+      "id": "edge.scenario.bevy.wrong-order.verifies.rule.bevy",
+      "from": "scenario.bevy.wrong-order",
+      "relation": "verifies",
+      "to": "rule.bevy"
+    },
+    {
+      "id": "edge.scenario.bevy.replay.exercises.action.tick",
+      "from": "scenario.bevy.replay",
+      "relation": "exercises",
+      "to": "action.tick"
+    },
+    {
+      "id": "edge.scenario.bevy.replay.exercises.action.replay",
+      "from": "scenario.bevy.replay",
+      "relation": "exercises",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.scenario.bevy.replay.exercises.action.settle",
+      "from": "scenario.bevy.replay",
+      "relation": "exercises",
+      "to": "action.settle"
+    },
+    {
+      "id": "edge.scenario.bevy.replay.verifies.rule.bevy",
+      "from": "scenario.bevy.replay",
+      "relation": "verifies",
+      "to": "rule.bevy"
+    }
+  ]
+}

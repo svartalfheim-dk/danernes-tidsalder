@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:23a498c73b8b7c8b5741d1b5aca97b911e340ebf11f5e5e6c9b1a23c66b53419",
+  "claims": [
+    {
+      "id": "claim_c2a95ca58b354e23ae2560c396953868",
+      "statement": "Oplægget kombinerer styring i realtid, praktiske gennembrud, politiske tilsagn og en synlig mulighed for generobring på et dansk økort.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L1-L10",
+          "version": "repo-lines-v1:sha256:7015ebf16dbd61b5660ef8f02324fef19516df361bf0b32ecc4e6cf19badbeef:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3MDMzNDZjN2E3NTRiYmQ3M2YwN2M0N2VmNDVmMWRiMmE3YjA3MjBlOWJmZWVlZjkyZDg3YThmMTZjMTk3NjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmOTQ4MDhjYTc2OWU1NWY3NjVlYWVkN2JjYzk0ZTJhODMwZjI1ZWY2OWI5ZTYyN2Q2MWE0OGFjYTRlN2E5YzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_43848147b5ee471581ab45c8e4f502f0",
+      "statement": "Prøvekampen om Helsingør lader en fragt til en købstad konkurrere med soldater og mad om samme færge.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L11-L26",
+          "version": "repo-lines-v1:sha256:fe2d4faab15684f129f78455ce8f6642e28342ef0bc877faf47247d1ebd11a0e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzMDZiNjYyN2Y2MjM1YTc1NGMwZDRhMTFmMTQ3MTEzZmU3M2FhNWE5ZmU4ZjFiM2QyNGEyZDMyM2RmMGQ3NjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlYjY4ZTE4YzkyNWIwNmY5M2Q0YjZmZDI1OGNlZWI1NTM1NDE4NTVmYTI4OWI1OTVhZGVmY2Q3MzkzMzc2ZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiNTkwZmU3ZWEzNTk4Njk1ZmE2MzljNDRlNDI3OWI3NjFiODA3NmE3ZmMzYTU0MzFlNTE5NGQ2NGQ2OGI1ZDIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c5d459b5a974430686c4e94e599ab761",
+      "statement": "Fjorten designspørgsmål forbinder hver en konkret dansk mulighed med opslag fra alle tre spil.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L27-L51",
+          "version": "repo-lines-v1:sha256:082e509053f6f44f2620dcdb075023b4537c2806ea83ba160f5cf9440919e9f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiMDhlZWNlMDllNmYyNGI2YzUxNzg1NWQ0ZmY4MmU5NDU2OWNlZjcxMjQ5ZTg0ZGJiOThlMWQ0NWEyZmYwZTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyMDBlMTU0NjllMGQ3MWE3MDU5NmU2ZTNlMzExNzBlZDk3NWE3MDMzNGQ5NTViZGEyMGRjZDk2ODM1NTg1YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1NGQ0ODVmZTdjMDlmYjliNjQwMzkyZjE3MzRlMDU3YzdlODc5NzlkMzQyOWY3NzNmZmRhMTA4NTc0ZTNkM2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_43878c77d1e34698a878f6e0e621ea52",
+      "statement": "Oplægget bruger den lærdes tid som fremgang på et bestemt projekt, så viden ikke kræver en ekstra lagervare.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L52-L71",
+          "version": "repo-lines-v1:sha256:3947efd153f9d853ab08955f4df9e40bf22cfecb9698d2b08b8251e677da44d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4ZDVmYzY3M2ZkZDhjODExOTFjOTQyZmNmNTg3YmQ0YjkyMGVjNDI0M2I0NjllODg0YTNlMDk2NzUxMDRjZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1ZGNmMDIwMjY5NGFmNmQxZWI3MmY4MjNjMjgzOTMzZmQzZGIxYWNkMjI1M2JkODFkMzE2NjA4MGE0NjUyMzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyNzQ1ZDc5ODcwY2U3YmM2MWYxYmYyYmQ1YzY1MDU2MjdjYzRhNmQ4ZmEyMTM5Zjg0MDNlN2M3MzYxNmQzNzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5e873b12898d4ac38c2de28f613f98c7",
+      "statement": "De fire grene Krigskunst, Ting og lov, Søhandel og Lærdom rummer hver et projekt i hver af fire tidsaldre.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L72-L93",
+          "version": "repo-lines-v1:sha256:24e57f02f0b1308e1a952982c82d566403596969b71f0f9f46e134ece0ee15b4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4Y2E1N2UxYjdhOGIzYTBkNmYwZjZkYjM5ZDZmMzAyMTJmMjE1MWYzZWY3YWFkY2ExM2M2YjUyODAzNGI4MzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUwYTVmMzNlODNmMThmOGFlYWFhMzlmNTk1MDE1ZGE5ZWFhOTEwNWE0MGI0Y2EzOWFhYjQxYzRhZDQ0YzJkNjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhYzY1YjY5YzZjN2I1ZjYzNzRmMTEzZDFjYjIzOTFjNDFkNmZkZWEyNDJiOGFlNTZjZDkwODAwZmIxYjllNDcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cce925b28f3e40b681c1642ae379d555",
+      "statement": "I forslaget kræver erobring overtal på torvet og forsyning. Kontrol giver toldretten, mens en stemme kræver et selvstændigt tilsagn.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L94-L105",
+          "version": "repo-lines-v1:sha256:dddca307d689d235478fa70282c1395bc9e5ddeb8378bdd5d64cedc2980c11b3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5ZTU0YjI0ZmRjNzU3YjgzODUyNDg3OGU1YmZiNWNmYzM5YzljZDljNmNmYjNhYjk5MzAwYzUwYmQ5ODk0ZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxNWE4MTcwNmRhYjllODNlNjZmMGUwODU1ZTFmNDQwOGM1MTY5MTk5Y2Q3NzMyMGU1ZmUyMTc5YTcyMDcyNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFmZmU0NjRmOTk2ZjU5ZTZjN2E1NmE1ZjhhZDJkY2RlNTU5NTJlYTM4NGQ4MDFjMWE0MzRmMzI1MTQ4MDMwOWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_00655f247786420685c99abf3f4b7444",
+      "statement": "Kampen om kronen har tre foreslåede veje med offentligt varsel, mens Saml Danmark kræver alle udpegede byer.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L106-L119",
+          "version": "repo-lines-v1:sha256:c3ac79e90945fdb2b4925293f14b663f564bf05341c0470d11d370d7bf665557:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkYjRkNTg0OThmNWFmOTNkYzkxODk1MDM1OGViNzBmMmExNDkxMTQ0YTU3OTFjZDE3YWIwNjcxNDZhYjAwNmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5OTk2MWRkOTc2MzA3YTM1YmM1YWU5NTZkZmE0NTllMTg1M2IwYmQ2ODk0YzIxOTFhZDU4OGQzNjU4NDc0MTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEwYjczNGRjZDE0NWIzNzQ0ZGZjNjk0NTQ2MWJjNjRiNmMzNzQ0OTk1YzllYmEwYjdlNTQwY2NhNjU3MWQ0YTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_48b4bc8ba3814ac4aa37f5b5b82b340e",
+      "statement": "I den foreslåede første prøve afprøves en kort forsyningslinje ved Øresund, før hele Danmark og de fire herskere indføres.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L120-L135",
+          "version": "repo-lines-v1:sha256:c35d45a6b2e5964291c8c090c6d9df46c69d2307bd61e90ceeeed8d2d12c9ae7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3NDNhZDQwYjU5M2UxNjY0MjAzNGE4ZWE2Mjg1Y2Q1NWYyM2RjY2ViMDY3NTJjMWMxNWFlYWExZGJhZGJhYzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlOWE0M2MwYjlmY2ZkMzQ3NGMyMTE1OTc4ZGIwM2ZmNzgzMWM0YjBlYTAxZDViMDY4YzA4MmE0NmVkZWUzYWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2ZTBiNTgxOTVjM2Q2NTVkMjY4NzYyMWE3YTEyMGNkMjliNDE1MjBiMDViY2M1NDEzYjdjMTE4ODk2NTM3Y2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa253f27180c4dfe9442d3de9ce62271",
+      "statement": "Oplægget knytter 23 eksisterende handlingsskitser til hver sin prøve og modprøve, uafhængigt af om der er implementeret en spilregel.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L136-L165",
+          "version": "repo-lines-v1:sha256:978f49504489266a5b97e08918a052df0b02b9ac02c58bd9522387f42fc409b4:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxYzBiZGY3MmIwNGQ0YWZiODBiOGFjMWEyNzJkOThiMTQzNDQzYjNmNTRlZGNlY2M5MWYwNzBiMDFkZTJjMzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhOTczZGM5YTViOTQyMWI4Njg2Y2ViZjc1ZDg4MmQ1MmNiY2M2Yzc3ZDU3Yzc1MjJhN2Q4OWUyMDY4ZWE3NDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5OWI4Y2RmMTMzZTZjODg5N2EyY2U4NWU2NDk2ZTA3MGYyNjhkMjgzYzc4YTRkMzFlMDg4NDQzMzUyNGE4OTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_42218070a2444ce08adef9f1c1e92536",
+      "statement": "Syv yderligere prøver beskriver mulige fejl i de foreslåede regler, som de eksisterende handlinger ikke dækker alene.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L166-L180",
+          "version": "repo-lines-v1:sha256:cb497788123450c9571e8b4ed6c0bb0f40b01b4a7ba876bc3940e4720f5f67e0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5ZGQyMGFhNWMxY2M5NDhlMmQ4YjIyYWZlNDVlOWExMTk0NWRiN2FlYjZjYmRjZGNlN2QyY2QxZWNlZDUxODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkMGRiMGI3ZWU1ZjNiYmQ2YzhkZThmMmU4M2MyNTgwYjAyMzk2MDkwODJlMzJiYTRlZTlkMjlhNzM0YjVjNGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiMWFiYWY4MTk2NWZhMzczYmNiNjMyODUxNjU1YzBkYzk0YTZkYjIxNzk4MTU5ZWFiYWJhZDNhNDI0MDZkNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_54d779f2eda643fcbde1872623cd533c",
+      "statement": "Søkort kræver i eksemplet 60 sekunders arbejde, hvor den første vellykkede levering kan spare 15 sekunder én gang.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L65-L71",
+          "version": "repo-lines-v1:sha256:487271c30a75a69009ede2422fe728f79f7dcfbd5508c1f3f06dffbda09d9b0c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTg0MDg3ZjU3NzA0NzIyNDkwMDgwYTkxMWVmZDdiN2VmMTUwNzgwMTE0MTY2NjQzOTM1M2Y4ZDNiZTEyYmVlMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTI3NDVkNzk4NzBjZTdiYzYxZjFiZjJiZDVjNjUwNTYyN2NjNGE2ZDhmYTIxMzlmODQwM2U3YzczNjE2ZDM3NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e546bb7ec73641e9b1fc1dbd9f746054",
+      "statement": "Efter to forskellige projekter i den aktuelle tidsalder kræver et skift særskilt betaling og ventetid.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L81-L92",
+          "version": "repo-lines-v1:sha256:d1e58013e5b3e083ee88bfbbe4f16acc73b19d7948f402e6f9b769dc5193376d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MDdhYjE5NjNkY2Q0YTM2NWQ0MzIxMDE1YTEwYzgyYzdiOGU3NWIyZTMzY2Y5YjVlMGFlOWM4OWUxYjUxZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3ODEzMWE5OGM3ZTc3MzE0OWM4MDRlMTllMzhjYjUzZTExOGI1ZDAwYjdhNTc1ZmY3NWY3YmI2NmMzZjg5MWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiZTA1MGUxNzA4ODg5NTM4YzQ3ZjhhZGNlN2E1ZTkwZGQzZDUxNjhjMzA4YzU2YzExMjA0YmFmNTRiYTlmNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZlOGFjZGY1NDBlMzA1NmU5NTNkOTZmZWY1NzMzOTkyMDhmZjczOGE4ZmE2ZDAwYzY3NTY2YjNjNzg1NTg2ZmUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_545dd99994d34755917e1089ceded471",
+      "statement": "Under den foreslåede erobring pauser nedtællingen ved madmangel og starter forfra, hvis angriberen mister overtallet.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L96-L102",
+          "version": "repo-lines-v1:sha256:af39dd8f2e7f628b88142e600d2ef774f9da58496a2a63284fe8396279ccfb3c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ0MjZjYmFmOTc4OTIyMjI5MzEyMDY4MjEzZTg5ZmU3NmE1YmI1ZTJjZDY1NjZhNWRjNTAyODhkMDc5NjZlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDBlZjNlMjIyNjZkNTk4MmNjYWFmODcxMjI5YzExMTk2M2QwNTZmNGQzMTIyZTJmYmZkMzMyMGM2MTNiZWU5OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmU4YWNkZjU0MGUzMDU2ZTk1M2Q5NmZlZjU3MzM5OTIwOGZmNzM4YThmYTZkMDBjNjc1NjZiM2M3ODU1ODZmZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTk5OTYxZGQ5NzYzMDdhMzViYzVhZTk1NmRmYTQ1OWUxODUzYjBiZDY4OTRjMjE5MWFkNTg4ZDM2NTg0NzQxNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bc0d45fd8500417b94a1d578d45e3c8c",
+      "statement": "Et forslag til afprøvning bruger to korte kampe med byttede startpladser til at finde misforståelser om byskifte og modspil.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L128-L134",
+          "version": "repo-lines-v1:sha256:e697518d82e2a138f52876c1fb0b90e0260250e74a1cee583e8c143efaabc359:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGM1ZGRmODU3MjFmMGI1YWI0ZWJmMTJiOWVjZTljZTFlYjk4MTdiNDQ5NzQyOGIyYTQ5NzRhMmYzMjNlYzkzMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjVjYmY5Mzk1MzQ1YmMwYTJhNDU4MWQ2MTU3NGQ0ODg3YjAyOTYwMTg4ZTQ0ZjQ3NzBhMzkyNjM2MTA0Mzg2NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjI5OWI2ZDgwMjM5MDMxNTg0ZTU4MWNjODUxYmI2NmZiNzg1NDYxN2I0NWUwM2E2NDI2YmRmOWFmNDZlYmIzMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTZhODc5YjMxMDJhYzBhZTYxYmVlNzgwYmFjYjkzOGIzMDAyNGI5NzcyMGU2ZWEzMmU4ZjkyN2U1ZDNlYzdjMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bebdff45833c416caa538897a8b04f30",
+      "statement": "Oplæggets 23 handlinger er udbygget til 111 i spilleregler 1.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L59-L63",
+          "version": "repo-lines-v1:sha256:61a57131d1ab71d186b5a26ede26fd0b5c0beaf187049f8d111010a736225f1a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ZhNDk1YTI2NTA2OGMxZTU3YmFhOGNlYzJkZGJjMGI3NWEwOGVhODE5OWNmMTYxOTk2MjlmZTdjMmNhYTc1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODdjY2ZkNDc2ZGRkZTk5MjM5ZjUyYWM1YzI1ZmNlZWRiOTZjN2E4OWYzNDJlNmJkN2EyZTUxOWRlNzIyZTNlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmFhOWMxODc4OTk3NjhlNDZhMjE0MTA4MDY5Njc4YmEwZjE4MDQ1ZjVjMTBmMGY3MGYxNzg4YTYyMTliNmMzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://kilder/regelgrundlag.md#L9-L17",
+          "version": "repo-lines-v1:sha256:993cc531214e7f769f7eae307f03b1edf521bdb6568486fdba297eadbf998176:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQxZmYyZjgxYjBiMTk3OWIzNDI5NGE5ZjhjMTEzY2M3ZDFjYjRkNzcwZmI3ZTZlNGViOWFhZTcxYTAxZjZjYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTI0ODUwOGNjMTI2NzYzN2Y4YmQ5Mzc4YmU1OWU0NWZhMGZlNjgwNWY0NDQ3MjczYjQ5MTljM2U5YTIxZDM3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcyZjViYzcyZjA0ZDRlMGZkMTdjNDZjNDJkMDM5NDk4MWNmNTIyOGMxZjRmMjdiNThjYTE3ZjE4ZWQxOWEwYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_cda1265b837d4eb295f1293b0200209f",
+      "statement": "Regelversion 1 beskriver afgørelsen af overtal, forsyning og ejerskifte.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L192-L201",
+          "version": "repo-lines-v1:sha256:8eb13d62bbf948a57392e1d8b20737bd0b58ef1ceb7af1b201e6853cc19396bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyY2VmYWIzNGM1NmJiNmE4MGNmNTg4MDEwOTljZTEyMWVjYzAwMDgyZjMzN2IwMjUzNTI5ZWNlZWQ1ZGI3MmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4YWMyYzYzMGZiMjcyNTdmYzM0ODQ4YWJkZmU5ZTE3OGE1NjM5MTNiYTMzOGNjN2EwMTFkOTA3MWI3NjQ0MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlOTdjNzIxY2UzNzcxYWVjNjA0NThiNWQxMzlmMjkwNGJhYmRjNDVhMGVlNjYyY2ZiYzcxZjE4ZmMwMjZhM2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3ZDk1ZmIyZTUwMTY4Nzk0NmZhYzZlMDgyNmUxNjdmMThmMDljNzJkZGM0YjJhMzc0MWY5NGIyNWNhOWZmZGQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:52:43.783Z"
+  }
+}

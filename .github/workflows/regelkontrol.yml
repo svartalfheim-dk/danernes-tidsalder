@@ -1,0 +1,75 @@
+name: Kontrollér spilleregler
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  regler:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hent denne revision
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - name: Kontrollér regler, model, kontrolplaner og faste svar
+        run: |
+          python3 -m pdd.kontrol
+          python3 -m unittest discover -s tests -p test_regler.py -v
+          python3 -m unittest discover -s tests -p test_bevy.py -v
+      - name: Efterprøv Danernes Krønike og henvisninger til kilderne
+        run: |
+          python3 -m pdd.kontrol --kroenike
+          python3 -m pdd.kroenike
+          python3 -m unittest discover -s tests -p test_kroenike.py -v
+          python3 -m unittest discover -s tests -p test_historie.py -v
+      - name: Afprøv Helsingør i Rust og Bevy ECS uden grafik
+        run: python3 -m pdd.bevyproeve
+      - name: Kontrollér Art Bible, handlinger og grafikprøver
+        run: |
+          python3 -m pdd.grafik
+          python3 -m unittest discover -s tests -p test_grafik.py -v
+      - name: Byg Sydhavn og kontrollér grænsen mellem PDD og Bevy
+        run: |
+          cargo fmt --manifest-path spil/Cargo.toml --check
+          cargo build --manifest-path spil/Cargo.toml --locked
+          cargo clippy --manifest-path spil/Cargo.toml --locked --all-targets -- -D warnings
+          cargo test --manifest-path spil/Cargo.toml --locked
+          python3 -m unittest discover -s tests -p test_sydhavn.py -v
+          python3 -m pdd.sydhavn --pakke arbejde
+      - name: Spil Fra skov til skib i Bevy uden vindue
+        run: |
+          cargo fmt --manifest-path sydhavn/Cargo.toml --check
+          cargo clippy --manifest-path sydhavn/Cargo.toml --locked --all-targets -- -D warnings
+          cargo test --manifest-path sydhavn/Cargo.toml --locked
+      - name: Kontrollér den færdige spilfil på pc, tablet og smartphone i Chromium
+        run: |
+          rustup target add wasm32-unknown-unknown
+          cargo install wasm-bindgen-cli --version 0.2.130 --locked --root sydhavn/target/vaerktoej
+          python3 sydhavn/byg.py
+          npm install --prefix sydhavn/target/klienttest playwright-core@1.62.1
+          sydhavn/target/klienttest/node_modules/.bin/playwright-core install --with-deps chromium
+          NODE_PATH=sydhavn/target/klienttest/node_modules node sydhavn/tests/browser.cjs
+      - name: Spil Hold Helsingør i Rust og sammenlign hvert sekund med browseren
+        run: |
+          cargo fmt --manifest-path helsingoer/Cargo.toml --check
+          cargo clippy --locked --manifest-path helsingoer/Cargo.toml --all-targets -- -D warnings
+          cargo test --locked --manifest-path helsingoer/Cargo.toml
+          python3 helsingoer/byg.py
+          cargo run --locked --quiet --manifest-path helsingoer/Cargo.toml --example kampspor > helsingoer/target/spor.jsonl
+          SPOR=helsingoer/target/spor.jsonl NODE_PATH=sydhavn/target/klienttest/node_modules node helsingoer/tests/browser.cjs
+      - name: Saml Danmark fra én til atten byer
+        run: |
+          cargo fmt --manifest-path riget/Cargo.toml --check
+          cargo clippy --locked --all-targets --manifest-path riget/Cargo.toml -- -D warnings
+          cargo test --locked --manifest-path riget/Cargo.toml
+          python3 riget/byg.py
+          NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/browser.cjs
+      - name: Afgør begge kyster og Rivaliserende kongeriger, og genindlæs en kamp
+        run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/magt.cjs
+      - name: Gennemspil alle tre sejrsveje i Kampen om kronen
+        run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/krone.cjs
+      - name: Byg, forsvar, gem og tag østtorvet i Slaget ved vadet
+        run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/vad.cjs
+      - name: Før hæren til Fyn og prøv sejr, tilbagetog, tab og genoptagelse
+        run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/fyn.cjs
+      - name: Forsvar og generobr Kolding, og afgør Striden om Lillebælt
+        run: NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/rivaler.cjs

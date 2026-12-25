@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:15a2c72d26f5b79ec4a0e5ef4389864bce9e9e81455e1aa485644a0f930a4a08",
+  "claims": [
+    {
+      "id": "claim_f9a174ae12584322979a08c30ff1dd1c",
+      "statement": "Kortlægningen skelner mellem kampens regler, verdenskortets regler og strategier afledt af dem.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L1-L27",
+          "version": "repo-lines-v1:sha256:3b5e09935c1036582c4953814d3913a736bd469ef8fbd03f38b4992383532e1b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4ZDRiY2ZkZjY0NTBlNjYyODIxNjNlZTQ0MDk5ZTRjYmJlYzRlZWY4YmFmNjVlYmIyM2JkMzk2ZDliNDNkNjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdjNjhkMDQ2YTVmZmRiNzYyMjYzMmNmMzFhZmQ4Njc1YWZhOTI5MmFjNmNkYWVhNWQzNjU0ZmQ2M2JiMzQwOWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6439a9c90f104933b311494d4e4a0b90",
+      "statement": "Ordrekæder og grupper lader spilleren styre flere opgaver samtidig med økonomiens fortsatte vækst.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L28-L44",
+          "version": "repo-lines-v1:sha256:5c6a94e10c5209ac2efcd1014392fa977e7524e49bb6d812a6394283b10eccfd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxZTM3MzgyMmU1MmFkNTYwNzNlMTM4OGY0NzBkNjUyOTVjZDgyZmZkZDgzMGYzZjcxYjk2MjM0YTkzZjAwM2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI5ZjVlYTNiYmNkYTRmMjJhYzE4MTg4YTRjNDNhNzUwY2NiNmZiNTM2NTEwZDNkOWUyY2M5MzFkYjVmYTMxNzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhYWJmMDZkZThmMTEwM2MxYjE4NzU2YjY2MDY2YWIxNzI5MTg0NGNkZTkwMWZhYTI2YzM2ZGQ5YzNlMTViYTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_16ec797afd3e45d3b566f5800fcb7424",
+      "statement": "Udforsket land og aktuelt udsyn giver forskellige oplysninger om modstanderen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L45-L61",
+          "version": "repo-lines-v1:sha256:d91ab43772f54888a1f9ea98a8a3e77861af28453c4df90070103c439b39510a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxMGE5NDFhZmZjMjA3MzY4MzdhOTY2ZTQ3MDBjNTI1YTVjNzFlZDcyOGY2NDg1NzIyZTUwZWMzMTdmNDJmNTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI3Zjc5YzRkMmVkYjI0NzkyOTNjNzAxNDY2MjkwZTI1ZTQ5Y2EwNDdiYmY1MWVmYzlhZjhlZjM0NzllM2YwMjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3NTkwZTg2MWUwMmM4ZWM1ZDk4NTNjN2VmZjc0ZDVmNmEzZmE3MTU0MDgxMzNlM2FlMzI5MjRjY2YxYzczMDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3d9a9c745e034e949617444ca5b4180f",
+      "statement": "Føde, træ, metal, olie, rigdom og viden har forskellige kilder og anvendelser.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L62-L78",
+          "version": "repo-lines-v1:sha256:3f0120817dc154073d0996810fcd4fc28dff03d3d02b38ca61009278aec309cd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyNGRlNWE5ODEzOWY4NjFhYTRiNGY2NTc1ZTI1NDEzOTRjYTBlOGFlMTlkZWE0YmU4NGM1NTVhMjFiNjU5MTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkNjI4Njk0NGMzODljZjQ4N2Y4ZTZkOGEzY2FhZmMyOTg1OGQ4MjdiY2U5YjFmYzMwZDE2YjE3YTA1YTU5ZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzNTQ3OWZkMTllNWQ4YThmOTQ1NDJkMzU1MjA2OThiOTMxM2VjNWEwMjBhNmZkODRmZDY3NjU4NjRkYjlkNTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2c6fbfaed1d84406a8a498bdc094d650",
+      "statement": "Handelsloft og pladser ved arbejdssteder kan begrænse udbyttet af flere arbejdere.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L79-L95",
+          "version": "repo-lines-v1:sha256:a8fac67b0ef5d9e6f107f03065f06c094ddd644fd7e998b62d0f474e182e2f00:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5NDYzNTRhZTdlM2E4MjI1M2NjMjZlMjI5ZWU0NWVmZmU0YjE4ZTUwMWE0YzVlN2I5NjhmMGVmMTFhYzlmNTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUxNDk4M2Y0NGJhNmQ3NjdjOWYzNTk3ZDRkOTQzNTljYWUzMjgyOGIzYzQyZDdkMDdiOTE0Y2I2NWNjZTJjMWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4OWI0MGE0YTI0ZjM0M2JiOTE3ODI3NjZmMDlmYTMzMjg3YzhjZDg2NTVjMDU2MTEyN2Q1MDlkMDBkOTE0MTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c38f1af9cd884b4aba9bc5d82052a1d5",
+      "statement": "Markedet kan omveksle almindelige handelsvarer, mens viden skal skaffes på andre måder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L96-L112",
+          "version": "repo-lines-v1:sha256:b78c89a3238cb3b450548ecfa87fd421f44cf67c76b0de17bc1f07ba82e280a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlOTM0YWIxZGQxN2ZkOTExYzQ0Mzc4Njg4NjFjZmQxZDdkMDlmNGRlODRhNjc0YjIxNjk5MTc4MTFmYTg3ZTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljYWY1M2Q4NDI0YzNmY2RkYjAwNjMyYzg2MDY0ZTBlMTE4ZWQ0MzFmMTQwYjFjMmYxNzczMzkyMGU0NjYzOWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRhNjc1ODEyNmI0NmY5MmU4OWM1MTlhMjM5MjRhNDJhMTBjZDE3MjhlOWEzNjBlMzJjNDc2N2NmZDRmYjhiYmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3e87064f6d5544a4992febf7b1f1e70e",
+      "statement": "Byernes placering og forskning i samfund påvirker råderummet inden for de nationale grænser.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L113-L129",
+          "version": "repo-lines-v1:sha256:f3f56ed888d4979d506b787662db25e84ebcaa6f5d95bea234986be95efde0d7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyMzI4NDI2NDMxZWVkNjg0ZTBjMjA0NjEwZmU4YTYwNGNiYjM5YjdhN2NjNWM1MmI3ZjI2MzA4YzJjOGQ1ODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMzYjUyMGVhOTIwZDdiM2Y4Y2Q3NDBjMDM4NWRlZGQ4MTE0MWY5NTUyYjA0NmY4NzhmYjFiNzUwNzJlNzY5MDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxMTQ0ZDg0NjgyNWIxOGM4MmI4Y2I4YmFiMWZhOWFkMThhOGUyYTBhZTExMjc4NjJiZTA2YmYxMWQ1NTRkMTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fde743d2ae4b4f3f9166ca7b3ab329d6",
+      "statement": "Militær, samfund, handel og videnskab er særskilte valg, hvor adgang til aldersskift også afhænger af antallet af trin.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L130-L148",
+          "version": "repo-lines-v1:sha256:9130e3dadee340f1d38772dba53613dca2a4f1020131144bc2e60155d3725da1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNjQ5YmJmOGRkZjJiZmIyOGQxN2FkNTJlZmMyZjU3M2EzYzliMDgxYzhkNTVmYmQwNmIxNDI0OGU5ZTg5ZDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI0NGNlNjA3ODE0MGVjODQ3ZDhiYTFlZWVjZDI5MWFhN2UxYmVhMTdiOTdiNWUxZmQyMzc2ZTQzODc5ZmQxNTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhYmMwZjY4NWVjYmMwMjJiOWQxNzhkN2M1ZGY2NzQ1OTU5M2VhYmYyNzNkYzI2YjVmODYyNWRmNzgxYmZhMjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0bd3d656fe074b589d87dc9b23dc2e0d",
+      "statement": "Flere produktionssteder giver mulighed for parallel uddannelse af enheder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L149-L165",
+          "version": "repo-lines-v1:sha256:de903881ff9338edfbddbc80615c8f15804450997f02dff4f2288edff1c9d384:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzMmYyMGE2YWJjNzNmNGY4YjlkMzJhZDBkNjI5MWIxOWVlNDFiN2YyNDFlMjI0NWU0Y2I3MzFmYmNhN2RiYjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0YTQxOTI2ODJlMjA3OGVlMzljNzkzMzMwZTE1NzVhMzQ1ZDQzNmRjZGJmNTg4ZDEyMzA4OWVkOTg1ZTQyYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM3NjY1NjI0MTlhMDdiYjYwMTllNDM5Y2NjZGE4ZGY3YjU4MzMxYjgwMGMwNTZhYmZkNmZmMTY3NDgyMmQwZTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1bee5fe9a3e8469e9d916385ffab6d67",
+      "statement": "Forsyning kan beskytte styrker mod tab på fjendtligt område og påvirke belejringens tempo.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L166-L184",
+          "version": "repo-lines-v1:sha256:2ebc49e3712633e8c4ff8e000ad71a03538d57c793097d61ae7c8ebc87602a92:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiNjMyNTg5MzFjN2MyNjRmYWMzMDQ3YzNhYjNiZTg5MTdjYmExZjc5ZWRjNGMyN2M5ZjhlZjA1YTMyMjVkODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxNjgwZWI4NThjYWFhYTQ2YWU4ZGIzZGQxYmNiMDlkN2IwMjJjZTQ2M2JlODMyMDdiMDU1YmIwYjZjYzMwY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5OGQzNjYxY2MwYTYzYjY2OGE4ZmRiMzYwMTI4MmE5MzQ2ZTkyZDE4ZjI1YWJmMzAxNzk5ZjdkNjllMTRhZTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bb8c830c329c464fa8f4abbc57e123bc",
+      "statement": "Generaler og spioner har forskellige muligheder for bl.a. skjul, bedrag og indhentning af oplysninger.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L185-L201",
+          "version": "repo-lines-v1:sha256:65566bc98b632b0c1cc6bb00542e12a44cb0c8298d96b5d5199ebadd4a78671a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzZGFkMDEwMjIyYTlhMzAzNmQ5ZWQ0ZWUxNDIzMjhmMTg4OGFkY2JhYWMxMjdiNjJmYjU5NTJhMjgzZWU0NDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE0YzE3YTkwZTUzNDkzNDAxOTllMTU1M2IyNDRkODc4NTYyMjZlNDJjMzNlZDZhZDU5YjA2MDQ5NDQyNjYzMTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZlOTFkYTc4NzIxZjgyYTZhZjAxZWFmMGY0MTU2ZThkMDk3NWMxZTA4OWQwY2E0Y2EzZjZjN2ZkYTJkMDU1ZTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b07c88bdc324c1a9413afae524447f9",
+      "statement": "En by kan indtages og efterfølgende generobres under indlemmelsen. Et hovedstadstab kan starte en separat frist.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L202-L218",
+          "version": "repo-lines-v1:sha256:562979fba936860a0e63f661ad2dfff05ef4305c29535c0e6f0e3a0a303ae022:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4NmQ3MDMzOWEzOWYxOTY5YzA1MTJlMDJlYzkwMDBhYjRhNzE1ZDNmN2I5ODQ3OWFmNDk3YTAwNzFiMWViODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjViNmE3OWFiMmFlMTE3YTkzN2ZkYTA3YmNmYmYxOTMxOWRiMTkwOTY1ZDA4M2RiNGY5ZWUzODcxNmYxMGZlNzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjZDM0NGIxYWE5OWI3M2VhODNhNmQxYzRmMmZlMDNiZjRjZWQ5OWQ2NGQ5ZmY3MDc1MDIxYzIzNmVmY2Q0MzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_918caaf257104338843b8457dc8110f9",
+      "statement": "Adgang til automatisk transport over havet forudsætter mere end en landstyrke ved kysten.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L219-L238",
+          "version": "repo-lines-v1:sha256:2fd57167ffa7e7df066e6857489c57a7e2c88f89d156453974b498d16979e8f4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhNDc2ZGFjZTFmNzBiMjAyZTdjMTZiMWExMzQ2ZTliNGQ1ODVmZjEyM2MxMTNjNjQ4YmNiZjUzOWE5ZjI1ODYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzZjRkZmZhNTE1NDQ0NzgwNWIwZmQxZDc2NzQ4YWUyMGFkNTM4YjRhYWFhZjYwNThjNzE0ODY3NjA4YTczYmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiNTQ2ZDNjMGVkMGMzMzE0NDk0MTkxYjA4MTIxODlhM2NmNDcyM2NlZjIyZjBhOTI2NTdjNjAyYjVmM2ZmODkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c3408421b5084a60950d00feebad7871",
+      "statement": "Spilopsætningen kan binde hold eller tillade at diplomatiske forhold ændrer sig undervejs.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L239-L255",
+          "version": "repo-lines-v1:sha256:2800a374aa784b1d9b42161665fd33b9c3a7a769ab5ffdb71a06205fe6a3fce9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwMzYwYjdjMDU3ZjFjZjgzYzg5OWZmMTRhNzYwMDFkMDlkYWYyYjFhNzVmN2QyNGZkYWEwM2RmNzEzZWQ1MGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhMTkyZThkYjkzOGM1YjFiNzU0MWE2MmJlMTRiYWRhZmI1MWZiYTY5N2Q4NzMyOTEyY2MyYThiMTg1MGQ1NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1YjYyZGZmM2RmZmE5ZGE4NWM3ZDEyMzIxODNhYmMyYzY5ZGNkZTk3M2ZiZmU2ODdiZjZkMjk0YjA4MzBmNDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b1590d954173440eb29a4295150b4aa8",
+      "statement": "En opsætnings regler afgør, om blandt andet territorium, indtægt, vidundere eller seneste alder kan afgøre kampen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L256-L276",
+          "version": "repo-lines-v1:sha256:9c2450ba1c168b3819b97d28652da84edd5271c9c04cd892aae94b5b65cffd47:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4MjgxNzA4MGNiZDJiOTdhYjU2YjQ5M2U1ZDI1M2U2MTUyYjAwZTc4ODM2NmU4ZmFlZmFiZDllZGZlMWE5MGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiNDQ0YWZjY2Q5ZDliZWI0ZmJiY2U4ZjM1OTc2YTA3ZmI3YmJjYTEyY2ZlMmFhZTI2YmU4MTMzMTU1MjMzNGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhZTMzMjE5NzBlMTlmZjU0MzcxZDJkM2ViODgxNGIxNjUyMWFlNWM5Yzk0YzM4M2I0NGIwNDllODUxMzFlMzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_918400ba901e4fe0a85ad5b95b645681",
+      "statement": "Conquer the World veksler mellem valg af angreb på et turbaseret verdenskort og kamp i realtid.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L277-L293",
+          "version": "repo-lines-v1:sha256:9a10a88ac0258ed07a710cdab1664fcc7a39df1eb1e22e68c7f910ecda528b22:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4NjA1OTdiZDNkMjM2NzU2MDhmODUwOGJhYjJmY2FiZWE1MmQ2YzE1YzQ2YzE0MjVjZWE3MmQyNzQxYWY1YWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRhNmExMmIxYTU2NTE1NDNjNWQ5NzcyZWVmMmVmNDVjYzQwMGMwOGFlMjQxNDFlYzQyN2NlNjZhMmUwYWU5ZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhYTJiNGMzZjZlZTIwMjQ1YzlhNGYyNGU1NWNiZmYxMDI1NzNhOTlkZjllZWI4ZWQ4ZGQ2NmNlODczYWVjNWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e9fe257dd2c045d68c8d5b8797f4cbb2",
+      "statement": "En reserve til generobring og afskæring af forsyninger er modspil, der kan afprøves i et dansk scenarie.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/rise-of-nations.md#L294-L308",
+          "version": "repo-lines-v1:sha256:721a28fe0a5c354df4cf9d624ab97bc87e4f8c5822980aca036a1d2b48ce8dde:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5MzVhMTk4NjAzZmVhZGE5NjAwNmJhNWFiOGI1M2U0NmIyZWVmMWMwYzliOTQzYjMyYThiMjI3YTYwNzA0NjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzODFlMzE0YzdkNTBjNzY1Mzc1NGNkYzM4ZTViODNlODNiMzQ5MGUxZDAzZDdlZTk4YmIyMDRmZTRjN2MyNjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2NTgxNTM4YzE5N2ZkOWFmNWJjMzUzNWFhNGRiY2E5ZWUwZjcxYWNlNzI0ZGYwMmNhOWQ5ZTYxZDlkNjI2MWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:03:53.315Z"
+  }
+}

@@ -1,0 +1,16 @@
+# Afledte filer med de samme oplysninger som GDD-modellen
+/gdd-graph.md
+/*.gddview
+.env
+.env.*
+/spil/target/
+/pdd/bevy/target/
+/.gdd/
+/sydhavn/target/
+/sydhavn/dist/
+
+/helsingoer/target/
+/helsingoer/dist/
+
+/riget/target/
+/riget/dist/

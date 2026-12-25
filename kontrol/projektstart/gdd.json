@@ -1,0 +1,327 @@
+{
+  "format": "gdd/0.3",
+  "project": {
+    "id": "project.danernes-tidsalder",
+    "title": "Danernes Tidsalder",
+    "goal": "Samle viden om Danernes Tidsalder og knytte aftalte spilregler til deres kilder og kontroller.",
+    "scope": "Første udgave omfatter vidensbasen og kontrollen af henvisninger. Spillerens første handling er et åbent spørgsmål."
+  },
+  "nodes": {
+    "component.knowledge": {
+      "kind": "component",
+      "label": "Projektviden",
+      "description": "Forbinder grafen med konkrete afsnit i OpenWiki.",
+      "maturity": "specified",
+      "interfaces": [
+        "action.check-reference"
+      ],
+      "boundary": {
+        "responsibility": "Gør det muligt at følge en grafhenvisning til et afsnit i vidensbasen.",
+        "rationale": "Henvisninger kan kontrolleres lokalt, før nogen spilregel er fastlagt.",
+        "excludes": [
+          "Faglig kildekritik og beslutninger om spillets indhold."
+        ]
+      },
+      "source_refs": [
+        {
+          "source": "source.decisions",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Projektets beslutninger / Arbejdsform"
+          }
+        },
+        {
+          "source": "source.notes",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Fra kilde til spilidé / En kildenote"
+          }
+        }
+      ]
+    },
+    "action.check-reference": {
+      "kind": "action",
+      "label": "Kontrollér en henvisning",
+      "description": "Undersøg, om grafens henvisning til projektnavnet rammer det angivne afsnit.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.decisions",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Projektets beslutninger / Projektnavn"
+          }
+        }
+      ],
+      "contract": {
+        "input": {
+          "heading_path": {
+            "type": "string",
+            "min_length": 1
+          }
+        },
+        "context": {
+          "markdown": {
+            "type": "string"
+          }
+        },
+        "output": {
+          "type": "boolean"
+        },
+        "errors": {},
+        "preconditions": [
+          "Siden kan læses, og hver fuld overskriftssti forekommer højst én gang."
+        ],
+        "postconditions": [
+          "Kontrollen godkender henvisningen præcis når den fulde overskriftssti findes på siden."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {
+            "relevant": false,
+            "rationale": "Opslaget bruger kun det allerede tilgængelige dokument.",
+            "scenarios": []
+          },
+          "idempotency": {
+            "relevant": false,
+            "rationale": "Gentagne opslag i samme tekst ændrer ingen data.",
+            "scenarios": []
+          },
+          "boundaries": {
+            "relevant": true,
+            "rationale": "En tilgængelig side kan mangle det pågældende afsnit.",
+            "scenarios": [
+              "scenario.missing-heading"
+            ]
+          },
+          "concurrency": {
+            "relevant": false,
+            "rationale": "Kontrollen læser én fast tekst ad gangen.",
+            "scenarios": []
+          },
+          "atomicity": {
+            "relevant": false,
+            "rationale": "Der skrives ikke til projektet ved opslag.",
+            "scenarios": []
+          }
+        },
+        "error_cases": {}
+      },
+      "behavior": "Læs hierarkiet af overskrifter i den givne tekst. Sammenlign den fulde sti med den ønskede sti. Returnér sand ved fund og falsk ved manglende afsnit."
+    },
+    "rule.reference": {
+      "kind": "rule",
+      "description": "En kildehenvisning i grafen skal kunne følges helt frem til det valgte afsnit.",
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En eksisterende fil alene er utilstrækkelig. Den valgte overskriftssti skal findes.",
+        "blocking": true,
+        "verification": [
+          "wiki_heading"
+        ]
+      },
+      "source_refs": [
+        {
+          "source": "source.method",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "GDD og PDD / Kontrol af en henvisning"
+          }
+        }
+      ],
+      "annotations": {
+        "gdd.pdd": {
+          "wiki_heading": {
+            "kind": "test",
+            "claims": {
+              "action.check-reference": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Den registrerede Markdown-side kan læses og har entydige overskriftsstier."
+            ],
+            "outside": [
+              "Kildens troværdighed, fortolkningen af afsnittet og spillets funktion."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.project-name": {
+      "kind": "scenario",
+      "description": "Afsnittet om projektnavnet kan findes.",
+      "scenario": {
+        "category": "normal",
+        "given": "Beslutningssiden indeholder afsnittet Projektnavn.",
+        "when": "Grafens henvisning til Projektets beslutninger / Projektnavn kontrolleres.",
+        "then": "Henvisningen godkendes og afsnittet viser Danernes Tidsalder."
+      }
+    },
+    "scenario.missing-heading": {
+      "kind": "scenario",
+      "description": "Filen findes, men grafen peger på en forkert overskrift.",
+      "scenario": {
+        "category": "negative",
+        "given": "En isoleret kopi har samme beslutningsside som projektet.",
+        "when": "Kun grafens henvisning ændres til et afsnit, der mangler.",
+        "then": "GDD markerer den ændrede henvisning som broken og afslutter kontrollen med kode 1."
+      }
+    },
+    "component.game": {
+      "kind": "component",
+      "label": "Spillet",
+      "description": "Spillets form og regler afventer den første beslutning om spillerens oplevelse.",
+      "maturity": "sketch",
+      "source_refs": [
+        {
+          "source": "source.decisions",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Projektets beslutninger / Første spillerhandling"
+          }
+        }
+      ]
+    },
+    "action.first-action": {
+      "kind": "action",
+      "label": "Første spillerhandling",
+      "description": "Afklar, hvad spilleren skal kunne gøre, og hvilken synlig konsekvens handlingen skal have.",
+      "maturity": "sketch",
+      "source_refs": [
+        {
+          "source": "source.decisions",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Projektets beslutninger / Første spillerhandling"
+          }
+        },
+        {
+          "source": "source.method",
+          "purpose": "provenance",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "GDD og PDD / Fra beslutning til regel"
+          }
+        }
+      ]
+    }
+  },
+  "edges": [
+    {
+      "id": "edge.knowledge",
+      "from": "action.check-reference",
+      "relation": "owned_by",
+      "to": "component.knowledge"
+    },
+    {
+      "id": "edge.reference",
+      "from": "rule.reference",
+      "relation": "constrains",
+      "to": "action.check-reference"
+    },
+    {
+      "id": "edge.project-name.exercise",
+      "from": "scenario.project-name",
+      "relation": "exercises",
+      "to": "action.check-reference"
+    },
+    {
+      "id": "edge.project-name.verify",
+      "from": "scenario.project-name",
+      "relation": "verifies",
+      "to": "rule.reference"
+    },
+    {
+      "id": "edge.missing-heading.exercise",
+      "from": "scenario.missing-heading",
+      "relation": "exercises",
+      "to": "action.check-reference"
+    },
+    {
+      "id": "edge.missing-heading.verify",
+      "from": "scenario.missing-heading",
+      "relation": "verifies",
+      "to": "rule.reference"
+    },
+    {
+      "id": "edge.game",
+      "from": "action.first-action",
+      "relation": "owned_by",
+      "to": "component.game"
+    }
+  ],
+  "sources": {
+    "source.brief": {
+      "role": "input",
+      "title": "Projektstart",
+      "uri": "kilder/projektstart.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {
+        "sha256": "71676cab08e954f97d1f13155526e71b617ccfaf4db6f0f00b0043aeaac298ad"
+      }
+    },
+    "source.start": {
+      "role": "knowledge",
+      "title": "Danernes Tidsalder",
+      "uri": "openwiki/quickstart.md",
+      "format": "text/markdown",
+      "normative": false
+    },
+    "source.decisions": {
+      "role": "knowledge",
+      "title": "Projektets beslutninger",
+      "uri": "openwiki/projekt/beslutninger.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [
+        {
+          "source": "source.brief",
+          "revision": {
+            "sha256": "71676cab08e954f97d1f13155526e71b617ccfaf4db6f0f00b0043aeaac298ad"
+          }
+        }
+      ]
+    },
+    "source.notes": {
+      "role": "knowledge",
+      "title": "Fra kilde til spilidé",
+      "uri": "openwiki/arbejdsgange/kilder.md",
+      "format": "text/markdown",
+      "normative": false
+    },
+    "source.method": {
+      "role": "knowledge",
+      "title": "GDD og PDD",
+      "uri": "openwiki/arbejdsgange/gdd-og-pdd.md",
+      "format": "text/markdown",
+      "normative": false
+    }
+  },
+  "questions": {
+    "question.first-action": {
+      "statement": "Hvad skal spilleren kunne gøre først i Danernes Tidsalder, og hvilken forskel skal spilleren kunne se bagefter?",
+      "targets": [
+        "action.first-action"
+      ],
+      "blocks": [
+        "implementation",
+        "acceptance"
+      ],
+      "status": "open"
+    }
+  },
+  "record_files": [
+    "records.json"
+  ]
+}

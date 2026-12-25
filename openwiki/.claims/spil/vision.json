@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:28981808597944523c17aa5ae8d5f4a78940a20d1b369e010d5c455077639fdb",
+  "claims": [
+    {
+      "id": "claim_6e6d57838e8e4f15949d0f0180867ee0",
+      "statement": "Projektets navn er Danernes Tidsalder. Oplægget hedder Danmarks Herredømme og skal indgå i sin helhed som grundlag for GDD med PDD.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L36-L38",
+          "version": "repo-lines-v1:sha256:4fa178aa9d98ade90facbb4d3e80b0316b84ccc4901b237ecb0f681f56e930dc:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDRlYzE5NGI2ZThjY2IwMTA3MDE1Njc1ZDY0ODlkNjQzYTJjMzY5NTBmMDJmOTVhN2U3NzQ1NGIzNjNmN2YzOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmIyZjEzZTI4ZjUxYTI0OTA4ODBhMTYxYjc4YjM2NWEyNGU1MmExZTE1NTE0OWMwYjQ5YmQ3MjE3MWIxZDUxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDE4MjAxZmZkMzkwNjM0YTc2N2UxZGFjNTY3MDI4MTY2ZTEwZThiM2FhYTM3ZDg0ZGQwYTRhNjI1NmM5OTJmMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWNlMjExOGRhZjUxMzUyZWU5Y2FjODBmNDhlZDg4Mjk5Mzk0YTFhM2FkNWZhMmU0ZWRlMTRjNmVlYzhjNmVmOSJ9"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L1-L7",
+          "version": "repo-lines-v1:sha256:c8f68e9057b66d25ac67d0dbaa1c6e7c1bd41df110a406aebc01935ebc92e518:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTc0MThkYTZlZGVlMjNiZjQyNmJlN2JlNTI1NzgzOGNkMWRkYzU3OTc5MDJiMTgyOGFkZjdlYTg0YmIwZGE0YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmM2NWI3OGY3NzMxYjZmOWQwZGI3ZWZlN2IzYzJiMTMxM2IzZDAyMDc5NTM0OTA1ZTZhOTY0MzQ1ZmQ2MDQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzg2YWEyOGJiMGFjZmU0NTFmNGM2YjdkZThmNzIzYWFlMDc2NDc4NGFkZTVlOTkzMmU3YzQ2MGQ5ZmFjMDBkZCJ9"
+        },
+        {
+          "resource": "repo://kilder/projektstart.md#L3-L13",
+          "version": "repo-lines-v1:sha256:32485516cb72447f2ae098043c1855aec95272ef532b946b0c5cfc3abe9facdb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5NjFkOGUwMjYzYzEyZjNiZGYwYzQ2NWNkNDkwMjNhNTljZDQ5MGU3NWRjZjdmYmExZjExYzJlODE0ODJiY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlY2UyMmI2MDk3ODRkYzE2YzJkNzI2ZTRjMzliNTA3ODY0N2Y4YmM1YzEwYzU3NmFlMWI4NDIwNWQ2NTM1YmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE0ZDRjZWY1OWMxNjMwNjQxMmMzMmUxN2Q1ZDFhN2E4Mzc1YzZlODVkYmE0MTMxZTlhMGU5ZDZlZDBmYzBkMmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_eac3f69a6ffa46c3ba31692aad844b7c",
+      "statement": "Kortet kombinerer de danske kyster og øer med tilpassede afstande og strategiske farvande.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L9-L20",
+          "version": "repo-lines-v1:sha256:b31239b111d2769ddfe9a2468ddbe04bef32d392b4edd3c7ccfef562c15a3549:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4Yzg5MDRiNTFjYjE2NzY1MDkzMjhlZTllZjdkNjVmN2JhYWM1M2ExODVlMDMyMzk1MWM3NmFiM2E2ZTA2MDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5NGQ4MDgyMjY0OTFkZGVjMTkzY2U5OTY2NzQ5YjM0OGIxZjk4NjRhODI1ZWZjMGEyZTUxNjY5ZDlkNTZmMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlNTIxOWEwYWNiNjM3NGJmZmNhZGNjOGFjM2M0NjIyMmQ2MTUyYTBiY2E0ZWU2MjM3ZTZlMjJhYjdlMGFiMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4MmY1MGJmNjRlMzE1MTExNDJjZTgxY2Q3NzZjMTUzYTMyNDk4YjNjZTllZWE5NDlhMTRmOGQ3YjdlZWFiNjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aba51aba636148ffb4b3e43bd4a76a0e",
+      "statement": "De ti personer kan mødes på tværs af århundreder. Startområder og særlige egenskaber er kreative valg.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L22-L40",
+          "version": "repo-lines-v1:sha256:da6fb465bc999a92b4106b716d5027d0b473dd549a631e4a9933db07da269e8e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhNjlkNDZmMGIwMzhhZDg5MjQ5ZDBiMTI4ZThjZDIyYzUwMTM3ODZjOWQyMGZiOTM3MjJmOWRjOGRlOTBjNjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3ODM3Y2QzZDg1MDI5ZDkzODI2NGFmNDFkMzY3MGIyN2VjYjQxZDJiZGExYjdhMTFmYjY2N2NkYTQyYzE1OTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyODE2MzU3YzIxMDI4OGQwZTRkMDExY2UwMGY1YzRhMzYxN2Y3NTY0MzQ4YjMwNzRhYmFmMTc2NWY4NGU2ZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4MTkzYzBjYzk1Y2JjYjc0NjlkNTkxYmE3MjE3ZTQxNjkwYjNjYTM1OWE1YTljN2Y4ZmEyN2U3YzdhN2RhMTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_091ef501d2284a59be3a667146c7f53a",
+      "statement": "Der foreslås fire tidsaldre og seks ressourcer, deriblandt sild og øl.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L42-L49",
+          "version": "repo-lines-v1:sha256:7502d4fd42e91c6de25564b9c57287c2dedd4eefacb351969e3dfa4a80662948:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2FkNWZmYzExMWJhNGUxZGFmMmJlZDUwMmYxZTZhMjhhZDhlMjhhZTgzMTk4YjVkMjhmZDhlZGVkYzI3MzYyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWVkYTM2NTA4ZDMxY2RlMDFmMjBlNDhjOTI0NDJhM2JjMDhiNmQ2NTYyMmZjODZmZDQyZmY4NGJjMTlkMmZkYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzNlYTJmZDY3YWQyMDg3ZGI5ZmU1NmNkYTg0NDU1MjExMDFlYmQ5ZmQ5MGFkMDRlMWIxMGI5MzZmZTFlMzNmYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjY5MGQwMDZkMjMzNmRiNmFhMTM5YTVjNjMzZjlkNzk1NTJjMGUzNTZkYzBhZGQ3MWUyNjIxZTkyMTVhODNlZCJ9"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L52-L63",
+          "version": "repo-lines-v1:sha256:c956fe3b4783437b64c426c9ca8d5d1aff17198794ed2350fa9969956b942646:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxYTVlZjMyYTUzMTFhOGZmMDk5OTE3OThiZWE4MGNlN2U5ZDQwNmYxYjE5ZTYwOWNmYmIxMzM5NzRhM2M4NTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiNzZhY2RiZjcwZWYwNDRiZTI5MDQ2MjUzNTQwYzkzNGE4YzMxOWUxNzdhZTRkYTVkYjhjYzQ2ZTZmYTViOTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzODI5MzE3OGZkYWJmY2FmODhhN2ZlMDdmOGJjNGM1YjRmOTA3MTZkMTc5ZGU5MDg2YWQzOWRhZDBmYjI4ZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBlNWQ4NDg4MjU4OTIwYWRmZTU5NmQzNmUyNDljYmViZTQ5MzU4ZThhYmE5ZWViYzc0YjRlM2UyMmQ4NmMyYTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fcc9b44797ef4b4380a7fcec8c777aab",
+      "statement": "De syv foreslåede mekanikker omfatter told, leding, vinter, togter, oprør, kongevalg og Dannebrog.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L66-L76",
+          "version": "repo-lines-v1:sha256:e75e5105e4d51bc4ab4be14c17dc5ba15d384359f37d69b708eef6b279f60e7f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1YjdjOTM3ZDM0NTRmODc0MTRiMWYyYWViYjAwN2ZhMDdhZDZjMGE1MTJkZjNiMTBlOTk2ZDAzNmRlOTNjOGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzYTQ4MTZhZjJlZjdlZDAzZmExNjhjM2E4ZTM2MzA5NjhjYjBjOTFlMWY2ZTU0Mjk3NTI2YzllMDc1ZGIxNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxNjEyMjJmYTkzN2UwNmRiMjEzNzc3NDFkMzMyMmE3ZDcwYWNiNTdhNjkzNzMxZDEwM2E0MWNmN2I4YzBiY2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJlNWJjMTZjYzRmOTUwYWFkMzU0ZTYxMDQ4MDM0NjBhNDkyMDc1M2Y4NDkwZTU0MWFhMTExMTNhMzQ4YTIzNTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c648808a35b0405fae7a32b7de3d59d5",
+      "statement": "Oplægget nævner otte vidundere og fem spilformer.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L78-L89",
+          "version": "repo-lines-v1:sha256:37ca690c6473dd32c6503842ebb69f8a0114441730626b509b318ce947ddef8f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczMTc2Y2VkZGExY2ZkNmIyMzNkMDkzNDkzMWMxMTM2NWNhODY0YzQ4ZDFhMjJlM2RlYTU1ZmU4ZGZiODRkM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlZjI4MGNiMjMxMTdiNDZjMDM2NDgxZWQyYjk5MDI0ZDAyY2QwY2E1MzI1ZDQ5NGMwYWY2OTc0ZWFhZmY5MDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcyZGNhMjQ0MTBjOWQ1NGNhYTBhYWM2MGQ0MjIwNTVhOTI2NzNhZWY0YTRmN2U0NTZiNmExYjczZmZmMDY1OWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3MzIwMDgzNzM0N2RlZjI4ZDAwYzczNjJmNmUyYzhkZTU1OGI0N2E1NTdiMDZjYjM2OGRkYTdlY2E1MGI3OTcifQ"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L91-L97",
+          "version": "repo-lines-v1:sha256:2e9303fdc5ab9d26f921fc38c217a2e29bbbcc15e015f6c3715901ab3e911938:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjY3YmNlYzQ1YmQzYTg1NDJmOWE5NzY3YzJjMGNlNjY4MmU0NjU1MTcwZDI3ZDgzZDZmMWViYzZhMDA5OGZhOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFmZTBiMGUyNzIyZGY5YjcwMzhkYTU5MjlmNDg5ZGFhMjEwOGI0ZTgxOTQwZWFlYWM3YWVlZDNjMjAxNjUzMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTRmZWI1YTNhYjYxZDUxY2FhNDdkMGUxYzg4NDkzY2RhYmY4OTMwM2U2NWNiYzdjNzhmMjc0ZTIyYWQ1ZDRhZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjYzNzNkYzYxODYyM2Y0ZDBlMzkyODg0ZTliYTExYTQxZmU1ZDM5NTI2YmYwOGI3M2I1MGM1YWQwOGVkYTFhNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_124a752cda7f41fa9d70efc7bb17919c",
+      "statement": "Blandt tre muligheder foretrækker oplægget at starte med en browserprototype med egen grafik, brugerflade og kode.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L99-L110",
+          "version": "repo-lines-v1:sha256:820835314d43737cfe5843b2c85884437706ce0050d0df633c372dfab7294d9f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyYjcwMDIyYWY4YzdiNzkzNzliZDg0MzZjMjJjYWNkMjc1YjBjOTQxODI0MzI5OTQwMjM1ZDBhYmZmODI4ZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxNTE2ODVhOWFjN2Y4OTgwMjVmMzU4YzMyYjIyYWMzOTkwN2Y3OWY1ODYxNTljM2QwZjQxZGE4ZmYxYjQ0NzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyM2U0ODhkZjI3YmIxZjQyYmJhNWE4Zjk1M2ZlZTY0Nzk4NTRjMGU5MWJiNmJlNTlkNDk2Y2I5Y2YwZGY0NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyMWFjZTU1Y2Q2YzVmZDQxZDllMGFkNTM3NWU3NzdhNjQwYzUwYTUwMzJmNDk5NjI3ODBiZGUxYWI3MmQyZGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6694e4bd27014dec852340f1549264de",
+      "statement": "Ni forslag til første version efterfølges af rådgiverens besked om Middelfart og brunsviger.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L112-L124",
+          "version": "repo-lines-v1:sha256:62db947fc6834252b3c15c79f7438d22e3c88d93d252ac0c8463fa6df4f23b33:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyZDE5NTI3YmY2NzRkNTU0Njc5ZjVhYmQ0MDEzMDBkZWZhMzIxYzE2ZWQ0MmJmNjJjZDY4MzNlZGFhMTQxYjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwNTUyMTEwN2M0ZGMxOTQ2ZDk5ZTNlMWRkZmJhYTU3MGIzYmE5OTU1NGFhYzBjY2M3MTBiYmNkMTI4ODcwMjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiMDQ5NjZiMzFhYTIyOTAzNjAwNjljMmE3ZTEzZTRiN2E1YWNjMjY2MTRiMTI5MmI0MTMzN2E2YjJjYjFlMDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2MjZmNWJhMDEwMWY3NGM0OWI4ZWM3YzZhNGZlMTYyYzhlNjFlZGY3NTM4MmIwMmY4YTVjMmE0YWQ2NWY1NTEifQ"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L126-L132",
+          "version": "repo-lines-v1:sha256:6edaab53ab51f212882b95d872d0fcc5a5c8b52f7ec3c82c8f160684319f9ca8:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzI3Nzc2YjNlNTc1ZWFlNmRiMGUzZjM2OWZjNjFhYjNiNzVlNTI4MWYwMDY0ODU3MWQzNWVkMzc5OGM2OTMyMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTAyNzYzN2ZjODM1MzA2NjY1YWExZjhiNTVlYzkwMjFlNGZhM2U5N2IyMmZjM2NjNTQ4YWQ4YjA4Zjc5NWI4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTMzYTcwYzQyYWE3NGM1ZDJiNjI5NWY5N2RkMWU4ZjExYjFlNzVhMzUyYmE1NDM1MjhkOTMxODNlZDZiMTFiYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_42ae25422cf24533ac30d086ebf48b80",
+      "statement": "Valget af Rust og Bevy er truffet efter de oprindelige forslag om TypeScript, Godot og 0 A.D.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L99-L112",
+          "version": "repo-lines-v1:sha256:4b2f8b1c8b7894a5d50c0ac7d4b160b9ebafd9962aa0e1c443991dcb6cbd36b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyYjcwMDIyYWY4YzdiNzkzNzliZDg0MzZjMjJjYWNkMjc1YjBjOTQxODI0MzI5OTQwMjM1ZDBhYmZmODI4ZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyZDE5NTI3YmY2NzRkNTU0Njc5ZjVhYmQ0MDEzMDBkZWZhMzIxYzE2ZWQ0MmJmNjJjZDY4MzNlZGFhMTQxYjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyM2U0ODhkZjI3YmIxZjQyYmJhNWE4Zjk1M2ZlZTY0Nzk4NTRjMGU5MWJiNmJlNTlkNDk2Y2I5Y2YwZGY0NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRhMWY3Nzg0NjA0M2UyNDkzZjc4Y2E5ZTNiNDk1NThiZDQ1ZDE0Y2IyMzgxYzJkZDE2MDVhNjc2NWY1OTMxYmQifQ"
+        },
+        {
+          "resource": "repo://kilder/teknologivalg.md#L3-L13",
+          "version": "repo-lines-v1:sha256:bb221ebb3f6800145471e6afb06063937c91cfcd2aa9aefd6d13b034bf5fabd2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjNjI2NDgwMTI5ZjNkZGNhMTMyM2I0NmUwZGQxMDQ3MzBmYmM1YzE2Nzg0OTJkZjFlNzQyNjQ1ZWZhNGYxZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlOGNjOGZiMjNmZDUyN2JmZjdmZTlkOGQ4MGVhYjJkN2FlYzFjZTIwZTNlNzYyMDE1ZDU4ZWZlOWE4NGJhYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3MGVmNDBkNGM1YWNkYTk0NmJhNjc3Zjk2Y2I5OTFjNTEwMDMxMjdjNzQ3NTIyNmRiNDNhMzc4ODQzZjg3YjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1YzNjMDUxYzcwMzM4NzcxMzY4NDlmYTc4OGYxZDAwYzVkNTRhMGNjZjU4ZGMzNGNhOTM3ZDMxOTY0OTc5ZTgifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T16:47:56.156Z"
+  }
+}

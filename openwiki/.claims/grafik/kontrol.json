@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:70c99b8a271e03bc7ad3f5241b54d543d16ac8b0fc9d6ca8d85ecaab99877e4c",
+  "claims": [
+    {
+      "id": "claim_98889daf293d48af952dd0a24cc77fae",
+      "statement": "Filkontrollen afviser forkerte motivpar, manglende handlinger, fejl i vareorden og ødelagte billedark.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/grafik.py#L108-L142",
+          "version": "repo-lines-v1:sha256:4ce484e7b34fbfeb68797087462e068be204f9a2c639867440b8a37f887eb984:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxN2M3M2I3MDNlYjNmODM3ZjhmYzI0MjZjNTdlZDUwMWU5NzQ0ZWZhNjU1NGE5ZjJjODUzNTc2ZTIxNTE4ZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1M2NkNDUwYmQ2MmU5NTYxZjk0YmNhOTVkZjdmZDg1NjBlMzI0NzU1OGQzNDk2OTUzMDQ3YjM5MTgyYzU4ZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwYWNlNzhkNjg4OTE5YzUzZDk0ZmVmMTExMjUwMWU2ZjU5YmMwNzE4N2QxNDlhZmFhNWI3NDY5ZWRjMWZmYWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5M2JkNjZlMmJiNzFmM2I4YTkyNDA2NGJiZjdiMDdjNTkwM2E3NzNmYTRmOGMzNTQ2MDYwMzg2NjcxZDNhNzMifQ"
+        },
+        {
+          "resource": "repo://tests/test_grafik.py#L44-L75",
+          "version": "repo-lines-v1:sha256:6d7c6c4353f89e93712d670b357180e0e75f3fdfaa3d932c5c9185f456e5f866:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmZDVjNDc5OTVjZDRjMDE3ZmNmNTlhZGFkZWYwZGI1ZWEwYmIxZGY0MTNhMDhhZjMwM2IyZWU0MWI1ZTYyMmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3M2U4MTNiZWExNzNmNzExNmQ5M2Q0MWE4M2QwMDBhMTIzM2Y1NjkyMTliYzk5ZWY1MzI1MTBkYTNjYzA4NDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMxMmM4MjBiNGUxMzYwODE2OTZkNGIzZTAyYjIwOGJhNDZiMzNlOTdhMzU2NWRiYTBjMWJhZWQ4ZWQyYWI1Y2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_07694f6f2f504209b1390116448ce064",
+      "statement": "Filkontrol og klientbedømmelse er forskellige opgaver. Der er 24 grafiske forløb til 18 udvalgte handlinger.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L5-L9",
+          "version": "repo-lines-v1:sha256:3bcafb2005ffb890b58b2e34f51dc108d2f0102ab5351aa1a3465d0ebfa5b54e:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjBkNzIyOWYwYzk5OTA4NDc2Mzk5NjVjNWQ2OTIxNWQwYjFmZjAxZTUwN2M4NTZlMTE1ZmEyNGIyMDQwMGMyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWE3MzlhMzk4NjIxMzM0NDZhYzE2MjUwOWFhMDI2MTg3ZjExMjNjNTFmMTJhYmVmZmEyNTZkODEzYzM3ZDhhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmZmNzdjNjU4Zjk1ZGJiMGJmYTM5Nzk3NWY0NTE1NTcxMTU2NmQ2YmIzMjM2YWJiMWFhMjM1NmJkNDkyYWVhMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQ0YThlZTRkMzJlMjIyZTdiNTlmM2M2MjQyOWZlZTY2N2UzYzgxMmMwNjQ1ODk2ZDFkNDYzYWY4N2NhOTdhZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d16f16cb361e4d76bcc62c1ca4301b6d",
+      "statement": "Sydhavn har otte målepunkter og to selvstændige afslag.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L11-L28",
+          "version": "repo-lines-v1:sha256:29482f8e6bcdf15c614a22308532e94dafdcb2b7dbe855fc4a85ebaafd0e87ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkY2IzNzY1ZmIzODYyMzFkN2IwZGExMjNjMTgxODUwMTg1YjJiZTQyNDE0MTg0NDY1ZDNlZWRiNGIyNmFiY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkNmViZGFlNDU2Njg3NjE2YTI0YjZmZTYzYjRlZjBmNjE1MjgxZTI5OGE5ZWQ0ZTczMmRjMTA3MmMxNWZhYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4OTVkNjhlMDBlYWQ1ODgzMjZlM2VlYjc4Y2QwYTEzNmM2Njk5Mjc0YWI3ZWZiMmFlZGQxODA2NzZhMmM4ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2MzYyNTg5OGM1Mzc2NTE1OWI3YmM5ZDVkZDQ4NWJiYjM5MDY1MWM1MmMxNjkxODE1MzBjYTE1OTNmMjU3OWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c596b45d5e2246c0b6ac64f21dc823c1",
+      "statement": "En prøve skal dokumentere revision, synligt udsnit, forløb, modprøve og resultat.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L30-L36",
+          "version": "repo-lines-v1:sha256:6652e648a97751c106466c320e4ba0be133c773d786e63b9a0fd5c8453bece82:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmU5ZmQxNDg1OWE5ZGM2MjAyY2E4MzlmMDZlZjk2MDI4NWVjODc3OTg5MzFmMDFlMzAwMzBkZTI1Yzg3OGYzMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDMxMWFkNzgwMjM5OTIyNTFlY2ExODQ3NTg4YTMxMzZmNDNkNDBkNDU2MjUyNDI4MGEyNzQwOGNiNjdiYTJjNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTJhNWQzY2E0MTM1NWY5YTNkMTg3OWJjNmNjM2Y4Yjc1NDY2ODg3ZmIwYzA0ZDI2NTk4MzcxMGUzMGUxYzA1NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjYwYzE3ZWRlMjI3ZDcxYjE2NTU1ZmZlODViYjY5MDM5OTdhZDk4Y2Y3NGUwMzlhMGY5ODk1M2ZjZjMxNzRiNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c3325d5830374b4f8de1a5f1739fdbdd",
+      "statement": "Profil, aldring og senere byggefaser kræver særskilte billedkontroller.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L38-L50",
+          "version": "repo-lines-v1:sha256:b2b435a0ca1431c0f06189d5c046f012c3ee0c08e5a145983985d5ad31c21ed7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmNDY3YmQ3ZWEwZWZhN2FhYWJiZDQzYTM0OWU1YjhlY2ZjZTI1OTdjN2Q5ZGFlNzY1ODgyMjhhNGIzN2NiZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiNDVmYTQyNTYxODkxMTg5ZjMzY2RjYjUzNDRhYTI4MDhjMjhkNTkyODYzMWJmOTNlNjM0NmQ5YmE3ZjdkNGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY3YjdjZDEwZWVlZGM5Y2YyZjBhZDllOThlZjA3YjYwODljNGNiMGJkMDhmNWE0NzE1YzhhZjRlNDFiNmI1NGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhZWQ4MjBkMzE0ZDU2NDkwOTkwNDMxMTQ0ZGRlNWQ1ZTMxNTFkY2FjNTVmOThhZDlkMTBmN2RjYThmMjM0ODgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3b2bd85a1c79422ea514a29bb7d12e23",
+      "statement": "Valg afhænger af synligt mål og lovlig rute ved alle zoomtrin.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L52-L64",
+          "version": "repo-lines-v1:sha256:13999bf7c787efcf92341319ae2a7a240b757a7dc3f964c17a1b85b3b954dac9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2YzE3N2JhMzk1NzQ4OTk1M2M0YjcyMjViZjJjNDA4Y2YzYTc1NzM5N2RjMDdkZTdhYzAyNmM2NmM2N2YwMjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkNTA4YmE4ZDVkMmZhOWMwYjIxNjE2NWM1YjFlNjcxZGJhZmM1NjQzN2EwMTVjNmEwNTgzNTM4NTRkYTY2MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1MWE3YzA4YzRkNTM5MmJhN2M1NGQ4ODYwNWQ3ODYyNjE1ZjA4N2I3MWE0ZWJmYjRhNWNjZGU4MzljOGE0OGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjOTBmNDM0Zjg5OTBiNDZjMmNiOTc4MWFlM2YzZWFmNzkwNzM3YTk5ZmExYzg5YjkyNmY2NDQzOWFmMDdjOWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_46acde910b584b20a8250a58b93325a1",
+      "statement": "I Sydhavn prøves den første trælevering, betaling og afslag.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L66-L78",
+          "version": "repo-lines-v1:sha256:b6dd684de86e015c2e77f2f85f58708d5a1d69ee0f5dd0314334e2f1ca097d3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxNWJmNmE5ODFkMGQxM2IwMDIzNWY0ZmQwMDcxNzVjNjQyZWYzZTdmN2JiZjY5YTlkOWIwMGYwOTExMzI2YzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzOTJmNWU5YmI3YzNkODkxZmE2M2Y3MmExM2I2N2NjOGViZDljN2FhMmI0MTA0NmM5YWVjMjcyMGUxMjZjYTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZmMjg5YmM0NmI5ODhkNTZhZmZlMDVjMmFiNTE4M2UxMDBkN2QxNmM4NDI1MmQzMDI1OWQ4NzkyNWQyY2FhMzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4NzQ0NzhlNWUyNDg4YzYwN2MxYTdhZWEwYzBiNzc3OWY0MTNjNTg0ZGExYWUwYjA4YjJmOWE0YzM3MWU4MGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2e1b6d03efea4abca9e2374d88d684a4",
+      "statement": "Animation må ikke skabe en ekstra levering eller træffer.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L80-L92",
+          "version": "repo-lines-v1:sha256:8041e9ff489b7ca8073562cc0e079af3ee06d3dd2d95951c4f1cc2c756dad6d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0M2JlYzJjYjUwYTQ4NjQyMmIzZjk5MTdhMTAyOTdlNjg0YmU3MjFmYzI1MDZiZjI4MzM3NjNlM2MyYTNjZTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhOTU2ZmJhOThlYTc4Y2I5MTAwM2VlMzY5ZjYyOThlMTcxZmViYjBmZDE4ZTBlNjUyYTdkOWU3YmJjNGUwNTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQxZDc4NDEwNjYyNzE1MzVmNWVhNTM3YzA5ZGJmZmQ2M2QxM2EzMjY5ODlmNzZkY2FiNGU5NDU4Y2MwNGE5NjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyZTEzMzk4NjVmMWIzODA0MzExMTYzNTIxMGI4YWIxYjQ2ZDEyNjJlOGUzNTQyMDI4ODNkM2E1M2QyY2NlMWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aee5c22ef63545e58374f46d155d0a09",
+      "statement": "Skjult kølvand er en fejl i sammenligningen af ellers ens scener.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L94-L106",
+          "version": "repo-lines-v1:sha256:d10bf8b8f424663a1dabf0403becb8616e60d4d9cea7104e19da80f9430f0bb4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhMDkyYzkzN2E1ODY5MmY5ZDZiNjM0MDM0YWJhNTFkYTVlOTMzYWUzY2UyYzgwNzJlNzcxNTY2ZGE2ZWEzMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NTEzMWQ0Nzg5NTZmNDk2ZGE5MGVhZTY0M2YwMDkwNmE1NmY2ZDVmZWI3NzMxODRkYTc1MGZjZTIzZmU0ZWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMwMGQ3NTVhOGJmN2RjYzRkY2EwMWRiOWQzYTFmNzViYWJmMjNkOWFjMzNjOGZjZWY5YjE4MWNhY2Q5NjM1NTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkOGEwZDg0ZGU3Zjg0N2ExNzIxNDk0NTM2ZjIxNmI4OGExMTE3MDIxMDg2N2U5NTU2ZTI0MWE5Njk5MjVhN2YifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_acb05de6002f439a929a53fe9a4c08e0",
+      "statement": "Ressourcerækkefølge, ejermærker og afslag prøves særskilt.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L108-L120",
+          "version": "repo-lines-v1:sha256:f4483db6010c820322b7e48490e75b2f024b04d068bac4f159144397ec538f22:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjMDY5ZTcxYTAzNGE5MzExZDUxNTA2NDRhNGE5YzQwMmRmZThiYTA4ZmY0N2JlZWQ5YmUzM2Q5YWZhM2I1MWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwMDU4ZjE1ZWUzZGI5MTRiNzc3ZmE3YjdkMWY4OGFmY2U5NzI0ZDhiZmQ4NTEyNDg4MGY4ZmViOWU2NDZmMGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk1MWE4NjY2OTQxYmNlZmEwYjAxNGIwN2I1MTk5ZTRiODY5NTc4NzQyMDZmNzNjMTE5ZGU3YTgyY2MyODRlZTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1NmJmMDk1ZTYxNjIxMjEzNTk0ODA3NmYxZDAzNGYwYTJmMjQyOTBkMTgwZDNjYzVlMjNlMmY2MWM4NGZmZTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8eb87d67d709465686a806de84d2636c",
+      "statement": "Billedet i B04 skal holde svaret tilbage, også i alternativ tekst.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L122-L134",
+          "version": "repo-lines-v1:sha256:90a49b033a26d30657557e60e254cb624de0018aa4c914bb2d1cb3682b3aaf3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2ZGUxZDU2MzE1NzlkNGU5NzdkN2Q3ODQ4YjM5NTdjZGQ2MmYxMzJkNDFhZWFhNDQxNDM4NDEyZWZlNmNjODMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4ODgxY2JhZmQ1MzU5MzRiNjhiMWI3NThhMDU5YWNmNjY0NDliMTM4NjAwM2VlYjliY2QyNWZkZDBlOGY2YzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmYTE1NTI4NDZlNzM2YjA2ZTY5ODIyZDNkN2U3YjIxOTA3NWJkZDE4MjhiN2RkNTBhYTk4MTAwZGE3OWU0ZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkY2FlNTIyODUwMjRmNWNiYzBmM2MwMzNkNGUwZWYyNzcyYzAwOTM3NjcwOTNiMWU1NDFmMDA3ZTllYzk0OWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c7de06c96baa4af38020deedd3b4c898",
+      "statement": "En skjult færge må ikke få et reserveikon ved filfejl.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L136-L148",
+          "version": "repo-lines-v1:sha256:33f79c766d0181dedb5b2604211e2908cd2bd7663c915909e5940b0b4677f8a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiNDIxN2VhZTJhOWM3Yjc4ZjI4OTdjYmM5MjE0YmIzYTA0YTBmZTY2NTU0ZDY0YzI2OTc4NjhkMDUwY2I0NTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxNGZlZWU5MTM5Y2YxMTA2N2U0NGI4ODI1OTY4NDkzZDE1YzRkZDJmOTg2NjQ5Y2FlMTAxMzc1OGIxYjI5ODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5MGM1NDNlOWEwYWRjZGZmMWU4NWE0MjYzNmM0N2U5MmQzNjQzOGQwYzM0ZjdiNWFiZThmYTJkMzViYmMzMTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T19:12:10.525Z"
+  }
+}

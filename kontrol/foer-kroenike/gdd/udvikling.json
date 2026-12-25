@@ -1,0 +1,357 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.ideas": {
+      "kind": "community",
+      "label": "Mulige udviklingsspor",
+      "description": "Tre selvstændige designforslag fra sammenligningen af strategispil.",
+      "source_refs": [{"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Point og magt"}}],
+      "maturity": "specified"
+    },
+    "action.research": {
+      "kind": "action",
+      "label": "Valg af forskning",
+      "description": "Afgør hvornår et nyt tilbud kan blive til en betalt forskningsopgave.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Forskningskø"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⏳ Fire tidsaldre"}},
+        {"source":"source.code","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Fire åbne kodeprojekter / Krav, kø og tilbagebetaling"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/194"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/195"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/196"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/197"}}
+      ],
+      "contract": {
+        "input": {"tech":{"type":"string","min_length":1}},
+        "context": {
+          "requirements_met": {"type":"boolean"},
+          "can_pay": {"type":"boolean"},
+          "free_slot": {"type":"boolean"},
+          "queued": {"type":"array","items":{"type":"string","min_length":1}},
+          "finished": {"type":"array","items":{"type":"string","min_length":1}}
+        },
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Forskningsvalget er en engangsteknologi. Pris, tidsalder og nødvendige bygninger er vurderet i samme trin."],
+        "postconditions": ["En ny opgave kræver samtlige betingelser og en teknologi, der hverken er færdig eller i kø."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":true,"rationale":"Gentagelse af samme hændelse må ikke give et ekstra resultat.","scenarios":["scenario.research.control"]},
+          "boundaries": {"relevant":true,"rationale":"Forbedringen står nu i en anden kø, og der er stadig råd.","scenarios":["scenario.research.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Kræv opfyldte betingelser, betaling og plads. Afvis en teknologi, der findes i køen eller allerede er gennemført.",
+      "annotations": {"danernes.version":{"chapter":11,"origin":"grundmodel","cases":["research.1","research.2","research.3","research.4"]}}
+    },
+    "rule.research": {
+      "kind": "rule",
+      "description": "En ny opgave kræver samtlige betingelser og en teknologi, der hverken er færdig eller i kø.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Forskningskø"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En ny opgave kræver samtlige betingelser og en teknologi, der hverken er færdig eller i kø.",
+        "blocking": true,
+        "verification": ["test_research"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_research": {
+            "kind": "test",
+            "claims": {"action.research":[0]},
+            "assumptions": ["Forskningsvalget er en engangsteknologi. Pris, tidsalder og nødvendige bygninger er vurderet i samme trin."],
+            "outside": ["Varighed, afbrydelse, refundering og eventuel ny ressource til forskning."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.research.normal": {
+      "kind": "scenario",
+      "description": "Et værft er ledigt. Den foreslåede forbedring af skibsbyggeri er tilgængelig og kan betales. Vælg forbedringen. Én ny opgave kan starte.",
+      "scenario": {
+        "category": "normal",
+        "given": "Et værft er ledigt. Den foreslåede forbedring af skibsbyggeri er tilgængelig og kan betales.",
+        "when": "Vælg forbedringen.",
+        "then": "Én ny opgave kan starte."
+      },
+      "maturity": "specified"
+    },
+    "scenario.research.control": {
+      "kind": "scenario",
+      "description": "Forbedringen står nu i en anden kø, og der er stadig råd. Vælg den igen. Der er ikke adgang til en ekstra opgave.",
+      "scenario": {
+        "category": "negative",
+        "given": "Forbedringen står nu i en anden kø, og der er stadig råd.",
+        "when": "Vælg den igen.",
+        "then": "Der er ikke adgang til en ekstra opgave."
+      },
+      "maturity": "specified"
+    },
+    "action.upgrade": {
+      "kind": "action",
+      "label": "Virkning af en opgradering",
+      "description": "Fordel en afsluttet forbedring på alle berørte enheder hos én hersker.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Enhedslinjer"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / ⏳ Fire tidsaldre"}},
+        {"source":"source.trees","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Teknologitræerne i tal / Opgraderinger af enheder"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/59"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/60"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/61"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/62"}}
+      ],
+      "contract": {
+        "input": {"owner":{"type":"string","min_length":1},"family":{"type":"string","min_length":1},"base":{"type":"integer","minimum":0}},
+        "context": {
+          "researcher": {"type":"string","min_length":1},
+          "line": {"type":"string","min_length":1},
+          "finished": {"type":"boolean"},
+          "bonus": {"type":"integer","minimum":1}
+        },
+        "output": {"type":"integer","minimum":0},
+        "errors": {},
+        "preconditions": ["Grundværdien er uden bonus. Prøven gælder en enkelt teknologi uden andre modifikatorer."],
+        "postconditions": ["Kun den berørte ejers enhedslinje får tillægget efter gennemført forskning, og hver enhed får det én gang."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Fjenden har samme type bueskytte. En egen rytter står ved siden af.","scenarios":["scenario.upgrade.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Tilføj bonussen til grundværdien, hvis teknologiens ejer og enhedslinje begge matcher og teknologien er færdig. Brug samme beregning på gamle og nye enheder.",
+      "annotations": {"danernes.version":{"chapter":5,"origin":"grundmodel","cases":["upgrade.1","upgrade.2","upgrade.3","upgrade.4"]}}
+    },
+    "rule.upgrade": {
+      "kind": "rule",
+      "description": "Kun den berørte ejers enhedslinje får tillægget efter gennemført forskning, og hver enhed får det én gang.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 05 · Byggeri, produktion og forbedringer"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Enhedslinjer"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun den berørte ejers enhedslinje får tillægget efter gennemført forskning, og hver enhed får det én gang.",
+        "blocking": true,
+        "verification": ["test_upgrade"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_upgrade": {
+            "kind": "test",
+            "claims": {"action.upgrade":[0]},
+            "assumptions": ["Grundværdien er uden bonus. Prøven gælder en enkelt teknologi uden andre modifikatorer."],
+            "outside": ["Individuelle veteraner, omvendte enheder og konkrete kampværdier."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.upgrade.normal": {
+      "kind": "scenario",
+      "description": "To bueskytter under samme hersker er uddannet henholdsvis før og efter forskningen. Beregn deres styrke efter forbedringen. Begge får præcis ét tillæg.",
+      "scenario": {
+        "category": "normal",
+        "given": "To bueskytter under samme hersker er uddannet henholdsvis før og efter forskningen.",
+        "when": "Beregn deres styrke efter forbedringen.",
+        "then": "Begge får præcis ét tillæg."
+      },
+      "maturity": "specified"
+    },
+    "scenario.upgrade.control": {
+      "kind": "scenario",
+      "description": "Fjenden har samme type bueskytte. En egen rytter står ved siden af. Gennemfør forbedringen af egne bueskytter. Ingen af de to andre enheder får tillægget.",
+      "scenario": {
+        "category": "negative",
+        "given": "Fjenden har samme type bueskytte. En egen rytter står ved siden af.",
+        "when": "Gennemfør forbedringen af egne bueskytter.",
+        "then": "Ingen af de to andre enheder får tillægget."
+      },
+      "maturity": "specified"
+    },
+    "action.progress": {
+      "kind": "action",
+      "label": "Adskil point og fremskridt",
+      "description": "Hold point adskilt fra betalt og færdiggjort udvikling.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Point og magt"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🎮 Spiltilstande"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/198"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/199"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/200"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/201"}}
+      ],
+      "contract": {
+        "input": {"score":{"type":"integer","minimum":0}},
+        "context": {"eligible":{"type":"boolean"},"paid":{"type":"boolean"},"completed":{"type":"boolean"}},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": [
+          "Prøven gælder kun et ordinært aldersskift uden kampagnescript. Den mulige magtindikator er informativ.",
+          "Krav og fuld betaling er kontrolleret ved bestilling. Afslutning kræver 45 aktive rådssekunder."
+        ],
+        "postconditions": ["To ellers ens situationer giver samme adgang uanset point. Kun opfyldte krav, betaling og færdiggørelse tilsammen giver fremskridt."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Betaling mangler og pointtallet er meget højt.","scenarios":["scenario.progress.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Kontrollér de aftalte krav, gennemført betaling og færdiggørelse. Se bort fra pointtallet.",
+      "annotations": {"danernes.version":{"chapter":11,"origin":"grundmodel","cases":["progress.1","progress.2","progress.3","progress.4"]}}
+    },
+    "rule.progress": {
+      "kind": "rule",
+      "description": "To ellers ens situationer giver samme adgang uanset point. Kun opfyldte krav, betaling og færdiggørelse tilsammen giver fremskridt.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 11 · Forskning, projekter og tidsaldre"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.ideas","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Udvikling og magt / Point og magt"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "To ellers ens situationer giver samme adgang uanset point. Kun opfyldte krav, betaling og færdiggørelse tilsammen giver fremskridt.",
+        "blocking": true,
+        "verification": ["test_progress"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_progress": {
+            "kind": "test",
+            "claims": {"action.progress":[0]},
+            "assumptions": [
+              "Prøven gælder kun et ordinært aldersskift uden kampagnescript. Den mulige magtindikator er informativ.",
+              "Krav og fuld betaling er kontrolleret ved bestilling. Afslutning kræver 45 aktive rådssekunder."
+            ],
+            "outside": ["Sejr på point, den endelige brugerflade og om spillet overhovedet viser en score."]
+          }
+        }
+      },
+      "maturity": "specified"
+    },
+    "scenario.progress.normal": {
+      "kind": "scenario",
+      "description": "To spillere har hver gennemført samme betalte aldersskift og opfylder alle krav. Giv dem forskellige pointtal. Begge går videre.",
+      "scenario": {
+        "category": "normal",
+        "given": "To spillere har hver gennemført samme betalte aldersskift og opfylder alle krav.",
+        "when": "Giv dem forskellige pointtal.",
+        "then": "Begge går videre."
+      },
+      "maturity": "specified"
+    },
+    "scenario.progress.control": {
+      "kind": "scenario",
+      "description": "Betaling mangler og pointtallet er meget højt. Afgør aldersskiftet. Spilleren bliver i sin tidsalder.",
+      "scenario": {"category":"negative","given":"Betaling mangler og pointtallet er meget højt.","when":"Afgør aldersskiftet.","then":"Spilleren bliver i sin tidsalder."},
+      "maturity": "specified"
+    }
+  },
+  "edges": [
+    {"id":"edge.action.research.owned_by.component.game","from":"action.research","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.research.member_of.community.ideas","from":"action.research","relation":"member_of","to":"community.ideas"},
+    {"id":"edge.rule.research.constrains.action.research","from":"rule.research","relation":"constrains","to":"action.research"},
+    {"id":"edge.scenario.research.normal.exercises.action.research","from":"scenario.research.normal","relation":"exercises","to":"action.research"},
+    {"id":"edge.scenario.research.normal.verifies.rule.research","from":"scenario.research.normal","relation":"verifies","to":"rule.research"},
+    {"id":"edge.scenario.research.control.exercises.action.research","from":"scenario.research.control","relation":"exercises","to":"action.research"},
+    {"id":"edge.scenario.research.control.verifies.rule.research","from":"scenario.research.control","relation":"verifies","to":"rule.research"},
+    {"id":"edge.action.upgrade.owned_by.component.game","from":"action.upgrade","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.upgrade.member_of.community.ideas","from":"action.upgrade","relation":"member_of","to":"community.ideas"},
+    {"id":"edge.rule.upgrade.constrains.action.upgrade","from":"rule.upgrade","relation":"constrains","to":"action.upgrade"},
+    {"id":"edge.scenario.upgrade.normal.exercises.action.upgrade","from":"scenario.upgrade.normal","relation":"exercises","to":"action.upgrade"},
+    {"id":"edge.scenario.upgrade.normal.verifies.rule.upgrade","from":"scenario.upgrade.normal","relation":"verifies","to":"rule.upgrade"},
+    {"id":"edge.scenario.upgrade.control.exercises.action.upgrade","from":"scenario.upgrade.control","relation":"exercises","to":"action.upgrade"},
+    {"id":"edge.scenario.upgrade.control.verifies.rule.upgrade","from":"scenario.upgrade.control","relation":"verifies","to":"rule.upgrade"},
+    {"id":"edge.action.progress.owned_by.component.game","from":"action.progress","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.progress.member_of.community.ideas","from":"action.progress","relation":"member_of","to":"community.ideas"},
+    {"id":"edge.rule.progress.constrains.action.progress","from":"rule.progress","relation":"constrains","to":"action.progress"},
+    {"id":"edge.scenario.progress.normal.exercises.action.progress","from":"scenario.progress.normal","relation":"exercises","to":"action.progress"},
+    {"id":"edge.scenario.progress.normal.verifies.rule.progress","from":"scenario.progress.normal","relation":"verifies","to":"rule.progress"},
+    {"id":"edge.scenario.progress.control.exercises.action.progress","from":"scenario.progress.control","relation":"exercises","to":"action.progress"},
+    {"id":"edge.scenario.progress.control.verifies.rule.progress","from":"scenario.progress.control","relation":"verifies","to":"rule.progress"},
+    {"id":"edge.action.upgrade.depends_on.action.research","from":"action.upgrade","relation":"depends_on","to":"action.research"},
+    {"id":"edge.action.progress.depends_on.action.age","from":"action.progress","relation":"depends_on","to":"action.age"}
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "format": "gdd-snapshot/0.2",
+  "revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef",
+  "assets": [
+    {
+      "path": "gdd.json",
+      "sha256": "f6f99e3d93ee90dc51fa35da03624854aebe972ebbd90ba0ff0f6a850329510a"
+    },
+    {
+      "path": "gdd/arbejde.json",
+      "sha256": "1d4311a3fcbf0c7a57d9ad911b069e82ae866eca13c7c96df98d8639ac278f2a"
+    },
+    {
+      "path": "gdd/bevy.json",
+      "sha256": "b5a6f0ade52d5396ce99b945fa263c46538d69cd3d1cd02edd1f62af6b82ace3"
+    },
+    {
+      "path": "gdd/kamp.json",
+      "sha256": "f5c82d71ead5268ebee1b06649eab354520e71774860413aa76f199dce20c39b"
+    },
+    {
+      "path": "gdd/laerdom.json",
+      "sha256": "bcc54ad21daaef3399eca10197dbfe56ce10d53c4eaaf5e83612c58f113bcfaf"
+    },
+    {
+      "path": "gdd/magt.json",
+      "sha256": "6e795f65992f2f55e10465505e161c1aef6783d247dd1fa3b06e5a316bf6176d"
+    },
+    {
+      "path": "gdd/overfart.json",
+      "sha256": "4211691fe3d64d22713d33404eb2ec7207b1963646399feeefc0b89bc110e236"
+    },
+    {
+      "path": "gdd/prototype.json",
+      "sha256": "741dc2399c8d329c5359314604e191a6b92af8bbf0789be8093e3ade44fc2ed7"
+    },
+    {
+      "path": "gdd/riget.json",
+      "sha256": "dfa3b7c0b80fd9d7257aaef367bffb960d83747deff8f08b079ed7de252a241b"
+    },
+    {
+      "path": "gdd/slag.json",
+      "sha256": "d48a0610db3f6a6de9867a0a87dd9a22c88c6c1ce8f13c42a3fb2900858d0c02"
+    },
+    {
+      "path": "gdd/spilformer.json",
+      "sha256": "a6b33d60d4a0d9fa07f4ad34b1b6efa671dd7169bfd0ca2967f8f8b68d497823"
+    },
+    {
+      "path": "gdd/udvikling.json",
+      "sha256": "d961954e71b79e607949da654bf71b0b8da1c68965efc9708a6dc7fbb67d3141"
+    },
+    {
+      "path": "kilder/teknologivalg.md",
+      "sha256": "816b3ebf75fcd178543611adcf291033c2e65496abfcb5c51eca074acddc2498"
+    },
+    {
+      "path": "pdd/eksempler.json",
+      "sha256": "89a4982d21f0309ff44caade0687867a84a5de6653f7bb70fbcb781349d392d8"
+    },
+    {
+      "path": "regler/rust-og-bevy.md",
+      "sha256": "f4b9968962cae8df8fdd3584d36da40f926aeccf5eab4e0cc4d6bf98e1f7ccd4"
+    },
+    {
+      "path": "regler/spilleregler.md",
+      "sha256": "6ef605920c3f5d4bc5602b421f9d6ef6001d4289b99f6ded16e57f0246682dd5"
+    }
+  ]
+}

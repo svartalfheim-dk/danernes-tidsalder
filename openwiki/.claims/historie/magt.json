@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:76140f5fe9226cbcc4f453e8d1cba699eb8965d635493a416229dcfc7a93f3c4",
+  "claims": [
+    {
+      "id": "claim_da7ba5c0417c421e843d05af16d38b6e",
+      "statement": "Vi kender ikke svaret. Formen viser, at samme værksted kunne fremstille tegn for forskellige kunder. Den fortæller mere om mulighederne i værkstedet end om smykkemagerens tro.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/magt.md#L7-L19",
+          "version": "repo-lines-v1:sha256:6839a31dee85c47642001c89ef988bcdf13392c775d11219e1bd2fe0c778aa3e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4ZWNmNWY2YTkxODZlOTI1MjBmZmU0MmYzMTAwOWEzNDEwOTViZWEzZTEyMjc3ZTI0MmE0MWJkYTQ0MmJkZTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkZWRlNjYzZjgwMGY0MDgyMjM3ZDE3NjM1NTMzZTU5ZWNkMzhhNDdkNDg3NjNhOGZmMjVhOWRmN2YzMGM0ZTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5MDZkNTMwYzgzODU5NDc5NzllYzcyOWUwNGVhMTMxZTM4ZGFjYTVmMDU1NDU3MWRkNGRjOWQwMWI4OTVkMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3NzdlYTMxMzQ5MjZiM2ZmYjQ4MzVkYTFlMGJkMjM2NWRiZmFkNGRiMGY3ZWEwMzU5MzNjNzAxMGJmZjBiODIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_483f70e6de22494299677c86a5fe0507",
+      "statement": "Ordningerne varierede. Omkring 1170 kom der flere steder på Sjælland og i de skånske landsdele aftaler om biskoppens del. Andre steder fortsatte en anden ydelse til biskoppen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/magt.md#L21-L33",
+          "version": "repo-lines-v1:sha256:1e05c426eb833b537cefa93d02f3d3b38278c7734546969df7c34ffd7b32144b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxMTcyZTg2ZDlkOWJhZDc1YjVlMDI2ZDYwYTY2ODcwOTYwYTY4MzIwMmU3ODQ4OWM1YzM3ZGNiOTA3YzZmMWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkNWUwZGY3MjQ5YTA1MzI5ZTA4YjQ4YjkzMTc1ZDJmZmIyYzQ5ZGFiYjI5MjFlOGQ4NjhmNWE0MTc3M2E4YjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjY2I1YjBhNzgzOTZjZTVjNGIwNjY5MmQwZDBkNjJkZmE5YjVhNDFmNzVjNzcxYTVkODIzZDU4NDU3OWZjMTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlOTgyYTlhZWViY2YwNjYyMDhkYTJlMzgzODhjM2M3NmIzODg4MDExNDdlY2IyOTM4MTM2MWMwOTAzM2MxNTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f752fb7bdd4e4b4a89f077b04d8ea4b6",
+      "statement": "I 1282 forpligtede Erik Klipping sig til at respektere begrænsninger i den kongelige domstols magt. Også kongen kunne bindes af regler og løfter.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/magt.md#L35-L47",
+          "version": "repo-lines-v1:sha256:8e6770fc64eb1d33f3812f74c09fa27084f5d7a89ad364762846d6ae8818e791:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkNTMxMmVmMGQyMDk1MjMxZDkyZjQ4Mzg1NDY0MWFjY2I5ODNmNmFkY2Y0Mjk5Y2ExMzNmZjI5NTc1MmI3ZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1ZmRiYTM3YzdjNGVmNzI3YzM0ZjFiM2MzZWJlMTE2OGI1ZDg1YTdhYWE2MTk0YWYyZGI0YTUzNDRkZGZiZTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVmMWQxZThlOTEwYTkwYTIwODhhOGM0MjZhNmUwNGEwZGYzZTMyYTk3Y2MzYWU5OGI5MzZiODFlM2MzNzA5NTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNjZjJmZWJhN2IyM2VmNzViNGY4M2I3YjkzZWE1NDU4NmZjZmVlZDAxMzI0Y2FkNDFlOTUwYzU1NWM1M2FlNjgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b3e66f1895dc48779ec01bf858a10d16",
+      "statement": "Stænderne havde først aflagt en mundtlig ed. Dokumentet fra januar bekræftede den og gav også kongens magt et nyt indhold. Årstallet på papiret daterer kun en del af forløbet.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/magt.md#L49-L61",
+          "version": "repo-lines-v1:sha256:051546f57486a777b571dc4547ab104938250a6e23b7e9648fdc1dc09002e7b0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlZTZjZDYxZjM2ZDgyOWQ3MjViZGMzZTBhNGNjNWZlM2ZhMjBjOTUxMWJlNTBjY2QwYTA5ZTM4NGI2M2YwZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2MmYxZTk5YWFhYjVjODUwNTBiNDQ3ZjU0YjhkN2ZlZjYyMjhlMmY2M2QyNmQ3M2VhZmY3MzYwZDFlMTJlYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjZDU3YzA0YzMzN2RlZDAzNTYxMDQ0YmI2ZWY2YzdlOTZjMDcwZjVhNTg0MjZjYzY1NGJlZjFhMWRkY2Q0NGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMxZjI1YjFmNTEzZGNiMWU4MGZlYWI4OWY3NzQyNDc1ZTFkZjliZjA5ZTRkOTUwNjNiYWFmZGFiNzNmN2VhOWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_78f04c789d2d4295b3fc1d25afc2c8ab",
+      "statement": "I Religion, lovgivning og kongemagt følger de fire tilbud spilalder og bekræftet effekt. De kan også læses direkte i registeret.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L30-L35",
+          "version": "repo-lines-v1:sha256:24a8720758f203b122ee63448ac8fabbff456e7e42823d28194cab4cc64d146e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDI3ZjVkZWFkNzljMzM1NjRmZWU4Y2EzNmJlNjMxZjAyYzVmYzdmYjk5NzEyYmMyMmQ0NDg5MWY2Y2NlZTcwMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTkxMzYzNmJkYzdlMGE3OThlNDM5ODI2NmRjYmQzZWU3MDMyMmRjN2ZlNzAyZWVmMTJjYzUyNDkyOWI1YmJiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2Y1OGU0ZTg4OWVhNDkzNDY5MWIyZTc0ZDU5OGY5OGZmMDU5MzlmNjcxNDVjN2E4N2I5MTk5MTBjNzE4NjQ3OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJmMDNjYzRmYWM0MGJkZjZlN2ViZmU5YWNhZTQ0YzMxMmY4YzQyYzcwNTk4ZWZlMmQ1YTY4N2Q2YzMzYTE0OSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L55-L58",
+          "version": "repo-lines-v1:sha256:2d76dfa62de227febc5f241d54c9601805f34a82aa061332cced20c9d1e69eee:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYxNGNjMDg0ZWYxYzVhZWEzYzA5MDU1NzEyYWZhMWYxZjk1ZDE4OGI3MmU5MmUwZGJlMWUyYTk2ZDc2MGQwNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM2OWQ5YjgwZmM3NDJlZGQ2Zjg5ZmI5ZTdjMTUyM2EzOWNjM2ZkYTkzZGEzNzk2OWVmZmI2YzM0NTgzOGNkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmIwOGQzY2MwNTE5NDQ3OGVhMGUyNWM1ODg2MDNkY2VmMzE3YjU1ODkxM2NkZTI1NmZhNWNiNThmYjhkNWRmMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWY2N2QzOWQ2OGM3ODBiN2YxOTRjNzY3MGYxNjcyMGZkNmE5ZDg3NzdhMTdkNTg2YTkyZmVhMWVmZTA0ZDg0ZCJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L64-L66",
+          "version": "repo-lines-v1:sha256:8667ae4761ad271cab4eb9f83bbe337a54d990d85739afffcaf0aa942995d4d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQxMDJiOGRkYWE0NmJiM2NlNzM3MGViMjUwOTAxZTRmN2FmYWIxZWZjNmVmYjU3YTNhN2NkZDNlMGY3NDBmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTRiODRmNWY0YmVhOGY5ZDVkYjk0YTA4NjhjMGRjOWZlMDZiMDZjMTU2NjY0ZmNhYzBjZjJjM2VkMDBhNjdjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTE0YjVhNjA4MGI5NGZmNWFlYjExOTg2Zjk4M2UyNzE3ZDNmMDg0MzkxNTY3NjMxZWUzMDUzZmE0MDA3NTlkOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTk1YWY5YTEyZTNkMTNhY2EwNjk0NjBjZTJiMzdiYmJhYzZiYmIzM2VjMjZiNjZjYmY4NDNmMTU3MTliNjZiYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_69954690a6a24167b3548bd8dc76ea9a",
+      "statement": "De lokale ændringer før reformationen og Kirkeordinansens udgaver i 1537 og 1539 er adskilt fra beslutningen i 1536.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/magt.md#L63-L67",
+          "version": "repo-lines-v1:sha256:dc11c2dd17ae49c9759f5b58e8136d47e0e96be8eeba582ef010f92b870b510a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTMyM2Q4MTFjMDFkMWE2YzczYmQxNDAyODllYThiN2Y4N2IxYWQ4NTQ0YTNkZDRkYzYzMGJlY2YyOWU5ZWNkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDE4YzA1ZjVhN2U3NWY0NDEyNGE1MGQ4MzU1MzI3NTBjOTBkNmY4ZDZiYTM0YTRmM2Y4ZWJmNmQwODE3ZTMxOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjI5Y2E1ODJmN2YwYmIzYjEyYWI3MmFlODNiMWNmZWM0ZjJmOTdkOGNjOTdlNmEyZThiZjNjNjJjNmE1N2U5MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T18:10:52.124Z"
+  }
+}

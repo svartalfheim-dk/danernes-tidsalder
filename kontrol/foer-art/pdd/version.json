@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "revision": "sha256:f271645d7a5b4cd172063227a7f6d607934358700d5699bf8efd08d81614abcc",
+  "filer": {
+    "records.json": "76820871f226f3cef6c9bb2f61d4273f2d1a4a447f534254b731765f5c6dbea7",
+    "pdd/kontrol.py": "27b2e506a8b921ad850db6e33c425d0976efea392e87f031ec871fe1ac3ed209",
+    "pdd/katalog.py": "0023a54d0f1bb0f104f2c3c4838c278993de2df2f9846a51571f1ecc40525632",
+    "regler/handlinger.md": "a780bdd862d4b801cbf5b7c3eb31eca42e57b555557662231934a513d9316917",
+    "kontrol/foer-regelbog/gdd.json": "904e199f1d0fcff2a7b3345e680e69c85f75fd594f1230ec1dd0181faf834a94",
+    "kontrol/foer-regelbog/records.json": "66ed685762c55f55f5509446d454e73736025735baaf584d87daa19c2ce1ad9f",
+    "kontrol/foer-regelbog/gdd/prototype.json": "ad4383e780fe84852722271d70a15729ae084b01dd8e5afbd0c8d88591cf7fbe",
+    "kontrol/foer-regelbog/gdd/riget.json": "afe66c7a8bbe8cd606f64a74ca6cb1667a9676bf11b455ddaa3d504b8399d84f",
+    "kontrol/foer-regelbog/gdd/udvikling.json": "6626c87ea2b10bf96d8e25c432e4695570af21165bf7f0a296701efb4bbcb928",
+    "kontrol/foer-bevy/snapshot.json": "f93851374981dd787fcd46d728544aa8a0d90d18af6dec8d11ba70099be6965a",
+    "kontrol/foer-bevy/records.json": "77e36a0edd206cebeca01b6af5692403d45c43767a1927447942477fd3b228dd",
+    "kontrol/foer-bevy/pdd/version.json": "b57332f60f24a9c79b2a25ab5d33725db7888a7b3b27d051931426444e113034",
+    "pdd/bevy/src/main.rs": "e800806d04395c40cc2c9a90bc8131cf26ac70c66e6eedf53551b199d9c76c4f",
+    "pdd/bevy/Cargo.lock": "b14480bf97e69735d9b15ca5b49458748126ae2829bc8a2464ee0ff03b8a0d7f",
+    "pdd/bevy/Cargo.toml": "de6d524558e0c207b6d7ea53038151aff65084dcc9cc2e2dbc33a7fa0b1cdf30",
+    "pdd/bevyproeve.py": "164a74fec9662f92e1a93bfdab794ddd335d1f5b3a6fde16ad20b41950eab87c",
+    "pdd/kroenike.py": "9c951f71094eb979e0f4970a72288673dcd1784e51fd39acc607ce7c4fc48dfc",
+    "kontrol/foer-kroenike/snapshot.json": "1bb9a70d414a403dac6480290b119afb6d1c6e1fa72f7d3948393f8a1b079c92",
+    "kontrol/foer-kroenike/records.json": "750ac961efb327ec9fb02022fa476ac29a53b48684638d5109f2313fc6b97748",
+    "kontrol/foer-kroenike/pdd/version.json": "a128c4eebf5220ac461f97931bbaeb8153870d33adeb4b885655ea49877a3bbb",
+    "kontrol/foer-kroenike/pdd/kontrol.py": "c3f49af3626db2e1050e6908203cbdbdd017f02b39369bbaa7da23d979520820",
+    "kontrol/foer-kroenike/pdd/katalog.py": "e0c8d47109abf3bf0530b10df0492bb3409a7fa905bb93abd3845a37300ffd3e"
+  }
+}

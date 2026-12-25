@@ -1,0 +1,1190 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.ch01": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "01 · Tid, gyldighed og rækkefølge",
+      "description": "Handlinger i Tid, gyldighed og rækkefølge. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 01 · Tid, gyldighed og rækkefølge"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        }
+      ]
+    },
+    "community.ch02": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "02 · Start, kort og prøveforløb",
+      "description": "Handlinger i Start, kort og prøveforløb. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 02 · Start, kort og prøveforløb"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        }
+      ]
+    },
+    "community.ch03": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "03 · Ordrer, bevægelse og oplysninger",
+      "description": "Handlinger i Ordrer, bevægelse og oplysninger. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        }
+      ]
+    },
+    "action.tick": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Ét sekund og pause",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 01 · Tid, gyldighed og rækkefølge"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/0"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/1"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/2"}}
+      ],
+      "description": "Fremfør præcis ét sekund pr. godkendt trin. Stands hele rækkefølgen ved pause eller kampens slutning.",
+      "behavior": "Fremfør præcis ét sekund pr. godkendt trin. Stands hele rækkefølgen ved pause eller kampens slutning.",
+      "contract": {
+        "input": {"seconds":{"type":"integer","minimum":0}},
+        "context": {"time":{"type":"integer","minimum":0},"paused":{"type":"boolean"},"ended":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"next":{"type":"integer","minimum":0}},"required":["next"]},
+        "errors": {},
+        "preconditions": ["Start ved kendt kamp-id og sidste afsluttede interval. Brug hele sekunder og den låste orden i kapitel 01."],
+        "postconditions": ["Fremfør præcis ét sekund pr. godkendt trin. Stands hele rækkefølgen ved pause eller kampens slutning."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Spillet er sat på pause ved 89.","scenarios":["scenario.tick.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":1,"origin":"regelbog","cases":["tick.1","tick.2","tick.3"]}}
+    },
+    "rule.tick": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Fremfør præcis ét sekund pr. godkendt trin. Stands hele rækkefølgen ved pause eller kampens slutning.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 01 · Tid, gyldighed og rækkefølge"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/0"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/1"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/2"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Fremfør præcis ét sekund pr. godkendt trin. Stands hele rækkefølgen ved pause eller kampens slutning.",
+        "blocking": true,
+        "verification": ["test_tick"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_tick": {
+            "kind": "test",
+            "claims": {"action.tick":[0]},
+            "assumptions": ["Start ved kendt kamp-id og sidste afsluttede interval. Brug hele sekunder og den låste orden i kapitel 01."],
+            "outside": ["Enkeltprøven dækker ét sekund og pause. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.tick.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tid 89, kamp i gang. Behandl ét sekund. Tid 90 og ét sæt hændelser.",
+      "scenario": {"category":"normal","given":"Tid 89, kamp i gang.","when":"Behandl ét sekund.","then":"Tid 90 og ét sæt hændelser."}
+    },
+    "scenario.tick.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tid 89, kamp i gang. Ændr forsøget. Spillet er sat på pause ved 89. Behandl ét sekund. Tid 89 og ingen nye hændelser.",
+      "scenario": {
+        "category": "negative",
+        "given": "Tid 89, kamp i gang. Ændr forsøget. Spillet er sat på pause ved 89.",
+        "when": "Behandl ét sekund.",
+        "then": "Tid 89 og ingen nye hændelser."
+      }
+    },
+    "action.order": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Afsender og gengangere",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 01 · Tid, gyldighed og rækkefølge"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/3"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/4"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/5"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/6"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/7"}}
+      ],
+      "description": "Kontrollér nyt løbenummer, rette spiller, regelversion og tid før en ordre får lov at påvirke kortet. Returnér samme kvittering ved genlevering.",
+      "behavior": "Kontrollér nyt løbenummer, rette spiller, regelversion og tid før en ordre får lov at påvirke kortet. Returnér samme kvittering ved genlevering.",
+      "contract": {
+        "input": {"issuer":{"type":"integer","minimum":0},"seq":{"type":"integer","minimum":0},"target":{"type":"integer","minimum":0}},
+        "context": {"owner":{"type":"integer","minimum":0},"sameVersion":{"type":"boolean"},"due":{"type":"boolean"},"seen":{"type":"boolean"},"active":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"accept":{"type":"boolean"}},"required":["accept"]},
+        "errors": {},
+        "preconditions": [
+          "Start ved kendt kamp-id og sidste afsluttede interval. Brug hele sekunder og den låste orden i kapitel 01.",
+          "Et id, der allerede er behandlet, læses som genlevering og udløser ikke en ny hændelse."
+        ],
+        "postconditions": ["Kontrollér nyt løbenummer, rette spiller, regelversion og tid før en ordre får lov at påvirke kortet. Returnér samme kvittering ved genlevering."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Kontrollér hvem der råder over de berørte enheder, adgang eller plads.","scenarios":["scenario.order.control"]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.order.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Ordre 17 er allerede modtaget af samme spiller.","scenarios":["scenario.order.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":1,"origin":"regelbog","cases":["order.1","order.2","order.3","order.4","order.5"]}}
+    },
+    "rule.order": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Kontrollér nyt løbenummer, rette spiller, regelversion og tid før en ordre får lov at påvirke kortet. Returnér samme kvittering ved genlevering.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 01 · Tid, gyldighed og rækkefølge"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/3"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/4"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/5"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/6"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/7"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kontrollér nyt løbenummer, rette spiller, regelversion og tid før en ordre får lov at påvirke kortet. Returnér samme kvittering ved genlevering.",
+        "blocking": true,
+        "verification": ["test_order"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_order": {
+            "kind": "test",
+            "claims": {"action.order":[0]},
+            "assumptions": [
+              "Start ved kendt kamp-id og sidste afsluttede interval. Brug hele sekunder og den låste orden i kapitel 01.",
+              "Et id, der allerede er behandlet, læses som genlevering og udløser ikke en ny hændelse."
+            ],
+            "outside": ["Enkeltprøven dækker afsender og gengangere. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.order.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spiller 2 sender gyldig ordre 17 til eget skib. Optag ordren i det aktuelle interval. Én ny ordre accepteres.",
+      "scenario": {
+        "category": "normal",
+        "given": "Spiller 2 sender gyldig ordre 17 til eget skib.",
+        "when": "Optag ordren i det aktuelle interval.",
+        "then": "Én ny ordre accepteres."
+      }
+    },
+    "scenario.order.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spiller 2 sender gyldig ordre 17 til eget skib. Ændr forsøget. Ordre 17 er allerede modtaget af samme spiller. Optag ordren i det aktuelle interval. Ingen ny ordre eller betaling.",
+      "scenario": {
+        "category": "negative",
+        "given": "Spiller 2 sender gyldig ordre 17 til eget skib. Ændr forsøget. Ordre 17 er allerede modtaget af samme spiller.",
+        "when": "Optag ordren i det aktuelle interval.",
+        "then": "Ingen ny ordre eller betaling."
+      }
+    },
+    "action.priority": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Konkurrence om sidste plads",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 01 · Tid, gyldighed og rækkefølge"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/8"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/9"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/10"}}
+      ],
+      "description": "Sortér gyldige ordrer efter spiller-id og dernæst løbenummer før tildeling af ledige pladser. Gentag ikke et ordre-id.",
+      "behavior": "Sortér gyldige ordrer efter spiller-id og dernæst løbenummer før tildeling af ledige pladser. Gentag ikke et ordre-id.",
+      "contract": {
+        "input": {"players":{"type":"array","items":{"type":"integer","minimum":0}},"serials":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {"slots":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"winners":{"type":"array","items":{"type":"integer","minimum":0}}},"required":["winners"]},
+        "errors": {},
+        "preconditions": ["Start ved kendt kamp-id og sidste afsluttede interval. Brug hele sekunder og den låste orden i kapitel 01."],
+        "postconditions": ["Sortér gyldige ordrer efter spiller-id og dernæst løbenummer før tildeling af ledige pladser. Gentag ikke et ordre-id."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Pakkerne kommer i omvendt rækkefølge.","scenarios":["scenario.priority.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.priority.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":1,"origin":"regelbog","cases":["priority.1","priority.2","priority.3"]}}
+    },
+    "rule.priority": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Sortér gyldige ordrer efter spiller-id og dernæst løbenummer før tildeling af ledige pladser. Gentag ikke et ordre-id.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 01 · Tid, gyldighed og rækkefølge"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/8"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/9"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/10"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Sortér gyldige ordrer efter spiller-id og dernæst løbenummer før tildeling af ledige pladser. Gentag ikke et ordre-id.",
+        "blocking": true,
+        "verification": ["test_priority"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_priority": {
+            "kind": "test",
+            "claims": {"action.priority":[0]},
+            "assumptions": ["Start ved kendt kamp-id og sidste afsluttede interval. Brug hele sekunder og den låste orden i kapitel 01."],
+            "outside": ["Enkeltprøven dækker konkurrence om sidste plads. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.priority.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spiller 3 og 1 har hver én gyldig ansøgning om sidste ledige kaj. Fordel kajen. Spiller 1 får kajen, 3 venter.",
+      "scenario": {
+        "category": "normal",
+        "given": "Spiller 3 og 1 har hver én gyldig ansøgning om sidste ledige kaj.",
+        "when": "Fordel kajen.",
+        "then": "Spiller 1 får kajen, 3 venter."
+      }
+    },
+    "scenario.priority.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spiller 3 og 1 har hver én gyldig ansøgning om sidste ledige kaj. Ændr forsøget. Pakkerne kommer i omvendt rækkefølge. Fordel kajen. Stadig kun spiller 1.",
+      "scenario": {
+        "category": "negative",
+        "given": "Spiller 3 og 1 har hver én gyldig ansøgning om sidste ledige kaj. Ændr forsøget. Pakkerne kommer i omvendt rækkefølge.",
+        "when": "Fordel kajen.",
+        "then": "Stadig kun spiller 1."
+      }
+    },
+    "scenario.priority.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To spillere anmoder samtidig om samme ene kajplads med forskellig pakkeforsinkelse. Afvikl begge mulige netrækkefølger. Samme laveste spiller-id får pladsen i begge gennemløb.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "To spillere anmoder samtidig om samme ene kajplads med forskellig pakkeforsinkelse.",
+        "when": "Afvikl begge mulige netrækkefølger.",
+        "then": "Samme laveste spiller-id får pladsen i begge gennemløb."
+      }
+    },
+    "action.setup": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Valg og låsning af kamp",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 02 · Start, kort og prøveforløb"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/13"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/14"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/15"}}
+      ],
+      "description": "En opstilling skal have et kendt regelsæt, ledige unikke startsteder og tilladte profiler før første sekund.",
+      "behavior": "En opstilling skal have et kendt regelsæt, ledige unikke startsteder og tilladte profiler før første sekund.",
+      "contract": {
+        "input": {
+          "mode": {"type":"string","min_length":1},
+          "roster": {"type":"array","items":{"type":"integer","minimum":0}},
+          "starts": {"type":"array","items":{"type":"integer","minimum":0}}
+        },
+        "context": {"version":{"type":"string","min_length":1},"seats":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"valid":{"type":"boolean"}},"required":["valid"]},
+        "errors": {},
+        "preconditions": ["Kort og tilladte prøveopstillinger følger kapitel 02. Idrækkefølgen er fastlagt ved start."],
+        "postconditions": ["En opstilling skal have et kendt regelsæt, ledige unikke startsteder og tilladte profiler før første sekund."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Kontrollér hvem der råder over de berørte enheder, adgang eller plads.","scenarios":["scenario.setup.control"]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Spiller 2 har også valgt Jelling.","scenarios":["scenario.setup.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":2,"origin":"regelbog","cases":["setup.1","setup.2","setup.3"]}}
+    },
+    "rule.setup": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "En opstilling skal have et kendt regelsæt, ledige unikke startsteder og tilladte profiler før første sekund.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 02 · Start, kort og prøveforløb"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/13"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/14"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/15"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En opstilling skal have et kendt regelsæt, ledige unikke startsteder og tilladte profiler før første sekund.",
+        "blocking": true,
+        "verification": ["test_setup"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_setup": {
+            "kind": "test",
+            "claims": {"action.setup":[0]},
+            "assumptions": ["Kort og tilladte prøveopstillinger følger kapitel 02. Idrækkefølgen er fastlagt ved start."],
+            "outside": ["Enkeltprøven dækker valg og låsning af kamp. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.setup.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "På Danmarkskortet har to spillere valgt Harald og Margrete. Lås startopstillingen. Jelling og Ringsted er hver reserveret én gang.",
+      "scenario": {
+        "category": "normal",
+        "given": "På Danmarkskortet har to spillere valgt Harald og Margrete.",
+        "when": "Lås startopstillingen.",
+        "then": "Jelling og Ringsted er hver reserveret én gang."
+      }
+    },
+    "scenario.setup.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "På Danmarkskortet har to spillere valgt Harald og Margrete. Ændr forsøget. Spiller 2 har også valgt Jelling. Lås startopstillingen. Start venter uden to ejere på samme sted.",
+      "scenario": {
+        "category": "negative",
+        "given": "På Danmarkskortet har to spillere valgt Harald og Margrete. Ændr forsøget. Spiller 2 har også valgt Jelling.",
+        "when": "Lås startopstillingen.",
+        "then": "Start venter uden to ejere på samme sted."
+      }
+    },
+    "action.mission": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Prøvekampens afslutning",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 02 · Start, kort og prøveforløb"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/16"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/17"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/18"}}
+      ],
+      "description": "Vurdér kun målet for den valgte prøve. I Hold Helsingør slår en gyldig passage ved 600 tidsgrænsen.",
+      "behavior": "Vurdér kun målet for den valgte prøve. I Hold Helsingør slår en gyldig passage ved 600 tidsgrænsen.",
+      "contract": {
+        "input": {"time":{"type":"integer","minimum":0},"buyerPassed":{"type":"boolean"}},
+        "context": {
+          "mode": {"type":"string","min_length":1},
+          "currentA": {"type":"boolean"},
+          "captured": {"type":"boolean"},
+          "ferryBuilt": {"type":"boolean"},
+          "ageWinners": {"type":"array","items":{"type":"integer","minimum":0}}
+        },
+        "output": {"type":"object","properties":{"winners":{"type":"array","items":{"type":"integer","minimum":0}}},"required":["winners"]},
+        "errors": {},
+        "preconditions": ["Kort og tilladte prøveopstillinger følger kapitel 02. Idrækkefølgen er fastlagt ved start."],
+        "postconditions": ["Vurdér kun målet for den valgte prøve. I Hold Helsingør slår en gyldig passage ved 600 tidsgrænsen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Skibet er blokeret ved 600.","scenarios":["scenario.mission.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":2,"origin":"regelbog","cases":["mission.1","mission.2","mission.3"]}}
+    },
+    "rule.mission": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Vurdér kun målet for den valgte prøve. I Hold Helsingør slår en gyldig passage ved 600 tidsgrænsen.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 02 · Start, kort og prøveforløb"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/16"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/17"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/18"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vurdér kun målet for den valgte prøve. I Hold Helsingør slår en gyldig passage ved 600 tidsgrænsen.",
+        "blocking": true,
+        "verification": ["test_mission"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_mission": {
+            "kind": "test",
+            "claims": {"action.mission":[0]},
+            "assumptions": ["Kort og tilladte prøveopstillinger følger kapitel 02. Idrækkefølgen er fastlagt ved start."],
+            "outside": ["Enkeltprøven dækker prøvekampens afslutning. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.mission.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "A har erobret byen og ejer den ved sekund 600. Vurdér den neutrale købmands passage. A vinder ved gyldig told i samme trin.",
+      "scenario": {
+        "category": "normal",
+        "given": "A har erobret byen og ejer den ved sekund 600.",
+        "when": "Vurdér den neutrale købmands passage.",
+        "then": "A vinder ved gyldig told i samme trin."
+      }
+    },
+    "scenario.mission.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "A har erobret byen og ejer den ved sekund 600. Ændr forsøget. Skibet er blokeret ved 600. Vurdér den neutrale købmands passage. B vinder på tid.",
+      "scenario": {
+        "category": "negative",
+        "given": "A har erobret byen og ejer den ved sekund 600. Ændr forsøget. Skibet er blokeret ved 600.",
+        "when": "Vurdér den neutrale købmands passage.",
+        "then": "B vinder på tid."
+      }
+    },
+    "action.waypoint": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Ruter og fart",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/26"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/27"}}
+      ],
+      "description": "Følg lovlige kanter med højst den aktuelle fart. Stands ved en lukket kant uden at springe et farvand over.",
+      "behavior": "Følg lovlige kanter med højst den aktuelle fart. Stands ved en lukket kant uden at springe et farvand over.",
+      "contract": {
+        "input": {"path":{"type":"array","items":{"type":"string","min_length":1}},"distance":{"type":"integer","minimum":0},"speed":{"type":"integer","minimum":0}},
+        "context": {"allowed":{"type":"array","items":{"type":"string","min_length":1}},"blocked":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"remaining":{"type":"integer","minimum":0},"waiting":{"type":"boolean"}},"required":["remaining","waiting"]},
+        "errors": {},
+        "preconditions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+        "postconditions": ["Følg lovlige kanter med højst den aktuelle fart. Stands ved en lukket kant uden at springe et farvand over."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Næste kant er lukket før afgang og ingen anden vej er åben.","scenarios":["scenario.waypoint.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":3,"origin":"regelbog","cases":["waypoint.1","waypoint.2"]}}
+    },
+    "rule.waypoint": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Følg lovlige kanter med højst den aktuelle fart. Stands ved en lukket kant uden at springe et farvand over.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/26"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/27"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Følg lovlige kanter med højst den aktuelle fart. Stands ved en lukket kant uden at springe et farvand over.",
+        "blocking": true,
+        "verification": ["test_waypoint"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_waypoint": {
+            "kind": "test",
+            "claims": {"action.waypoint":[0]},
+            "assumptions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+            "outside": ["Enkeltprøven dækker ruter og fart. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.waypoint.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En færge har 20 afstandsenheder tilbage og fart 2. Flyt ét sekund. Der resterer 18.",
+      "scenario": {"category":"normal","given":"En færge har 20 afstandsenheder tilbage og fart 2.","when":"Flyt ét sekund.","then":"Der resterer 18."}
+    },
+    "scenario.waypoint.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En færge har 20 afstandsenheder tilbage og fart 2. Ændr forsøget. Næste kant er lukket før afgang og ingen anden vej er åben. Flyt ét sekund. Der resterer 20, færgen venter.",
+      "scenario": {
+        "category": "negative",
+        "given": "En færge har 20 afstandsenheder tilbage og fart 2. Ændr forsøget. Næste kant er lukket før afgang og ingen anden vej er åben.",
+        "when": "Flyt ét sekund.",
+        "then": "Der resterer 20, færgen venter."
+      }
+    },
+    "action.commands": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Markering og ordrekø",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/28"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/29"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/30"}}
+      ],
+      "description": "Alle valgte enheder skal være egne og gyldige. Skift tilføjer højst til otte, en direkte ordre erstatter. Stop tømmer vejen.",
+      "behavior": "Alle valgte enheder skal være egne og gyldige. Skift tilføjer højst til otte, en direkte ordre erstatter. Stop tømmer vejen.",
+      "contract": {
+        "input": {"group":{"type":"array","items":{"type":"integer","minimum":0}},"append":{"type":"boolean"},"command":{"type":"string","min_length":1}},
+        "context": {"owned":{"type":"array","items":{"type":"integer","minimum":0}},"queue":{"type":"array","items":{"type":"string","min_length":1}}},
+        "output": {
+          "type": "object",
+          "properties": {"queue":{"type":"array","items":{"type":"string","min_length":1}},"accepted":{"type":"boolean"}},
+          "required": ["queue","accepted"]
+        },
+        "errors": {},
+        "preconditions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+        "postconditions": ["Alle valgte enheder skal være egne og gyldige. Skift tilføjer højst til otte, en direkte ordre erstatter. Stop tømmer vejen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Kontrollér hvem der råder over de berørte enheder, adgang eller plads.","scenarios":["scenario.commands.control"]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Den ene enhed har allerede otte.","scenarios":["scenario.commands.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.commands.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":3,"origin":"regelbog","cases":["commands.1","commands.2","commands.3"]}}
+    },
+    "rule.commands": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Alle valgte enheder skal være egne og gyldige. Skift tilføjer højst til otte, en direkte ordre erstatter. Stop tømmer vejen.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/28"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/29"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/30"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Alle valgte enheder skal være egne og gyldige. Skift tilføjer højst til otte, en direkte ordre erstatter. Stop tømmer vejen.",
+        "blocking": true,
+        "verification": ["test_commands"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_commands": {
+            "kind": "test",
+            "claims": {"action.commands":[0]},
+            "assumptions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+            "outside": ["Enkeltprøven dækker markering og ordrekø. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.commands.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To egne enheder har hver syv ordrer. Tilføj patrulje til begge. Begge har otte.",
+      "scenario": {"category":"normal","given":"To egne enheder har hver syv ordrer.","when":"Tilføj patrulje til begge.","then":"Begge har otte."}
+    },
+    "scenario.commands.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To egne enheder har hver syv ordrer. Ændr forsøget. Den ene enhed har allerede otte. Tilføj patrulje til begge. Begge beholder deres kø uændret.",
+      "scenario": {
+        "category": "negative",
+        "given": "To egne enheder har hver syv ordrer. Ændr forsøget. Den ene enhed har allerede otte.",
+        "when": "Tilføj patrulje til begge.",
+        "then": "Begge beholder deres kø uændret."
+      }
+    },
+    "action.sight": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Aktuelt syn og gammel markør",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/31"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/32"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/33"}}
+      ],
+      "description": "Ved afstand højst sigtradius og åben sigtelinje opdateres markøren. Ellers beholdes kun sidste observation til stedet er kontrolleret.",
+      "behavior": "Ved afstand højst sigtradius og åben sigtelinje opdateres markøren. Ellers beholdes kun sidste observation til stedet er kontrolleret.",
+      "contract": {
+        "input": {"target":{"type":"integer","minimum":0},"distance":{"type":"integer","minimum":0}},
+        "context": {"range":{"type":"integer","minimum":0},"blocked":{"type":"boolean"},"seenAt":{"type":"integer","minimum":0},"time":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"visible":{"type":"boolean"},"age":{"type":"integer","minimum":0}},"required":["visible","age"]},
+        "errors": {},
+        "preconditions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+        "postconditions": ["Ved afstand højst sigtradius og åben sigtelinje opdateres markøren. Ellers beholdes kun sidste observation til stedet er kontrolleret."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Afstanden er ni og sidste observation var ved 48.","scenarios":["scenario.sight.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":3,"origin":"regelbog","cases":["sight.1","sight.2","sight.3"]}}
+    },
+    "rule.sight": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ved afstand højst sigtradius og åben sigtelinje opdateres markøren. Ellers beholdes kun sidste observation til stedet er kontrolleret.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/31"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/32"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/33"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ved afstand højst sigtradius og åben sigtelinje opdateres markøren. Ellers beholdes kun sidste observation til stedet er kontrolleret.",
+        "blocking": true,
+        "verification": ["test_sight"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_sight": {
+            "kind": "test",
+            "claims": {"action.sight":[0]},
+            "assumptions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+            "outside": ["Enkeltprøven dækker aktuelt syn og gammel markør. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.sight.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spejderen står otte fra et skib på fri kant ved 51. Opdatér observationen. Skibet ses nu og markørens alder er nul.",
+      "scenario": {
+        "category": "normal",
+        "given": "Spejderen står otte fra et skib på fri kant ved 51.",
+        "when": "Opdatér observationen.",
+        "then": "Skibet ses nu og markørens alder er nul."
+      }
+    },
+    "scenario.sight.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spejderen står otte fra et skib på fri kant ved 51. Ændr forsøget. Afstanden er ni og sidste observation var ved 48. Opdatér observationen. Skibet er skjult og markøren er tre sekunder gammel.",
+      "scenario": {
+        "category": "negative",
+        "given": "Spejderen står otte fra et skib på fri kant ved 51. Ændr forsøget. Afstanden er ni og sidste observation var ved 48.",
+        "when": "Opdatér observationen.",
+        "then": "Skibet er skjult og markøren er tre sekunder gammel."
+      }
+    },
+    "action.alerts": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Varsling og kortfokus",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/34"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/35"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/36"}}
+      ],
+      "description": "Vis et eget eller offentligt varsel én gang. Ukendte enheder må aldrig gives som fokus for offentlige meddelelser.",
+      "behavior": "Vis et eget eller offentligt varsel én gang. Ukendte enheder må aldrig gives som fokus for offentlige meddelelser.",
+      "contract": {
+        "input": {"event":{"type":"string","min_length":1},"when":{"type":"integer","minimum":0}},
+        "context": {"known":{"type":"boolean"},"public":{"type":"boolean"},"delivered":{"type":"array","items":{"type":"string","min_length":1}}},
+        "output": {"type":"object","properties":{"display":{"type":"boolean"},"focus":{"type":"boolean"}},"required":["display","focus"]},
+        "errors": {},
+        "preconditions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+        "postconditions": ["Vis et eget eller offentligt varsel én gang. Ukendte enheder må aldrig gives som fokus for offentlige meddelelser."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.alerts.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Samme hændelse blev allerede vist.","scenarios":["scenario.alerts.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":3,"origin":"regelbog","cases":["alerts.1","alerts.2","alerts.3"]}}
+    },
+    "rule.alerts": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Vis et eget eller offentligt varsel én gang. Ukendte enheder må aldrig gives som fokus for offentlige meddelelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/34"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/35"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/36"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vis et eget eller offentligt varsel én gang. Ukendte enheder må aldrig gives som fokus for offentlige meddelelser.",
+        "blocking": true,
+        "verification": ["test_alerts"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_alerts": {
+            "kind": "test",
+            "claims": {"action.alerts":[0]},
+            "assumptions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+            "outside": ["Enkeltprøven dækker varsling og kortfokus. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.alerts.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et offentligt handelsvarsel har 90 sekunder tilbage og en ukendt modstander. Opret visningen. Frist og rute vises uden skjult position.",
+      "scenario": {
+        "category": "normal",
+        "given": "Et offentligt handelsvarsel har 90 sekunder tilbage og en ukendt modstander.",
+        "when": "Opret visningen.",
+        "then": "Frist og rute vises uden skjult position."
+      }
+    },
+    "scenario.alerts.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Et offentligt handelsvarsel har 90 sekunder tilbage og en ukendt modstander. Ændr forsøget. Samme hændelse blev allerede vist. Opret visningen. Intet ekstra signal.",
+      "scenario": {
+        "category": "negative",
+        "given": "Et offentligt handelsvarsel har 90 sekunder tilbage og en ukendt modstander. Ændr forsøget. Samme hændelse blev allerede vist.",
+        "when": "Opret visningen.",
+        "then": "Intet ekstra signal."
+      }
+    },
+    "action.guard": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Hold stilling og patrulje",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/37"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/38"}}
+      ],
+      "description": "Hold stilling skyder kun inden for rækkevidde. Søg nærmest og bryd lighed med laveste id uden at forfølge.",
+      "behavior": "Hold stilling skyder kun inden for rækkevidde. Søg nærmest og bryd lighed med laveste id uden at forfølge.",
+      "contract": {
+        "input": {"mode":{"type":"string","min_length":1},"candidates":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {"distances":{"type":"array","items":{"type":"integer","minimum":0}},"range":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"target":{"type":"integer","minimum":0},"advance":{"type":"boolean"}},"required":["target","advance"]},
+        "errors": {},
+        "preconditions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+        "postconditions": ["Hold stilling skyder kun inden for rækkevidde. Søg nærmest og bryd lighed med laveste id uden at forfølge."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Begge er uden for rækkevidde.","scenarios":["scenario.guard.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":3,"origin":"regelbog","cases":["guard.1","guard.2"]}}
+    },
+    "rule.guard": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Hold stilling skyder kun inden for rækkevidde. Søg nærmest og bryd lighed med laveste id uden at forfølge.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad skal vi tage med fra hvert spil?"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/37"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/38"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Hold stilling skyder kun inden for rækkevidde. Søg nærmest og bryd lighed med laveste id uden at forfølge.",
+        "blocking": true,
+        "verification": ["test_guard"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_guard": {
+            "kind": "test",
+            "claims": {"action.guard":[0]},
+            "assumptions": ["Brug en spiller, dennes egne oplysninger og den aktuelle kortversion. Mål må kun vælges efter kapitel 03."],
+            "outside": ["Enkeltprøven dækker hold stilling og patrulje. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.guard.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To lovlige mål 7 og 2 står lige nær i rækkevidde. Afgør automatisk mål. Mål 2 og ingen bevægelse.",
+      "scenario": {"category":"normal","given":"To lovlige mål 7 og 2 står lige nær i rækkevidde.","when":"Afgør automatisk mål.","then":"Mål 2 og ingen bevægelse."}
+    },
+    "scenario.guard.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To lovlige mål 7 og 2 står lige nær i rækkevidde. Ændr forsøget. Begge er uden for rækkevidde. Afgør automatisk mål. Intet mål og ingen forfølgelse.",
+      "scenario": {
+        "category": "negative",
+        "given": "To lovlige mål 7 og 2 står lige nær i rækkevidde. Ændr forsøget. Begge er uden for rækkevidde.",
+        "when": "Afgør automatisk mål.",
+        "then": "Intet mål og ingen forfølgelse."
+      }
+    }
+  },
+  "edges": [
+    {"id":"edge.action.map.member_of.community.ch02","from":"action.map","relation":"member_of","to":"community.ch02"},
+    {"id":"edge.action.first-action.member_of.community.ch03","from":"action.first-action","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.visibility.member_of.community.ch03","from":"action.visibility","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.camera.member_of.community.ch03","from":"action.camera","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.tick.owned_by.component.game","from":"action.tick","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.tick.member_of.community.ch01","from":"action.tick","relation":"member_of","to":"community.ch01"},
+    {"id":"edge.rule.tick.constrains.action.tick","from":"rule.tick","relation":"constrains","to":"action.tick"},
+    {"id":"edge.scenario.tick.normal.exercises.action.tick","from":"scenario.tick.normal","relation":"exercises","to":"action.tick"},
+    {"id":"edge.scenario.tick.normal.verifies.rule.tick","from":"scenario.tick.normal","relation":"verifies","to":"rule.tick"},
+    {"id":"edge.scenario.tick.control.exercises.action.tick","from":"scenario.tick.control","relation":"exercises","to":"action.tick"},
+    {"id":"edge.scenario.tick.control.verifies.rule.tick","from":"scenario.tick.control","relation":"verifies","to":"rule.tick"},
+    {"id":"edge.action.order.owned_by.component.game","from":"action.order","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.order.member_of.community.ch01","from":"action.order","relation":"member_of","to":"community.ch01"},
+    {"id":"edge.action.order.depends_on.action.tick","from":"action.order","relation":"depends_on","to":"action.tick"},
+    {"id":"edge.rule.order.constrains.action.order","from":"rule.order","relation":"constrains","to":"action.order"},
+    {"id":"edge.scenario.order.normal.exercises.action.order","from":"scenario.order.normal","relation":"exercises","to":"action.order"},
+    {"id":"edge.scenario.order.normal.verifies.rule.order","from":"scenario.order.normal","relation":"verifies","to":"rule.order"},
+    {"id":"edge.scenario.order.control.exercises.action.order","from":"scenario.order.control","relation":"exercises","to":"action.order"},
+    {"id":"edge.scenario.order.control.verifies.rule.order","from":"scenario.order.control","relation":"verifies","to":"rule.order"},
+    {"id":"edge.action.priority.owned_by.component.game","from":"action.priority","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.priority.member_of.community.ch01","from":"action.priority","relation":"member_of","to":"community.ch01"},
+    {"id":"edge.action.priority.depends_on.action.order","from":"action.priority","relation":"depends_on","to":"action.order"},
+    {"id":"edge.rule.priority.constrains.action.priority","from":"rule.priority","relation":"constrains","to":"action.priority"},
+    {"id":"edge.scenario.priority.normal.exercises.action.priority","from":"scenario.priority.normal","relation":"exercises","to":"action.priority"},
+    {"id":"edge.scenario.priority.normal.verifies.rule.priority","from":"scenario.priority.normal","relation":"verifies","to":"rule.priority"},
+    {"id":"edge.scenario.priority.control.exercises.action.priority","from":"scenario.priority.control","relation":"exercises","to":"action.priority"},
+    {"id":"edge.scenario.priority.control.verifies.rule.priority","from":"scenario.priority.control","relation":"verifies","to":"rule.priority"},
+    {
+      "id": "edge.scenario.priority.simultaneous.exercises.action.priority",
+      "from": "scenario.priority.simultaneous",
+      "relation": "exercises",
+      "to": "action.priority"
+    },
+    {"id":"edge.scenario.priority.simultaneous.verifies.rule.priority","from":"scenario.priority.simultaneous","relation":"verifies","to":"rule.priority"},
+    {"id":"edge.action.setup.owned_by.component.game","from":"action.setup","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.setup.member_of.community.ch02","from":"action.setup","relation":"member_of","to":"community.ch02"},
+    {"id":"edge.action.setup.depends_on.action.choose-ruler","from":"action.setup","relation":"depends_on","to":"action.choose-ruler"},
+    {"id":"edge.rule.setup.constrains.action.setup","from":"rule.setup","relation":"constrains","to":"action.setup"},
+    {"id":"edge.scenario.setup.normal.exercises.action.setup","from":"scenario.setup.normal","relation":"exercises","to":"action.setup"},
+    {"id":"edge.scenario.setup.normal.verifies.rule.setup","from":"scenario.setup.normal","relation":"verifies","to":"rule.setup"},
+    {"id":"edge.scenario.setup.control.exercises.action.setup","from":"scenario.setup.control","relation":"exercises","to":"action.setup"},
+    {"id":"edge.scenario.setup.control.verifies.rule.setup","from":"scenario.setup.control","relation":"verifies","to":"rule.setup"},
+    {"id":"edge.action.mission.owned_by.component.game","from":"action.mission","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.mission.member_of.community.ch02","from":"action.mission","relation":"member_of","to":"community.ch02"},
+    {"id":"edge.action.mission.depends_on.action.capture","from":"action.mission","relation":"depends_on","to":"action.capture"},
+    {"id":"edge.action.mission.depends_on.action.toll","from":"action.mission","relation":"depends_on","to":"action.toll"},
+    {"id":"edge.action.mission.depends_on.action.age","from":"action.mission","relation":"depends_on","to":"action.age"},
+    {"id":"edge.rule.mission.constrains.action.mission","from":"rule.mission","relation":"constrains","to":"action.mission"},
+    {"id":"edge.scenario.mission.normal.exercises.action.mission","from":"scenario.mission.normal","relation":"exercises","to":"action.mission"},
+    {"id":"edge.scenario.mission.normal.verifies.rule.mission","from":"scenario.mission.normal","relation":"verifies","to":"rule.mission"},
+    {"id":"edge.scenario.mission.control.exercises.action.mission","from":"scenario.mission.control","relation":"exercises","to":"action.mission"},
+    {"id":"edge.scenario.mission.control.verifies.rule.mission","from":"scenario.mission.control","relation":"verifies","to":"rule.mission"},
+    {"id":"edge.action.waypoint.owned_by.component.world","from":"action.waypoint","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.waypoint.member_of.community.ch03","from":"action.waypoint","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.waypoint.depends_on.action.map","from":"action.waypoint","relation":"depends_on","to":"action.map"},
+    {"id":"edge.action.waypoint.depends_on.action.ice","from":"action.waypoint","relation":"depends_on","to":"action.ice"},
+    {"id":"edge.rule.waypoint.constrains.action.waypoint","from":"rule.waypoint","relation":"constrains","to":"action.waypoint"},
+    {"id":"edge.scenario.waypoint.normal.exercises.action.waypoint","from":"scenario.waypoint.normal","relation":"exercises","to":"action.waypoint"},
+    {"id":"edge.scenario.waypoint.normal.verifies.rule.waypoint","from":"scenario.waypoint.normal","relation":"verifies","to":"rule.waypoint"},
+    {"id":"edge.scenario.waypoint.control.exercises.action.waypoint","from":"scenario.waypoint.control","relation":"exercises","to":"action.waypoint"},
+    {"id":"edge.scenario.waypoint.control.verifies.rule.waypoint","from":"scenario.waypoint.control","relation":"verifies","to":"rule.waypoint"},
+    {"id":"edge.action.commands.owned_by.component.game","from":"action.commands","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.commands.member_of.community.ch03","from":"action.commands","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.commands.depends_on.action.order","from":"action.commands","relation":"depends_on","to":"action.order"},
+    {"id":"edge.rule.commands.constrains.action.commands","from":"rule.commands","relation":"constrains","to":"action.commands"},
+    {"id":"edge.scenario.commands.normal.exercises.action.commands","from":"scenario.commands.normal","relation":"exercises","to":"action.commands"},
+    {"id":"edge.scenario.commands.normal.verifies.rule.commands","from":"scenario.commands.normal","relation":"verifies","to":"rule.commands"},
+    {"id":"edge.scenario.commands.control.exercises.action.commands","from":"scenario.commands.control","relation":"exercises","to":"action.commands"},
+    {"id":"edge.scenario.commands.control.verifies.rule.commands","from":"scenario.commands.control","relation":"verifies","to":"rule.commands"},
+    {"id":"edge.action.sight.owned_by.component.world","from":"action.sight","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.sight.member_of.community.ch03","from":"action.sight","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.sight.depends_on.action.waypoint","from":"action.sight","relation":"depends_on","to":"action.waypoint"},
+    {"id":"edge.rule.sight.constrains.action.sight","from":"rule.sight","relation":"constrains","to":"action.sight"},
+    {"id":"edge.scenario.sight.normal.exercises.action.sight","from":"scenario.sight.normal","relation":"exercises","to":"action.sight"},
+    {"id":"edge.scenario.sight.normal.verifies.rule.sight","from":"scenario.sight.normal","relation":"verifies","to":"rule.sight"},
+    {"id":"edge.scenario.sight.control.exercises.action.sight","from":"scenario.sight.control","relation":"exercises","to":"action.sight"},
+    {"id":"edge.scenario.sight.control.verifies.rule.sight","from":"scenario.sight.control","relation":"verifies","to":"rule.sight"},
+    {"id":"edge.action.alerts.owned_by.component.game","from":"action.alerts","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.alerts.member_of.community.ch03","from":"action.alerts","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.alerts.depends_on.action.visibility","from":"action.alerts","relation":"depends_on","to":"action.visibility"},
+    {"id":"edge.action.alerts.depends_on.action.camera","from":"action.alerts","relation":"depends_on","to":"action.camera"},
+    {"id":"edge.rule.alerts.constrains.action.alerts","from":"rule.alerts","relation":"constrains","to":"action.alerts"},
+    {"id":"edge.scenario.alerts.normal.exercises.action.alerts","from":"scenario.alerts.normal","relation":"exercises","to":"action.alerts"},
+    {"id":"edge.scenario.alerts.normal.verifies.rule.alerts","from":"scenario.alerts.normal","relation":"verifies","to":"rule.alerts"},
+    {"id":"edge.scenario.alerts.control.exercises.action.alerts","from":"scenario.alerts.control","relation":"exercises","to":"action.alerts"},
+    {"id":"edge.scenario.alerts.control.verifies.rule.alerts","from":"scenario.alerts.control","relation":"verifies","to":"rule.alerts"},
+    {"id":"edge.action.guard.owned_by.component.world","from":"action.guard","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.guard.member_of.community.ch03","from":"action.guard","relation":"member_of","to":"community.ch03"},
+    {"id":"edge.action.guard.depends_on.action.target","from":"action.guard","relation":"depends_on","to":"action.target"},
+    {"id":"edge.rule.guard.constrains.action.guard","from":"rule.guard","relation":"constrains","to":"action.guard"},
+    {"id":"edge.scenario.guard.normal.exercises.action.guard","from":"scenario.guard.normal","relation":"exercises","to":"action.guard"},
+    {"id":"edge.scenario.guard.normal.verifies.rule.guard","from":"scenario.guard.normal","relation":"verifies","to":"rule.guard"},
+    {"id":"edge.scenario.guard.control.exercises.action.guard","from":"scenario.guard.control","relation":"exercises","to":"action.guard"},
+    {"id":"edge.scenario.guard.control.verifies.rule.guard","from":"scenario.guard.control","relation":"verifies","to":"rule.guard"},
+    {"id":"edge.action.visibility.depends_on.action.sight","from":"action.visibility","relation":"depends_on","to":"action.sight"},
+    {"id":"edge.action.first-action.depends_on.action.order","from":"action.first-action","relation":"depends_on","to":"action.order"}
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:faef6d7585f1dc3e32d5dffdb0f73fb6cb6d5a529e54faa7458c5011c86f3db6",
+  "claims": [
+    {
+      "id": "claim_5b26705d02794f43a25a8224d3d2f04a",
+      "statement": "Civilization er en supplerende reference. Der er ikke peget på en bestemt udgave.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization.md#L1-L5",
+          "version": "repo-lines-v1:sha256:956b7d60ccacceb2c5c43c3785f4bbcdd7bd7872158502a761ee9936a3083e9e:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFkZTk4M2RiOTJiYzhjZGNiOTNkOWRmNWQ5YjdhZmVjM2E3Y2I5ZTEzMjZlNWIzMzMzMTNhZDgxNzFlMWM4YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjczYTAyZTNlYWIzMGM2Yzc3MzIwMWVhYzZlOTY2YTY1ZDMwMGEwMWY3ZTUzMmM0MGM4MzlkMzA2NzU5ZDY3NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2QwNWIzMTI1ZGYwYTNiY2ZlYjYzMDhmYTg5NjBmOWQ2NDBhYjUxM2M0NmY0OWMxZmI4MGE1MmZlZDliYjZhZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b5b858136f6646c08f14dd30556c75bf",
+      "statement": "I IV kan teknologi påvirke magtgrafen. I V har forskningsvalg, samfundspolitik og militære sammenligninger forskellige funktioner.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization.md#L16-L16",
+          "version": "repo-lines-v1:sha256:5b8b3dbfcf025ebcdf0fa5135b817c6bced55e970431c6ac7b8492915a75772f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI4YjNkYmZjZjAyNWViY2RmMGZhNTEzNWI4MTdjNmJjZWQ1NWU5NzA0MzFjNmFjN2I4NDkyOTE1YTc1NzcyZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI4YjNkYmZjZjAyNWViY2RmMGZhNTEzNWI4MTdjNmJjZWQ1NWU5NzA0MzFjNmFjN2I4NDkyOTE1YTc1NzcyZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDdmNDM2Nzc0N2YyMjY1MWQzMGJiYWQxYmViYjc2YTVlYjg2ZWI2YTdkMDkwMGFkYTU1N2IxMDU5ZjYxY2NhNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODg4YmI3MDkxM2YyNjM0YTlhYjg4OThjYTYyNzBiNmQyZTNiNzQ3MmVhMmNmMGVhMDFlMDA3OWQ4NmRlMzMyOSJ9"
+        },
+        {
+          "resource": "repo://kilder/research/civilization.md#L9-L10",
+          "version": "repo-lines-v1:sha256:0d34152a9fbaaada51fddac5d91ba93c25e383ebba6cea3c335a0b5ef2045c4a:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmYzMmU2MWM4NThiNWM2YTYyNjUxMGJlYTczNzA3ZDJhZWE4Y2YwNmNiOTNkNGVhOTQ5ZDBhYjg4OTljYjIxYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWFiMDYyNDI0MGFlMzNkMTllN2EzYzMwOGVjNGVmMDVlYWJhODJmMGQxNDQ3NmI0MmRlNzJkNzc4ZjNiMzY0YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2QwNWIzMTI1ZGYwYTNiY2ZlYjYzMDhmYTg5NjBmOWQ2NDBhYjUxM2M0NmY0OWMxZmI4MGE1MmZlZDliYjZhZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmI4MzM1ZjY4OGExOWQ4ZDI1NDUwMzcyYTg4MzRmZmJmODA5MjUxYzgwYmUyNDcxZDdlYzMxNjU2ODAzODc4NiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8236be73bc0c4d64aa9c44a1458e1aba",
+      "statement": "VI har to sideløbende træer og mulighed for en visning under lederportrætterne. VII ændrede målsystemet i maj 2026.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization.md#L11-L12",
+          "version": "repo-lines-v1:sha256:44e5a44f1128c9aa27b17f31043512b692c68fbdcd6699ae0bf15277ce740083:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmIyY2I4ODhlZTJhYTE2ODg1Mjg5NzAyM2ZhNjQ0MDIwYzk4ZjA0YWE1NzRmN2RlZDU0ZDlkYWM1Njc3M2Q1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjEyZmJlN2MxYWI2Yzg1MjcyZTQ1M2Q0NjAzZjcwM2Q3YmFhZjEyMjhkODMyNDk5YTQ0MmE4ZTgxZTE2ZGE5NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGFiMjVhZGYzYzdmYzQ1NjUzOGQ1MDgzMGJjYTQ4Yjc5MWYyNTE1NDE0NmVjMmQzNzA3ZTRiOGJlN2UxNDg5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDdmNDM2Nzc0N2YyMjY1MWQzMGJiYWQxYmViYjc2YTVlYjg2ZWI2YTdkMDkwMGFkYTU1N2IxMDU5ZjYxY2NhNyJ9"
+        },
+        {
+          "resource": "repo://kilder/research/civilization.md#L18-L18",
+          "version": "repo-lines-v1:sha256:9bd5f8cf5f5c7d56c210093b7d2d8bf8a5037badc02ac17f924c08ecf5704dde:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWJkNWY4Y2Y1ZjVjN2Q1NmMyMTAwOTNiN2QyZDhiZjhhNTAzN2JhZGMwMmFjMTdmOTI0YzA4ZWNmNTcwNGRkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWJkNWY4Y2Y1ZjVjN2Q1NmMyMTAwOTNiN2QyZDhiZjhhNTAzN2JhZGMwMmFjMTdmOTI0YzA4ZWNmNTcwNGRkZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmJkZWVkNTk3ZjVkZDhkYzNmZjJjZjZmZjg4OTU0MWY1NTJjZGIzNTAxNGMxZWQ1M2JjYjRiNDM5ZTI0NWI2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjkwZjFiNGNmOWM3ZTQwNGQ1MTVjYTkzYjFhM2EzNzFjZmMzNjhiOGRiYmU3ZGRlNWM0Njk0ZDM3MDY1ZmNmOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_84ec356490d8405a90f2f03344407123",
+      "statement": "Knowledge på universiteter og de fire biblioteksrækker hører til Rise of Nations. Age of Empires II har fire klassiske pointkategorier.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L58-L67",
+          "version": "repo-lines-v1:sha256:4b7adc9ece8c5cdc954168db7da0d14f0920af3e4479262ae2ad84c5ae760b7c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlOGY4YTU1ZTk3OTU4ZjliNjhkNmRiMzZmN2M5Njk2YjZmMGRmMDkxNDJjMWRlOThjOTlkZjliMzY0YTU1NmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFlZDMyYjFiNzIxMmJiNDU5YzIyNjg1MTcwY2NjMjIxYmU4MzJkZWYyODQ3YWYyOTk1NDI5ZmU4ODM2N2M1NjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYmM4MzVhZjMwYzI1OGU3YWQ0NmI3NDliYmUwNTg5NzVhMzEyZTA4NTk3M2E3YWIxZWUwMjNhMzlhNWJiZTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY2OGZjYWM0NzY1NTI5Y2EwNmM1ZDc5NDYxMzg0MGQ0ZjZkOGViMjI5YjY2MTY0MGI2NDBiYjRlZDFlNTE1MzgifQ"
+        },
+        {
+          "resource": "repo://kilder/research/civilization.md#L13-L14",
+          "version": "repo-lines-v1:sha256:3023500c520cf56bcaff9e2ba38eb4a5ea9f3ae95f524c5d7a8cc74585061b19:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGE3ODM3ODY3NDFlMTVjYWYyMWUwNmUwMDZjZWEwNmZkZTE4NTRmOGM2MTUyZjMyYTE1OWViMzJiYjZmYWJmMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2I2NTk1YzAwYzljNWVhMGUwMTE0OGYwNGZkZDdhOThlOGJmNDhhY2U1MTlkYWU0NWFjZGE5NjJhODhkNjQ3ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWI2ZTA3ZDBmMTk1MTdlMWFhNzQ1ZDM3NGMzYTc3Yjc0YTVlMDIxMTA4YTk1OTBjODVkOGU3YWFkMWNmZDdmNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmJkZWVkNTk3ZjVkZDhkYzNmZjJjZjZmZjg4OTU0MWY1NTJjZGIzNTAxNGMxZWQ1M2JjYjRiNDM5ZTI0NWI2NCJ9"
+        },
+        {
+          "resource": "repo://kilder/research/civilization.md#L18-L18",
+          "version": "repo-lines-v1:sha256:9bd5f8cf5f5c7d56c210093b7d2d8bf8a5037badc02ac17f924c08ecf5704dde:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWJkNWY4Y2Y1ZjVjN2Q1NmMyMTAwOTNiN2QyZDhiZjhhNTAzN2JhZGMwMmFjMTdmOTI0YzA4ZWNmNTcwNGRkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWJkNWY4Y2Y1ZjVjN2Q1NmMyMTAwOTNiN2QyZDhiZjhhNTAzN2JhZGMwMmFjMTdmOTI0YzA4ZWNmNTcwNGRkZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmJkZWVkNTk3ZjVkZDhkYzNmZjJjZjZmZjg4OTU0MWY1NTJjZGIzNTAxNGMxZWQ1M2JjYjRiNDM5ZTI0NWI2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjkwZjFiNGNmOWM3ZTQwNGQ1MTVjYTkzYjFhM2EzNzFjZmMzNjhiOGRiYmU3ZGRlNWM0Njk0ZDM3MDY1ZmNmOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dad991d4bcc74fd487e112d9545b99d9",
+      "statement": "I VI kan handlinger som at grundlægge en kystby eller opføre et vidunder sætte fart i ét bestemt emne. Enhedsforfremmelse og dominanssejr afhænger af andre betingelser.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization.md#L20-L33",
+          "version": "repo-lines-v1:sha256:0cfea470738555bc96d8072a43b9f6f393c8568458d2b74be62489195d832881:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjYjI1MDM3ZjMxZmZhZWYxOGUzMjBmZGJhMTM4NDNiNTFjOWM1MGFjNDExYzgzNGMzMWMzYjA2ODI2OGQ4NWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MmE1NjY5YTNiN2FiZTBhZTc0OGUyNjk5YzFhZGE1OGI1MjRmZDNlOGU3YjE1OGZjNWQ5MTY1NWZjYzdiNjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg4OGJiNzA5MTNmMjYzNGE5YWI4ODk4Y2E2MjcwYjZkMmUzYjc0NzJlYTJjZjBlYTAxZTAwNzlkODZkZTMzMjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkMWFiNzU3YWE5ZDM5YzE2YTg2NDdmNjkxZmZkZWMyMjhkMDAzYmM2NTQzNzRmMzZjYmFhMmUxNzQyYmM2ZTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b2d35f703ff740b1801482bf7f842773",
+      "statement": "Kodegennemgangen af Unciv 5.0.9 adskiller forskning, valg med kultur, erfaring og samlet militær vurdering. I sidstnævnte tæller søenheders vurdering halvt.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization.md#L35-L44",
+          "version": "repo-lines-v1:sha256:55c0078296bc575100c9bcb4dbe56a9a71c1e274b3a172e7eb0dc1ef27a44cc5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwMmU1N2U4MTY2MjY1N2ZjN2FkM2ViNTg3ZWY1ZGYwZDE4ZmFhYjlmOWVjNGZhMzMzYmZmMzEzZTVlNTlkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1YTU2ZmI5ZmE2ZGJlY2Y2OWI1N2NkNDM1MjBiMWM1MmUzZThjM2JhZjhmMmI3Y2U3YTVkYzdkYjk4YTJiZmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyMDdjMjQxYWM4ZGI5MGE4NzI3ODgzODI2MTU4NmRiYzhlMjI1YTJlNzk4ODg5ZjE3M2U4NGFjYjFmNDg0OTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5MDc2MGZhNDI1NWEzNzhjNDZlM2YxOTlkOThmMTRkNTk5YmMzMzFlYzg4ZTUzMDJmNTdlOTkzODdmOWZmN2UifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_44d1b51b24a64938979aa6ae0c1ceed1",
+      "statement": "Et scenarie med højst fire af tolv soldater fremme på Fyn er foreslået til at skelne mellem hærstørrelse og lokalt beredskab.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L114-L122",
+          "version": "repo-lines-v1:sha256:0b08604ada7b82f182417a6b4370464718847666dae1ff8202e7c96ec1124d55:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzBhNjI3MWU2NGVkMWMyYmQ4M2NiNWRmMzAzNmY2YzkxM2JkODUzYTY2YTQ1OWE5NzBjY2ExMDkzNTk3MmVmMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjkwMTU4ODIzNzQwZjMzNDRjZmQxODJhZmZhNGY0MDVjNTI3YTYxZjAzZmEzYjA0YTQ3N2RmN2EwODY2MTkyMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTIxYWNlNTVjZDZjNWZkNDFkOWUwYWQ1Mzc1ZTc3N2E2NDBjNTBhNTAzMmY0OTk2Mjc4MGJkZTFhYjcyZDJkYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTMzYTcwYzQyYWE3NGM1ZDJiNjI5NWY5N2RkMWU4ZjExYjFlNzVhMzUyYmE1NDM1MjhkOTMxODNlZDZiMTFiYSJ9"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L9-L20",
+          "version": "repo-lines-v1:sha256:b31239b111d2769ddfe9a2468ddbe04bef32d392b4edd3c7ccfef562c15a3549:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4Yzg5MDRiNTFjYjE2NzY1MDkzMjhlZTllZjdkNjVmN2JhYWM1M2ExODVlMDMyMzk1MWM3NmFiM2E2ZTA2MDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5NGQ4MDgyMjY0OTFkZGVjMTkzY2U5OTY2NzQ5YjM0OGIxZjk4NjRhODI1ZWZjMGEyZTUxNjY5ZDlkNTZmMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlNTIxOWEwYWNiNjM3NGJmZmNhZGNjOGFjM2M0NjIyMmQ2MTUyYTBiY2E0ZWU2MjM3ZTZlMjJhYjdlMGFiMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4MmY1MGJmNjRlMzE1MTExNDJjZTgxY2Q3NzZjMTUzYTMyNDk4YjNjZTllZWE5NDlhMTRmOGQ3YjdlZWFiNjkifQ"
+        },
+        {
+          "resource": "repo://kilder/research/civilization.md#L46-L56",
+          "version": "repo-lines-v1:sha256:2cc081af6c734a6c3f54016bbcda799feedc071c8f47645c43460a0c711ceafa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExMDI3ODQ4MDQxZDU4OWVjZjI5NTFhMDc2YTYwN2ZkYzBjZThmM2IxNzhkMjZjMjAwN2VlZmUzOGM2OGYxMWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE2MTliYmI2MTdlYmZhZDQzZWQ2MzNjOWI4MDgyZjk3OWI0YmE2ZjRkODUzZTQ2YWJiZmIxOTA0MDk4N2JlMTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlZmFjOTk3NDAzZDVlYTdlMjhmZGEzYTkwZmE3OGNjMGEwNmEzNmYxM2Q2ZDdmZWEzNjQ2NzkwODVhZjExZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_315486c7408845599a2e97c5cfed5dfc",
+      "statement": "GDD-spørgsmålet om viden og militær styrke er fortsat åbent og berører forskning, opgraderinger og aldersskift.",
+      "evidence": [
+        {
+          "resource": "repo://gdd.json#L405-L410",
+          "version": "repo-lines-v1:sha256:288b79b9ed41c9356c2282508f38f65a6f8a0d7f2e67bbf7b59b64691fe978ae:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Q0NGY3YzQyOGFmOGYzNjA5MmFiZjdjNzYyNWY4Yzc3OGU3ZDM5MTNlNDNhMjBhNTQ1ZGVhNzlkMTQ5MjUyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDk5OWZiODUwMDc1ZTkxZmJmM2UwYTdmOThiNGZlOWJiZjNiMjRjNGZkZTA2YTZhZjcyNWJmOWFiNmJlYTAwMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_61eae3f798fe489bbc4f1e6aa7620a5f",
+      "statement": "Kortlægningen har 224 opslag med hovedvægt på Civilization VI og udvalgte sammenligninger fra alle syv hovedspil.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-mekanikker.md#L1-L27",
+          "version": "repo-lines-v1:sha256:9485d3de3d31e13eca9f795c1cfe69c1be7b00c406a86e9d099f72dc2a15493e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwYmFkNzYxYTAxMGY2MmU3MjY0ZDEwMDVkYjE2N2E4MWEwYzg0MmU4NmNmYjZhNjVmMzYyMzJiMjk4YmQyMTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlNmI1YTBjODA3ZTcwZWU3ZDExNjg4YmI1YTE3MDYwNDhlNjVkZDQ4YjhiZjdkMDI1OWNlNGQyYTg0ZjY2MTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyZmQ4OWZlYzMxZmI1MGI5NmZiYzk3N2QzM2IyZjMyNzk4MDM0OTdiMGE0YTQ2MzBhOTA4YmZhZTZlOGE4ZDQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9b98a0d58e4b464f85dd409f6b21138b",
+      "statement": "Det danske forsøg med Søkort henter inspiration fra forbindelsen mellem en kystby og sejlads i Civilization VI.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L55-L69",
+          "version": "repo-lines-v1:sha256:2360b16cebf5a48e62cc4b233447eb36f1f28a70352a787db6b337dbc3d19356:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3ZTcwZGU3MGUyZDgwYjU4N2EzYWNjYjZlYzAzMmRkZDU0OGVmYTRkYzk4YTQ4M2U4MGM4MWQ1M2ViYWVlNDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyZTEwMGJkOTg1NjcyNGQ5MTRiZTZlMzFhMmE4NjZjNGRmY2I5YzRiMWVmNTkzZGFkN2U3YTI4OWM2YjhjZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljNjVlMGM0MTk4NWU0ZGI3NTk1YWZiMThmNmNkM2EzNzY0N2E3YzdkMzM0YjMyNmU5YjQ5ZmIyY2I2OWExMTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3MjQzZjY1ZTE1NzQxNTMwMDZiYWFkOTM3ZThkNDA1YWU5NTg2NmFjNDZkMzcwZWZmN2NjY2U2YjdiMDI4MjIifQ"
+        },
+        {
+          "resource": "repo://kilder/tre-spil.md#L65-L71",
+          "version": "repo-lines-v1:sha256:487271c30a75a69009ede2422fe728f79f7dcfbd5508c1f3f06dffbda09d9b0c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTg0MDg3ZjU3NzA0NzIyNDkwMDgwYTkxMWVmZDdiN2VmMTUwNzgwMTE0MTY2NjQzOTM1M2Y4ZDNiZTEyYmVlMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTI3NDVkNzk4NzBjZTdiYzYxZjFiZjJiZDVjNjUwNTYyN2NjNGE2ZDhmYTIxMzlmODQwM2U3YzczNjE2ZDM3NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3b4e75c12406424b9de47e3113c79a34",
+      "statement": "I Gathering Storm er 77 teknologier og 61 samfundsemner gennemgået enkeltvis.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L5-L22",
+          "version": "repo-lines-v1:sha256:47f95a16d783e28bf6d3588f968bfdb07ae94e9eb0dc745720e7f7a2e5f35103:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA1YzFkM2FlMjM0NTA0MGFlMmE3YmYzMGExNWI2ZTFkYTVkNDEzZThmZjZmYjVkM2I2NWQwOTY4ZWZiMTUzOWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkNmRlZDlhNjczMmRlMjMzZDIxMzhkZTBkMTM5Zjc4MzVkMGU3N2I1NzAyODNlZjVjOTNjOWRkOGIwMTk3ZTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxZTJhMzZmYjkyMTlkOTE5M2NlMWEyNTEzNThjNGU5Y2E1ZTAxY2RmZjllMDZjNTc0ZDRhOWY2OTA3MzIwZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZjYzZGE0OTkxZTZmNjkwYzc2M2VlMDRkNzkxYzQ1MDk1ZWI1YzQ4OTNiYjQwODZmMWJmNjRkZTkxMGM1OGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5479030d11c54b17a66ae205665ad174",
+      "statement": "I version 1 kræver et aldersskift projekter i to grene i samme alder og særskilt betaling. Militær styrke og point er utilstrækkelige.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L203-L214",
+          "version": "repo-lines-v1:sha256:31e74951aa82f3aa2fd77b68b0ce725763df9fcf2ebff11fa66092f6e850f84c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhMGE4OTJkNGEyYWE1MGNlYzYwOTYwY2QxODAyYjIzZDIwMmFlZGUxMGM1NzQ5OTMyOTNhMjNlN2M0YjAwNDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlZmUyNmM2NTRjNjhkMjU0NDNkMmNjZDc0MjEzOGUwOGRlNTAwODE3ODFhMTdmMjhmZWVkMTRjYTA1YzM4YjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyODk1Y2QxYjY3YjAwOGQ0MDFlNGQwYWMyMGU0ZDNmOTgzODk1NDMzMDFiOTk1Yzc5NTVjOGY3YTZmZWViMTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRlNmU5ZjA0ODk0ZjQ2M2EwOGFjNzc3MzFhNTBhNDYxNjE4MWJkMjk0ZmQwN2I1YzRjZWEzMDhkYTgzOGU0NjcifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:52:43.783Z"
+  }
+}

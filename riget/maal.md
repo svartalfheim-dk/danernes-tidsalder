@@ -1,0 +1,17 @@
+# Mål for M3 og M4
+
+Mikkel bad om at definere målet og bygge den anbefalede rækkefølge. De to prøver skal åbne i samme lokale spil som [Saml Danmark](README.md). Brug [Spilleregler 1](../regler/spilleregler.md) og [handlingskataloget](../regler/handlinger.md). Ved adskilte kilder er [tredje trin i oplægget](../kilder/tre-spil.md#den-første-spilbare-prøve) idégrundlag, mens kapitlerne 01–04, 07–11 og 13–15 angiver spilleregler. Bevar den eksisterende PDD-revision og de ældre baner.
+
+## Krav og modprøver før kode
+
+| Del | Forventet observation | Skal fejle eller standse |
+| --- | --- | --- |
+| M3 · action.setup, action.research, action.study, action.scholar, action.transfer | Lærd ved Sydhavn eller Helsingør. 20 sølv og 60 arbejdssekunder pr. projekt. Pause med bevaret fremgang. Kortet kan gennemspilles under fred og trussel. | Afvis dobbeltkøb, utilstrækkeligt lager og to samtidige projekter hos samme lærde. En pause må ikke give arbejde eller ny betaling. |
+| action.project-k1, action.project-t1, action.project-s1, action.project-l1, action.breakthrough | En synlig landgang giver 10 sekunders varsel med Bavner. Ledingsliste kan kalde gårdgruppen med tabt høst. Færgeleje gentager en rute. Søkort viser ankomst. Første gyldige levering giver Søkort 15 sekunder én gang. | Et vagtskib alene er ingen landgang. Tom retur, afgang og gentagelse giver intet ekstra gennembrud. Ingen gentagelse uden teknologi. |
+| action.advance, action.council, action.age, action.progress | To færdige grene i I åbner rådet for 60 mad og 20 sølv. Første skift efter 45 betalte sekunder vinder M3. Samtidigt skift giver delt sejr. | Et enkelt projekt, 59 mad eller 44 sekunder er utilstrækkeligt. Fremgang stopper ved tabt råd. |
+| M4 · action.choose-ruler, action.ai-order, action.ai-plan, action.visibility, action.sight, action.target | Vælg Harald, Svend, Knud eller Clement. Fire økonomier og hære i samme slag. Computere beslutter hvert femte sekund fra samme filtrerede oplysninger og ordrer. Spejdere undersøger fremmede byer. | Ingen fjernlæsning af aktuelle fjender eller af deres lager ved valg, kort eller gemning. Ingen beslutning i sekund 4. |
+| action.train, action.work, action.levy, action.waypoint, action.majority, action.capture, action.siege | Adskilte styrker kan forsynes, tage og generobre byer. Erobring kræver overtal, brudt værn og 45 forsynede sekunder. | Intet ejerskifte ved lige styrke, 44 sekunder eller tom proviant. |
+| action.military-win, action.victory, action.result | Afprøv militærvejen fra kapitel 14. Fire af fem nøglebyer i 90 sammenhængende sekunder. Prøv både menneskelig sejr og computersejr. | Fald til tre byer nulstiller. Efter afgørelse skal simulationen stå stille. |
+| action.tick, action.replay, action.commands | Genindlæs og fortsæt samme kamp med identiske observationer. Spil lokalt uden net. Afprøv bredformat i pc-, tablet- og telefonstørrelse og mål kørslen. | Ukendt version og ugyldige ordrer afvises. Stående skærm må ikke flytte ur eller folk. |
+
+Modellen for de valgte handlinger har revision `sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24`. Før implementering gav GDD PASS for model og beredskab, UNKNOWN for kontroller og evidens. Gem den faktiske afprøvning særskilt fra formel accept. M3 afgrænser træet til vikingetidens fire projekter og første skift. M4 afprøver de samme valg i en militær kamp. Øvrige teknologier, fuld byudvikling, handels- og valgsejr, kampagner og netspil følger i senere arbejde.

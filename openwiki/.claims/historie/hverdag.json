@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:6b9cade1075239bb2944e17f2fc58decd27c95e409aaa0b06b94eb05e880aaab",
+  "claims": [
+    {
+      "id": "claim_9f2b2e1fbd2b4639b986f8153a71d72f",
+      "statement": "Det afhænger af kornet og af gården. Rug og byg fyldte meget i kosten. Man kunne koge grød, bage og brygge. Hvede findes især ved velstående gårde som den ved Tissø.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/hverdag.md#L7-L19",
+          "version": "repo-lines-v1:sha256:b1f04790aadfaba13e89da1ef6b19d59a55bc17446e2a0812809afccceccf2cf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlNmYwNTA0MTU1OTVhY2I5M2YxMTkxNzUxZTlmNzM0MTY5NDZiYzU2MTZmYTU2ODI0YTlkZmJkZTYzNzZiNTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1NGRlODM4ZWY5ZjY1OGI2NTQzMzNlZWIwMzk5ZGI0YzU4YzkwZjMzOWZiNThlODliZWY4MGU4ODg4MmRjOTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5MDZkNTMwYzgzODU5NDc5NzllYzcyOWUwNGVhMTMxZTM4ZGFjYTVmMDU1NDU3MWRkNGRjOWQwMWI4OTVkMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZmYTBmY2RkYjUwYWU3NTlmZjhkZDk3YWMyNDYwMmZjODZkNjJmNWQxN2ZiMzdhZTJiMzU3ZmExZjI1ZTg5ZjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_167d3a069bf747f1a17288acd06c312c",
+      "statement": "Stoffet viser et materiale. To skålformede spænder kan vise, hvor stropperne sad. Figurer og billeder hjælper med resten. En tegner må træffe valg om længde, snit og farver.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/hverdag.md#L21-L33",
+          "version": "repo-lines-v1:sha256:f37add1abc3ee86949dcfb0ec1a721aa42442a8029a5033bd8638d436c2ecf90:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyNWY0YjRmNGQ0OTI2MTM1NGZiYmM0MmU0MjZmNjEyYjgxYWMwNmMwMzVhZWEzZThlZTVjOGViNmYyNDc3ZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyODYzZTMxYTQxNjhlZmRiZWY2ZTAyZWRiZTI4NTdiOTcwN2YzOTc4M2VjMDQyODc2ZjIzNTFiMDhkNTZkOTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjNzE4YTAzZDllZGYyMDQzMTJhNzE1MTI1N2Q4Zjc2ZGM1NDc3NzdjZTQzMTdjZTNhN2FiODM2NDI5NWFlYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyMzUyOTgwOTFkMDE0MjNmNGYxOGM4OGUwMDY1OGEyYTU3OTM2OTBkMGQ0NTFhYjY1ZjcyOGYxYTFmNmIzOTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d0a7f376950043cf9ee17ba2177cb311",
+      "statement": "Kongen forsøgte at skille håndværk fra handel og bystyre. En forordning i 1422 udelukkede håndværkere fra poster som borgmester og rådmand. Dygtighed ved arbejdsbordet var ingen garanti for politisk magt.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/hverdag.md#L35-L47",
+          "version": "repo-lines-v1:sha256:c5e94ebba2d1c1b3cf4f2eba9a191962c71aa588e63a5190ce2cbbd004b593ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkYzBhOTA1NDQ3OGEwOTE0MjBlOTdhN2Q4OThjYzAxMjI5ZTU1YmE3OGJjNDU3ODZlODE1YjdlZTc5NDE0N2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzMTRhYjhlZmFlYjU0Y2Y1Zjg4NDU1NTkzMzljMGJjYTNiZjY5MTYwMmMyODA1MWExNTcyYmE3YTdmY2M0NzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2MTUxYjU0NjMxNWRkNGFlOTkxNzA1YWE2YTFmNzcxNGNmOTBiMTExOTZhY2Y0NDIwM2M5NTI4ZjAzMmI1ZGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkYWZhYWFjNGI5MTI1N2JkMTU5M2QyNDdmYWEwZjI1NTAzMDc3MzFhYmFjYzgwZjczMTJkMzk3MWUzMjdkODMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ba545ebcb33d4870bc31763aa8761a0b",
+      "statement": "Den fortæller mest om værten. En adelig familie kunne bruge sjældne varer, kostbare tekstiler og smykker til at vise sin position. Det festbord siger meget lidt om aftensmaden i tjenestefolkenes hjem.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/hverdag.md#L49-L61",
+          "version": "repo-lines-v1:sha256:4d24943288545d9ebc1d3c9b0e29198983b81230b35760362baf937b82fa7139:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmN2MzNmMyYTI5ZmE2NzU3ODU3ZTIzNjQxYTE1ZjhmNDgzNWIzZDk0MzczY2I4Zjk1ZTI4YjgwMzRmYTg3YzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0M2RhZTMyMWVjZDJhNDIxMTk0ZWJmYTRhMTZmYTc1YTdhZTlkYWI3OGEzMTg0ZTAwMzkwYTc0YTY3OGMxOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkNWRlMWU3MjQ5MTE2OGRhOTIyMTRhMGI2MGFhZmFjNjZhYjliZGIyMjhjYzg2MjJhNDRlN2UzNGI5MTE1MWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEzNzRmYWQ1NGQ2ZTYzNzQ1NDhhN2VhOTI3OGFjZDYyOTU0OTIzMzBjMzg2NWE4MDFlZDA2Y2YzYmJjMmU3Y2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_21f88cf68cd54b929ce1230843bb38df",
+      "statement": "I Hverdagsliv, mad, tøj og håndværk følger de fire tilbud spilalder og bekræftet effekt. De kan også læses direkte i registeret.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L30-L35",
+          "version": "repo-lines-v1:sha256:24a8720758f203b122ee63448ac8fabbff456e7e42823d28194cab4cc64d146e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDI3ZjVkZWFkNzljMzM1NjRmZWU4Y2EzNmJlNjMxZjAyYzVmYzdmYjk5NzEyYmMyMmQ0NDg5MWY2Y2NlZTcwMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTkxMzYzNmJkYzdlMGE3OThlNDM5ODI2NmRjYmQzZWU3MDMyMmRjN2ZlNzAyZWVmMTJjYzUyNDkyOWI1YmJiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2Y1OGU0ZTg4OWVhNDkzNDY5MWIyZTc0ZDU5OGY5OGZmMDU5MzlmNjcxNDVjN2E4N2I5MTk5MTBjNzE4NjQ3OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJmMDNjYzRmYWM0MGJkZjZlN2ViZmU5YWNhZTQ0YzMxMmY4YzQyYzcwNTk4ZWZlMmQ1YTY4N2Q2YzMzYTE0OSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L39-L42",
+          "version": "repo-lines-v1:sha256:ee5c8dff71bd25ffec2571e319c7c37071d8f46e93beeceefed404526b693c3e:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjBkMWFhMWI1YWFlN2QwZjE1NGM0NjY1MTA0ZTYwMDg2NzBlZTVkMjM1ODY2YjkxZWRiZWM1OTNhOWI4NGE5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmNhNTBiZjY1NDIyZjIyMDU5YWMxYmFiYWNhMDE1ODlmY2ZmMDdhZTMwZDU5MjcxYWM4NTBjYWNmODRkYzdjOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDJmMDNjYzRmYWM0MGJkZjZlN2ViZmU5YWNhZTQ0YzMxMmY4YzQyYzcwNTk4ZWZlMmQ1YTY4N2Q2YzMzYTE0OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjkxNzA5ZTkwNmNhNjk3NmEzZGE5MjY5MTBmMzlkMDFiZjM1NTMwNzU2MTc5NmZmY2I2ZTYwODEzYmNlODg5YyJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L64-L66",
+          "version": "repo-lines-v1:sha256:8667ae4761ad271cab4eb9f83bbe337a54d990d85739afffcaf0aa942995d4d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQxMDJiOGRkYWE0NmJiM2NlNzM3MGViMjUwOTAxZTRmN2FmYWIxZWZjNmVmYjU3YTNhN2NkZDNlMGY3NDBmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTRiODRmNWY0YmVhOGY5ZDVkYjk0YTA4NjhjMGRjOWZlMDZiMDZjMTU2NjY0ZmNhYzBjZjJjM2VkMDBhNjdjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTE0YjVhNjA4MGI5NGZmNWFlYjExOTg2Zjk4M2UyNzE3ZDNmMDg0MzkxNTY3NjMxZWUzMDUzZmE0MDA3NTlkOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTk1YWY5YTEyZTNkMTNhY2EwNjk0NjBjZTJiMzdiYmJhYzZiYmIzM2VjMjZiNjZjYmY4NDNmMTU3MTliNjZiYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c81218d07e1f463d885a1e09a57676a4",
+      "statement": "Fund fra Ribe og Tissø illustrerer specialiseret håndværk i to forskellige miljøer. Arbejdsopgaven alene viser ikke en persons retsstilling.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/hverdag.md#L63-L67",
+          "version": "repo-lines-v1:sha256:a331ac1b492f8d2af1448427903aa50e679da2a1bdaf00b27ce5a4de5f40aa9c:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ0ZmYxMjYyODhiOTRlY2FkYTA5ZDE0NjgwZDVmMTE0N2E0ZWFmNTVmYjRmMWM4OTE0MWI5MDVmMjM5ZmIzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmVmOGJhNjE1OWY0MjU2YzdhMTY3ZmZjMTI0NWZmNTdhZjY4YmMzMjI2ZDJhYWQyYTBiNzg5YzJlYjM5N2I4YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDEyNGQxYzVjNDE3YzhlMzQyNDY4ZWUwYmRkNDdlOTIyNmVhNDA2MGM5NWY5NjUyMTYwYjJiMDg2YTIyZjZlMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T18:10:52.124Z"
+  }
+}

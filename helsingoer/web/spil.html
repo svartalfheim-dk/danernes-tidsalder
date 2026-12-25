@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12272e">
+<title>Danernes Tidsalder · Hold Helsingør</title>
+<link rel="icon" href="data:,">
+<style>@@CSS@@</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="people" viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 15 0v2zM17 4q6 4 0 7m2 3q4 1 3 7h-2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8L7 20Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h3v16H6zm9 0h3v16h-3z" fill="currentColor"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M3 9a9 9 0 1 1 1 9m-1-15v6h6"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.5Q12 12 12 14m0 3v.2"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m10 5h-5M2 12h5m5 5v5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M5 22V3m0 1q4-3 8-1t7 0v11q-3 2-7 0t-8 1z" fill="currentColor"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="m12 2-7 9h3l-5 7h18l-5-7h3zM12 18v4"/></symbol>
+<symbol id="anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M12 9v12m-5-10h10M2 14q10 15 20 0m-4 1 4-2v5M6 15l-4-2v5"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8M5 9v12h14V9M10 21v-7h4v7"/></symbol>
+<symbol id="hold" viewBox="0 0 24 24"><path d="M5 5h14v14H5Z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" stroke-width="3"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M2 4q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1zM12 5v15"/></symbol>
+<symbol id="sværd" viewBox="0 0 24 24"><path d="M5 19 21 3l-1 5L8 20m11-1L3 3l1 5 12 12M4 13l7 7M20 13l-7 7M3 21l3-3m15 3-3-3"/></symbol>
+<symbol id="skib" viewBox="0 0 24 24"><path d="M11 3v12M8 5l-5 8h5zM14 4l6 9h-6zM2 16q3 7 11 5 6 0 9-5Z"/></symbol>
+<symbol id="hjem" viewBox="0 0 24 24"><path d="M3 10h11q6 0 6 5t-6 5H8M10 3l-7 7 7 7"/></symbol>
+<symbol id="skjold" viewBox="0 0 24 24"><path d="M3 4Q8 4 12 2q4 2 9 2v7q0 7-9 11-9-4-9-11Z"/><path d="M12 4v15"/></symbol>
+</svg>
+<div hidden><img id="raadvarer" src="@@png-lager@@" alt=""><img id="land" src="@@png-kort@@" alt=""><img id="skibe" src="@@png-skibe@@" alt=""><img id="udstyr" src="@@png-ikon@@" alt=""></div>
+<header>
+  <div id="titel">
+    <svg viewBox="0 0 60 58" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <path d="M29 5v32M30 4l15 3-15 4zM12 14h32q-6 10 2 17H14q5-8-2-17Z" fill="currentColor"/>
+      <path d="M19 15q5 9 1 15m7-15q5 9 1 15m7-15q4 9 1 15" stroke="#142932" stroke-width="4"/>
+      <path d="M5 30c-6-2-3-9 2-6 6 4-3 13 14 14h18q11 0 13-9l-3-1 2-6 6 5-2 2c-2 15-12 17-26 17-12 0-19-2-22-12Z" fill="currentColor"/>
+      <path d="M8 50q5-3 10 0t11 0 11 0 10 0M18 54q5-2 11 0t11 0"/>
+    </svg>
+    <span>Danernes<br><em>Tidsalder</em></span>
+  </div>
+
+  <button id="varer" title="Lager og køer" aria-label="Vis lager og køer"></button>
+  <div id="plads" title="Befolkning med reserverede pladser"><svg><use href="#people"/></svg><b id="beboere"></b></div>
+  <div id="frist" title="Tid tilbage til sidste passage"><svg><use href="#clock"/></svg><b id="ur">10:00</b></div>
+  <nav>
+    <button id="tempo" title="Skift hastighed" aria-label="Skift hastighed">1×</button>
+    <button id="pauseknap" title="Pause (mellemrum)" aria-label="Pause"><svg><use href="#pause"/></svg></button>
+    <button id="hjaelp" title="Sådan spiller du (H)" aria-label="Hjælp"><svg><use href="#help"/></svg></button>
+    <button id="igen" title="Begynd forfra" aria-label="Ny kamp"><svg><use href="#repeat"/></svg></button>
+  </nav>
+</header>
+<main id="spillefelt">
+  <canvas id="verden" aria-label="Øresund. Træk for at panorere. Vælg en styrke eller et sted."></canvas>
+  <div id="steder">
+    <button class="sted by" id="syd" data-menu="haer"><i></i><b>Sydhavn</b></button>
+    <button class="sted by" id="nord" data-menu="torv"><i></i><b>Helsingør</b><span id="vaern"></span></button>
+    <button class="sted" id="koebmand" data-menu="told"><svg><use href="#clock"/></svg><span>Købmand</span><strong id="besoeg"></strong></button>
+    <button class="sted" id="vad" data-menu="vad">Vadet</button>
+    <button class="sted" id="gaardsted" data-menu="by"><svg><use href="#leaf"/></svg><span id="arbejde"></span></button>
+  </div>
+  <section id="opgave" class="ramme" aria-label="Opgave">
+    <div class="etiket"><svg><use href="#flag"/></svg> Øresund <i></i><span id="trin">1 / 3</span></div>
+    <h1>Hold Helsingør</h1>
+    <p id="raad"></p>
+    <div id="maal"><span id="maaltekst"></span><strong id="maaltal"></strong></div>
+    <progress id="maalbar" max="5" value="1"></progress>
+  </section>
+  <button id="satpaa" class="ramme" hidden><svg><use href="#play"/></svg><b>Fortsæt spillet</b><small id="plan"></small></button>
+  <button id="resultatknap" hidden>Vis resultat</button>
+  <div id="besked" role="status" hidden></div>
+  <div id="tip" hidden></div>
+</main>
+<footer>
+  <div id="valg" class="ramme" aria-label="Vælg ordrer">
+    <button data-menu="haer" aria-pressed="true"><svg><use href="#sværd"/></svg>Hær<b></b></button>
+    <button data-menu="flaade"><svg><use href="#skjold"/></svg>Flåde<b></b></button>
+    <button data-menu="faerge"><svg><use href="#skib"/></svg>Færge<b></b></button>
+    <button data-menu="by"><svg><use href="#house"/></svg>Byen<b></b></button>
+  </div>
+  <div id="kommando">
+    <div id="koeer" hidden></div>
+    <div id="ordrer" class="ramme"></div>
+  </div>
+  <div id="kortknapper">
+    <button id="plus" title="Zoom ind (+)" aria-label="Zoom ind"><svg><use href="#cross"/></svg></button>
+    <button id="midt" title="Nulstil kamera (Enter)" aria-label="Nulstil kamera"><svg><use href="#target"/></svg></button>
+    <button id="minusknap" title="Zoom ud (−)" aria-label="Zoom ud"><svg><use href="#minus"/></svg></button>
+  </div>
+  <div id="minikort" class="ramme"><canvas id="overblik" aria-label="Minikort. Tryk for at flytte kamera."></canvas><span>N</span></div>
+</footer>
+<dialog id="vindue" aria-labelledby="dialogtitel">
+  <form method="dialog"><button id="luk" aria-label="Luk"><svg><use href="#close"/></svg></button></form>
+  <div class="etiket">Danernes Tidsalder <i></i> Øresund</div>
+  <h2 id="dialogtitel"></h2>
+  <div id="broed"></div>
+  <div id="svar"></div>
+</dialog>
+<section id="vend" aria-labelledby="vendtitel">
+  <img id="vendland" alt="">
+  <div class="ramme">
+    <svg viewBox="0 0 80 74" aria-hidden="true">
+      <g transform="rotate(-32 37 37)" stroke-width="3">
+        <rect x="17" y="12" width="32" height="52" rx="5"/>
+        <path d="M29 58h8"/>
+      </g>
+      <path d="M46 9a29 29 0 0 1 25 25m-8-7 8 8 6-10" stroke-width="3"/>
+    </svg>
+    <div class="etiket">Danernes Tidsalder</div>
+    <h2 id="vendtitel">Vend skærmen</h2>
+    <p>Spillet kræver bredformat. Vend enheden på langs, eller gør vinduet bredere.</p>
+    <span id="ventestatus"></span>
+  </div>
+</section>
+<div id="venter">Gør sundet klar …</div>
+<noscript>Slå JavaScript til for at spille.</noscript>
+<script>@@BINDGEN@@</script>
+<script>
+"use strict";
+try {
+  wasm_bindgen.initSync({module:Uint8Array.from(atob('@@WASM@@'), x=>x.charCodeAt(0))});
+} catch(error) {
+  document.getElementById('venter').textContent = 'Åbn den gemte HTML-fil i en browser med WebAssembly.';
+  throw error;
+}
+@@kort@@
+@@spil@@
+</script>
+</body></html>

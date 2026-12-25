@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:a34b47253d264906dad1498147448eaf8596985a0e8c980f247e94b8bb96b00e",
+  "claims": [
+    {
+      "id": "claim_27fcebc2ddca4c1793ab770fdd2ed752",
+      "statement": "The Viking Sagas gør det muligt at sammenligne særskilte profiler for danerne og vikingerne. Sammenligningen bygger på data fra 27. oktober 2026.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/norden.md#L3-L9",
+          "version": "repo-lines-v1:sha256:3a351abacc1fd224e48fdefba0055a3ce246bd39a09ff7ea82c2688f72c7a305:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGE5OThiODk4MWU5OGEzYjUxZjhhZjI1Zjk5OTk3YzQyYjg2MGRhMjQxYzMxMTdjMjU3OTU4YzRjMjQ2NGViYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRhMzBkNGFmZGVjYjBkNjU2ZDkyZTgwZjBhODNkNDFlMDM5ZmRlYzgwYWUwYWFlNGM4OGM3YzBmNjI3Mzg2OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjFiZDg2NTE4N2RhYWQ4N2Y5Y2Y2NzhkMmEyNmIwZTBlMzgzNjFhNTAxODg5MGU1MTJjZTYyYTA2YjkwNWY4MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGRiZDczNGRhMmI2ZjQyMTAxZjc4Njk0ZDA2ODEyYWE3ZWE2YjEzZDVhNTMwNDQxYzJjNWY1ODIzNTI0Mjk1NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6530133213654de79f39176b90623445",
+      "statement": "De to profiler har forskellige fordele ved indsamling, udgifter, angreb og særlige valg.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/norden.md#L11-L18",
+          "version": "repo-lines-v1:sha256:728c2e6579fcea0aac4e45dd3639f0740d4db1f3ef830875b296db93b79fc879:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGYwNmNiMjU0NmU5MTJhYTcyYTY1NzFmOWNlMmIwMWUwNDRkZDllZGRmYzVkYmNmOThhODAxZTE3NTVjY2M0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI0OGU3N2Y5NTUxNTAwMmMyOTYwOTVkMjNlY2E3M2ZmN2MwMzM3YmI3ZTEyZGQ4ZTdlMTMxYjEwYzU1NGFhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjk4OGVlNjlmZGUwZDU2MTg5MWQ2Mzc2ODFkN2E1Y2NlMjgzZTMyNzRkOGUzN2FiZGE3ZDZhMjFlMTk0YTk5YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzk2ZTdjMDQyNDQ2NDU5ODllNGE4YWIyMjA4NmViNGVmMzkzNjk3MDJmZTc1NGM2ODgzNTBiYmJlMjAxNjZiNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f743aea0f34b4ad5a4384084e378ab73",
+      "statement": "T34 er fælles for tre skibstyper, mens T35 giver forskellige muligheder i de to profiler. Eliteudgaven af langskibet har sin egen opgradering.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/norden.md#L152-L174",
+          "version": "repo-lines-v1:sha256:adfb271b3f471e39682e347c96a5ab0aa222deb1eb849f3e8fcddc6e29168b73:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1NjM0ZjRlOTZmZWZiMGU1YWQwYjE5YmNlMDcxNzU3N2EyODZmZDYyYTVmNWQ0YmIzNjIxMmY5NzFmMWRhOTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4YjkwMGQ3Y2ZiZGUxMzlmN2Y1M2FjMTE0ODUzNWVkYjhiM2QxYTA5MDQwNjFiZjQ3ZmRjZWRhMDVmZGNjYmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkxYjdiOTNkMzE1MzE3ZDY2YzU2YTQxODA3Y2UwZWIzZDI1Njk5ZmI0ODdkNzhiZTU1YTc3MGIwYzE3NTcwYjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI5Y2RjZmM1YmIyMzk3MzRlMTZkZDE5YTBkNTAwMDg3ZDhjYjlmNDkzNWUyNTIwYTZmOTAzYzMxMDJhY2MwOGIifQ"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L20-L20",
+          "version": "repo-lines-v1:sha256:be963050bc9f645adf1c630350e4a2e9f2304e92c67ffd0e30fd87d815fc706a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmU5NjMwNTBiYzlmNjQ1YWRmMWM2MzAzNTBlNGEyZTlmMjMwNGU5MmM2N2ZmZDBlMzBmZDg3ZDgxNWZjNzA2YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmU5NjMwNTBiYzlmNjQ1YWRmMWM2MzAzNTBlNGEyZTlmMjMwNGU5MmM2N2ZmZDBlMzBmZDg3ZDgxNWZjNzA2YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDM1NGQwYWEyMDE1ZjFkZDNmODBjNDMxZWJiYmZiYjg4ZGI3N2VkYzRiOTlkNmQwZTEwYTliZTMxMTFhZmE3NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDRmNDRlYTZjZmY2ZTM1YTFjOGQ5YmQxMDk5ZWUxNzQzYzIzMzFlMjVjNmNmMmE3ZTgxNzI2OWRlMWI3MDU2YyJ9"
+        },
+        {
+          "resource": "repo://kilder/research/teknologier.md#L109-L116",
+          "version": "repo-lines-v1:sha256:11c8a8b84349eada621e64849e8acea88be55deab3e4510cdfc1122107b55fbb:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzAzNWE4MDZkMzkyZTVhOTU0ZGZhNTE4OTgxOTEyYjU0ZjZiYzkwMmEzMzE0NjVhYmNhZTIyODM0YjUzMWIzNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGIwMDExNjViNzQ4ZmQxMDE5ZDczYmMzYmJiNmU2YjRkNTE4ZmY5ZDczNmJhOTIzY2MwOGJhODAxNWQ3NGRhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmYzMTE1NTg4ZDIyNjk4NzdiYzU2ZGYyMTIwZjI4NGE0NTNkY2JjYmVmZTQ0MTg1NzI1ZTQyMDk1MzRjNWY1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWEwNTcyN2JhYzdiNmQ3NTI5N2QyN2IyOGQ2MWExMGQzZDM4OTgwM2E2NGNhMDljZjQ0YTMyNDMyM2RjZWZjMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f0ae343bc9cf4f4599512564cf197d46",
+      "statement": "Danerne har 71 og vikingerne 68 teknologier i deres teknologilister. 56 er fælles. De deler 18 af de 27 målenheder i det samlede udvalg.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/norden.md#L22-L40",
+          "version": "repo-lines-v1:sha256:b16449a25b854e118a890043c8590948cada0b138297bb0bb3ac64ce580117d8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwZjk2NDM3OTQwZTIyMDE2OWY4YWRiYWYwMzU1N2YzNDVhODcwMjdhOWFlNDVlMDM1MzU2ZjBjNDZlMDI2ZmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5NTkyN2ExMzg0NWI4ZGYzODdjMDlmMzA0MjdhOWE2ZWY0ODc5MGMxZjEwM2VjY2M1NjJiYjI0NDc2NzM4YWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5NmU3YzA0MjQ0NjQ1OTg5ZTRhOGFiMjIwODZlYjRlZjM5MzY5NzAyZmU3NTRjNjg4MzUwYmJiZTIwMTY2YjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxMDVhNTg5NGRhNTFhZTg5YTA4YWU2NDU4NmNlYzg5ZTliNDEzNzZiZGFmMWVhZWIxNjdhOTdjZWI2ZjM1MjIifQ"
+        },
+        {
+          "resource": "repo://tests/test_vision.py#L90-L111",
+          "version": "repo-lines-v1:sha256:5ceb4983a014fc6a4853beb1779f696f7f44ae52db06daa5921bf49a5fe3deff:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0MmQ0ZGUyNmFmMmRlNDcyYzhmOTdmMWZkMTZhNDdiOGJmODIyMzE2NzIyOTk2OGNkMDI4YzI3ZGM2NjVlZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4MGEzZTY1NTgwNzM3OWQ5YmZkZGVlNjFkMjFkMmVhNTQ5ZDdmMjZlMDhkNDgwN2RjNTY4MDM1MmJhM2VkM2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUwNTQ3MGYxNzFkZTY5YmQwZDE1YzQ5ODVmZmUyYTdmMjUxNjg0MjNjOGUzOWE4YzY1NzYyODkyZmU5ZDY3OTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b5f7283fca747a78bb70e34bb58e18b",
+      "statement": "Forsøget med Svend Tveskæg og Absalon bygger på oplæggets forskel mellem plyndring og handel.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L26-L40",
+          "version": "repo-lines-v1:sha256:b6845e13132fb5f028690793c712d9b6020cb3a3b40e5a3e5551ec32f564d171:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4MWRmNDZhNmE0YzAwNDNjZTU2ZTEwYzE1ZmFkNGJkZjczNjc2ODBlN2Q1NTgyNjNlM2EwNmM3YzIzYTI5NDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3ODM3Y2QzZDg1MDI5ZDkzODI2NGFmNDFkMzY3MGIyN2VjYjQxZDJiZGExYjdhMTFmYjY2N2NkYTQyYzE1OTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmZTVlNjNjMzA2NjhjM2VkMDYxOGU1NjEwNDNhZDhjMmEzZjE3YzE1OGY4MjQ0MjRkNjM2MTc0ODY0NGQ5MWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4MTkzYzBjYzk1Y2JjYjc0NjlkNTkxYmE3MjE3ZTQxNjkwYjNjYTM1OWE1YTljN2Y4ZmEyN2U3YzdhN2RhMTYifQ"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L66-L76",
+          "version": "repo-lines-v1:sha256:e75e5105e4d51bc4ab4be14c17dc5ba15d384359f37d69b708eef6b279f60e7f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1YjdjOTM3ZDM0NTRmODc0MTRiMWYyYWViYjAwN2ZhMDdhZDZjMGE1MTJkZjNiMTBlOTk2ZDAzNmRlOTNjOGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzYTQ4MTZhZjJlZjdlZDAzZmExNjhjM2E4ZTM2MzA5NjhjYjBjOTFlMWY2ZTU0Mjk3NTI2YzllMDc1ZGIxNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxNjEyMjJmYTkzN2UwNmRiMjEzNzc3NDFkMzMyMmE3ZDcwYWNiNTdhNjkzNzMxZDEwM2E0MWNmN2I4YzBiY2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJlNWJjMTZjYzRmOTUwYWFkMzU0ZTYxMDQ4MDM0NjBhNDkyMDc1M2Y4NDkwZTU0MWFhMTExMTNhMzQ4YTIzNTMifQ"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L42-L48",
+          "version": "repo-lines-v1:sha256:37af643258456a3782f3cd17eab33b8f810ab963e894885a6c4332ce9ef9bd3a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQwOGRmMDQ2ZmMwZGY3YzUxNDU0MDgxZTEzNTliOWMyMTg5ZDZiMzE4MGUyZjUxNTgzZGQyYmExY2IzYmVlYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmY5NDNjMzUzNzc0YTI5YWE0MWVkYmNmODcxNWI3NjgzYmI2ZDE2ZDQ2NTBmODVjM2IxMDAzODQ2ZmZhZTE5NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmUzZjJkOTkxZGU5ZDcyOGNjZmQwNDMzYTNkYzEzYTE2MDZmMTU5NGE0ODE5ZGVkOGY1ZWJjYzVmNGQyNjQ1OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmU4NTM2MTBkMWRmZjcxNmI0YmUwOTE0ZDc1M2Q5YmNkYzhkODlhOTU1NTAyMDYwNDNhM2NkNzg0NTE2OTM2MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9553817eb6fe4327a5187908aae16f75",
+      "statement": "De 87 fælles og regionale teknologier kan slås op efter funktion, alder, bygning og antal profiler. 31 af dem optræder i hvert eneste træ.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/norden.md#L113-L144",
+          "version": "repo-lines-v1:sha256:5d723af4564b4b14eb3b7a1f2790c2b71684ddcf34a76c6023cef96fb3c0ba1c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlMGQ5ZWZkOGNmMTA1MDdiY2ZkNjI5ZjQ4OTA2OGE2YmQ2ZDQwZDVhMWI4ZGQ1M2UxMzIzYjVmNGMwNTM2NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MjBhNzNlZTdkZjkyMWUxNjNmNTk3YjA1MzdjNjBjODBiMGMxNzc1MjE3Y2VhZmE3ZTVlNWYwM2JmMzcwODIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEzYzU3YWZkYTZjYWQyNmQxMjZiNTBiMzMwMjY0MmJhZDFkMTY4NDdmNzIwYmFkYmY0YTZlZTdiYmFhYjg4N2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI2YmE3ZTQ5Nzc1N2ZmMzAzNmFhZDUzMzVlODUzZDU3MWU2ZjYwZjc1Y2EwZmJjYmVjMWVlZjMzNzc1YmE3NTkifQ"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L40-L40",
+          "version": "repo-lines-v1:sha256:595927a13845b8df387c09f30427a9a6ef48790c1f103eccc562bb24476738af:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTk1OTI3YTEzODQ1YjhkZjM4N2MwOWYzMDQyN2E5YTZlZjQ4NzkwYzFmMTAzZWNjYzU2MmJiMjQ0NzY3MzhhZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTk1OTI3YTEzODQ1YjhkZjM4N2MwOWYzMDQyN2E5YTZlZjQ4NzkwYzFmMTAzZWNjYzU2MmJiMjQ0NzY3MzhhZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjk1MjNkYTJiNWI5NGQyM2Y3YzIyNWY3MThhZWJmOGVkMWMxYTZjYjc1N2EwNTVjNWE4MzMxNTRmOWRhZDAxNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDEwNWE1ODk0ZGE1MWFlODlhMDhhZTY0NTg2Y2VjODllOWI0MTM3NmJkYWYxZWFlYjE2N2E5N2NlYjZmMzUyMiJ9"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L50-L79",
+          "version": "repo-lines-v1:sha256:f730cbe2e4315230cf570a15f912d81785fabaa4ebe6c0a517a93a15e02c5ea1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzYjhmNjU5MTA0M2E3OGJjZjlmZGIxZDBjMWU2OTYwZTNlMDYwMzNkODhkZjc4Y2U4ODYyOTQ4NjNiOTQwM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5Y2JhNTFmZjhmNTZlZmU5Y2VhMjc0YmI0N2Y5ZTAxOWM1MTZlZDliNTIwMjJlZmM2YTkwZDk3NzFhYjM4Y2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyYTRkZWEyMjNmNjFkOTM2YjU1YzNmODE5NzZlMDEyNWQ1MmJmNDY1ZmFhZDRlMGEwYzdhM2JhOGY4NjE3MTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyMDBhZGJjNDQxNDdjNmFlYjk5OTZkOTIyODM0MzE5YWIwYWExNmYxZmYyODBmZWZhNWQwYTRhZjcxM2Y4ZjgifQ"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L80-L112",
+          "version": "repo-lines-v1:sha256:1e009a89256bd74a6b12f1fe27be7e7f48aa9d172c98d45ebbbc011263a0b6dc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5MGJmMzI5Mzk1MTA2MWNmYjZmODFlMGM2ZDYyMzY4ZTU2ODVkMzM3ZGY2OGUxODgwOTg4M2Q4MzM3MTQ1ZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwMDg4MTdjODM3NmUzOTk3NTU5YWY3YTNiOTAyMTI0NGYzZWE2ZDMyNjU5Y2I1YmJhMjA2Mjg3NjNlY2U0NzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI5ZDVhNDFlMzA4MzZhNmEwNjMwYzYzYjBmNGZkY2MxNDJmM2I2YmEyYjVlM2RiOWQ2NDdjNzhjMmNhYTI4MmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNlYTAyYzk1M2VmOWQ3MmI5MDIwZWUwYWY3Yzg5NTNiYWYzNTBjNzBjOTMzYTVkMjM5ZGVjNTQ2NzlkYzY3NjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8f7cc6a056aa4f34ba89da79e22b2344",
+      "statement": "Alle 120 målenheder har navn, alder, sted og henvisning til den udløsende teknologi.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/norden.md#L146-L176",
+          "version": "repo-lines-v1:sha256:e5f18e5a09c61f2d5081b76713300728f6a1bb4e3aeeee78f657f80cbf83e85a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhZDMzNzNlM2UyMzkwMTAwZTE0ODZhNWE5NzlkZTJlNzc0MzFjZDk2OWVmN2Y1NThjNWYwZmI5NTRkOGEyMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwNDBkOGUxNTdmOGEyNTBhOTcxNmU1Y2FjMjg5Y2Y1OGUzZmViMjk2NmM2NTBkZjc3ZjNkYzIzZjAwNzJmYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ4NzYzMWMwZThiZmM2MzVmZDk4YTJjYzIyMmI4YTVhYmZkNTg4ZWQwMTNhZjVhOWRjMGEwNTc0MzdkYjdmNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE2NjZkYjE2YmI0MWViODM1MTY1NzUxMWEyYzM1ZmZmNTNlNDIxYTI1NWYyN2VjYjEyODI0MmRjOTNkMWM3OGUifQ"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L177-L208",
+          "version": "repo-lines-v1:sha256:a9ca5ccb3f9347edacde08acb3ec170426c262a6653fba38ad95c402eb7fe18c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5ZWYwOTYzYzFlMWRlMjY5YzgxNjM5NGNkMTZmNDM4NzNhODUwYjdiZWUzZmNhNGQwNmU5MzkzYzBlNTgzNzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3NjM0Y2U4MjAzNWI1ZDlmZDA4ZDE2MWIzODI3MWFmODNjOGIxZGQwNmFiMTQ0M2UxZjE2MzdmNjE3NDU5ZWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI0ZTMxNTRjZDQ3OWM4OTI0OWM0MjM0YzY5MGM4NGIxNDVmZTlhZmEzYTcwN2RjNzE5YTQ2M2QyMTE0ZjY2ZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5ZWYzZjJlZDAyNTc0NjU5YWMyZjViMzlhYjJlY2Y4NTIyMTFlOTgzYjM4MWJkNTY1ODQ4ODAwM2JhYjg3MGQifQ"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L209-L240",
+          "version": "repo-lines-v1:sha256:e92211a649474d19bae60ed6b4eddec2e5d924b8451c596523407d2031fafbe1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiZGM5MDEyZTBiZDg2ODRjMWEyNGYwYmY0Y2QwNDRhMzBjYTU0MzYwYTQxOGU1MGEyNjJkNjc5YjMwOGFiMzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjYmRlYWE3MjczODJlYmUwZmRmMDUwNTZmYTgxMjc1MmY1YjlhYTk0NjEzNjEzY2U2Y2I0YmY0YzRkOTk2NmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiMDRmMmE2MjllOGQ3NzY5NjhjMTExNzdlZGExODZmOThhYjBmNDE1ZWIwODJiZjZkYTFjNjYyYTBlN2NiYTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU4NTlhOWE5MTE2YmQ0N2IwODQyNjM3MWFkYmI3OGQyYzk5NTMyYWQ3NjQzODQ3YWI1NjEzZjBkODA0MTFmMTQifQ"
+        },
+        {
+          "resource": "repo://kilder/research/norden.md#L241-L271",
+          "version": "repo-lines-v1:sha256:aea34dd2aa91a38a719aa29f360d0f1f51095a7edb5f5dc75c9196d33cb01fe1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwZmE2ODlmNTg2MWFlNTIwMjMzN2EzYTg5ZGQ3NDY1NjE4ZjFjY2M2YmU3ZWNlOGY4Mzg2YTcxN2RiODg1MWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4YzhjOWVlMmFlYmI3ZGJhMmQzMzdkMDFkYmZmOGFjOTZkNGYxOWQzNTkxZDQ2YzE1Mzg1NmRmYmU2YTNlNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEzZGFjZDBiNWNjZDFkNmM3Njc3MTk4MzJmMDNjNDZmMDM0MTIzNzExNzc3NjM2MzIwYmNiZjg3NDA3ODRiZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0NzA0NmQ5ODg4NDg0MDhmMjY4M2M3YjIxZWI4NTMxZDVjMzY4YjQ0ZTdkNzBlMDIwMWQ5NjdhMzllYmNhYTkifQ"
+        },
+        {
+          "resource": "repo://tests/test_vision.py#L90-L107",
+          "version": "repo-lines-v1:sha256:cb1f13a830086693b6cc7241e7eecab431671b7b83c6ba9cd6fc2baf2dcaff45:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0MmQ0ZGUyNmFmMmRlNDcyYzhmOTdmMWZkMTZhNDdiOGJmODIyMzE2NzIyOTk2OGNkMDI4YzI3ZGM2NjVlZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4Mzc4NDhjMmI2OGZlMzdmOWY5OGYyOGFmNDM0ZjBkZWExMjI5ZjlmYmMyOWM1NmJlNzA0OWZhYWMxMGRiMTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUwNTQ3MGYxNzFkZTY5YmQwZDE1YzQ5ODVmZmUyYTdmMjUxNjg0MjNjOGUzOWE4YzY1NzYyODkyZmU5ZDY3OTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1NTEzMDQ4ZTExZDI1OWYyZDMyMjI2OGU2ZjVkOTZiNGIxOTAwMGYzYmRlMjhkYzlkMjc4Y2ZmYjNlZWU3YTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_97baf92771f944c79e2fd5042313cf9a",
+      "statement": "Det samlede opslag tager højde for flere placeringer og udelader utilgængelige poster. En profil tæller kun én gang pr. række.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/norden.md#L273-L282",
+          "version": "repo-lines-v1:sha256:2c0d443e76c4a5d4d2df1e92e6fe4e93366e6470862695ee975adce29d9e2b00:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzOTY0ZWMxNTAyY2I2ZmM3ZWFmYmM4MWZkNTdlMmMyMTNlYmMwNjQ5MWY5ZGRiYzcxZTUzOTRmMjkzNTI4YmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyNjVkMWM4MjIwMmQ0MmQ4ZjMyMWY5YzVkMWFmN2MxMTJiOTliYTY2NTBkNmNiMGNhYTI5N2I5ZTJiYWE4NmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzNTNlNjI1Njc3MWQ0NjM4OTZmZjcxNmVmYjJiZjc2OTcxMzViNWM3MWFjOGQyNWU4MmM4ZTVhMTA4NmY2MDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T14:13:14.286Z"
+  }
+}

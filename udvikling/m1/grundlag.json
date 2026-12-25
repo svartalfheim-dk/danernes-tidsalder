@@ -1,0 +1,13 @@
+{
+  "format": "gdd-code-snapshot/0.1",
+  "files": {
+    "Cargo.lock": "a4303374dec7622de28d60118cb9cd72e714184da3e9224be4ce1de4ab260050",
+    "Cargo.toml": "bd6d6becbaec2a85675200b8885781fb38d465455e3549c61a9685c948a3e28f",
+    "README.md": "0464854305efd8822338c0c5948fb617200b7740c597a9c914e43eb737947e09",
+    "src/arbejde.rs": "953503c887caf1f05010a07a5627238fb5f8b0dc814e2f946e944602de5d474c",
+    "src/lib.rs": "33a36b5632f84da2cb141faee1248325d86949a1423f3b9e0163a9ca0ee94182",
+    "src/main.rs": "65376ae1527d1958966d958b4eabaa6dcf63283b79472951ff19bba064e02ca7",
+    "src/trae.rs": "2ee511d8b64bf6cf3002c22cd227033fac4d31ef2c34c24a74ec1668ce37d430"
+  },
+  "revision": "sha256:bf0a7a2c83b1e7d3455b41382043130a7b60f392fde43a86e1e382cf8a3327c2"
+}

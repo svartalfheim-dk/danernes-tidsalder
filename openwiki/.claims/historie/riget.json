@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:15779c5e9ea2b1b44e2ec924ef8bc673e780186cd427a7e0eb8146489fb47131",
+  "claims": [
+    {
+      "id": "claim_4b047e6f7d9f4e8688d6796b7a979a67",
+      "statement": "Om øresundstold skelner noten mellem historien og spillet. Krogen som toldsted omkring 1429. Regnskabsserien begynder i 1497. To af seks sølv ved en afgiftspligtig direkte rejse.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L38-L44",
+          "version": "repo-lines-v1:sha256:654c0dfc141ff98703725d72500cebbd0f57067a95417e42b6bbda198ce4d5b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGRhOTA3N2E0OGMyMDNlYWFmYWViN2FjNjI1MjYzOWEwZjRlMmYxOGQyMGVlN2YxNDUwMDAxYzllODE1NGU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmNlN2Y3ZGE3MGJlNGZhOGE1YmE4MTJlMDdjNzc1YjVmMmQ1MzAwMWMwMjc2ZTNmZThiMzk5YjVhNTM0MjI3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjU3YmMzMDUzMGY4YTU1N2RlMTBlNTVmNjA5MTQ3NGU5MjZkZmU4OWRkN2NhN2NkNzE0YmFmZmE5MTk5NDBkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM4ZDkxMGQ0YmQwNzYwZWMwNmYwYmE5YzIyYjVmZDM0M2ViOTc0MWYzZTBkNGE2MjhhODY1YjNlMzkwNTllYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d4d07bb717164f23bd957167d19df4c5",
+      "statement": "Om leding skelner noten mellem historien og spillet. Bøder i Knuds gavebrev og senere pligter til at stille skibe og mandskab. Bønder bliver straks fodfolk, og høsten falder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L46-L50",
+          "version": "repo-lines-v1:sha256:278eb4c74d6c406608e0e0813e3d6ca2fec103deb74b08ba4ed005bdb06323fa:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGNlNDZhMTgxMDE1MGM5MzVkYjAxMGU5NDEzMGJlOTg4YzA2MTdmNGI5ODczYmIwN2U1NDg5MDRiOGViYWY1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjQ1MTU0MzU2ZTkwYTgzMmUwNTMwYmVmYTczNjhhMzg5NWFiMTFkYzc5NjUxNTA1M2I5MWIwNDkyMzAyNTk0NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzY0YzU2YTJjYjAwODkzYmEwZDQyNTU4ZWExYmY3ZDcwMzFhZWI1NmJjZWU3MjRjZWExMDI3MmFhMWMwYjg5YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTZlYjM3YTU3ZDNkMDUyYTg5N2RjNDJjMTFmNTQ0MTllN2NiODBlZGE0OWRlMDUyMWQxNzAyZTA0NThlNjVkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_14cd0961404f4b5eb5b7c519b4de1887",
+      "statement": "Om vinter skelner noten mellem historien og spillet. Den svenske hær krydsede bælterne under usædvanlig kulde i 1658. Lillebælt åbner på faste tidspunkter som den eneste isvej.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L52-L56",
+          "version": "repo-lines-v1:sha256:ead1a17dea5ab08d9c0ba19bf4e6a9e93af8fb9ed2b6de3449125a1b70b35517:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTVmMDM1NWQ3NjE5MzFkYzNlNTY1OWEzMzI3MDE3NGFjMGJjODI0MGUwNTgwYjU1OWMyNmM3N2ZlNGU0ZWMwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2FhYzFkMjc0ZDI1ODA4OTAzYWY0ZjNiMTA0MWViMDU3ZGFlYjllMTc3NjdhYTJlY2Y0NTQ2MGU4YTY0Nzg4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzJiYzA4OTM2M2M2MmFlZWQ2ZmM2MzA4NDc0ODg3YTE0NjkxOGQ4YWUyYjI2NDExZGU5ZDc0YzcxZTQ5M2EwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQzMmYyOTk4YmYyODhjYTZiNzUxM2UyOGU0MGQ2ZWEwNmViNWIwNzMxM2YyODBhYWY0MTdmMzcxMDhhMDkwMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a1cbf5a388d74de599c8f837d6486390",
+      "statement": "Om vikingetogter skelner noten mellem historien og spillet. Togter kunne omfatte handel, angreb og bortførelser. Udbyttet tælles i sølv.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L58-L64",
+          "version": "repo-lines-v1:sha256:46facdd4fcf6d635390be6c908ebd68105ef758672a6c889cb614d31cf919a08:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjY0NjVkMmYyZDhiOWNhNjI4OTJiZDIyZmY2MTJlMDgwZWQ4MWE2N2UyMGE1MmRiMjJmZTM1ODMxMTMxZjllNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2MxN2NkNzhhZDY4ZDI4ZTljNmRkZWM1ZDI4NmQ4M2RmYTExMWJmMmNjMGQxMjBjYmE5MDAwOGZlZDZiNDVlYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGI1OWYxYmIyZmQ3Yzg1NWFjMzJmY2Q1Mzk5NTViYWMzZTdhNzVlYmRmN2U2MzM1NzZiZmYyN2JmMWUzOTY1ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTViZWM4ZmFmN2MyYzAzOGY3Y2RlZjEwNGZmY2RjOTIyY2Q4NWY4MTljMWRlNDBmMTQ0N2ZjZWVlZTU4MWIxOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a3626d54a48349f894cc208f293410ab",
+      "statement": "Om bondeoprør skelner noten mellem historien og spillet. I 1534 var også kampen om kongemagten vigtig. Høj skat og uro kan starte et oprørsvarsel.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L66-L70",
+          "version": "repo-lines-v1:sha256:f3512520cafaa781449c072f51aa9d8aa124dfe19305032b84ba9c5b4693cf26:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjgzYmNhYTZhNWY3MDBiMGVmYTI2OWU0NzVkNzU1YjIzOGE4YTdmYjUwYWI5ZDk5NzczZGI0MzZkMTU2YWNhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjE3NmEyZTZhODhiMDExMDZkNDAwM2IwOTQzMWJmY2I3OTdlZWUzNWE2MTg5MWY4MTE2MjBlMjdkM2NkZGIzNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTRjYWVmMjY1YTk1ODdkNzY0YzgzYmJjNmNkZGUwMTdmODA4MTRjODA0MjM1NDdlYTM4YWYxNTIzOGYyYTMzOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzQyNzAzYTdiYzQzNWUyMzkzNWM1MGNiNWI3NDlkZDEyNDI4OWU2N2Y4MzA0YmYzNmQ4YTcwMDZmYWQ2OTAxNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_46f8937a50f4468a8d145e3593b8fbe5",
+      "statement": "Om valgkongedømme skelner noten mellem historien og spillet. Slægtskab, magt og løfter spillede ind ved kongevalg. Tre af fem tilsagn gælder ved afgørelsen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L72-L78",
+          "version": "repo-lines-v1:sha256:de56dd61b0340db8842cf53c9b1f15b7e85e8e2654c77f1e73bc2a18ee2d6867:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmI3ZThhZDdmZGVjYmMyMDc3YTViY2FkMDdlYTNiYmVjZmU3MTZlZTJhMDRjMDNmYjZiYWRmNjczYmEwYTJjOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2VkMjk4NDFlOWQzZjM5MTAyYmUwNmRjNzQ2YTIwMTgwZjdjNDA3ZjMwNzc2NzE2NmE1NjU5NTQ0NzYwZjdiYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDZhZTQ4NWViYzNjM2NhOWI3NzIzYjQ0MWY2ZTBiMGI0MTdlMzBkZWI2ZGQ1YTAzZmFmNmMwZDg1MGZkZTc5OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNlOTdhMjBkNjM3MGFhZGI3OGRlZDBkMGU1ODZmZTg5YjE4NDI4MmIzNzM2MDQ3YmYwYTM3MmYyYjE3Njc0MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ad78ede7af7e4aec84d67c4dee6ff0a7",
+      "statement": "Om dannebrog skelner noten mellem historien og spillet. De ældste bevarede fremstillinger af faldet er fra 1520’erne. Fortællingen er et sagn. Generobring kan udløse en midlertidig bonus til kampmoral.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L80-L84",
+          "version": "repo-lines-v1:sha256:57587c41fc13186622d53629c3d7c138599caa17ce3cfc7571888b204834584e:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWE5ZDUzMjFkZjM1ZTZlZmNiNmUxOTU5ZjkyMzhlYmQ4Njg3NjkxY2I1MDljMDkzNDg5Yjg2NDdhMTFkNGUzOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2E1YTNmYzM1ODU1NTAwMTJkOTY5MTkzY2RlMzNmNDgwYmI5MTZlZmQzNTRhYTI5MGRlNzdkN2ZmZGJmMTYwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjcwNGMwYmQxNTFjMDA1MWIwNzIzMzJiZjFiMWUwNjMyODE5ZWI0OGUxMzYzZTAwODM1ODU3ZjBmYWI3MDI0OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDUyMDVjZTBjYjE1M2FjN2ZlZTUxOGQwNGI1MTE1NzY2OWYwZmMwMGQzNjhiZWJhYTBmNzFhMTM0ZmE3NmFiNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_85637f9e8c2e4b2194a0050ce8ec9ea8",
+      "statement": "Fredericia blev anlagt i 1650. På Bornholm skal det lokale oprør i 1658 skelnes fra fredsaftalen i 1660.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L18-L24",
+          "version": "repo-lines-v1:sha256:53e72a319fd65dbbc453c3464066ce390d423698dd9115c3f70f82ebd2550750:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmVlNmQ1NDdhNzNlMzU1ZTc3MmEyMDRmNzM3OWY4MTdiNGFkM2Y2ZmYxZmRjMmIzYjg2YWU5ZmJjMWY2ZmYyZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU5NjIzNDg1MzYzZWM5NTJlNDJlYTBlYmQ5NTJiODJiMWI1M2EwZDUzY2Y2YTg3YjgxNWVlOGE1NWM2YzVjOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDYzNTVkNmI1NGQzNzc5ZjkzODFiYjgzZmFiZTk3YmE5ZDg0MGQyYWMwYjNjNjYzMjY4ZTExY2M0ODZkYzE2ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQyZTcxODc3NGMyM2JhMTE2NzRiZTAzNjVjOWE4OGYxNDMxZDU1ZDQ3MjEwOGI0MDZkNzFiNjA1ODk0MWU1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_afd369ab127d45f8b40b30afbec32712",
+      "statement": "Spillets fire aldre udelader en særskilt senmiddelalder. Tidslinjen bevarer periodens begivenheder og skelner mellem kirkereformer, lovgivning og tro.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L5-L16",
+          "version": "repo-lines-v1:sha256:b1b1160ead322acc426b66292f7566355828a287df12a5e6f7d03f0907e1f3d2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxZGNlMTE5ZGQ1YTRjNDdmM2VjZWZiOWU5MjQ5Y2MxMGJmNTU2ODRmNDU5MThiY2VlZGI5YmIwMDk5YmU3NGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3YTVjNTA5NmJmZWY0YWI2ODc1NjY2ZTRlNTQ1ODRmNDQ4YzEwNGY0ZjA5YjAzNmNhMTJlMDBlY2RhOGRjYmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlOWU0ODE4MDNhMDQzZjJkNjk3OGFkZjhkMWEzOGIyMDZjMWRhYmQ3MmI3OGQ1OTg5MDhkOTMwMDcyYjgzYWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk0MjFkNTU3MzViNzdiNWQ5NzdjOTQ5MGJjNDFmMDRmN2M3OTU3YjQ1YTJkNTY0YmY5MGExM2Y0M2I0ZTQxNWEifQ"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L203-L211",
+          "version": "repo-lines-v1:sha256:60c9902b78f94d163f6c520d4dc5e77e4af2096796d1516e1d5dab9a3f38d85a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWEwYTg5MmQ0YTJhYTUwY2VjNjA5NjBjZDE4MDJiMjNkMjAyYWVkZTEwYzU3NDk5MzI5M2EyM2U3YzRiMDA0NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDI3YjFmYjVmNWNmZDliZjdjYTVlNTE2MzRiNjNkZWYwZThmODRhNmI0YzZmNDk3NjRiZDA5ODEzOWE5ZDc2NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTI4OTVjZDFiNjdiMDA4ZDQwMWU0ZDBhYzIwZTRkM2Y5ODM4OTU0MzMwMWI5OTVjNzk1NWM4ZjdhNmZlZWIxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWIyZTM0YmI5MjE1OWEyYTViOTUyZWEwZWNkZmQ2NDM0MmIwNjFmYTRkOGI0Nzk1YWM2ZmFiZDFiMDc3ZDhiYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5de4365c2ef3438aab1412e48ed9b134",
+      "statement": "Sildehandlen omfattede salt og bearbejdning. Kvinder i vikingetiden kunne have meget forskellige vilkår og arbejde på gårdene.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L26-L36",
+          "version": "repo-lines-v1:sha256:207afea832406fa98a72aa85411a238657b5070b8d17f5e7a6ccb57f41d9a4f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiMDdjYTUwODZmOGI0M2RmYjY5NjQxNmJhNzVmNGQ1OTdhZTY1MjA5ZDg1ZjM5MWIyMzM4ZjQzYTkxNjU4YzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExYzYyZGY3NWFjMzQ2YTY5NDgwYTM3NjlmYTM1NjliMWY0NmE5NWE3MzFmNzI1NmQyNzVjZjAwNDBhNWRjMzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA2YjE1NWY0OGZjZGIwNzMxYjVhMzEzM2ExYjkyMDFmMjhlYWU3MzdlZTQ3NGMyYzkxN2JkZWFmYzgwMzRhYzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRiNWExZGFlNmJkNWYxMmE3MTJkY2IzZDU3OWY4NWFmMTMyYjJlNzEyMmZhM2RlNjg2MzJhNjIwYmViZjVmMDcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_271249b41e3447ac9b27af01963a8396",
+      "statement": "I Odense var den ændrede besejling i 1288 en anledning til at flytte havnen nærmere fjorden.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L21-L33",
+          "version": "repo-lines-v1:sha256:4fd6fd90d6895710bcce263f82776ff17bf1fa5f3953d99161237d6eab24e46e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkNzRiYWJhMzI1NGEyMzkwNmIwMDM5YmI0NjQ0NjViZmJmOTk0MDA3ZWFjMDg1NWJmN2Q2NzRmODY0OTRkZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxNzUyYTZhYzE0OGFlNDhhODA3YzI4YTEzNjMwNGQxMjc1YWQ2NmM2NjE4NDYxODEyMjljMjZkM2I4OTFmNGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxMTZhOTI4M2ZlMmFlOTgwYmJiY2FhN2E2YjNlNzk2Nzc5YWVkZTYyYTg3ZjM0NWFlMjhhNmMwMjc1MjkwZGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExODUxOTBjNTk3ODhmMjhkMmZkNGQ2MGUxMTFhNjMzZmE2ZjJiOWUyYjIzM2I3MmU3OTJlZjQzMjY0MDU5ODMifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T18:10:52.124Z"
+  }
+}

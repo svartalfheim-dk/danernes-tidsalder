@@ -1,0 +1,32 @@
+{
+  "format": "gdd-code-snapshot/0.1",
+  "files": {
+    "Cargo.lock": "9873b074cdf7aed6eadc1dbd777728cdd4981a3279781b3eafc877a5aad3305f",
+    "Cargo.toml": "2c450d17df9d7f1a5cc83eb7cc4e7f1921d9105c9fb9bef84d8ffa14ce19797b",
+    "byg.py": "9d0744e2f75138e4bfe198dd544ba4dab649edff2049ae7a779203bc9b965496",
+    "src/kort.rs": "90f7a291bf1396486fe9703d1bc3ad1e32d2b6c5a2a9c2e3f42f304cf472279b",
+    "src/lib.rs": "ac2353f2b1a14fb1d3d939be45927588908ee4689592d241d8c01c3db0c59d45",
+    "src/vad/arbejde.rs": "8993bccf1abc8707d6335600dee31d46a85130822b8cefacceceb8c8a4d17d6f",
+    "src/vad/felttog/by.rs": "2b64bee9ec3679f76bab208e5f23d271f5d3af1e5d8ec2c9cfad8f0046a216c2",
+    "src/vad/felttog/mod.rs": "9b44675da80cb0f3fe6f8d604da39953739aecea31a9dbac227f7c038ce5da90",
+    "src/vad/felttog/tests.rs": "ed96f1f74b0946c40b63c2926eceb86c0338d6f80803d78d16d8cedf8093e775",
+    "src/vad/mod.rs": "7484c0a53e3b13a6ef53eaf542faf411b51baa46dbdd6dd301cb4fa0a83d7c08",
+    "src/vad/slag.rs": "74e69dd62910262c20e76ca246a6cf013b3ee180ff1a87c1d4ba3a559987760d",
+    "src/vad/vej.rs": "96a55666913430d360092496582097e75d8db182bf5790882c601c089c63c102",
+    "tests/fyn.cjs": "ae0a880ed1fd266a9cc5c9806c4d8b95c980262c83fe2ec4aec22bb430582ed7",
+    "wasm.toml": "25aa0d0e25fb9e54a2522591a9b3cbe19863f5a1b443efdfc8da7c8f1e11d455",
+    "web/eng.js": "2d57291fc805827f877dde2e27a369d6d0176d639cedc5e4697247014eebd95b",
+    "web/fyn.css": "fed488f1f34e33e75cb488c2d332d0b04573abbbc7d1997f3603d879f0389d58",
+    "web/fyn.js": "76d0004896528be0c78091c7e3af5127b93540a4a40a6776d509c58d0efab363",
+    "web/kort.js": "70b248932cb0194967780a85ac4a280474808d1b36b3ec70d0293304ac2584c2",
+    "web/krone.css": "c4aa5878e302f4753e350d9ba00dac1837c90fb0fe7b7fd4dea5279cedc932ee",
+    "web/magt.css": "5de6ac8e759b340551c959054f4a758131278e45817a1a9775d24eda7348eea0",
+    "web/magt.js": "c83376dd232f1ad13f19fdffaa2d161d6223a443e3b1b0c81daec09263a6ef1b",
+    "web/spil.css": "eaad39c6d47e19798d23d65f3f73ac91bf57b34aa858273f8d83bf35b2ea9469",
+    "web/spil.html": "2c61c7c31f396a372a86e06bc2e204b0c94d501cf654659695de64810f8bc59b",
+    "web/spil.js": "dc518d5ad5eedb66657f538cb54d076d878ede3362284aed9333ee7c362ba960",
+    "web/vad.css": "29039e2281f27852e2b9d0dba740c9c19fa5d3e041f5e3a7f6ae44cf7896881d",
+    "web/vad.js": "bdc4d41d9191620540487ee57905715fef15613bc632119c9c3dc2d6c463e883"
+  },
+  "revision": "sha256:8f1a60bf81bbc0aa9c7130e89ff77d7a7e3b371b96aca7f09172ab42d2b0d714"
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "revision": "sha256:60383b2bf7326c1b28f510ea34143b426c2ae2f606e3e43cfbf3a12869c6ce85",
+  "filer": {
+    "records.json": "77e36a0edd206cebeca01b6af5692403d45c43767a1927447942477fd3b228dd",
+    "pdd/kontrol.py": "c3f49af3626db2e1050e6908203cbdbdd017f02b39369bbaa7da23d979520820",
+    "pdd/katalog.py": "99fb2557d0419abb31e4d4fe1fd1e9ebd41655311326dc67ce8a9a2990e3b249",
+    "regler/handlinger.md": "030e38a98b867403cec88693c591ca2d4b3916a3e5fbe422c5f79632d11e8b3c",
+    "kontrol/foer-regelbog/gdd.json": "904e199f1d0fcff2a7b3345e680e69c85f75fd594f1230ec1dd0181faf834a94",
+    "kontrol/foer-regelbog/records.json": "66ed685762c55f55f5509446d454e73736025735baaf584d87daa19c2ce1ad9f",
+    "kontrol/foer-regelbog/gdd/prototype.json": "ad4383e780fe84852722271d70a15729ae084b01dd8e5afbd0c8d88591cf7fbe",
+    "kontrol/foer-regelbog/gdd/riget.json": "afe66c7a8bbe8cd606f64a74ca6cb1667a9676bf11b455ddaa3d504b8399d84f",
+    "kontrol/foer-regelbog/gdd/udvikling.json": "6626c87ea2b10bf96d8e25c432e4695570af21165bf7f0a296701efb4bbcb928"
+  }
+}

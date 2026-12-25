@@ -1,0 +1,468 @@
+/* Slaget ved vadet */
+#indhold .hovedvalg.front6 {
+  background:
+    linear-gradient(96deg, #102d30 1%, #123c3bef 35%, #20301d12 73%),
+    var(--vad) center 55% / cover;
+}
+#indhold .hovedvalg.fortid6 {
+  min-height: 4.7em;
+  padding-block: 0.66em;
+}
+#indhold .fortid6 b {
+  font-size: 1.35em;
+}
+#vad6 {
+  --afstand: clamp(10px, 1.35vw, 25px);
+  --streg: 1px solid #bc9159;
+  --str: clamp(38px, 3vw, 54px);
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(282px, 22.5vw, 392px);
+  grid-template-rows: clamp(58px, 7.4vh, 74px) minmax(0, 1fr);
+  background: #0b232a;
+  padding-inline: var(--side);
+  font-variant-numeric: tabular-nums;
+}
+#top6 {
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--afstand);
+  gap: 0.6em;
+  border-bottom: var(--streg);
+  background: linear-gradient(#1b3842, #0e242b);
+  box-shadow: 0 2px 6px #0005;
+  z-index: 1;
+}
+#top6 strong,
+#klok6,
+#ur6,
+#varer6,
+#varer6 span,
+#valg6,
+#greb6,
+.navn6,
+.par6,
+#vad6 button > span {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+}
+#vad6 .ikon6 {
+  padding: 0;
+  min-width: var(--str);
+  height: var(--str);
+  font-weight: bold;
+}
+#top6 strong {
+  font: bold clamp(18px, 1.65vw, 32px) var(--serif);
+  color: var(--guld);
+  margin-right: auto;
+}
+#varer6 {
+  gap: 0;
+  font-size: 1.14em;
+  margin-inline: auto;
+}
+#varer6 span {
+  padding: 0 clamp(10px, 1.2vw, 24px);
+  border-right: 1px solid #d5ab6959;
+}
+#varer6 span:first-child {
+  border-left: 1px solid #d5ab6959;
+}
+#klok6 {
+  font-size: 1.14em;
+  margin-right: 0.65em;
+}
+#mark6 {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+#flade6 {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+  outline: none;
+}
+#valg6,
+#trussel6,
+#greb6,
+#svar6,
+#fort6 {
+  position: absolute;
+}
+#valg6,
+#trussel6 {
+  top: var(--afstand);
+}
+#valg6,
+#greb6 {
+  left: var(--afstand);
+}
+#trussel6 {
+  right: var(--afstand);
+}
+#greb6 {
+  bottom: max(env(safe-area-inset-bottom), var(--afstand));
+}
+#greb6 .ikon6 {
+  font-size: 1.3em;
+}
+#greb6 .ikon6 svg {
+  font-size: 0.77em;
+}
+#mark6 button:not(.guld),
+#svar6 {
+  background: linear-gradient(#17333afb, #10242ce8);
+  border: 1px solid #c7a675;
+  box-shadow: 0 2px 6px #0006;
+}
+#mark6 button {
+  min-height: var(--str);
+  font-weight: bold;
+}
+#mark6 .fejl6 {
+  background: #782e20 !important;
+  border-color: #ffc780 !important;
+}
+#svar6,
+#fort6 {
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  bottom: var(--afstand);
+  width: max-content;
+  max-width: 65%;
+  border-radius: 4px;
+  padding: 0.65em 1em;
+  font-size: 1.03em;
+}
+#svar6 {
+  pointer-events: none;
+  bottom: calc(var(--afstand) + var(--str) + 0.55em);
+}
+#fort6 {
+  left: auto;
+  right: var(--afstand);
+  transform: none;
+}
+#side6 {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border-left: var(--streg);
+  box-shadow: -3px 0 7px #0004;
+  z-index: 1;
+  background: radial-gradient(ellipse at 86% 22%, #254549, #10282e 60%, #0d2028);
+}
+#maal6,
+#raad6,
+#felt6 {
+  padding: var(--afstand);
+}
+#maal6,
+#raad6 {
+  background: #091d2494;
+}
+#maal6 {
+  border-bottom: 1px solid #d1a56975;
+}
+#maal6 button,
+#raad6 button {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+  color: var(--guld);
+}
+#maal6 button > span {
+  font: bold 1.18em var(--serif);
+  flex: 1;
+}
+#maal6 progress {
+  display: block;
+  height: 0.5em;
+  width: 100%;
+  margin: 0.65em 0;
+}
+.par6 {
+  justify-content: space-between;
+  font-size: 0.95em;
+}
+#felt6 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.64em;
+  overflow: auto;
+  min-height: 0;
+  scrollbar-width: thin;
+}
+#felt6 > * {
+  flex-shrink: 0;
+}
+.navn6 {
+  gap: 0.7em;
+  margin-bottom: 0.6em;
+}
+.navn6 strong {
+  font: bold 1.47em var(--serif);
+  color: #ffe5ae;
+}
+.navn6 svg {
+  font-size: 1.65em;
+}
+.navn6 canvas {
+  height: clamp(56px, 4.9vw, 85px);
+  border-radius: 50%;
+  background: radial-gradient(#9b9460, #14221d);
+  border: var(--streg);
+  box-shadow: 0 3px 7px #0004;
+}
+.liste6 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6em;
+}
+.liste6 button:only-child {
+  grid-column: span 2;
+}
+#felt6 button {
+  padding: 0.75em 0.2em;
+  font-weight: 600;
+  min-height: 3em;
+}
+#felt6 button > span,
+#raad6 button {
+  display: block;
+}
+#vad6 small,
+button[data-vad] small {
+  display: block;
+  margin-top: 0.34em;
+  font-size: 0.85em;
+  font-weight: normal;
+  color: #e3ddc6;
+}
+#vad6 .guld small,
+button[data-vad].guld small {
+  color: #53350e;
+}
+#raad6 {
+  margin-top: auto;
+  border-top: 1px solid #d1a56975;
+}
+#raad6 b {
+  font: bold 1.16em var(--serif);
+}
+#raad6 span {
+  color: #ede2ca;
+  display: block;
+  margin-top: 0.42em;
+  line-height: 1.5;
+}
+#felt6 p {
+  margin: 0 0 0.45em;
+}
+@media (max-width: 1050px), (max-height: 635px) {
+  #vad6 {
+    font-size: 14px;
+    --afstand: 11px;
+    --str: 36px;
+    grid-template-columns: minmax(0, 1fr) 263px;
+    grid-template-rows: 50px minmax(0, 1fr);
+  }
+  #top6 {
+    gap: 0.4em;
+  }
+  #top6 strong {
+    font-size: 17px;
+  }
+  #varer6 span {
+    padding: 0 0.7em;
+  }
+  #felt6 {
+    gap: 0.5em;
+  }
+  #felt6 button {
+    padding: 0.6em 0.2em;
+  }
+  .navn6 strong {
+    font-size: 1.25em;
+  }
+  #greb6,
+  #valg6 {
+    gap: 0.3em;
+  }
+  #raad6 span {
+    line-height: 1.34;
+  }
+}
+@media (max-height: 605px), (max-width: 900px) {
+  #top6 strong,
+  #raad6 {
+    display: none;
+  }
+  #vad6 {
+    --afstand: 7px;
+    --str: 33px;
+    font-size: 13px;
+    grid-template-rows: 42px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) clamp(205px, 27.7vw, 245px);
+  }
+  #top6 button,
+  #mark6 button {
+    padding: 0.44em 0.6em;
+    min-height: var(--str);
+  }
+  #top6 .ikon6,
+  #mark6 .ikon6 {
+    padding: 0;
+  }
+  #varer6 {
+    margin-left: 0;
+  }
+  #varer6 span:first-child {
+    border-left: none;
+    padding-left: 0;
+  }
+  #klok6 {
+    margin: 0 0.4em 0 0;
+  }
+  #svar6 {
+    padding: 0.45em;
+    max-width: 80%;
+  }
+  #maal6 {
+    padding: 6px 9px;
+  }
+  #maal6 button > span {
+    font-size: 1.06em;
+  }
+  #maal6 progress {
+    height: 4px;
+    margin: 4px 0;
+  }
+  #maal6 .par6 {
+    font-size: 11px;
+  }
+  #felt6 {
+    gap: 5px;
+  }
+  .navn6 {
+    margin: 0;
+    gap: 8px;
+  }
+  .navn6 canvas {
+    height: 40px;
+  }
+  .navn6 strong {
+    font-size: 1.16em;
+  }
+  #felt6 small {
+    margin-top: 0.16em;
+    font-size: 11px;
+  }
+  .liste6 {
+    gap: 5px;
+  }
+  #felt6 button {
+    min-height: 33px;
+    padding: 4px 1px;
+  }
+  #fort6 {
+    font-size: 12px;
+  }
+  #indhold .hovedvalg.front6,
+  #indhold .hovedvalg.fortid6 {
+    min-height: 4.1em;
+    padding: 0.5em 1em;
+  }
+}
+@media (max-height: 355px), (max-width: 710px) {
+  #vad6 {
+    --afstand: 5px;
+    --str: 30px;
+    font-size: 12px;
+    grid-template-columns: minmax(0, 1fr) 196px;
+    grid-template-rows: 37px minmax(0, 1fr);
+  }
+  #top6,
+  #ur6 {
+    gap: 4px;
+  }
+  #varer6 span {
+    gap: 0.22em;
+    padding-inline: 0.43em;
+  }
+  #top6 button span span,
+  #klok6 svg {
+    display: none;
+  }
+  #valg6 button,
+  #greb6 button,
+  #trussel6 {
+    font-size: 11px;
+    padding-inline: 0.4em;
+  }
+  #maal6 {
+    padding: 4px 6px;
+  }
+  #maal6 .par6 {
+    font-size: 10px;
+  }
+  #felt6 {
+    gap: 3px;
+  }
+  .liste6 {
+    gap: 3px;
+  }
+  #felt6 button {
+    padding-block: 3px;
+    min-height: 30px;
+  }
+  .navn6 canvas {
+    height: 32px;
+  }
+  #felt6 small {
+    font-size: 10px;
+  }
+  #fort6 {
+    bottom: 42px;
+  }
+  #svar6 {
+    bottom: 78px;
+  }
+}
+
+#mini6 {
+  position: absolute;
+  bottom: var(--afstand);
+  right: var(--afstand);
+  width: clamp(95px, 16%, 205px);
+  height: auto;
+  border: 1px solid #e8c78c;
+  box-shadow: 0 2px 6px #0009;
+  border-radius: 3px;
+  cursor: pointer;
+  touch-action: none;
+}
+#mark6:has(#fort6:not([hidden])) #mini6 {
+  bottom: calc(var(--afstand) + var(--str) + 0.75em);
+}
+@media (max-width: 710px) {
+  #mini6 {
+    width: 80px;
+  }
+  #mark6:has(#fort6:not([hidden])) #mini6 {
+    bottom: 81px;
+  }
+}

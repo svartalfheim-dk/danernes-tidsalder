@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:b92382fde09e8b4152f7aaaae611b0c3930ce4bc126f011f5487c506be1706aa",
+  "claims": [
+    {
+      "id": "claim_01f3479d779c466db1000c736a14e6c0",
+      "statement": "Felttoget begynder i Fredericia og kræver tre bestemte fynske byer inden en spiltime.",
+      "evidence": [
+        {
+          "resource": "repo://riget/felttoget-om-fyn.md#L1-L5",
+          "version": "repo-lines-v1:sha256:2d442786c86ecfead4b95cc8f044176c134bcc6d5114bf2819583968ba77f48f:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjhmMTkwMjgzMmZiNTVjYzViNzY3MDZlYTA4NjE4ZTc1MjViMzczNzg4ZTgwNGVjNDU2OTRjMmM5NDJjZDA1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjYwZmFjYTliYTNmNzg0YmU0M2I1YzZkMzU1OTk5ZTMyNDczZGE5ZGZjOWNkOTBhZjg1YzI2ZTI4Nzc3YmU3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzFlODk5YzMzMzNjYjUzZTAwNDFjMWZhOTJjYjhkNWZlMDA4NTA1NmNlNDVjODQwMWRhMzUyNmZjNTg3NDZhNiJ9"
+        },
+        {
+          "resource": "repo://riget/src/vad/felttog/mod.rs#L17-L21",
+          "version": "repo-lines-v1:sha256:b082a6e173c6c7af61309a1a391667dd1fa3429ca8878d4664e43d5357606690:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODgyYWJlY2U2MmQzNWY2ZmVhMWRiOTY2YzRkZTJiMGIyYmY1OGUxYTczNmYzNmFiOTdkZDQyZjA1Mjg5YjEzMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjJkZTU5NjgxMTAxNjkyMDJkYThhMTJlNTNiNmU5Nzg3NmEzOTI1Mzc1YTU3ZDg3MGQwZDRhNjVhMmZiZTQ5YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjBkNTRjN2NhZWVlYjk3ZmMxZjUyZDc0NDg1NzFhZjU1ZDZmYzM3YmQ0NzQ2Y2MyZDQzMTcxN2E0NzYxMzA2MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_85e7797c604846e78136a8531175073a",
+      "statement": "Rejse og værft afvikles særskilt fra landsbyens arbejde og taktiske slag i samme kampagneur.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/felttog/mod.rs#L212-L246",
+          "version": "repo-lines-v1:sha256:1a3454d56707bbeb922788eb4d875435edbe9e2129af0f49747487b0e197e49b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyOWU0NmU1NjUyZTExMjhhZGY2MGExODIxODJlNjRkYjYwODY1ZDAwZjBlOTY2ODk5ZThmNDdlM2JmYzMyMzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MjJjNDJjZDE5YzZkMDNkODA4YzQ1MjcyMDU1MjgyNWI3ZWExYzViNDkxYjIxODUxMWNhYzc0MTVjZjlkOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMyMGU5MmJlOGM3ZDY2YzBmOTA2NDE2MWY5MDBhOGZhMmU4YjEwMmU2OTg3NzczMTI1ZjBkZWMwMzY2OTExZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxYTRkYWVkNWNlNzBiMTAyMmY0MzRkMTljYWI1MGY5MTllN2Y0ODI0OTM2OTFiMzZjMGU0YWFlYjliYzA3NzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a72ae7e16c0d4936a3c75be773fe275f",
+      "statement": "Den medbragte portion følger en øksekriger ved ankomst, og den samlede hærs første ordre til torvet betaler ikke igen.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/felttog/by.rs#L128-L149",
+          "version": "repo-lines-v1:sha256:baf806bc251488c46f3c8b44ff29ce138a65755e9c4062e45e5f241b65f55723:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxOGQxZjVmNmFlNjAwN2IyMDM3YWVjMjRjNGY1ZGIxNWQ0ZmNlNzU5ZDJjNGUwZGM4MDM4OWExNmZlZjMxYjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkMjkzZWYyYzc4NTE2MTA5MjJjMmQ5ZTVlZDhjMTgzZTRjOWIxNjE1MDY3YWVlZDFiNDM3ZTE5NWZhMmUyZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRmY2NkNTA0NjQ3ODhkYzUxNGMyNDI2NzM2YTBlZGZjNGIxNjU0NWYzZjE3ODM3ZDZkOTIyODg3OTA5MDE0MWYifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/felttog/tests.rs#L67-L81",
+          "version": "repo-lines-v1:sha256:dfd02aeff85c0afd762800b617f8b7cdb39f2b4ad8659dce3a49f7077f80edfd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4YjQ3NjQ1ZGVjOTYzMGJiNzc1N2U0NTY4YmJhNjQ3MzZlZTMwNjU0ZGNjNGFiMTg0ZTAwNzlmZmJkNDQ0M2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJmMzFhZWRiY2QxODdhYzhlOGZhNDI4NWMyYWEzZDVhODFlODE2NGMxZjIzNDUxMjQ5MTlmZWUyOWI2ZDUyOGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4NzMzZjUzOTc5ZGRkNWEzZjM5NThmZjk5MTQxMTU2ZmU2YTM5ZGE0ZTM3N2E0NDE5M2I3ZjNmMTE0N2FiNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5MjcwZWVmZjc0Y2FmODVlNzJhNWRmNTUxMGFlOGY0YTJlNjdhZGUwMTQxZjM4ZjM1NjA4Zjc2MTdmNjI2MTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee468f53152c4ea382157826fb32cc9d",
+      "statement": "Ved sejr følger felthæren og lageret den nye base, mens tårnvagten bliver i sin egen by.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/felttog/by.rs#L68-L98",
+          "version": "repo-lines-v1:sha256:66da14e1ba91bfcc7702296d43e399be9041f5ba7933171febc21f80775bac90:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0NzIzMzI0ZTc5NDc1NjZjOTQzZWQ0ZDcwNWM5ZTUwOTc5MjYwNjljNWZkZjNkNTc0MDUyY2MyYTNhMjcxMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1Zjk2MDRlNTBjZGMzNjA2MmExN2Q4ZDM1NTdkMmU4Yjg1YzBlNmYzZDI2ZjZkNjM1MTE5ZWFiZTllNzQxNmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzMDY5ODZlNDI2ZDNkZmJhMDEzZDllNzAwMjFiNzAwYWE4NmJlOTliNjI5N2E4ZWI2MzIzNjUxYjE2ZDY2YmUifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/felttog/tests.rs#L184-L211",
+          "version": "repo-lines-v1:sha256:f163c9bb216a2cb3468e98290b1d79108536d772f4b258f5813058d1029b8be7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhZmFhNzk5ZjgxZmY0MTA2NTVkNzk3ZjBkMjZmMjZlZWE5N2JkZmYxZDAzYTU4NWExZWMxM2M0YzA1N2JhZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2MDliMDJhOGE5MTU5M2FhM2M3OGZiMGRkMDlhMDUyNjFhY2FlOGMyZDUzY2I2MWIzODc4ODhlN2RhYjg0YjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3ODU3Y2IwODczMjllYmU3YWVlODBhODlkOTg3YjgwMzMzYzhjNTFkZmZmYjg1ZjVkMmFlOGE0MTU1MmFjODgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e6c4426f2ad5490e9a4a9c8620d6f164",
+      "statement": "Tilbagetog giver færgerne tilbage og bevarer skaden på fjendens værn samt det reducerede lager.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/felttog/tests.rs#L138-L164",
+          "version": "repo-lines-v1:sha256:187c4cc087ce9ab8963ad23e14457a95d2e8f458ad5b5eb45c628e4b48537d01:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5ZmE5NDhjOGNkNzczOGI3NzRiY2VjN2VhMjkyMWJlOWYyNTBiZGU0M2I2NzFhYTcwY2FiN2I1ZjRmNzEzZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmNGE3ZjBhM2M0MWE2MDJhYjkzNjI4NDA5YjA0M2I4ZWI1ZWJjOTM2NTBkZDY0NTNmZDI1ZWJhMTVlOGUxNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzMTMyNjRjMTVjOGZlNTljMWM0ZDEwYzdiZTE2ZGJiNWY2MDEwNTViMmEwYjQ2NTA1NTEyZmM3Y2IxMmY4OGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2d03dbfa82aa4a6091aa478601500832",
+      "statement": "Genåbning afspiller accepterede ordrer i tidsorden. En beretning stopper tiden og kan kun kvitteres én gang.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/felttog/mod.rs#L118-L130",
+          "version": "repo-lines-v1:sha256:668d176bbf301045ce9720d4cbd691f57f7b23d422eacbed2015db8fdbd824c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiYzYyMTBjMTg4NTRjNzkyMzcwYmRiZmJjYzFiZTQ5NzllYTI0OTgzNDM3MTk1ZWEyNDE2YjczZTZiZjNhNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhNzk2Yzk4MTk2NmFmOTBlN2IzN2U5YWMyY2NhM2VjNGIzMDUyMjE4OTMzMjhjNzU5ZjA5NGUzNTVlZWE1ODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5ZGQ4NjgyNWI5OTg3ODJkOGM2MjkyM2FkYzY3NjQ3MzIxMGNiM2VlMzQyNTQ3NzEyN2NkZTMxNWExYjczM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg4YWUyYWY5NjBjNWQ4NWUyZDVmNTBkMDVhNzFkZjEzMDFjNTE3YmJiMjBmMTMxYmIwYjk3YTc2MTU4ZmNiODcifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/felttog/mod.rs#L226-L235",
+          "version": "repo-lines-v1:sha256:bf6db2ce9200a2d5a9d983e936be3b94bd77b70b618fa2486ebb5d5ee308aed4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMWM2NTFjMTllMGQyYTRjYWMxMmU2MTkwNjE3NDc2M2IwOTVmNjc0MzBhNDE0OTRhNjMxMjFjMTEwOTgzMTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2NTA5OWU3YjBjNzYyNmY2YjAwMzFiMGJkYTQ1NDUyOGY1OGUwOTVhNTFjNGUwMjhiNTNmOGFjODE2MTAzMWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiOTJkMjFiOWNmMTY0MTY5NGZkMTkwODc5MDlkNjNiY2YzNzVmY2JhN2I4NGRlNzExOGM4YmMwYzY1ZTcxNTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRlY2QwMWQwY2I3MzM1ZGNmMjUyZDk5Y2IwN2U0MzlhMTMwZDZlODVkOGRkMGM0YmI1NmY3Mjk5YWVkMWMzYzUifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/felttog/mod.rs#L253-L279",
+          "version": "repo-lines-v1:sha256:73e430ee9a8356648ac1d65a6a3376ae699e17aca93db4970f6d7a022202328d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3YzdhOTA5NDE3N2U5ZTRjZDFmMWRiOGZjM2MzNjhjZWJjZDFkMGZjOTczMjZhMWY5NDIwYTMyZWI3N2Q1NWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1MTIwZWRiNzUwODZiZjEyZGEwMjBmNDQzYTdjMjFjMzZhNzUyYmQyZDRmMTkzYjEyZWIyMDBmYmZmNWEwOWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyNzZmODc5YzUxNThiNDEyMGJlMGIxMGE4OTUyNzgwN2ZlN2FiNGIzODNlN2VkN2IzYmVlMjhmYmFlZDU3ZWIifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/felttog/tests.rs#L88-L109",
+          "version": "repo-lines-v1:sha256:523a8011e0e71ebc2975c4a6cbcf6f00a05a2520d37322e9e4250bcf1caeea96:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxOWZmMDM0YTY0ZWZkNDI0YjJmNmEzZTcxY2UwMmFmZjQ4ZTRhNDdhY2UyYjZhM2UwMmZhODgzZDA5YzhhMzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3OWM5MDNiYzE0MTFkOGQzNmM1OGQwMDUxZjVmMWQ4M2Y4MDhjYjE4NDlmNjBmODUyMTg4NjYzZTIyNTEzMWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVlZGIxMmJmYjYzMzkyM2M5MmU1NzUzODVmM2UwNDhlNjhlNjVlMTc0OTFhOTJkOGU0MmVjMmU2ZDFjNjRhYzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgzNmU4Y2RiMDg0NWIyOTlkMjdmMjlmYjZlNGYzZWY3MTQxZjQyMDdlNjliOGNhNjMwNGUzODJkMTkzOTMwMWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2a197681ea0548d9b21f0fc374c1d928",
+      "statement": "Både sejr og nederlag blev afprøvet i fire bredformater i Chromium, Firefox og WebKit.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/felttoget-om-fyn.md#L19-L30",
+          "version": "repo-lines-v1:sha256:e700a7524e3a2549964f172183d98e87a02e9df7febd1c03d5c84ee26b4b87b2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlOWE1ZTZhM2JjMjYyOTRmYjlhY2YyYWM2YTcyZmNmNjI2NTgxMjhhMWIwOTg1M2Q4ZThiY2E5ZWU4NTIwMTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiMGJjYWVjN2E2MDAwYWYzN2I4ZmE4YzgwMzVjYzhhZGNmODlmMTMyMGM5NTRmNzc5OWUxYzEwM2FiNDAxYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlNDMyM2E2ZWQ0NjZhNmI3ODllM2FjMTY0ODk4ODc0OGQxYjhlM2JhNTRhNDRiMWRlNjg2Mjg3NGY3NzY0MWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5YTc5ZTU1MmU0NDY3ZDU5YThhZTM1MzkxYTEyZTRiNDMwODhmZjk0ZjY1MGUzMTg1YjM1NTE4NTYwZmM0NGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_33b59159c5984ccc825d4d84fc85388d",
+      "statement": "M7 og M8 gemmes under hver sin nøgle i browseren.",
+      "evidence": [
+        {
+          "resource": "repo://riget/web/fyn.js#L3-L6",
+          "version": "repo-lines-v1:sha256:2ca9bdf0135ebb1ce103c62cab33c66c489a295bfb496ba01be9f670759ae609:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQxOGI1MTcyZjY2ZmY0NzIwMjJlMGU4YTc2NWFhMDk3MTE0MjVmOThlMDk0NTBkNmRkYjkxM2JmZDhjZDIzNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmYxZDkwM2Y5ZGNkYjEzNzA1ZWIxMWY4MWMxODc3NjU0Zjc2NTY0Y2RjM2M2N2MxNTk5N2ZiNzQxMWM1ZDlmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2QxMzhiNTBiOTdjYjNkMmZkZDA1NzMyM2YwYTgxOWNhZmZlYmFjNWM2NGJiMmM1MWQ4NDJhMTQ4ZTFlNTEzYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzdmOWQyOGQ1ODg3NDNkZGQyYjM1OTdiMGMxOGNhOGQzZWMyYzAyMjNmZThiOWUxMjRhOTVkOTZiYTI3ZmVhOCJ9"
+        },
+        {
+          "resource": "repo://riget/web/fyn.js#L516-L531",
+          "version": "repo-lines-v1:sha256:0ed066f125ed8112da30da2f628c057d08a65de303d4c4ce2a794a2776e4bf0d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2YzE3ZWE5ZTNlOWZlMWY2MDZlNjVmMzQyYmIxNjBmYjg5Y2EzMGY3ZTQ3ZGJmYWY4YjRkZjE1NzAyMTc1YTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2NGFhY2U2YzZmMzkwZWU5NGMyZmI5OTRkNGRmNmNjMWNhNzI3NzVhM2Y2Zjk4Yjc4ZTQyM2EzMWJjNGJjY2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM1MDJmMzZmMWEwMDUyN2EwMzQ3OTNlNjk3NzQ0ODAwYjg4MWFiOGM3YzEwOGJiZTUzMTBmZjJiYzI2NDJjYzMifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-25T10:25:43.526Z"
+  }
+}

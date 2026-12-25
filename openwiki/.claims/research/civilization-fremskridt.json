@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:53d35693e38b21c9a7ba509047c3540f72908350286013260532da6ec31f41af",
+  "claims": [
+    {
+      "id": "claim_771b7bec8f9b4273af9d745992916ac0",
+      "statement": "Projektets gennemgang af 138 emner knytter 39 genveje til byggeri og placering og otte til kampbedrifter.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L1-L4",
+          "version": "repo-lines-v1:sha256:aeda5c2159d3bbacdb6334985093e9006e6b2b900f33a5d3bab2a987da7f2c91:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzE0N2MxMDYyNjY2MDJmYWJhNjU4N2NkN2U5MDExZTVkM2ZhZWYzMWU4Mzk2Y2M3YzQxNjk4NGQ5ODM0ZjMyZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjU1Y2I4YTBiNmYzOWQ4ZDQ3MzNmMjdhMWExNGU0Y2NlYWZkYzZjOTcyNDVlNDhkZWU2OTVlODdhMGQ1NDcyZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1e32fb7f9ec249bdbf1228f3939afd73",
+      "statement": "Af 77 teknologier og 61 samfundsemner har henholdsvis 73 og 53 et udfyldt Boosts-felt i den undersøgte visning.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L5-L23",
+          "version": "repo-lines-v1:sha256:ca28f1443a90750eed814b5ae238135dc78d8ae2a0fc994a1400e9407e769801:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA1YzFkM2FlMjM0NTA0MGFlMmE3YmYzMGExNWI2ZTFkYTVkNDEzZThmZjZmYjVkM2I2NWQwOTY4ZWZiMTUzOWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxZTJhMzZmYjkyMTlkOTE5M2NlMWEyNTEzNThjNGU5Y2E1ZTAxY2RmZjllMDZjNTc0ZDRhOWY2OTA3MzIwZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1Mjc3ODYxYmE5NDI2N2NjYTIzZDIzNDlmYzQzZWFiNjY4NjNmMmQ4ODc4YjhiMGExMmMwNTUzYjk2NTQxYmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7fc429735c23425990784f1978c4bcac",
+      "statement": "De tolv analysegrupper tæller hvert opslag én gang, inklusive tolv uden vist genvej.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L24-L42",
+          "version": "repo-lines-v1:sha256:2aed03aaec1b9cfc939201ad6da0d92993bfe3ce1df31618926a54784d4d27ba:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2N2E1YmNkN2YwNDc2MzA0Y2UxMjRiN2NjY2E4M2RhMDA2MjU1YmVmYmNjYTJmZjJjZTRhY2UwYzUzMWU5MWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkMmZjMGFjNTY3YzI1NzdjYmFjNWI4MWFkZjUyN2EwMzFkMDliNmRlYzMzYzE5YTMzNTgxM2U2MjdmNTExMzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmZTM4MDU3NzYzNmJlNjI0OTdmNzRkN2U1OWU0NWQ5MDRjZjdmOGRhODlkMDdhNTIzMzIwMWYyYzQ3MThmNzQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f414aff56bcb45538e366cd9f104026a",
+      "statement": "Projektet foreslår en sikker overfart som en engangsfordel til søkort.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L43-L48",
+          "version": "repo-lines-v1:sha256:8a22ddbf89bf2414e7a08cbf577616fcab2a686f11999990a227deddb7354b87:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzk4ZmMxODk1Yjc5ZDBjNTk1YjY0MDBiNGQ1YjFmZjgxMTJlYTFhYzUzY2FjZDliMTM3YWQzZjlkOTM5ODc4NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTFmYTQ3MzcyYjA0MGNiMmZiNjc1ZjBkYzg2MThlODNiOWIwOTU3OWEwNThmNTc2YWRmYjc2NjY3ZTk5ZGJhOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTU2OGUwZGE5MmE2ZjI5YmQ4YTcyOGE0NjRkZDhmNjk1ZGI1MDk3YTBiNzRmOTgxMTI1Nzg3NmMwMmIyOGE0MiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_466a122343584871a24088ca9b708f9a",
+      "statement": "Forskelle mellem generelle og specifikke opslag om videnskabssejr begrænser, hvad opslagene alene kan dokumentere om spilversionen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L49-L54",
+          "version": "repo-lines-v1:sha256:896cfc5ef27f4580d8bb040057afb0efc123711cd40b4a64a40168218efe8885:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGUyZDZlMWJlNjk2NmQxMmRkOWUwYzE1MjIwZTQ5ODAwOWMzYmFkNDQ5Y2ZjZDRmYTA5Mjc3YzdiNjJjYmExMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTZlZDRkZTc3MTlhMDE3OWIwMjNkMGM3ZGM1MWQwMGRjYTA5YjlkOWRjNTk0ZjRkNGJlMmI5YmRkNTY4OTU2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDdlZGExOWM4YjhiZTdjZTMyOWZmOTI0M2M2ZDIyMTExNWIxYTI5ZGQ2Y2E2YjQ5NzRlNzdlOGVkNTZhOWE2OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_80564b1342c64a978af1cbe00e50a6cc",
+      "statement": "En kystby er den angivne genvej til sejlads i G009.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L55-L77",
+          "version": "repo-lines-v1:sha256:8abe45fc9502c87accc9d7162d2f3af71ff33afc0e5f4356aedee7fd411cda68:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3ZTcwZGU3MGUyZDgwYjU4N2EzYWNjYjZlYzAzMmRkZDU0OGVmYTRkYzk4YTQ4M2U4MGM4MWQ1M2ViYWVlNDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljNjVlMGM0MTk4NWU0ZGI3NTk1YWZiMThmNmNkM2EzNzY0N2E3YzdkMzM0YjMyNmU5YjQ5ZmIyY2I2OWExMTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhMzQ5OGRlMDU1OTBmMTdkNTZlYmU4Y2FmM2ViNWFiMjVhNGFjOGQ1YmVjOWRiZmMxNmM0YzMyZmQ4ZTgzYWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1f9f993a74b44e3b9fe2cf9fdde96860",
+      "statement": "G014 knytter valuta til en handelsrute og G019 skibsbyggeri til at råde over galejer.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L78-L97",
+          "version": "repo-lines-v1:sha256:c3e283d27aa1ced1a6f38e0fa67d45e42858d2d814dac4a4f71b10356006db5f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwYTdkNmIxNzYwNGM2MTdlOWExZTllMjIzMjMzZWZiZTQ1YjY5YmZmNzcxNzhjMGIyNjY2OTVlYWQ3ZDI5NjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMyN2JkMDJmNDJkZThiNzVlNDY2NWMyZmEwZjU4MjZhMGQ4NWM3N2ZlNzA2YmFkMDA2NWVlMzBlZmYwNGNmZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViN2I3M2M5MjY0ZjZhZWNiNmYyOTI2ZDkzOTIyNWIyMmU5NDg3NzY5ZGE5ZmZjMDZmOGIyYzZkODM0YmQwOTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4175f972873042309c2b275942612d06",
+      "statement": "G020 kobler læretid til miner og G021 stræbepiller til et vidunder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L98-L117",
+          "version": "repo-lines-v1:sha256:3c63d43323f00825fea7fc54a596b02929d4ed181f2a529afb6013546cc55286:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiZGNiZDNiYmFjMDBmMjMyOTgwYTkxZGRlMzU3YjRlODQ2ZTk1YzM5Mjk5Y2MxZWIwM2YzMzRhZGRmYzAwZGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlZWRjNWFhYmIwZjA3MTRhZTc1ZTNhZmZmYzkxY2QxNDU0M2NlYzExY2ZlZWY0YzIwMzI5MjY4ZDdjMWYxMjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkZGM2ODQyYzgxYjI5YWQ0NzFiZjc5OWRhYmI1MmVlYTIyMTExZGY1NmRmNTk1NDM2YWEzMzZjMThkOTMzYTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bd6a5d42f0254402bef434bb7c826c90",
+      "statement": "G029 er et eksempel på, at et samfundsvalg om laug kan fremskynde bankvæsen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L118-L137",
+          "version": "repo-lines-v1:sha256:c0163ba882ac33ec1104a6a234f83432e775d0799b9f6e469ae94063ce81a193:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4MDI3OTQ3Njk1MzJlZTliNzNlN2UxNjI2OGE0ZWFlNDBjZmFkMGJkZGE5MGE4Nzk2OWEwNDdkZDQ3NjYwMzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlOTI1Yzk5NmU0MDgyMjdhNTNhN2QyMjY4YWM3OWEzMmY1YjQ3NTM3M2RkY2UxNTY4NjcwOGViNmExYTkwMWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg0Yjg1YjhiNzg1MWIzYTk1NDYyNTdmYjI4N2JkNWJjYTJiNGRhNmZjMzdiZWJiYzc2ZGNhZGNhOThhNTQ1ODMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c61799a2377645398697f8770708a0b2",
+      "statement": "G039 knytter industrialisering til værksteder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L138-L157",
+          "version": "repo-lines-v1:sha256:19c55d5ec23c3660daf7d9304b5d7e48bf3f8a8cad55d574e19959ed7ac10c1a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5ZTg2ODAyMjViMTFlZDRmMzM3Mzk1ODljZWJkNDY4YWQ1YTE1ODQzNDBkNDYyMzU1ZjQ5NjI1NTY2YmU5OTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5NjAxYzQzOTIxM2EwN2UwMjE1MzkyMmNlODBkMGNiOWU0NjI3ZmU5YjJiNTEyZTRlNWY5NGQyNGQxZDJiNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiNmJkODNlZjI5ZTNkMGQ0OTdhNjhlOWZmNzgxODQyZjljZmZlZjZkZGM0N2QyYzBiYTM1ZjE4NWMwZjQ0NjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7e3f03ae0259418aafeea5399d8daa57",
+      "statement": "G045 knytter kemi til en forskningsaftale ifølge det gennemgåede opslag.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L158-L179",
+          "version": "repo-lines-v1:sha256:905b3389a2309762c880facc3d8c0108feab7fd76ac3086de06a275833106d74:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhZjljNGY2ZDI0ZTM2ZjQ3YWIzMjYwMjQ3NjI5ZTBkYTY4MmZiZDQzOGFlZTkzYWM4N2VlNGZiNTI2OTc4MzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg5NzJhNWFiMmRiNjk1Y2M2ZWE5YjhhOThiODg1MzljOTdlOTVkY2FkOTdlODk1NjgwMzJkOWY0MmQ5M2RiZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRiM2NjNTQyODc0N2E4NmMxMTA3NGIwN2MwNjRlYmExMTRiYThlYjc5YjgxZjk5YzhjYmE0YmZmZjFjMzRhZWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3aa4aed2eeb848e3b222bf1b2db915a7",
+      "statement": "G057 nævner alternative veje gennem en videnskabsmand eller en spion.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L180-L197",
+          "version": "repo-lines-v1:sha256:997e32c76e69277883dad5e74a569dd222e2db90ce795dd2cd13a741b4d65a16:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhM2U5ODg3ODA2NzZjZWRkMGMyMTkwYTEzZjAxMWViZGI2NmMyZWY5M2Q2YTY2YjI1ZTdkZDgyOTM4ZGYwZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5ZjY5ZDg3OTUyNjdjMjM3ZmJjM2M3MDZmOGJlOGUyMTdlMzhmZGMyMDE3YmE3NmFlZDVkMjcwMjBmMzdjNzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViOGMzNTQwYTkzMTFmMmE3NDBiZDQwM2M4Y2E5OWUwNTdjYmFhNGZkMmEwY2UzNjdjYjA2MWY5ZjE2ODExNDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_78e969b555b64d31a48372b9e24dbfa0",
+      "statement": "G127 bruger solcelleparker som vej til miljøpolitik.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L198-L218",
+          "version": "repo-lines-v1:sha256:658cd1bb55935e685f1ef791b008d84732b1e49a80a35de1fec9e6860907c03c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MTcxODA2M2ExYWMyNWI4MTU0ZDkyZmUzOGY3MWE2ZjUxYzg0YWI5Y2FjYzFlNDM2YjcyN2FiZTIyYzg1MmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1YTM5M2Y2NTI5OGJjY2I4MDU4ZjNmMDZjOWJhY2Q4ZTc1MTJiNmUyN2RkNzIzOTE0OGM4MTllN2I4MjRkMTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0ODEzNjUwYzdhOWNmNmRhZTUzYmRjOThjNWFjNzAyNWVmMWVkYzlkOTc5ODBiMjVlYzZkYjE5YmU2ZjU5NWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e32391925345400ea29e438a871cf774",
+      "statement": "G133 til G138 viser ingen individuel genvej til de seks fremtidige samfundsemner.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/civilization-fremskridt.md#L219-L236",
+          "version": "repo-lines-v1:sha256:f4f952d8c176d3a3746c67ca6ab70eef9489a09e7d0294f5bb811d598eb11406:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2N2FmZTI0YjUzODIwMGRhYWY3MTI0NTE4MmZjOTExMWFlOTRkNTQyMzljNmE5MzM3YzI2ZTc0YWY3NWRhNmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3YzcwNDQ2MGIzMTVhN2YzNjU3YTBjYzIzNGQwMzZjMTU0ZWU3MzIxOTc5ZDliOWQ4ZTkzZTA4MDRlYzQ3ODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyNzhlM2Y0MWY3MWNjNjkwMmY1ZTdhOTQyYTE3MWMxNTgxODQzYWI5OTNhMTM4ZDZjOGMyMzRmNWRjMDgzMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:03:53.315Z"
+  }
+}

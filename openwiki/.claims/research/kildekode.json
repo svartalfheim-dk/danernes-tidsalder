@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:bfd8e6f7e22d64090b17118b03c7066eb832db564343e845d469b891a82b6538",
+  "claims": [
+    {
+      "id": "claim_a3b50a0f07ae4abc92539b5794f9c80f",
+      "statement": "Undersøgelsen følger udvalgte kildefiler i fire projekter. Den bygger på læsning af kode og data.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/kode.md#L1-L7",
+          "version": "repo-lines-v1:sha256:bcdfac6840dff525982e54a8fee25449f8b20d184381cce92e23fbbfd981939e:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTc0YWM1MmVhZGJlMDk1ZWZhNDk1MmYwMTgzMWUwNmFhOTUxZTNmYWU1NTc1ZDBjYzg3YzgxN2M0OTk4YTQ4YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQ2OWZkZWQxNmM5NTQxMTk0ZGI1NjQ3MWI0ZjUxYmUzNWM2MGE5NDMzNDNlNjEyMDRlOGRmNjQyYWUzOWIyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWJhZTUwYTdjNDU5ZjgzN2ZjMTU4NjA3ZTAxNjIwNmQxOGVkMmU1OTMxODc1OTcxODFjMjUxM2YyYmU5MTQ5ZCJ9"
+        },
+        {
+          "resource": "repo://kilder/research/kode.md#L15-L17",
+          "version": "repo-lines-v1:sha256:016802a2f9df7cf4a8ca18293c007d28d28b931f8a98cffc1096f556059606ef:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjQ4ZGExOGVkMWZkYmRlMmVmMTFhYWY2MGQ0MjQ3Y2UyZjNmNWExMDM4M2NhYmE0ODlkNWIyOTk1Njk0OWYzZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU2ZDRmY2U5ODdmZmFhYmJmMWMxMDJhOGQ2NjQwNDYzNDNiZGJiZjQ5MmU1ZTRhMmU2M2ExOWU2NWUwZGYwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTgxN2JhNzAwM2M4M2FlYzEzNjRjZDA4ZDU2MjI1YTA2ZTUwM2YwYzI2MjFjMDRhZDcwYjkwM2FlYjRiNzFlZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQxZGNkMWYwZGQ0ZjNhOWU2ZTZiYTRiOWVhMGZmMTQ5OThjYzhlYjc1OWM0YjhhODI3NzliMDM3MDYxNDI0NSJ9"
+        },
+        {
+          "resource": "repo://kilder/research/kode.md#L25-L27",
+          "version": "repo-lines-v1:sha256:a3581d1b7168afcc058509e77a141f05b02cdf925b9ecb01d936a19d9a266f19:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc1Mjg3NmU4OWIyNWI2YTc5MzAxOWNmZTQxZWQ4NWUwOGMyNTc1OGJkNmNiNzIwMDliYTc1N2M0ZGMxOTI3NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjBmY2JkZmJjMTFhNmRjYjc1Y2YzZGNkNzdlOGUxMTBhMzdmOTZlMGMwYzNjMTI4MTFmNjNlOWJmMmJkNDRhMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjQ1ZWEzZjE5ZjllOTE3OTdkMWIwNWU4MWZjMzJiY2NhNzIyZDBkODI5ZTdjYjk0ZTFiNWFjMjM3MzAxNDlkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTcxNTY3ZTgyNDlhZGM2NDZiZDA2YmQ5ZmZlMmY2NWM4Zjc3MmVjZDA5OWE1ZGQwNmEyNjA5MDBjNTc4ZjQ2ZCJ9"
+        },
+        {
+          "resource": "repo://kilder/research/kode.md#L36-L38",
+          "version": "repo-lines-v1:sha256:b3b23c9d87bd83754b641075bcd9ec6a9a250e3ed8615633973168e7bb71558d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDMwMjI0YzZjOGVkMDgzMDQyZjJhZjMzOWRmMjkxZTQxN2Y1YmY1YmZjMGZiNGQ4MGJmMGM4Y2YyNzM4ZTAzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGJkYjUxYWFlNTIzOTdmMzFiMzBkMjM1MTMyMmU1NzQ0NTEwZGQyOWJjZGMwMWUwODk1ZDhkNTU2MDdmYTY3YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWU5NjAwMGFhNzc4ZTZlMWQ4Yzk0MWViODlhMzM2Y2RiZjBlZjAxZDQxYzU3NjdmZDAzMDk4ZWVlNDJhNGZkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2M0MzM2ZGM0MGIxZTZmNDYxZWQxNGUyMTI2OWVkYzAzN2ViMjYyNWRmZDlkYmU5NjE5MGI0MGIwMzI0MDEyNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a00f0a7dcf7a4929ac6ee0cbe819ee57",
+      "statement": "freeaoe skelner mellem indsamling, aflevering, forskningskø og anvendelse af en færdig teknologi.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/kode.md#L7-L13",
+          "version": "repo-lines-v1:sha256:f025481e31347aa77ac33c593378b42c775b0362522a3e5d5a6941f28e602f71:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQ2OWZkZWQxNmM5NTQxMTk0ZGI1NjQ3MWI0ZjUxYmUzNWM2MGE5NDMzNDNlNjEyMDRlOGRmNjQyYWUzOWIyYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTI0MjM0ZDBlMTI5MGRlNzM4OWM3NDVkODA1ZjFiMzA1Y2E1ZjRhNzExNWUwMGNiMmFjYmM5ODJlNDcyNjQ3ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjg0NTE2YzZmYmJlNzMyYzI2ZGE1MTc4NTczZTIxOWRmNjM3YWNlZGNjYTM5NGIyMmVjODRmZGNiNmQzY2MyMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGU3YjJlMTgzM2JmMDA3Nzc5OGFmYmIxNjFhMzgzYzQxNGZiMmQyOGNkZTQzZWFmMDc0NTA4M2ZkMDdhOWQ1ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ce0843f7ab454d15bb8e4c99f0e64d60",
+      "statement": "openage adskiller aktivitet i simuleringen, konvertering af evner og effektbehandling. Mekaniknoterne har særskilt status.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/kode.md#L17-L23",
+          "version": "repo-lines-v1:sha256:1a4adf22f43ed529a7786c8e8e4d1f29ea8c59cc2c220e40a7ea13492e3c01b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU2ZDRmY2U5ODdmZmFhYmJmMWMxMDJhOGQ2NjQwNDYzNDNiZGJiZjQ5MmU1ZTRhMmU2M2ExOWU2NWUwZGYwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2MwZmIwOWI0ZDRiYTRhMzBhMDUzMDZmYjkzNjZiODExZDY0MjE4YTA3ODA0YzVjMDkzNTdkNDg0M2I2ZWE5YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGU3YjJlMTgzM2JmMDA3Nzc5OGFmYmIxNjFhMzgzYzQxNGZiMmQyOGNkZTQzZWFmMDc0NTA4M2ZkMDdhOWQ1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM0MTYwZDZhNWZhYTM3M2I3YTZlYTBhNTI3ZThjZTIxODFkMTg5MmM2OTU5ZWRlM2FjNzVhZTE1MjZlMjUxNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d0f95aa960de42ea95ffad1115a7fde0",
+      "statement": "0 A.D. giver eksempler på begrænset indsamling, alternative krav, individuel erfaring, kontrolpoint og sidst kendt udsyn.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/kode.md#L27-L34",
+          "version": "repo-lines-v1:sha256:43b0c6844380ae1f6a35a694d54b9d867710209259273892f2dcc3046bcb4e1c:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjBmY2JkZmJjMTFhNmRjYjc1Y2YzZGNkNzdlOGUxMTBhMzdmOTZlMGMwYzNjMTI4MTFmNjNlOWJmMmJkNDRhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFiMzAwZjE3NzU0NmUzNWVjY2JkYjljNDhlNjc1MGU5ZDUzODMwMGFmYTdiMTE1ZGRkMmFhNGM2MTlhMTkyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmM0MTYwZDZhNWZhYTM3M2I3YTZlYTBhNTI3ZThjZTIxODFkMTg5MmM2OTU5ZWRlM2FjNzVhZTE1MjZlMjUxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzJiZWEwYmIzZGU4Nzg4OTE4ZjlhMTMyN2YxMWE0NWJkZGRkZTljYTBiZjY5YzQ1NzY3MDU5NDNlNjRhNjI0ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b7fa7fd8e21a41ed83de2d7eab768934",
+      "statement": "aoe2techtree adskiller teknologiens id, forbindelser i visningen og tekstnøgler i dataudtrækket.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/kode.md#L36-L42",
+          "version": "repo-lines-v1:sha256:42e61315c608b4fcb218a957f29e68542beeeeed574440cf17f3c1e3c4cf7159:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDMwMjI0YzZjOGVkMDgzMDQyZjJhZjMzOWRmMjkxZTQxN2Y1YmY1YmZjMGZiNGQ4MGJmMGM4Y2YyNzM4ZTAzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDY3YmExODFjZTE4M2FiNTU3NjYxY2JmNzA2M2ZkZGUxZmI0YzE1YjU2NzA2NmNhNGViZTI2NDNlNmFhYjU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWU5NjAwMGFhNzc4ZTZlMWQ4Yzk0MWViODlhMzM2Y2RiZjBlZjAxZDQxYzU3NjdmZDAzMDk4ZWVlNDJhNGZkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3a1d0d0fc6154db7aa413fda70643cff",
+      "statement": "Afsluttet arbejde lægges direkte på lageret. Samme forskning kan kun bestilles én gang i riget.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L203-L205",
+          "version": "repo-lines-v1:sha256:d1fb88c19439163c3ff5d25f23719cf0c32979d5dcaa3a497294cce847f08a3c:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWEwYTg5MmQ0YTJhYTUwY2VjNjA5NjBjZDE4MDJiMjNkMjAyYWVkZTEwYzU3NDk5MzI5M2EyM2U3YzRiMDA0NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWU4MmY5MGMzODlkNDQzNzU3OWY0ZmE4MmRkYzgyNmViNmViY2RmMWI5ZDAxY2MwOGI3MTljZjQ0NDA3NmVmNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTI4OTVjZDFiNjdiMDA4ZDQwMWU0ZDBhYzIwZTRkM2Y5ODM4OTU0MzMwMWI5OTVjNzk1NWM4ZjdhNmZlZWIxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTNiNjBiYmYzZTllN2U4MTVlNjBmYTk2YTU2ODgyNDc4OWQwMTI5MzdkYzVlOTgxODE0NWI5OGM1OWZiNWZjNiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L85-L92",
+          "version": "repo-lines-v1:sha256:d359f8a6de6c79303ce1ddb1664b6f2a1765401b44fbbeb4e49c1626e246412a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDJiZjMwNDViM2UzZWM4OTRkMjY1YWU0Y2M0YWE5MThlM2JiNDA1NWY0ZjFlYjU4ZmQyNzhjZWNkMDJhOWJhMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODgzNjljOThmNDYwNWFjZmUwYTU5NzM3NGM2M2JhZDVlN2EwNzM1NGZmZjdjY2MwNjExMjA1MzUzMzI2NTNlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWMxNmEzYTQ3N2JlZGE0MGE2MGRmMzViYzRiYTQzMTg4NzBiYWRkYTExOTE4OGY0NDEwMjRlZjJkMTI4ZGQyMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDlhYzM0NmI1ZjFhYmY1ZDgxZjEwNDRlNzNiOTczNTk5MWMwM2IwMmRlMDUxOGQ0MzAxNmEwYThjNGQ3ZWZhOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b6289af877764fa0a46c74afeb0ae0fe",
+      "statement": "Sigtbarhed og ejerskab har hver deres regler og kan efterprøves separat.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L192-L201",
+          "version": "repo-lines-v1:sha256:8eb13d62bbf948a57392e1d8b20737bd0b58ef1ceb7af1b201e6853cc19396bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyY2VmYWIzNGM1NmJiNmE4MGNmNTg4MDEwOTljZTEyMWVjYzAwMDgyZjMzN2IwMjUzNTI5ZWNlZWQ1ZGI3MmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4YWMyYzYzMGZiMjcyNTdmYzM0ODQ4YWJkZmU5ZTE3OGE1NjM5MTNiYTMzOGNjN2EwMTFkOTA3MWI3NjQ0MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlOTdjNzIxY2UzNzcxYWVjNjA0NThiNWQxMzlmMjkwNGJhYmRjNDVhMGVlNjYyY2ZiYzcxZjE4ZmMwMjZhM2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3ZDk1ZmIyZTUwMTY4Nzk0NmZhYzZlMDgyNmUxNjdmMThmMDljNzJkZGM0YjJhMzc0MWY5NGIyNWNhOWZmZGQifQ"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L73-L75",
+          "version": "repo-lines-v1:sha256:c2befc826aeb9592071b799d527eca309648128ca202c2c88871371a58f6df4b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDE3OWMyMDkxZmM0NGNlMTliNjU4Mjg0MzgwNDk4Yjg3M2M0N2Y2MGEzMTQ2MWIzMTFiNGI5Nzg4MmM0OTZjNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBkOGQwMjhiYmY2NmZjOTI4M2UwZDc1MTZkNGM2ZWUwODU1NGZkOTdhNTA3OGU3ZGY1NWUzYzEyMmQ1MjQ4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWM3NjhjZTBjMTFlMzIyZDZhMzBjMjQ1MTUwYjcyZGFhYzI1OWVhZmEwZWYwOWRhNjk3MjJhNTAxMDhlNDBlMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWVkZjViYTNiNGUyOWRkN2VjYWE4YTIzMTU5NDhlNmY3MjRlZTQ1OTZkM2NlMWE1ZWNiZDYxYTIzYmJmMjk1YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_09d139c5a465494e916be6ce2133fd63",
+      "statement": "Aflysning af produktion før første arbejdssekund giver købsprisen tilbage. En forskningspause bevarer indsatsen uden yderligere betaling.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L118-L120",
+          "version": "repo-lines-v1:sha256:133ae12d21753feadf01f4c87c4c66ebcc5e1f489ef8ac6069dbfda308281b60:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmRjZDNlMjNmZTNkM2ZmMGZmZjQ3OWZmZWFmNmUxNzZhZDQxZjc4NjY3NGZiZjUwNTI2NGE2MDBlMjI4ZTc1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTc3N2JkZjgxMDcyMDExYjIzN2E4OTU1YTE4N2QyMTk4YzkzMDI4YTc4NjkxMjA1ZTE2MWNmMGU2NjU2OTNmMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzgwMTk1MmYxZTZhN2YzMDM0OTAyMzFlOWYwZWY2ODM3YzBiMmMzZGUyZWM5ZTYyZmRkMGZkZmY5ODEwZWQzNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjgxZGVkZDYxODE0MDI3NDBlNTdiMDAyZDgzYjQ2MzU5NTZhMWNlYTUxNjdjYTEyOGVkMjMxMTViY2UxZWM3ZiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L203-L205",
+          "version": "repo-lines-v1:sha256:d1fb88c19439163c3ff5d25f23719cf0c32979d5dcaa3a497294cce847f08a3c:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWEwYTg5MmQ0YTJhYTUwY2VjNjA5NjBjZDE4MDJiMjNkMjAyYWVkZTEwYzU3NDk5MzI5M2EyM2U3YzRiMDA0NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWU4MmY5MGMzODlkNDQzNzU3OWY0ZmE4MmRkYzgyNmViNmViY2RmMWI5ZDAxY2MwOGI3MTljZjQ0NDA3NmVmNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTI4OTVjZDFiNjdiMDA4ZDQwMWU0ZDBhYzIwZTRkM2Y5ODM4OTU0MzMwMWI5OTVjNzk1NWM4ZjdhNmZlZWIxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTNiNjBiYmYzZTllN2U4MTVlNjBmYTk2YTU2ODgyNDc4OWQwMTI5MzdkYzVlOTgxODE0NWI5OGM1OWZiNWZjNiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:52:43.783Z"
+  }
+}

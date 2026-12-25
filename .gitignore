@@ -1,0 +1,21 @@
+# OpenWiki opretter en planlagt GitHub-handling ved lokal opstart.
+/.github/workflows/openwiki-update.yml
+__pycache__/
+/pdd/bevy/target/
+.env
+.env.*
+
+/grafik/proever/bro/ny-rendering/
+
+# Lokale kompileringsfiler, planer og journaler
+/spil/target/
+/.gdd/
+
+/sydhavn/target/
+/sydhavn/dist/
+
+/helsingoer/target/
+/helsingoer/dist/
+
+/riget/target/
+/riget/dist/

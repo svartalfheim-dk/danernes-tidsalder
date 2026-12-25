@@ -1,0 +1,36 @@
+{
+  "format": "gdd-focus/0.1",
+  "queue": [
+    {
+      "package": "package.trae",
+      "agent": "rust"
+    },
+    {
+      "package": "package.arbejde",
+      "agent": "rust"
+    }
+  ],
+  "limits": {
+    "total_tokens": 320000,
+    "tokens_per_attempt": 80000,
+    "max_attempts": 4,
+    "max_parallel": 1,
+    "max_iterations": 12,
+    "total_seconds": 3600,
+    "attempt_seconds": 900,
+    "brief_bytes": 300000
+  },
+  "agents": {
+    "rust": {
+      "instruction": "Læs README.md og den tilladte Rust-kode. Løs kun den tildelte opgave inden for den ene tilladte fil. Bevar grænseflader, skriv Rust-tests uden at indbygge prøvesvar. Værten kører kontrollerne. Oplys manglende funktioner og kontroller ærligt på dansk.",
+      "harness": {
+        "type": "codex",
+        "model": "gpt-6.2-sol",
+        "effort": "medium"
+      }
+    }
+  },
+  "runner": "docker",
+  "codex_transport": "app-server-files",
+  "plan_revision": "sha256:cfc5d64d00ea676d3cd1aa4577ff7d291e2a39551007be05b971f6163c9a4b15"
+}

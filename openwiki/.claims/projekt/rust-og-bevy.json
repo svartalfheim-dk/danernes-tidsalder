@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4f5548a94ed095e6b78537f20d067f2e826fb7f26a94f3802b7dc4fe0314f07c",
+  "claims": [
+    {
+      "id": "claim_89c7b1a147dd433885384f19e27ae819",
+      "statement": "Mikkel har valgt Rust og Bevy som fundament. Første udgivelsesplatform og eventuel brug af Rune er fortsat åbne.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/teknologivalg.md#L3-L13",
+          "version": "repo-lines-v1:sha256:bb221ebb3f6800145471e6afb06063937c91cfcd2aa9aefd6d13b034bf5fabd2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjNjI2NDgwMTI5ZjNkZGNhMTMyM2I0NmUwZGQxMDQ3MzBmYmM1YzE2Nzg0OTJkZjFlNzQyNjQ1ZWZhNGYxZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlOGNjOGZiMjNmZDUyN2JmZjdmZTlkOGQ4MGVhYjJkN2FlYzFjZTIwZTNlNzYyMDE1ZDU4ZWZlOWE4NGJhYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3MGVmNDBkNGM1YWNkYTk0NmJhNjc3Zjk2Y2I5OTFjNTEwMDMxMjdjNzQ3NTIyNmRiNDNhMzc4ODQzZjg3YjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1YzNjMDUxYzcwMzM4NzcxMzY4NDlmYTc4OGYxZDAwYzVkNTRhMGNjZjU4ZGMzNGNhOTM3ZDMxOTY0OTc5ZTgifQ"
+        },
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L3-L5",
+          "version": "repo-lines-v1:sha256:310ff714611289fd0b4347b98e24847403c3886b275ca4fe963d951727359137:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDYxY2E0ODY1ZGRlNWVjMDA5OWY5NDdhZjEwMDM0Mzc4YTVkMjc4ZDc5OGYzZGNjMjJhMWU3ZTVmNDU0NTRmMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2E2NTliYjExM2RkNmNkYmQ3ZjY5YzRkYjdjNDRlNTdhNjZlOTFlYmExZTE3NWQyY2JlZGQ0ODcwYjY3MjljZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDFkNTg3NWJhNGE3YWJjMGQzMjQyMGRkZjU2MjE4M2EzODA3MGExOGI4NGJkYzlmODI3OGU4MzJjNjc5NTE2NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWJmN2RjN2M0MGQ3ZWNmZDdmZGVjOGMyZWM3NDdmZGQ1NWUxZDliZjUzNzVlOTMxNWMwYjcyYTYwY2ZhYTQzMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5fd1f79178e74112a796ad494235e7f0",
+      "statement": "GDD knytter det afgjorte spørgsmål om motoren til en beslutning om Rust og Bevy for spillets kerne.",
+      "evidence": [
+        {
+          "resource": "repo://gdd.json#L624-L630",
+          "version": "repo-lines-v1:sha256:7a4bb54546991aedee958c1dc14a589f2406f0fb3605d23e4d192ba5fd4d30cc:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUyN2U5ODRmOTQxY2IzMTE3OWNiNmY3YjA0YTJiMDJkZGYzZGI2NzgzMTEyZDYyNjIzZjgzNmNhZDc1OGZkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWEzZTEwOGI3YTA0MGU5M2Y1NjE0MTExYTA5YmY1ZGI1OWZlYTU4MzE5YWJjYWRjMzM2NjYxZTI5OTU4NWM2MCJ9"
+        },
+        {
+          "resource": "repo://gdd.json#L99-L113",
+          "version": "repo-lines-v1:sha256:255aa31e08f71f0b57f648ec4a9690a817bc83d9fe6486d2cd18f0d17a4aa97d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllY2FhMzUwMGVlYmYxYTljMzlkMGZmZDc2ZTQzMGU5OWYzNTFiZTgwZmQxOTU1MzMxMDYzODQ5NjdkNDEyMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlOWU3YzIwY2U4NjA0MTFhZTk0MWZmNzk3N2Y5YzBhMDczNzBjMjA0NmNiNGU3OWRkMzEzNWYwNmQwYzgzN2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhNjUzOTA3MjVhYzc1OGUxOTZlZTUyMzlkMmM0YTdkY2YzOTk3MmRmNTRhZWQ0MTRkMjAzOTlmODU3OGNlZmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBjMDg2MDIyMTc2ZDNkZGEzMjQ3MDM1ZjEzZTY0ZDM1ZGYzNzYxZTM0ZTM3N2Q0MTY3ZmZlOGU0MWZjM2VmMmEifQ"
+        },
+        {
+          "resource": "repo://records.json#L2191-L2206",
+          "version": "repo-lines-v1:sha256:0fd00a8ee565eef54fa93a54ed39a5ca0323c3091e677bcd4bdd48799e22cbe1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhM2Q4NDM5NjdiMDQ0ODg2MTRiNzgxZGE4NmMxMDVhMTZlZGZmY2RmMmEwYzRkOTc1N2Q5ZjNkNWEwMzNjMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4YTUzNWFkZmMyNTE1NTcxMzIyNmFkZWE0MjBmYjcwNTY1YzU3M2U3MmNiZmNiNjIxNWU5ZjQ0ODJhMGJlZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4ZjQyYjk4MDRkYjJhYmQ3ZDAxMWU0ZGY3Mzg1MTJhNzMyOWU0YWMxYTZlOTA1ODg3YTMyNjQzNDk4NTgzMmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_174950579147403ba2111b1d27fd9f00",
+      "statement": "Bevy ECS er fastholdt på 0.20.1 i den afgrænsede prøve. Samme regelgrundlag for 111 spilhandlinger, 254 spilscenarier og 353 eksempler er bevaret.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/rust-og-bevy.md#L7-L13",
+          "version": "repo-lines-v1:sha256:6b8efc40ce09258533d89bb8bb3af271bd53b0b476ff209f002a76beeab391fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGI2MDdhZTI0YjRiZGYxNTQyYjYwOGMzMTMxODlkNWM3YWFlNWE4OWUyM2FkYmYwYmEzNmRiNGQxYmMzZjJkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ViZTNjYzljYzdkZGNhOTJkODg2YTNkOGMxYzdkMjAzYjQ2ZWJhOGJlZDRiZDkxYzAwNjlhMzliMGU0ZTJlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGRmYjI4YWU1ODE5MmRiYzU3NGZkMWNhMjUxNjlmYjVkM2IzYjRjMzJkOTg5NjI2MTRlYTQyMWU5MjRhMTliYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGUwOGFjMTExYTgxZTM2NjhlNGY3YzllMDg0MDk1NDQxYmUwODUzMjg2ODcxZTQ3NzNkODNmYzI2NjY0MTIzOSJ9"
+        },
+        {
+          "resource": "repo://pdd/bevy/Cargo.toml#L1-L9",
+          "version": "repo-lines-v1:sha256:fe0dbc558f3898bcd464c6d1fbab14c1b252f2bcdd84a920130ff292a5b08e15:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGEzY2Q1YTgxYjNmOWE2MjFhYTQ5M2Q5MGM0NWY0MmFiNTcxZDRlNDJiOGFlNWFmZjM1MWNiMGEwMmQwNmQ4MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmZmY2U4YzY2NzNkYzg0YTA0ZWNhODkyNzBjMjZkODJiZjRkOTFmZWRhMTlhYjQ4MmNiNGZmNmU1Zjg2NTExMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWZlNmFjZDNmNmQzMTJjMzQzZWFmNzIzNDc0NTkxZGFmNTZiMDU3ZmU2MWJmZTMzN2VkMWEyMTBlYWM5OTBmOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_05a53875844b4abd90dbe1fddc406924",
+      "statement": "Spillets kerne ejer simulationen. Grafik, computer og netværk kan alene påvirke spillet via lovlige ordrer.",
+      "evidence": [
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L3-L12",
+          "version": "repo-lines-v1:sha256:1991b735d5a2bdc798c84282e8d5a622c81d6723f72687e4882fa1fc24b2bfa1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MWNhNDg2NWRkZTVlYzAwOTlmOTQ3YWYxMDAzNDM3OGE1ZDI3OGQ3OThmM2RjYzIyYTFlN2U1ZjQ1NDU0ZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMGZhZWMzNDJiNWZjNjhiYTJjNmEyYWVkYjkyMWZlMTZjM2JiZmQzYzE1Y2EwMGE2MDAyNWQwOWE2NjBjZGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQxZDU4NzViYTRhN2FiYzBkMzI0MjBkZGY1NjIxODNhMzgwNzBhMThiODRiZGM5ZjgyNzhlODMyYzY3OTUxNjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBmYTExMDMwNTI1NDkwYjM3OWVlMTFkYzc2NmRkNmFiMjAzMWFkZGM4MWI1MTAxNDRjNmIyMTlmNWVhOGExYmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e242b085e407474cbdaa2313c68ed147",
+      "statement": "Bevy-prøven tæller kun personer ved torvet og bruger optællingen til at afgøre ejerskiftet.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/teknologivalg.md#L15-L18",
+          "version": "repo-lines-v1:sha256:b703a2fcf60e021a2df84e5b3ec348f28ded18c9898f6024e73d3c06638c12a2:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDAwNmYwMTk1YTljNDRmOThmODI3ZGFkODRkNGZiMzZkYTJiYmJhM2FlM2NhZDVjMGY4MDFiODIwNzE1ZWU3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTFlZTlmZWY2YWM1Yjk4NmFiNzllNGMyNGU3ODQyNDAxMjY0ZDlhMTJhZDgxYzI5NjNlMGNiZTY4MjJkNWRiNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2UxZGY0N2MwZjJkMDE4NzRiZWViN2E0NzJmYWNlOTYxZmM4MmZkYTU5Zjk2YzYzYjU0ZDBlYTViNjM3YjFhOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2UzYjFmMWI2ZjhmYmZjYWZjMWYzZTg2YmJmMDQzYjIyM2M4NDE0ODE4OTkyYWJhMmFmZjZkNjBkNmJiNmJiNCJ9"
+        },
+        {
+          "resource": "repo://pdd/bevy/src/main.rs#L115-L162",
+          "version": "repo-lines-v1:sha256:cdc04847148be648bbfa340970f257d4658a8cb3bd90102aaf30195c559e161e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxODMwMTI0NTkyZGY2NjYyYjY4ZTNiMTdmMTAxYjQ1YmZjNTEwOWI2YjdiYTYyN2FkYzZkYzM3MTIyYWMxZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0OWI2MzUzZmViODU4N2UwMWY5MTE2YWU2ZjMyNjNkNzNlNjI0NmVhZDg1Yjc2N2RlYTJlNDRkMzUwYTIzY2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2ZmM0ODU2NmZlNmEwZjk2ODMyMjYzZTQwOTAyOGE0NDNlMDJlMTE4NjIyOWQ1NTRhZThhN2VjZjcwYTE5OTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzZGM5Mjk1MmY1YmZlZGRjNDY3MGU2MWRhYTVjNWRmMDU1OTk4MmRlYmIwODM4ODViMGFhY2YwYmQ0YjE1ZmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ca85a5e0ff9343b184aed51ba9a76f90",
+      "statement": "Syv ordnede trin lader ejerskifte gå forud for told og afgørelse af sejr.",
+      "evidence": [
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L14-L26",
+          "version": "repo-lines-v1:sha256:ca0ce466b1885432960b7c8e9c6301b9f4ac5e278f4103fcea62d070dad72546:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyOTVmZWQ2YzFhNDkwMWQ4ZjcwODVmNDY3Y2JjMjI3NmZlMmFiOWQxZmM1MThhMGYyZTExYjZlOTJjMGU0NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlYjdjMDZhY2Q4MTY4ZWVjMmZkNWMxM2UwNjhmY2M1NzVhMDZiMjM5NTQ5MWRkNDg2ZmU3ZDA3YmExNzFlM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkxMjk0NzdiYTU4MGZlMzFlOTA2NGFjZGNjMzM0OGIxMzI5MGIzZGQzY2Q1YWRkNjA4OTZjMGVmYTEwMzA0NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4MTE2YWJlM2NmMDM4MGVmNjg5NDhkMjMyODUzN2FlYTcyMWFkMWMyNjM1NDExZDk4ZmU3YmI2ZGVmN2EyN2EifQ"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L24-L36",
+          "version": "repo-lines-v1:sha256:abeb8b59cbff99e367caf4538921e7c4ad9a8600e3f8ba3707d179f679701087:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkYjE3NDgwMDVkMzg3M2RkZjlmMDQ3ZTc3NGUzNDVlMzViY2VlMjUzY2ZhZDI5Yzk1NzRlYjdjMTdlYjRkY2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MmEwMjBmNzUyZWJiNmIxYjg0NTU5YzZjMGI0MWM5YTE1MTVjMmU1MTI5MDMyYWMzNjhmZTY0ZDA1MTEwNmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2MTY0NTZiY2EyNTRlMmUwODExMWI1Y2Y1YTNhYmEzMzk3NDQ4NjdkYmQyNjBhMzhkYjhhZTQzNzhiMDJmMjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2OTBhYTU5M2Y4Yzg5ODUwNmFiMjY4ZjY5NjQ2YmU1NWJjNDhjZDllNDYyOWI1YzQwMDIxYjg2YWJkZjI3NWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_94a70efa59e442508e183c864af8a6f8",
+      "statement": "En gyldig passage ved sekund 600 kan give A sejren inden fristen i Hold Helsingør.",
+      "evidence": [
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L28-L36",
+          "version": "repo-lines-v1:sha256:edf27ca2d54ef9cfe5a9e60ad4d0dd2d0bb130e0208331bd8c10cd0e23db1c3c:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjc3ZGQxOGNhODNjMWIyZDM1ZmY2ZWI2MmMyNDUxZDZlNWUyZDVjMWI3NTk5ODA2MmFjNGZmMWUwOTI4ZGVjMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGZiZThjYjBlNzU5NGVlZGRhZWY4NDYwZjEwMTIwZGExYzFiZjgzYWI1OTIxM2JmOGU0MzZlYWFkYmJiYzQwMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGQ1MzljNmYwOGE5ZmI0NmRmZjJjMmNiYmM2ODQ4M2YwOTcyZjk5ODM0ZTJkMmY1YTZiMzdjMzM0MDM3YjNhMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmE1MjA5OGM4NGFjMmQyNDNkMzk5NjQ5M2QyNzhhMmE1MmY0ODk3OGIyYjg4NDkxY2Q3MmM3MzVkNjUwMDkxMCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L46-L49",
+          "version": "repo-lines-v1:sha256:1c4de6ac453d93871cb668b3ec79d56b6139371f8ccb693904090c9f66e66e6f:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzBjOWQwMzE1NTZlOWMzN2U5NDExYjlkNWQ2NmU3M2E2ZWM3MzQ1YWQ5OTY0MDdkZDQ1ZTE0ZTU4ZTBiNTkxNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGE5N2NiYTQ4NzdiMWNlMDExNGVhMmVlNWIxMzZmYzZmYzE1ZGVjYjVmMmI1ZWI0MDJjNDU0YjQzYjA0MGQ4OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWM0ODg2OWI3MDFkMDdhZTg1YWE1OTAwNjAxYTY2ZWEzZTBmMTJjMTY5N2RmNmQ4YTEzYzI4Mzk1NTBkYTg1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzg5ZjZiMDRmZWQyNTk5MDcxYzJkZTlkODExNGYzNzhlZTZhY2VlYWE3NTBiN2UzMDg2NmNlMGRhMDkxZWU2MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4f68abf1a7034dbdb421a50b27555b54",
+      "statement": "Sult med overtal pauser besættelsen ved 44. Ved lige mange fodfolk nulstilles uret.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L194-L201",
+          "version": "repo-lines-v1:sha256:5abe340909dab6643d75ef0e955578f0e61d171dd2d0f126bd36b8fc1963c360:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzhhN2E2NjA3NmE3YzFhMWJmNDkzYTZmZjQ3OTdlYjc2MTI3NmZmNzI1MjM4ZTBlMDhjODU3NmJiN2JhMDZjZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhhYzJjNjMwZmIyNzI1N2ZjMzQ4NDhhYmRmZTllMTc4YTU2MzkxM2JhMzM4Y2M3YTAxMWQ5MDcxYjc2NDQyNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzdjZTQ4M2Y3NGQzYThmYzVhOTNhNDRmMDhhNzQ1ZTBkZmQ1MDZjNGNkYzNkOGE0NDhmNjM0M2ZiZjRmMDA4NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDdkOTVmYjJlNTAxNjg3OTQ2ZmFjNmUwODI2ZTE2N2YxOGYwOWM3MmRkYzRiMmEzNzQxZjk0YjI1Y2E5ZmZkZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4e3237970c974e00afd9b3977a9e1b7d",
+      "statement": "Den forkerte rækkefølge afsløres ved at efterse både modtageren og vinderen.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/bevyproeve.py#L21-L40",
+          "version": "repo-lines-v1:sha256:a95bc0a185b3983af9788a45f64147586a3b5f26216b3a3653cf6bd631f503da:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4NjA4Y2NjNTAwYjg0Mjc5NTJhZmNkZjM2NzFlOTM4Yzg0OWIyOWYxMmI1ZGFmOThmYzcwNjBmNTQ5NzU1YTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlZTgwYTRlMzAyMTJlYmQ3ZDlkODZlZjRlZTRhNzNlYzQ0ODVlMmM2Y2RkMjYzZTkyODVmM2IzMWE1NzlkOTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiYzUyNWY0ZmVjZTcwNWM1YTQyZDU2ZTMzZjQ0NDU0ODEyYmRmODY1NWRjNjUxMjlhNTdmNTkzOGRiZDA4NDkifQ"
+        },
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L34-L38",
+          "version": "repo-lines-v1:sha256:2f381bef8cbe074f7f9fa094fe1db124b233fc953469c9d3fc37970d40c16430:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQ4ZTA5Yzg3NzNiMzA3ZGY4OWE3ZTY3OWVkMTFjZWI1ZWE3YzAxZDMzMTNkNjIzZDcxZWI2OGFkNmU3Zjg3MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTUxNzlhNTg2ZWEyYWUwOWY1ZTc5MjFmYTlkMjcyNWM2OWVlYWE0OWYyODc4YmMzZjdmMjg1YmUyNmM0NWU2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWM4Njc2YmNjYTMxYzZkYzAwZjUyYTUyYTIxY2I0ZjA5ODc2NGNkYWNjODZjZDkyNDJlZjBhOTUxMmVmNTEwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjU0ZDBhOWYzYzFjYzI5YWY0YjAzMDRiMjJhMmM3NDAzZDlkNGJmYjZlZDI4YzEwNGI0NDk1NmZhMTM1ZGZmZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d3fd58963e594cb0afb3c1c2c45e9183",
+      "statement": "Den afgrænsede Bevy-prøve efterser 32 eksempler for ni handlinger. 321 svar mangler ved fuld sammenligning.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/README.md#L49-L64",
+          "version": "repo-lines-v1:sha256:2da4069ab1e79159f328801588f6ba801e83d2e7e233f699a523a7816b92c66f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmZjE0OWYzNmFiMTEyOThjMTc0MjA2YzU1ZThhZmU4NGU0NTE3ZWU5ODMzM2U5NDYxMjYzZGVlOGNhMTUzMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5MjRkZWMyNTI5OWJmNGE3MzAxN2RmY2E1OWJmYmQzYmI4MjEwNTc1NzhjOTRlMDk0YjE4NWI1YzNiOTUxNjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3YWM3MDgxMGYxMzg1MGVkODdkYjI4ZTVmNzhlODFjOTA1OTc4ZGJkZDgwMGJlMjdkMTlhZGI1ZDg4M2RmMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM2NGU1NWZhODZmMjJlM2M4OGIyNGI1NjEwYjkxNTcwYWU4NTMzYTJmNDM4MTZmN2NiMjIyYWIzNjY0NTU3N2EifQ"
+        },
+        {
+          "resource": "repo://pdd/bevyproeve.py#L9-L18",
+          "version": "repo-lines-v1:sha256:6ac64f82b695fd03e2f0288d3bf5fe981db5b5e47f312426ed8d840a6ca46008:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MzM5MzJjNmI5MmU0MGJjNzI0NThmNWE0N2E0ZjUxMWFjN2IxYzkwMGM3MGZhY2Q1Yjk4NWUxZTNkYzY1ODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2NzhjMmUzY2MyNWFhOGI4MzI2MjcxOGY5MmZiNmQ2ZmE4NzFkOThjNmE5ZGY2MzJiZDU4N2MyOTkwYTRlODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlNzUyZWRmMDYwZTY2MmJkYjJiMDM1OGFmOTdkZTM3NzYwMTA4ZDgwNjEyMDBjOTBlZmRlN2E2YzY3OWIzMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5YjI2MzAwNTc3NmE0NGNmOWEzODQzZmRlODdkNTJmODljMDU5Y2UyODZmYmIxYzJjOGM2NGY0OGYxZmQwMDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d5cb8e881c4c4b9db341271a84b1a85a",
+      "statement": "Prøven gav ens resultater i begge oprettelsesordener og bestod alle 32 valgte eksempler. Antallet af poster er ikke en måling af grafikydelse.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/rust-og-bevy.md#L15-L22",
+          "version": "repo-lines-v1:sha256:d9a9b31db367f4809601b79fe7469e84617a7c7400ce572811cfc066da7823d5:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZhN2IxMjNhMDYwOGQ2NDY4MTBkYTRjY2ZmMzIwYjg0NTcwMjgxYWQ5NDc3YzI1OTQzNTUyZGIwOTQyZjBkMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYyOTNkMWMxOWU3NTVmZjU0NDhjOWJkYzJjZjVmZWJjYWFlMWZhNzNiMGI1YzZhMTlhZTU5NmVmMjc2MzBiYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmY4YWI1NmJkZjZiYjhjM2Q4ZDI3YmNkZWIxZTA1Yjg1ODRhOTY3YjQ0MzhkYTY0NGU1MDRiMmE4NmIyNTQ4OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjZiODQ5OGY0MzE4ZDcxYzhmZDE2OGEwNTg0MWE0OTdjYjRmYmZmNmI3YzQ5ZmZmZWQzNjVjOTk4ODNlOTQ4MiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_25ef87a502974a66bcdc0b80e55d5156",
+      "statement": "Fire tekniske scenarier beskriver krav til en fuld demonstration med og uden grafik og efter genafspilning.",
+      "evidence": [
+        {
+          "resource": "repo://gdd/bevy.json#L77-L164",
+          "version": "repo-lines-v1:sha256:7c75a88934c1a0dea745970a2f8db677b3ba0a8007c862cde935438f86c44858:eyJzZWxlY3RlZExpbmVDb3VudCI6ODgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhMWM1MzM2MmNjMDY3YjBjNTMyNDA0ZjQ2ZmQ4NDIxMjhkZTBkM2JiMDZmNTczOTFmMjU0MGFmNGNlZWU3ODUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0NmVkNmFjZjVmNjkxZGFlZGJmMTc2ZDMyZTAyZjhiNTIyNjgxZmYxN2M5ZDY3MDk4MzY1YTMxNzUyNmY1NjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxNmYzNzg4NmQ4MTM1ZDI0ZWQxNDNlMzJlZTE0MzAxODVlNTM2NjRhMmNmZTc4ODBlMmVmNWRlN2UwN2MwZmMifQ"
+        },
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L40-L44",
+          "version": "repo-lines-v1:sha256:ab49a504b6a689f3ff11f0fd0333645f859560a4761ac634a80919bbf097cbc0:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTc3YjU1NzQyNjU2OTA0ODEwMDAxMzI4NDc1ZWUyYWU5YzI3ZGU0ZjMwN2YyODk2YmRkNTBhMjU4ZGVhZDBmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWMyZTdlN2UzYTMxMGY1NmZlZjQ4YTk2Y2ExMjI1YzBhMDVkMDA4YzQxMGYyZjY5Y2UxZGMwODNhNWY5NGNlNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmE1MjA5OGM4NGFjMmQyNDNkMzk5NjQ5M2QyNzhhMmE1MmY0ODk3OGIyYjg4NDkxY2Q3MmM3MzVkNjUwMDkxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d93a301b66ae4c5ea29f6e66145f5292",
+      "statement": "Krøniken læser et afsluttet og filtreret kamptrin. Opdagelser gemmes lokalt og indgår ikke i den autoritative spilverden.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L47-L50",
+          "version": "repo-lines-v1:sha256:6bbfa0ad1ce87f1a2ac1f42321f6fba72b906e31467d32ba53e61cec1af0418a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTMyOWY1NGUwZDlhZDdkODlhYjc4OTVlNWY4ZjZlOGE4MjlhYzhjYzI2ODI5NWNkMTVlZDRkYjMxMWRkYWFmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY4NWRkZTkzMTdmNzExYjQxOTQxMGM4ZmZiMDI0YmVlY2E4MWViMWIwMWQ1ZThjZWE4YTg4MWZjNTMxZGJjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGVkNWY4MjMxODgyNTE0MDBmZDBlYTg3ZTU4NjcyYzA1ZGZhZTMzYzg2YjIxNjg5MGI3MzU1MmRlMGFkYzEyMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmVhN2I2MGNmOTQxM2JiZDE5ZmUwMjM4OGJiNWI0MTVhMTNmN2QyMjY1OWYyZGE1YjdlZjk1ZWZlNmVhMjIwMSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L5-L13",
+          "version": "repo-lines-v1:sha256:01c66cf915d5bd1d966e7e163855835d4ccbea2a3df1cfb8d7dc86b36808a8d7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQyYWE1NTMyMmU4NzY1MmJmNzBhMDQ3NjMwOTYxNzYxZTU4Nzk1ZDNkZjgwODkwMDNhOTAxZDZhZDNiZmI3ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzgzMzgzMzNjMDRjM2E2ZjgyM2ExNzFmZTVmYTU5ZjBiOGY2YWFlZjEzNzNlNWFhYjA5Y2Y1NTRkMzhmMmEzYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjQyMTU1NDZkMDQ2ZTIxOThmYTdmMjEzMGQzNTY5NzU5YzZmMGU2ZTI4Y2RlMzdkYzAzNGQwMmU5MGZkZjI1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzNmNDVkYWI2YjE2YmViMjkxMjY5YWRmOTRkMDFiZDllMDQzYmU3ODY4YjYyYjBlZDIxYzExNWY2NzdlNGFiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_474cbd8943d342c69d075a21a4f52302",
+      "statement": "Kampens 353 svar og Krønikens 64 prøvesvar kontrolleres særskilt.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/README.md#L64-L80",
+          "version": "repo-lines-v1:sha256:eea76abf0d127f3fc27f5459bb594bab64e024289f93d9d774e95d22544159c6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5MjRkZWMyNTI5OWJmNGE3MzAxN2RmY2E1OWJmYmQzYmI4MjEwNTc1NzhjOTRlMDk0YjE4NWI1YzNiOTUxNjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYTY0ZGQzZGZiYzUyNjc5NWIxZTI3ZWI4YTk3YzY3OGUyMDRjNjA4YTc1ODY0MWRhZTkzZjNjZmQxNDViNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImExMDMwOThjMjYwYjRiMmE5ZWRiOWNlMTNjN2NiYzZmMjhjYjQyMWQ3MTk1MzljNjMwYjI3Zjk3Yjc2MGEzOTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI0YTVmNjI5OTMwMmQ2NzMzMGY1YWM0MzFlODM0MTYzYWEyMTE4Nzc2YzhmNzQxODM0NmVmOGUzMzA0MWM3MmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7e211fc48ee84e57afe004a253dc24a5",
+      "statement": "Leveranceprøven skelner mellem synlig og hemmelig færge ved filfejl og sammenligner den samme log med og uden grafik.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L136-L148",
+          "version": "repo-lines-v1:sha256:33f79c766d0181dedb5b2604211e2908cd2bd7663c915909e5940b0b4677f8a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiNDIxN2VhZTJhOWM3Yjc4ZjI4OTdjYmM5MjE0YmIzYTA0YTBmZTY2NTU0ZDY0YzI2OTc4NjhkMDUwY2I0NTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxNGZlZWU5MTM5Y2YxMTA2N2U0NGI4ODI1OTY4NDkzZDE1YzRkZDJmOTg2NjQ5Y2FlMTAxMzc1OGIxYjI5ODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5MGM1NDNlOWEwYWRjZGZmMWU4NWE0MjYzNmM0N2U5MmQzNjQzOGQwYzM0ZjdiNWFiZThmYTJkMzViYmMzMTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://regler/grafik/produktion.md#L103-L107",
+          "version": "repo-lines-v1:sha256:75bba22ab010bb91a4c350085b5e35e061492adc69c0e8bb2f8caffeb21c5e36:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2UzMDBiMTllNDc4YzJiMmE2NzllYzI5OTA3Mzk2MjgyM2NlODA5YmQyMTk1MmNhYjhmYmM4YWI5NWMzNGU3NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmNiNGNiYmNmMmU3ZDlhZWYyMzFmOWFjNjhlOTJlNjg4MWFiZDFkOTU5ZGE5YmFiZThiYzI0NTUxZDg2ZWEyMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjZiNmJiYjg3MjA4NmQwMjZhNDdjODkzNzlhNThkNDViNzFhNDJkM2NmNzEzZDY0NzFiY2EyNmM2ZDYzYWVhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTk1NGU2Njk4ODQyZjhiMjBmYTliMDZlODk1OTg2YTVmNjcxMDJlYjcxODBjZTg0NjBlY2JjM2I1ZmM2NDA1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_13a5c6de12f04234ba5b48053890c6d4",
+      "statement": "Sydhavn har en separat Bevy-plan, som opretter en ny verden for hver prøve og adskiller opgaven fra de ventede svar.",
+      "evidence": [
+        {
+          "resource": "repo://pdd/sydhavn.py#L72-L91",
+          "version": "repo-lines-v1:sha256:fdbb3a394bb573a62e25a87b14e29a9ca4a92f7a47e097b1fdc09373418b1c94:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzZDZjNDkxOThiYjA1ZmIzYzhmMzNjNTFjOTlhMGY2YjQ1NDNkNDhjZjJkY2VhZGY2YWEwNWQxOTVhYjdkNWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzMzg2NTQxYTljYjVlOWFjYzI2ZmEwMTE1MTJlNWRhOWE0YTEyY2YyZmI3MGM0MTZlOTk5MTFhYWM2ZDk2MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlNzU3NWMzYjc3NzZjZjJmOWMyYmZiY2E0NGYyMTQ4MTNhNzgyN2VhYTljMzg0NTRjNzAzYjY4OWE3NDQzODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI0ZWI5ZTU2NjM4MjMzYWExMGZiMzAwNTZmMzQ4ODZlYTdkODdhMjlkMWU3NmY4OWY0NTYxOGVhNTBjMTFhZDgifQ"
+        },
+        {
+          "resource": "repo://spil/README.md#L1-L9",
+          "version": "repo-lines-v1:sha256:52cff35817d02b33d1ea08a9e253e9515bede6122a89536ce3e50abeb0d4534e:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWFmNDMyNzQ4OWM2NTA0ZjhmYmFhMDllZTJmOTQyMmY4NzdlOTgyMWZkYjM5Y2Y0MmQ2MmE5OTRhMzFkYWU3NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U2N2JiNzIxNmJmM2U1NjZhYmRjYTYyZTZjYTNlMTkyOTJkMWY1YWNlZDhiZjIxNzY5YmQ0MzhjMTFjNzkzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzhlNjYzMWYwMTEwYTQxMzg5NTA2YWZmZWI3ZjU5M2QwZjI2N2JhMjRlN2E4YWVkMzVhZGYwYTQ5YjkxNjg1MSJ9"
+        },
+        {
+          "resource": "repo://spil/src/lib.rs#L1-L53",
+          "version": "repo-lines-v1:sha256:33a36b5632f84da2cb141faee1248325d86949a1423f3b9e0163a9ca0ee94182:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmYjBlNGUwNTA5ZDIzOTkyNGQyZjY4NmM2ZDI4ZjI3NWNlNDg0YTgyM2FkZTgxYmIyZGMyMjhiYWRjZjJhYmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b4edd822ad694e64bc154a869e56563f",
+      "statement": "Prøven af indgangen skal fange et gentaget id, ukendte handlinger og medsendte forventninger.",
+      "evidence": [
+        {
+          "resource": "repo://spil/src/main.rs#L59-L100",
+          "version": "repo-lines-v1:sha256:0aa5542a5b2a7cffa8c6d60aab6d4369bbff3cdaea414447309be3bfe58eaca9:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhNGY0NzE2MzRlMTlhNDM2MzhhZDY2OTVkYzZjM2Q3NmRiMzQxYmMxNjJkYzJlNDA1MzMwNzNhNTJhZmNjOTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T20:48:17.143Z"
+  }
+}

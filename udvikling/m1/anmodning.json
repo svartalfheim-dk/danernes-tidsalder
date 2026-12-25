@@ -1,0 +1,124 @@
+{
+  "format": "gdd-work-request/0.1",
+  "id": "work.sydhavn-m1a",
+  "objective": "M1a i Sydhavn. Beregn en enkelt træoverførsel og derefter skovarbejde på tværs af fem aktive sekunder i den grafikfri Rust-kerne.",
+  "implementation": "implementation.sydhavn",
+  "base_code_revision": "sha256:bf0a7a2c83b1e7d3455b41382043130a7b60f392fde43a86e1e382cf8a3327c2",
+  "packages": [
+    {
+      "id": "package.trae",
+      "scope": [
+        "action.gather"
+      ],
+      "write_resources": [
+        "src/trae.rs"
+      ],
+      "read_resources": [
+        "Cargo.lock",
+        "Cargo.toml",
+        "README.md",
+        "src/lib.rs",
+        "src/main.rs"
+      ],
+      "workspace": "m1-trae",
+      "deliverables": [
+        "Implementér indsamling i src/trae.rs. Ved inaktivt arbejde eller en tom kilde flyttes intet. Bevar summen af rest og lager. Giv et svar også ved nul udbytte.",
+        "Skriv selvstændige Rust-tests i samme fil for aktivitet, tom kilde og en rest under kapaciteten."
+      ],
+      "integration_plan": "Værten skal bygge med låste afhængigheder og køre Rust-tests, Clippy, gather.1–4 og skov.9. Lager 7 ved start 5 og en rest på 1 skal afsløres. Arbejdstid, bevægelse og valg af første ordre ligger udenfor."
+    },
+    {
+      "id": "package.arbejde",
+      "scope": [
+        "action.work"
+      ],
+      "write_resources": [
+        "src/arbejde.rs"
+      ],
+      "read_resources": [
+        "Cargo.lock",
+        "Cargo.toml",
+        "README.md",
+        "src/lib.rs",
+        "src/main.rs",
+        "src/trae.rs"
+      ],
+      "workspace": "m1-arbejde",
+      "deliverables": [
+        "Implementér afslut for skovarbejde i src/arbejde.rs. Brug trae::indsamling, den faktiske grænse for pladser, stabile id’er og fem aktive sekunder. Bevar rækkefølgen ved samtidig udtømning.",
+        "Skriv Rust-tests i samme fil for pladsmangel, rest, nul og afbrudt arbejde. Første udsnit af action.work dækker træ. Angiv resterende behov for andre varer."
+      ],
+      "integration_plan": "Værten skal efterprøve begge pakker samlet med syv faste og tre ekstra svar, Rust-tests og Clippy. Ved kampsekund 8 og fire aktive sekunder skal en for tidlig høst afsløres. De øvrige varer og grafik kræver særskilt kontrol."
+    }
+  ],
+  "serialized": [
+    [
+      "package.trae",
+      "package.arbejde"
+    ]
+  ],
+  "integration": {
+    "owner": "actor.lead",
+    "checks": [
+      "check.age-v1-bevy-kroenike-art",
+      "check.alerts-v1-bevy-kroenike-art",
+      "check.art-camera-v1",
+      "check.art-catalog-v1",
+      "check.art-delivery-v1",
+      "check.art-interface-v1",
+      "check.art-motion-v1",
+      "check.art-orders-v1",
+      "check.art-sight-v1",
+      "check.bevy-core-v1-kroenike-art",
+      "check.blockade-v1-bevy-kroenike-art",
+      "check.breakthrough-v1-bevy-kroenike-art",
+      "check.camera-v1-bevy-kroenike-art",
+      "check.capture-v1-bevy-kroenike-art",
+      "check.choose-ruler-v1-bevy-kroenike-art",
+      "check.commands-v1-bevy-kroenike-art",
+      "check.damage-v1-bevy-kroenike-art",
+      "check.dannebrog-v1-bevy-kroenike-art",
+      "check.delivery-v1-bevy-kroenike-art",
+      "check.economy-view-v1-bevy-kroenike-art",
+      "check.fleet-v1-bevy-kroenike-art",
+      "check.gather-v1-bevy-kroenike-art",
+      "check.harvest-v1-bevy-kroenike-art",
+      "check.ice-v1-bevy-kroenike-art",
+      "check.levy-v1-bevy-kroenike-art",
+      "check.load-v1-bevy-kroenike-art",
+      "check.majority-v1-bevy-kroenike-art",
+      "check.map-v1-bevy-kroenike-art",
+      "check.mission-v1-bevy-kroenike-art",
+      "check.order-v1-bevy-kroenike-art",
+      "check.pledge-v1-bevy-kroenike-art",
+      "check.priority-v1-bevy-kroenike-art",
+      "check.production-v1-bevy-kroenike-art",
+      "check.queue-v1-bevy-kroenike-art",
+      "check.raid-v1-bevy-kroenike-art",
+      "check.replay-v1-bevy-kroenike-art",
+      "check.research-v1-bevy-kroenike-art",
+      "check.scholar-v1-bevy-kroenike-art",
+      "check.settle-v1-bevy-kroenike-art",
+      "check.siege-v1-bevy-kroenike-art",
+      "check.sight-v1-bevy-kroenike-art",
+      "check.site-v1-bevy-kroenike-art",
+      "check.study-v1-bevy-kroenike-art",
+      "check.supply-v1-bevy-kroenike-art",
+      "check.target-v1-bevy-kroenike-art",
+      "check.tax-v1-bevy-kroenike-art",
+      "check.tick-v1-bevy-kroenike-art",
+      "check.toll-v1-bevy-kroenike-art",
+      "check.transfer-v1-bevy-kroenike-art",
+      "check.treaty-v1-bevy-kroenike-art",
+      "check.upgrade-buy-v1-bevy-kroenike-art",
+      "check.upgrade-v1-bevy-kroenike-art",
+      "check.upkeep-v1-bevy-kroenike-art",
+      "check.visibility-v1-bevy-kroenike-art",
+      "check.volley-v1-bevy-kroenike-art",
+      "check.voyage-v1-bevy-kroenike-art",
+      "check.waypoint-v1-bevy-kroenike-art",
+      "check.wonder-v1-bevy-kroenike-art",
+      "check.work-v1-bevy-kroenike-art"
+    ]
+  }
+}

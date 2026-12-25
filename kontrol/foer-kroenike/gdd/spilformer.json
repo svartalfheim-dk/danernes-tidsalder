@@ -1,0 +1,938 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.ch15": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "15 · Kampagner, computer og flere spillere",
+      "description": "Handlinger i Kampagner, computer og flere spillere. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        }
+      ]
+    },
+    "action.campaign": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Særlige kampagnemål",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/334"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/335"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/336"}}
+      ],
+      "description": "Afgør kun det aktive scenaries krav. Ved Grevens Fejde vurderes Aalborg og to unikke madleverancer ved sekund 600.",
+      "behavior": "Afgør kun det aktive scenaries krav. Ved Grevens Fejde vurderes Aalborg og to unikke madleverancer ved sekund 600.",
+      "contract": {
+        "input": {"name":{"type":"string","min_length":1},"now":{"type":"integer","minimum":0}},
+        "context": {"owned":{"type":"array","items":{"type":"string","min_length":1}},"trips":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "output": {"type":"object","properties":{"victory":{"type":"boolean"},"ended":{"type":"boolean"}},"required":["victory","ended"]},
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Afgør kun det aktive scenaries krav. Ved Grevens Fejde vurderes Aalborg og to unikke madleverancer ved sekund 600."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Samme levering 4 er registreret to gange.","scenarios":["scenario.campaign.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["campaign.1","campaign.2","campaign.3"]}}
+    },
+    "rule.campaign": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Afgør kun det aktive scenaries krav. Ved Grevens Fejde vurderes Aalborg og to unikke madleverancer ved sekund 600.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/334"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/335"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/336"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Afgør kun det aktive scenaries krav. Ved Grevens Fejde vurderes Aalborg og to unikke madleverancer ved sekund 600.",
+        "blocking": true,
+        "verification": ["test_campaign"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_campaign": {
+            "kind": "test",
+            "claims": {"action.campaign":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker særlige kampagnemål. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.campaign.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Aalborg og leverancer 4 og 5 til Randers ved 600. Afgør Grevens Fejde. Clement vinder.",
+      "scenario": {"category":"normal","given":"Aalborg og leverancer 4 og 5 til Randers ved 600.","when":"Afgør Grevens Fejde.","then":"Clement vinder."}
+    },
+    "scenario.campaign.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Aalborg og leverancer 4 og 5 til Randers ved 600. Ændr forsøget. Samme levering 4 er registreret to gange. Afgør Grevens Fejde. Modparten vinder.",
+      "scenario": {
+        "category": "negative",
+        "given": "Aalborg og leverancer 4 og 5 til Randers ved 600. Ændr forsøget. Samme levering 4 er registreret to gange.",
+        "when": "Afgør Grevens Fejde.",
+        "then": "Modparten vinder."
+      }
+    },
+    "action.ai-plan": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Maskinens beslutning",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/337"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/338"}}
+      ],
+      "description": "Brug kun egne oplysninger og offentlige frister på 2, 5 eller 10 sekunders rytme. Vælg første lovlige prioritet.",
+      "behavior": "Brug kun egne oplysninger og offentlige frister på 2, 5 eller 10 sekunders rytme. Vælg første lovlige prioritet.",
+      "contract": {
+        "input": {"time":{"type":"integer","minimum":0},"difficulty":{"type":"string","min_length":1}},
+        "context": {"eligible":{"type":"array","items":{"type":"string","min_length":1}},"threats":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "output": {"type":"object","properties":{"choice":{"type":"string","min_length":1}},"required":["choice"]},
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Brug kun egne oplysninger og offentlige frister på 2, 5 eller 10 sekunders rytme. Vælg første lovlige prioritet."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Kontrollér hvem der råder over de berørte enheder, adgang eller plads.","scenarios":["scenario.ai-plan.control"]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Tidspunkt 24.","scenarios":["scenario.ai-plan.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["ai-plan.1","ai-plan.2"]}}
+    },
+    "rule.ai-plan": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Brug kun egne oplysninger og offentlige frister på 2, 5 eller 10 sekunders rytme. Vælg første lovlige prioritet.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/337"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/338"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Brug kun egne oplysninger og offentlige frister på 2, 5 eller 10 sekunders rytme. Vælg første lovlige prioritet.",
+        "blocking": true,
+        "verification": ["test_ai_plan"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_ai_plan": {
+            "kind": "test",
+            "claims": {"action.ai-plan":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker maskinens beslutning. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.ai-plan.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Normal computer ser både madmangel og mulig standsning af handelssejr ved 25. Vælg ordre. Det lovlige modsvar til fristen vælges først.",
+      "scenario": {
+        "category": "normal",
+        "given": "Normal computer ser både madmangel og mulig standsning af handelssejr ved 25.",
+        "when": "Vælg ordre.",
+        "then": "Det lovlige modsvar til fristen vælges først."
+      }
+    },
+    "scenario.ai-plan.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Normal computer ser både madmangel og mulig standsning af handelssejr ved 25. Ændr forsøget. Tidspunkt 24. Vælg ordre. Ingen ny maskinbeslutning.",
+      "scenario": {
+        "category": "negative",
+        "given": "Normal computer ser både madmangel og mulig standsning af handelssejr ved 25. Ændr forsøget. Tidspunkt 24.",
+        "when": "Vælg ordre.",
+        "then": "Ingen ny maskinbeslutning."
+      }
+    },
+    "action.session": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Genforbindelse og overtagelse",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/339"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/340"}}
+      ],
+      "description": "Tillad genforbindelse til fælles tilstand før 60 fraværssekunder. Derefter beholder computeren styringen til slut.",
+      "behavior": "Tillad genforbindelse til fælles tilstand før 60 fraværssekunder. Derefter beholder computeren styringen til slut.",
+      "contract": {
+        "input": {"elapsed":{"type":"integer","minimum":0}},
+        "context": {"absent":{"type":"boolean"},"solo":{"type":"boolean"},"synced":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"controlledBy":{"type":"string","min_length":1}},"required":["controlledBy"]},
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Tillad genforbindelse til fælles tilstand før 60 fraværssekunder. Derefter beholder computeren styringen til slut."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Kontrollér hvem der råder over de berørte enheder, adgang eller plads.","scenarios":["scenario.session.control"]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Fraværet er 60 sekunder.","scenarios":["scenario.session.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["session.1","session.2"]}}
+    },
+    "rule.session": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Tillad genforbindelse til fælles tilstand før 60 fraværssekunder. Derefter beholder computeren styringen til slut.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/339"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/340"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Tillad genforbindelse til fælles tilstand før 60 fraværssekunder. Derefter beholder computeren styringen til slut.",
+        "blocking": true,
+        "verification": ["test_session"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_session": {
+            "kind": "test",
+            "claims": {"action.session":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker genforbindelse og overtagelse. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.session.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Forbindelsen kommer igen efter 59 med gyldig log. Vurdér pladsen. Spilleren kan igen styre egne enheder.",
+      "scenario": {
+        "category": "normal",
+        "given": "Forbindelsen kommer igen efter 59 med gyldig log.",
+        "when": "Vurdér pladsen.",
+        "then": "Spilleren kan igen styre egne enheder."
+      }
+    },
+    "scenario.session.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Forbindelsen kommer igen efter 59 med gyldig log. Ændr forsøget. Fraværet er 60 sekunder. Vurdér pladsen. Computeren beholder pladsen.",
+      "scenario": {
+        "category": "negative",
+        "given": "Forbindelsen kommer igen efter 59 med gyldig log. Ændr forsøget. Fraværet er 60 sekunder.",
+        "when": "Vurdér pladsen.",
+        "then": "Computeren beholder pladsen."
+      }
+    },
+    "action.replay": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Genafspilning og versionskontrol",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/341"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/342"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/343"}}
+      ],
+      "description": "Gendan kun en komplet afsluttet tilstand med samme regelsæt og bevar alle udbetalingsnøgler i loggen.",
+      "behavior": "Gendan kun en komplet afsluttet tilstand med samme regelsæt og bevar alle udbetalingsnøgler i loggen.",
+      "contract": {
+        "input": {"version":{"type":"string","min_length":1},"events":{"type":"array","items":{"type":"string","min_length":1}}},
+        "context": {"expected":{"type":"string","min_length":1},"whole":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"load":{"type":"boolean"}},"required":["load"]},
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Gendan kun en komplet afsluttet tilstand med samme regelsæt og bevar alle udbetalingsnøgler i loggen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.replay.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Gemte tur-id'er mangler.","scenarios":["scenario.replay.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.replay.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["replay.1","replay.2","replay.3"]}}
+    },
+    "rule.replay": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Gendan kun en komplet afsluttet tilstand med samme regelsæt og bevar alle udbetalingsnøgler i loggen.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/341"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/342"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/343"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Gendan kun en komplet afsluttet tilstand med samme regelsæt og bevar alle udbetalingsnøgler i loggen.",
+        "blocking": true,
+        "verification": ["test_replay"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_replay": {
+            "kind": "test",
+            "claims": {"action.replay":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker genafspilning og versionskontrol. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.replay.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En kamp er gemt efter betaling af tur 17. Gendan og send samme passage igen. Samme saldo før og efter genafspilning.",
+      "scenario": {
+        "category": "normal",
+        "given": "En kamp er gemt efter betaling af tur 17.",
+        "when": "Gendan og send samme passage igen.",
+        "then": "Samme saldo før og efter genafspilning."
+      }
+    },
+    "scenario.replay.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En kamp er gemt efter betaling af tur 17. Ændr forsøget. Gemte tur-id'er mangler. Gendan og send samme passage igen. Afvis før nogen ændring af aktuel kamp.",
+      "scenario": {
+        "category": "negative",
+        "given": "En kamp er gemt efter betaling af tur 17. Ændr forsøget. Gemte tur-id'er mangler.",
+        "when": "Gendan og send samme passage igen.",
+        "then": "Afvis før nogen ændring af aktuel kamp."
+      }
+    },
+    "action.stats": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Efterkampens regnskab",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/344"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/345"}}
+      ],
+      "description": "Vis unikke kvitteringer og tab med låst resultat. Statistik kan aldrig give adgang til forskning eller en anden vinder.",
+      "behavior": "Vis unikke kvitteringer og tab med låst resultat. Statistik kan aldrig give adgang til forskning eller en anden vinder.",
+      "contract": {
+        "input": {"deliveries":{"type":"array","items":{"type":"integer","minimum":0}},"losses":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {"winner":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "output": {
+          "type": "object",
+          "properties": {"trips":{"type":"integer","minimum":0},"casualties":{"type":"integer","minimum":0},"winner":{"type":"array","items":{"type":"integer","minimum":0}}},
+          "required": ["trips","casualties","winner"]
+        },
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Vis unikke kvitteringer og tab med låst resultat. Statistik kan aldrig give adgang til forskning eller en anden vinder."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.stats.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Indlæs tur 17 igen.","scenarios":["scenario.stats.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["stats.1","stats.2"]}}
+    },
+    "rule.stats": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Vis unikke kvitteringer og tab med låst resultat. Statistik kan aldrig give adgang til forskning eller en anden vinder.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/344"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/345"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vis unikke kvitteringer og tab med låst resultat. Statistik kan aldrig give adgang til forskning eller en anden vinder.",
+        "blocking": true,
+        "verification": ["test_stats"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_stats": {
+            "kind": "test",
+            "claims": {"action.stats":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker efterkampens regnskab. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.stats.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tur 17, 18 og én tabt enhed, vinder 2. Optæl efter kamp. To ture, ét tab og vinder 2.",
+      "scenario": {"category":"normal","given":"Tur 17, 18 og én tabt enhed, vinder 2.","when":"Optæl efter kamp.","then":"To ture, ét tab og vinder 2."}
+    },
+    "scenario.stats.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tur 17, 18 og én tabt enhed, vinder 2. Ændr forsøget. Indlæs tur 17 igen. Optæl efter kamp. Uændret optælling og vinder.",
+      "scenario": {
+        "category": "negative",
+        "given": "Tur 17, 18 og én tabt enhed, vinder 2. Ændr forsøget. Indlæs tur 17 igen.",
+        "when": "Optæl efter kamp.",
+        "then": "Uændret optælling og vinder."
+      }
+    },
+    "action.power": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Faktisk militær rækkevidde",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/346"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/347"}}
+      ],
+      "description": "Vis lokalt fodfolk særskilt fra unikke beordrede personer med lovlig rute og tilstrækkelig tid eller søplads.",
+      "behavior": "Vis lokalt fodfolk særskilt fra unikke beordrede personer med lovlig rute og tilstrækkelig tid eller søplads.",
+      "contract": {
+        "input": {"deadline":{"type":"integer","minimum":0}},
+        "context": {
+          "local": {"type":"array","items":{"type":"integer","minimum":0}},
+          "orders": {"type":"array","items":{"type":"integer","minimum":0}},
+          "eta": {"type":"array","items":{"type":"integer","minimum":0}},
+          "reserved": {"type":"array","items":{"type":"integer","minimum":0}}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"localCount":{"type":"integer","minimum":0},"reinforcements":{"type":"integer","minimum":0}},
+          "required": ["localCount","reinforcements"]
+        },
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Vis lokalt fodfolk særskilt fra unikke beordrede personer med lovlig rute og tilstrækkelig tid eller søplads."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Den ene af de to mister sin plads på færgen.","scenarios":["scenario.power.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["power.1","power.2"]}}
+    },
+    "rule.power": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Vis lokalt fodfolk særskilt fra unikke beordrede personer med lovlig rute og tilstrækkelig tid eller søplads.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/346"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/347"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vis lokalt fodfolk særskilt fra unikke beordrede personer med lovlig rute og tilstrækkelig tid eller søplads.",
+        "blocking": true,
+        "verification": ["test_power"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_power": {
+            "kind": "test",
+            "claims": {"action.power":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker faktisk militær rækkevidde. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.power.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre på torvet. To af seks andre kan nå frem før eller ved fristen. Vis oversigten. Tre her og to i tide.",
+      "scenario": {
+        "category": "normal",
+        "given": "Tre på torvet. To af seks andre kan nå frem før eller ved fristen.",
+        "when": "Vis oversigten.",
+        "then": "Tre her og to i tide."
+      }
+    },
+    "scenario.power.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre på torvet. To af seks andre kan nå frem før eller ved fristen. Ændr forsøget. Den ene af de to mister sin plads på færgen. Vis oversigten. Tre her og én mulig forstærkning.",
+      "scenario": {
+        "category": "negative",
+        "given": "Tre på torvet. To af seks andre kan nå frem før eller ved fristen. Ændr forsøget. Den ene af de to mister sin plads på færgen.",
+        "when": "Vis oversigten.",
+        "then": "Tre her og én mulig forstærkning."
+      }
+    },
+    "action.economy-view": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Disponibelt og bundet",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/348"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/349"}}
+      ],
+      "description": "Vis de seks disponible beløb og det allerede bundne særskilt. Beregn netto pr. vare mod beholdning for 60 sekunder siden, tidligst kampstart.",
+      "behavior": "Vis de seks disponible beløb og det allerede bundne særskilt. Beregn netto pr. vare mod beholdning for 60 sekunder siden, tidligst kampstart.",
+      "contract": {
+        "input": {"time":{"type":"integer","minimum":0}},
+        "context": {
+          "stock": {"type":"array","items":{"type":"integer","minimum":0}},
+          "locked": {"type":"array","items":{"type":"integer","minimum":0}},
+          "old": {"type":"array","items":{"type":"integer","minimum":0}}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"net":{"type":"array","items":{"type":"integer"}},"free":{"type":"array","items":{"type":"integer","minimum":0}}},
+          "required": ["net","free"]
+        },
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Vis de seks disponible beløb og det allerede bundne særskilt. Beregn netto pr. vare mod beholdning for 60 sekunder siden, tidligst kampstart."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Pantet vises også i statusfeltet.","scenarios":["scenario.economy-view.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["economy-view.1","economy-view.2"]}}
+    },
+    "rule.economy-view": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Vis de seks disponible beløb og det allerede bundne særskilt. Beregn netto pr. vare mod beholdning for 60 sekunder siden, tidligst kampstart.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/348"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/349"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Vis de seks disponible beløb og det allerede bundne særskilt. Beregn netto pr. vare mod beholdning for 60 sekunder siden, tidligst kampstart.",
+        "blocking": true,
+        "verification": ["test_economy_view"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_economy_view": {
+            "kind": "test",
+            "claims": {"action.economy-view":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker disponibelt og bundet. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.economy-view.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "80 sølv for et minut siden og 40 nu, herudover 40 i pant. Aflæs ændring i sølv. 40 til rådighed, ændring minus 40.",
+      "scenario": {
+        "category": "normal",
+        "given": "80 sølv for et minut siden og 40 nu, herudover 40 i pant.",
+        "when": "Aflæs ændring i sølv.",
+        "then": "40 til rådighed, ændring minus 40."
+      }
+    },
+    "scenario.economy-view.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "80 sølv for et minut siden og 40 nu, herudover 40 i pant. Ændr forsøget. Pantet vises også i statusfeltet. Aflæs ændring i sølv. Disponibelt forbliver 40, intet trækkes igen.",
+      "scenario": {
+        "category": "negative",
+        "given": "80 sølv for et minut siden og 40 nu, herudover 40 i pant. Ændr forsøget. Pantet vises også i statusfeltet.",
+        "when": "Aflæs ændring i sølv.",
+        "then": "Disponibelt forbliver 40, intet trækkes igen."
+      }
+    },
+    "action.carry": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Overgang mellem scenarier",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/350"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/351"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/352"}}
+      ],
+      "description": "Sejr åbner næste opstilling. Overfør højst én gyldig aftale mellem to deltagere med 60 sekunders rest.",
+      "behavior": "Sejr åbner næste opstilling. Overfør højst én gyldig aftale mellem to deltagere med 60 sekunders rest.",
+      "contract": {
+        "input": {"won":{"type":"boolean"}},
+        "context": {"partnerPresent":{"type":"boolean"},"valid":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"seconds":{"type":"integer","minimum":0},"unlocked":{"type":"boolean"}},"required":["seconds","unlocked"]},
+        "errors": {},
+        "preconditions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+        "postconditions": ["Sejr åbner næste opstilling. Overfør højst én gyldig aftale mellem to deltagere med 60 sekunders rest."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Modparten er ikke med igen.","scenarios":["scenario.carry.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":15,"origin":"regelbog","cases":["carry.1","carry.2","carry.3"]}}
+    },
+    "rule.carry": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Sejr åbner næste opstilling. Overfør højst én gyldig aftale mellem to deltagere med 60 sekunders rest.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 15 · Kampagner, computer og flere spillere"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Den første spilbare prøve"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/350"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/351"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/352"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Sejr åbner næste opstilling. Overfør højst én gyldig aftale mellem to deltagere med 60 sekunders rest.",
+        "blocking": true,
+        "verification": ["test_carry"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_carry": {
+            "kind": "test",
+            "claims": {"action.carry":[0]},
+            "assumptions": ["Brug den fælles regelversion og fuldstændige registrerede hændelser for den aktuelle spilform."],
+            "outside": ["Enkeltprøven dækker overgang mellem scenarier. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.carry.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Vundet slag og samme partner i næste opstilling. Start det efterfølgende scenarie. Én aftale og 60 sekunder.",
+      "scenario": {
+        "category": "normal",
+        "given": "Vundet slag og samme partner i næste opstilling.",
+        "when": "Start det efterfølgende scenarie.",
+        "then": "Én aftale og 60 sekunder."
+      }
+    },
+    "scenario.carry.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Vundet slag og samme partner i næste opstilling. Ændr forsøget. Modparten er ikke med igen. Start det efterfølgende scenarie. Ingen aftale, intet arvet lager.",
+      "scenario": {
+        "category": "negative",
+        "given": "Vundet slag og samme partner i næste opstilling. Ændr forsøget. Modparten er ikke med igen.",
+        "when": "Start det efterfølgende scenarie.",
+        "then": "Ingen aftale, intet arvet lager."
+      }
+    }
+  },
+  "edges": [
+    {"id":"edge.action.ai-order.member_of.community.ch15","from":"action.ai-order","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.campaign.owned_by.component.game","from":"action.campaign","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.campaign.member_of.community.ch15","from":"action.campaign","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.campaign.depends_on.action.capture","from":"action.campaign","relation":"depends_on","to":"action.capture"},
+    {"id":"edge.action.campaign.depends_on.action.delivery","from":"action.campaign","relation":"depends_on","to":"action.delivery"},
+    {"id":"edge.rule.campaign.constrains.action.campaign","from":"rule.campaign","relation":"constrains","to":"action.campaign"},
+    {"id":"edge.scenario.campaign.normal.exercises.action.campaign","from":"scenario.campaign.normal","relation":"exercises","to":"action.campaign"},
+    {"id":"edge.scenario.campaign.normal.verifies.rule.campaign","from":"scenario.campaign.normal","relation":"verifies","to":"rule.campaign"},
+    {"id":"edge.scenario.campaign.control.exercises.action.campaign","from":"scenario.campaign.control","relation":"exercises","to":"action.campaign"},
+    {"id":"edge.scenario.campaign.control.verifies.rule.campaign","from":"scenario.campaign.control","relation":"verifies","to":"rule.campaign"},
+    {"id":"edge.action.ai-plan.owned_by.component.game","from":"action.ai-plan","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.ai-plan.member_of.community.ch15","from":"action.ai-plan","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.ai-plan.depends_on.action.ai-order","from":"action.ai-plan","relation":"depends_on","to":"action.ai-order"},
+    {"id":"edge.action.ai-plan.depends_on.action.promise","from":"action.ai-plan","relation":"depends_on","to":"action.promise"},
+    {"id":"edge.rule.ai-plan.constrains.action.ai-plan","from":"rule.ai-plan","relation":"constrains","to":"action.ai-plan"},
+    {"id":"edge.scenario.ai-plan.normal.exercises.action.ai-plan","from":"scenario.ai-plan.normal","relation":"exercises","to":"action.ai-plan"},
+    {"id":"edge.scenario.ai-plan.normal.verifies.rule.ai-plan","from":"scenario.ai-plan.normal","relation":"verifies","to":"rule.ai-plan"},
+    {"id":"edge.scenario.ai-plan.control.exercises.action.ai-plan","from":"scenario.ai-plan.control","relation":"exercises","to":"action.ai-plan"},
+    {"id":"edge.scenario.ai-plan.control.verifies.rule.ai-plan","from":"scenario.ai-plan.control","relation":"verifies","to":"rule.ai-plan"},
+    {"id":"edge.action.session.owned_by.component.game","from":"action.session","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.session.member_of.community.ch15","from":"action.session","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.session.depends_on.action.order","from":"action.session","relation":"depends_on","to":"action.order"},
+    {"id":"edge.action.session.depends_on.action.tick","from":"action.session","relation":"depends_on","to":"action.tick"},
+    {"id":"edge.rule.session.constrains.action.session","from":"rule.session","relation":"constrains","to":"action.session"},
+    {"id":"edge.scenario.session.normal.exercises.action.session","from":"scenario.session.normal","relation":"exercises","to":"action.session"},
+    {"id":"edge.scenario.session.normal.verifies.rule.session","from":"scenario.session.normal","relation":"verifies","to":"rule.session"},
+    {"id":"edge.scenario.session.control.exercises.action.session","from":"scenario.session.control","relation":"exercises","to":"action.session"},
+    {"id":"edge.scenario.session.control.verifies.rule.session","from":"scenario.session.control","relation":"verifies","to":"rule.session"},
+    {"id":"edge.action.replay.owned_by.component.game","from":"action.replay","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.replay.member_of.community.ch15","from":"action.replay","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.replay.depends_on.action.tick","from":"action.replay","relation":"depends_on","to":"action.tick"},
+    {"id":"edge.action.replay.depends_on.action.order","from":"action.replay","relation":"depends_on","to":"action.order"},
+    {"id":"edge.rule.replay.constrains.action.replay","from":"rule.replay","relation":"constrains","to":"action.replay"},
+    {"id":"edge.scenario.replay.normal.exercises.action.replay","from":"scenario.replay.normal","relation":"exercises","to":"action.replay"},
+    {"id":"edge.scenario.replay.normal.verifies.rule.replay","from":"scenario.replay.normal","relation":"verifies","to":"rule.replay"},
+    {"id":"edge.scenario.replay.control.exercises.action.replay","from":"scenario.replay.control","relation":"exercises","to":"action.replay"},
+    {"id":"edge.scenario.replay.control.verifies.rule.replay","from":"scenario.replay.control","relation":"verifies","to":"rule.replay"},
+    {"id":"edge.action.stats.owned_by.component.game","from":"action.stats","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.stats.member_of.community.ch15","from":"action.stats","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.stats.depends_on.action.result","from":"action.stats","relation":"depends_on","to":"action.result"},
+    {"id":"edge.rule.stats.constrains.action.stats","from":"rule.stats","relation":"constrains","to":"action.stats"},
+    {"id":"edge.scenario.stats.normal.exercises.action.stats","from":"scenario.stats.normal","relation":"exercises","to":"action.stats"},
+    {"id":"edge.scenario.stats.normal.verifies.rule.stats","from":"scenario.stats.normal","relation":"verifies","to":"rule.stats"},
+    {"id":"edge.scenario.stats.control.exercises.action.stats","from":"scenario.stats.control","relation":"exercises","to":"action.stats"},
+    {"id":"edge.scenario.stats.control.verifies.rule.stats","from":"scenario.stats.control","relation":"verifies","to":"rule.stats"},
+    {"id":"edge.action.power.owned_by.component.game","from":"action.power","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.power.member_of.community.ch15","from":"action.power","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.power.depends_on.action.waypoint","from":"action.power","relation":"depends_on","to":"action.waypoint"},
+    {"id":"edge.action.power.depends_on.action.voyage","from":"action.power","relation":"depends_on","to":"action.voyage"},
+    {"id":"edge.rule.power.constrains.action.power","from":"rule.power","relation":"constrains","to":"action.power"},
+    {"id":"edge.scenario.power.normal.exercises.action.power","from":"scenario.power.normal","relation":"exercises","to":"action.power"},
+    {"id":"edge.scenario.power.normal.verifies.rule.power","from":"scenario.power.normal","relation":"verifies","to":"rule.power"},
+    {"id":"edge.scenario.power.control.exercises.action.power","from":"scenario.power.control","relation":"exercises","to":"action.power"},
+    {"id":"edge.scenario.power.control.verifies.rule.power","from":"scenario.power.control","relation":"verifies","to":"rule.power"},
+    {"id":"edge.action.economy-view.owned_by.component.economy","from":"action.economy-view","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.economy-view.member_of.community.ch15","from":"action.economy-view","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.economy-view.depends_on.action.pledge","from":"action.economy-view","relation":"depends_on","to":"action.pledge"},
+    {"id":"edge.action.economy-view.depends_on.action.queue","from":"action.economy-view","relation":"depends_on","to":"action.queue"},
+    {"id":"edge.rule.economy-view.constrains.action.economy-view","from":"rule.economy-view","relation":"constrains","to":"action.economy-view"},
+    {
+      "id": "edge.scenario.economy-view.normal.exercises.action.economy-view",
+      "from": "scenario.economy-view.normal",
+      "relation": "exercises",
+      "to": "action.economy-view"
+    },
+    {
+      "id": "edge.scenario.economy-view.normal.verifies.rule.economy-view",
+      "from": "scenario.economy-view.normal",
+      "relation": "verifies",
+      "to": "rule.economy-view"
+    },
+    {
+      "id": "edge.scenario.economy-view.control.exercises.action.economy-view",
+      "from": "scenario.economy-view.control",
+      "relation": "exercises",
+      "to": "action.economy-view"
+    },
+    {
+      "id": "edge.scenario.economy-view.control.verifies.rule.economy-view",
+      "from": "scenario.economy-view.control",
+      "relation": "verifies",
+      "to": "rule.economy-view"
+    },
+    {"id":"edge.action.carry.owned_by.component.game","from":"action.carry","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.carry.member_of.community.ch15","from":"action.carry","relation":"member_of","to":"community.ch15"},
+    {"id":"edge.action.carry.depends_on.action.campaign","from":"action.carry","relation":"depends_on","to":"action.campaign"},
+    {"id":"edge.action.carry.depends_on.action.treaty","from":"action.carry","relation":"depends_on","to":"action.treaty"},
+    {"id":"edge.rule.carry.constrains.action.carry","from":"rule.carry","relation":"constrains","to":"action.carry"},
+    {"id":"edge.scenario.carry.normal.exercises.action.carry","from":"scenario.carry.normal","relation":"exercises","to":"action.carry"},
+    {"id":"edge.scenario.carry.normal.verifies.rule.carry","from":"scenario.carry.normal","relation":"verifies","to":"rule.carry"},
+    {"id":"edge.scenario.carry.control.exercises.action.carry","from":"scenario.carry.control","relation":"exercises","to":"action.carry"},
+    {"id":"edge.scenario.carry.control.verifies.rule.carry","from":"scenario.carry.control","relation":"verifies","to":"rule.carry"},
+    {"id":"edge.action.ai-order.depends_on.action.order","from":"action.ai-order","relation":"depends_on","to":"action.order"},
+    {"id":"edge.action.session.depends_on.action.replay","from":"action.session","relation":"depends_on","to":"action.replay"},
+    {"id":"edge.action.power.depends_on.action.sight","from":"action.power","relation":"depends_on","to":"action.sight"},
+    {"id":"edge.action.ai-plan.depends_on.action.sight","from":"action.ai-plan","relation":"depends_on","to":"action.sight"}
+  ]
+}

@@ -1,0 +1,572 @@
+/* Viden og magt */
+#modal.velkomst,
+#modal.forskningsvindue {
+  width: min(94vw, 48em);
+}
+.velkomst h2 {
+  font-size: clamp(24px, 3vw, 44px);
+  color: var(--tekst);
+  margin-bottom: 0;
+}
+#indhold .under {
+  font: italic 1.14em var(--serif);
+  color: var(--guld);
+  margin: 0 0 0.4em;
+}
+.starter,
+.smal,
+.trae,
+.magter {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65em;
+}
+.valgkort {
+  display: grid;
+  gap: 0.7em;
+}
+#indhold .starter button,
+#indhold .smal button,
+#indhold .valgkort button,
+#indhold .trae button {
+  justify-content: flex-start;
+  text-align: left;
+  gap: 0.8em;
+  padding: 0.95em;
+}
+#indhold .starter b,
+.valgkort b {
+  font: bold 1.22em var(--serif);
+}
+#indhold button svg {
+  width: 1.55em;
+  height: 1.55em;
+}
+#indhold .starter button.stort {
+  min-height: 8.5em;
+  position: relative;
+  align-items: flex-end;
+  text-shadow: 0 1px 3px #000;
+  background:
+    linear-gradient(0deg, #081719 0%, #001514b0 40%, #0001 90%),
+    var(--felt) center/cover;
+}
+#indhold .starter .stort b {
+  font-size: 1.32em;
+}
+#indhold button.stort svg {
+  position: absolute;
+  top: 0.7em;
+  left: 0.7em;
+  border-radius: 4px;
+  background: #0a272cda;
+  box-shadow: 0 0 0 1px #e2bd73;
+  width: 2em;
+  height: 2em;
+  padding: 0.2em;
+}
+#indhold .mark {
+  --felt: var(--kort);
+}
+#indhold .sund {
+  --felt: var(--sund);
+}
+#indhold .stort small {
+  color: #ffdc98;
+}
+#indhold .smal {
+  display: flex;
+  margin-top: 0.4em;
+}
+#indhold .smal button {
+  justify-content: center;
+  padding: 0.7em;
+}
+.guld svg {
+  color: #513312;
+}
+.aldre {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  font-family: var(--serif);
+  font-size: 1.13em;
+  color: var(--guld);
+}
+.aldre i {
+  flex: 1;
+  background: #987544;
+  height: 1px;
+  color: transparent;
+}
+.aldre b:last-child:not(.aaben) {
+  color: #e1dabf;
+}
+.trae em {
+  display: block;
+  font:
+    normal 0.91em/1.26 Arial,
+    sans-serif;
+  color: var(--tekst);
+  margin-top: 0.5em;
+}
+.stamme {
+  width: 50%;
+  height: 0.65em;
+  border: 1px solid #bf914d;
+  border-top: none;
+  justify-self: center;
+  position: relative;
+}
+.stamme:after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  height: 0.9em;
+  width: 1px;
+  background: #bf914d;
+}
+#indhold .svar:empty {
+  display: none;
+}
+#indhold .trae button,
+#indhold .starter button {
+  height: 100%;
+}
+#dyst {
+  gap: clamp(7px, 1.3vh, 16px);
+  min-height: 0;
+}
+#dyst button {
+  text-align: left;
+  padding: 0.6em;
+  line-height: 1.22;
+}
+#dyst button span {
+  min-width: 0;
+}
+#dyst button b,
+#indhold button b {
+  text-wrap: balance;
+}
+#dyst button small {
+  margin-top: 0.26em;
+}
+#dyst #maalbog,
+#dyst #stedbog {
+  border: none;
+  box-shadow: none;
+  background: none;
+  justify-content: space-between;
+  padding: 0;
+}
+#maalbog b,
+#stedbog b {
+  font: normal clamp(18px, 1.7vw, 32px)/1.14 var(--serif);
+  margin-top: 0.14em;
+}
+#maalbog small,
+#stedbog small {
+  color: var(--guld);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.74em;
+}
+#maalbog svg {
+  font-size: 1.6em;
+}
+#viden,
+#enhed {
+  justify-content: space-between;
+  color: var(--guld);
+  gap: 0.52em;
+}
+#viden span,
+#enhed span {
+  flex: 1;
+}
+#viden svg,
+#enhed svg {
+  font-size: 1.24em;
+}
+#dyst progress {
+  display: block;
+  width: 100%;
+  height: 0.38em;
+  margin-top: 0.36em;
+}
+#viden.klar,
+button.igang,
+button.valgt {
+  border-color: #ffce71;
+  background: linear-gradient(#745531, #4c3320);
+  box-shadow: inset 0 0 0 2px #ffc14e16;
+}
+button.faerdig {
+  border-color: #76b592;
+  color: #d4fcaa;
+  background: linear-gradient(130deg, #235247, #143a2f);
+}
+#landpanel,
+#kystpanel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: inherit;
+  flex: 1;
+}
+#grupper,
+#kald,
+#grene,
+#kaj {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4em;
+}
+#grupper {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 0.2em;
+}
+#grupper button {
+  padding: 0.52em 0.15em;
+  text-align: center;
+  font-size: 0.94em;
+}
+#dyst #fremad,
+#dyst #samling {
+  font: bold 1.2em var(--serif);
+  min-height: 2.9em;
+  text-align: center;
+  justify-content: center;
+}
+#besked {
+  color: #ebead3;
+  line-height: 1.32;
+  min-height: 2.5em;
+}
+#dyst #stedbog {
+  margin-top: auto;
+  border-top: 1px solid #8a7146;
+  padding-top: 0.83em;
+}
+#dyst #samling small {
+  font:
+    normal 0.74em Arial,
+    sans-serif;
+}
+#samling.venter {
+  background: linear-gradient(#524b32, #443721);
+  color: #e8c992;
+  border-color: #967849;
+}
+#samling.venter small {
+  color: #ddd3bf;
+}
+#grene,
+#kaj {
+  flex: 1;
+}
+#grene button,
+#kaj button,
+#kald button {
+  flex-direction: column;
+  gap: 0.25em;
+  text-align: center;
+  line-height: 1.12;
+}
+#grene button svg {
+  font-size: 1.42em;
+}
+#grene button span b {
+  font-family: var(--serif);
+  font-size: 1.08em;
+}
+#kaj button {
+  font-size: 0.94em;
+}
+#kaj {
+  border-top: 1px solid #8d744d;
+  padding-top: 0.8em;
+}
+#kystvalg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+#kystvalg button,
+#banner {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(#112f38fa, #061f26fa);
+  box-shadow: 0 3px 8px #0006;
+  border: 1px solid #deb465;
+  color: #ffefc2;
+  font:
+    bold clamp(11px, 1.22vw, 21px) Georgia,
+    serif;
+  padding: 0.4em 0.8em;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: auto;
+}
+#kystvalg #syd {
+  left: 20%;
+  top: 46%;
+  background: linear-gradient(#16638e, #113d5e);
+}
+#kystvalg #nord {
+  left: 78%;
+  top: 46%;
+  background: linear-gradient(#853f39, #5f2d2b);
+}
+#kystvalg #handelshavn {
+  left: 44%;
+  top: 13%;
+}
+#kystvalg .fare {
+  color: #ff966f;
+}
+#banner {
+  left: 50%;
+  top: 92%;
+  background: #60251afa;
+  z-index: 2;
+  pointer-events: none;
+  max-width: 96%;
+  white-space: normal;
+  text-align: center;
+}
+.krone #banner {
+  top: 12%;
+  width: max-content;
+}
+.krone #signal,
+.kystspil #signal {
+  top: auto;
+  bottom: 15%;
+  max-width: 88%;
+  padding: 0.46em 0.9em;
+  font-size: 0.93em;
+}
+@media (min-height: 730px) {
+  .kystspil,
+  .krone {
+    --bred: clamp(300px, 23vw, 370px);
+  }
+}
+@media (max-height: 780px) {
+  #dyst #grene button,
+  #dyst #kaj button {
+    padding: 0.4em 0.22em;
+    flex-direction: row;
+  }
+  #grene button svg {
+    font-size: 1em;
+  }
+  #dyst {
+    gap: 0.52em;
+  }
+}
+@media (max-height: 640px), (max-width: 900px) {
+  #kaj button svg,
+  #grene button svg,
+  #kald button svg,
+  #maalbog svg {
+    display: none;
+  }
+  #dyst {
+    gap: 0.34em;
+  }
+  #dyst button {
+    padding: 0.35em;
+  }
+  #dyst #grene button,
+  #dyst #kaj button {
+    padding: 0.35em 0.1em;
+  }
+  #kaj {
+    padding-top: 0.36em;
+  }
+  #dyst #samling,
+  #dyst #fremad {
+    min-height: 2.25em;
+    font: bold 1.1em var(--serif);
+  }
+  #dyst #stedbog {
+    padding-top: 0.32em;
+  }
+  #grupper button {
+    font-size: 0.91em;
+  }
+  #dyst button small {
+    margin-top: 0.1em;
+  }
+  #dyst #grupper button {
+    padding: 0.33em 0.1em;
+  }
+  #besked {
+    min-height: 1.25em;
+    font-size: 0.95em;
+  }
+  #dyst #maalbog span,
+  #dyst #stedbog span {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.32em;
+    justify-content: space-between;
+    width: 100%;
+  }
+  #dyst #maalbog small,
+  #dyst #stedbog small {
+    font-size: 0.79em;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  #dyst #maalbog b,
+  #dyst #stedbog b {
+    font-size: 1.2em;
+    margin: 0;
+  }
+  #viden span small,
+  #enhed span small {
+    display: none;
+  }
+  #dyst #viden,
+  #dyst #enhed {
+    padding: 0.4em 0.6em;
+  }
+  .kystspil #lager > span:nth-child(5) {
+    display: flex;
+  }
+}
+@media (max-height: 455px) {
+  #indhold .starter button.stort {
+    min-height: 5.7em;
+    padding: 0.54em;
+  }
+  #indhold .starter button,
+  #indhold .trae button {
+    padding: 0.55em;
+  }
+  #indhold button.stort svg {
+    display: none;
+  }
+  #modal.velkomst h2 {
+    margin: 0.16em 0;
+  }
+  .velkomst .over {
+    font-size: 0.75em;
+  }
+  #dyst #maalbog small,
+  #dyst #stedbog small {
+    font-size: 0.78em;
+  }
+  .krone #maalbog b,
+  .kystspil #maalbog small {
+    display: none;
+  }
+  #dyst #maalbog span {
+    justify-content: center;
+  }
+  #dyst #viden,
+  #dyst #enhed {
+    padding: 0.32em 0.45em;
+  }
+  #dyst #samling small {
+    display: none;
+  }
+  #dyst #samling,
+  #dyst #fremad {
+    padding: 0.4em;
+  }
+}
+@media (max-height: 355px) {
+  #dyst #grene button,
+  #dyst #kaj button {
+    padding: 0.24em 0.04em;
+    font-size: 0.96em;
+  }
+  #dyst #viden,
+  #dyst #enhed {
+    padding: 0.23em 0.38em;
+  }
+  #dyst #grupper small,
+  #dyst #kald small {
+    display: none;
+  }
+  #dyst #grupper button,
+  #dyst #kald button {
+    min-height: 27px;
+  }
+  #dyst #stedbog {
+    padding: 0.16em 0;
+  }
+  #dyst #maalbog b,
+  #dyst #stedbog b {
+    font-size: 1.05em;
+  }
+  #dyst #samling,
+  #dyst #fremad {
+    min-height: 26px;
+    padding: 0.26em;
+  }
+  #dyst {
+    gap: 0.27em;
+  }
+  #dyst #grene small,
+  #dyst #kaj small {
+    font-size: 0.8em;
+  }
+  #besked {
+    font-size: 0.89em;
+  }
+  #modal.velkomst {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  #modal.velkomst .over {
+    visibility: hidden;
+    height: 1px;
+  }
+}
+#noeglebyer {
+  padding-top: 0.68em;
+  margin: auto 0;
+  display: grid;
+  gap: 0.56em;
+}
+#noeglebyer .byvalg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+}
+#dyst #noeglebyer button {
+  font-size: 0.85em;
+  padding: 0.46em 0.58em;
+  gap: 0.44em;
+  border-color: #63736c;
+}
+#noeglebyer i:not(.over i) {
+  width: 0.55em;
+  height: 0.55em;
+  transform: rotate(45deg);
+}
+#dyst #noeglebyer .din {
+  background: #124864;
+  border-color: #a2e8ff;
+}
+@media (max-height: 694px) {
+  #noeglebyer {
+    display: none;
+  }
+}
+@media (min-height: 695px) and (max-height: 805px) {
+  #dyst #noeglebyer button {
+    padding: 0.35em 0.4em;
+  }
+  #dyst #kald button {
+    flex-direction: row;
+  }
+}

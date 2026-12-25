@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9152144c20046a4fa2fad53f2d75381ad16d4b8b162ab0d9b82c2c1cca997bdc",
+  "claims": [
+    {
+      "id": "claim_1c153f7578954b22881c9cddca0f115b",
+      "statement": "Undersøgelsen afgrænser udgaverne og dokumenterer, at Fandom-siden var blokeret. Kataloget rummer 137 nummererede poster.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L3-L7",
+          "version": "repo-lines-v1:sha256:a2180779b5c7da263da4859f3812989a8775788965d20ceecbbba20ff36ae535:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWVjMzJkZDk4YzNmMGVlYzY0YzYwYjYyOTM4ZGVlZTBjM2UzNmQxMTFjYmM1ODY1ZGUzZGZmM2EwMWM2Y2YyZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTdiOGNiMjFmMjRkMDcxZjM3MTg5NmEzYTQ5MjNiZjAzNjM3NmJhMGQyNjU4OGFlOTdmYzZkZTk0YTE5ZWUxYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2FjNmM2YmYwMjYwOWY3ZDQ5MGNhMzNlZjU4OGNmZGI2ZTc5ZGVlOTAwZjU4NjUzNWY2YWRlZmM0YTkyYTE4MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjgxNmExYzhjNTExN2UyYjI5NjQ2ZjEwODNkYTA5ZWMxY2U2MTcwMmYxYTNiYmQ1M2Y1ZDA5YWU1OGNlNjNlMiJ9"
+        },
+        {
+          "resource": "repo://tests/test_vision.py#L34-L42",
+          "version": "repo-lines-v1:sha256:b6487a538d0c66cbbe25120c61e0d5c6d0c7678dc24e8a18740012da6b85ee27:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDRmMTcwMGVmYWU4ZjYzYTQwM2IwM2I2MzI1NjQ3NjZmZTA3NDczMWM4NTRjNDA4YzBiODdmYmVhNWVkNjUxOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTI0NTJmMzk1MGQ2YTBkZDMwZGNjYjJjNGRmOGJjZGJmMTk2YzVlNWU3MzM2MDE2YTliZTEwMjIyODBlNmEyMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzM3NTE4YTg5ODA1Yjc5ZDBlYTMxMzZmM2Q3ZjM1NmUyNDYzOGNlYjA3MmNlNWE4OTNkMjM2ZmNiZjM2NWExYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4ccf7a9cdaf1457795fcddf379d1322b",
+      "statement": "Startsteder, kortvariation, civilisationer og scenarieregler påvirker spillerens første valg.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L84-L98",
+          "version": "repo-lines-v1:sha256:f2b2a67f76bb9253807e0fccc2708905753af7d988b11ad9b03c9f63a62b337d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiNjJhZmQxYWQwNmMxZmM0MDA2NTJhYmIwZmRmZWY3MjI1NzllMjJiNDg3MTQ4NDY2ZmZjOGVhMzg5YzEzMTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4OGY1NDA4ODJmZDkwY2M1YTMyYWU4YzFlODg2ZGVmMDM4MDFlZDQyYjk4Mjg0MjM1ZmM2OGI2YmM3NGJlOTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1MDJmNTgwMWY2ZWUzZTlmNmEyOTE0OTZmZDMzOTdkNTkwNTQ3ZTY1MDRiMWRkOWJkZWMwZjFhYTFkNmVlNzQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9ec87db4fb5240f389f736f309007995",
+      "statement": "Spejdere, krigståge, minikort og ordrekøer afgør, hvad man opdager og hvornår man kan reagere.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L99-L116",
+          "version": "repo-lines-v1:sha256:234dabfe65d590bec459ff45a25ec4a4c5d213298a58e48f0ab4708f2847d01e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5YzQ5MzE1ODQ2ZjE3OTQyZDVmNGM3ODA3YjFjN2M4MTY4YmExZTI1NjJiMzc0YjFjZGU3ZDdmZmEyYTczMGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2NWQ4MzZlOWU1ZjRhOTYzZGQ4Y2IxNTUyMjI4YWMxNzhmY2M2Y2Y4NTkxNzEzZTNmZTZlMTA3NDIyYTJiNzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjYjkzMDRhZTZlNzc1OTliZjFhNWNlMzg2NmUyZDM3NmNkZDQ2NzU4Njc3NDc1YjE0YzE2MDJiN2Y4MzMyNTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_950a37aab97f49d9a01dfc920f31e649",
+      "statement": "Arbejdstid, befolkningsloft og vejen til afleveringsstedet knytter fødevarer og andre ressourcer til vækst.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L117-L138",
+          "version": "repo-lines-v1:sha256:d282a5f00e50e3d855ab9e2bb47bc69e4c193dd161b8e7670b94516fa6285035:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0YjYzYWMyZjI1NGQyZjYzY2Y4YThlNDNiNmUyZWMyZGRmZWZhMzg0ODFlOWVmMGQzNjVmNTEyZmJhMmQwZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjM2JmYThiOWZlOWMyMTk4NWEwYzc5ZmVjZjgwMmVjMWQ0OGJkZTcyNjQ5OGNkNTlhZjJlYTdlYTIzNGYzYjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjliZjBjOGQwN2E5N2MyNmQ4MGI3NDU0MzZmMWJkZGI2ZGY1ZmRiZDAyZDkwNjcwODM0MGY0ZTY4ZmQ4N2MxOTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a7b5468011dc413da8ec9c651c82d51e",
+      "statement": "Placering af porte, garnison, reparation og afstand er selvstændige hensyn i et forsvar.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L139-L157",
+          "version": "repo-lines-v1:sha256:f7415fe97819d5e911d64bd50ac03d067de7839ac24376e574e31014d90e3958:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyYzVjYTYxOGIwOGY3NTRlYzgzYTg5Y2U3ODg3ZmQ0Zjk0OTA3YmIxYzA3NzgzYjcxOWY2ZmZiMjY2YTFlM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2OGM1MGYxMWNlNDk1NDExNmI1MTFjMzUxMmZhYWVmZjVkMDg5NzQzMGQ2ZWI0ODhiNGEyMDZhMmExYWIwNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzNmJkMDM5NTljZDZkZGYwNGFlMjYzMmI3YWExM2IyMmRmNzBlNDU0MjY4YTUyMGQ5ODk2NjViZmMyNzQ4NzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_59f4ba78883c43b0a3a89eb43e758f04",
+      "statement": "Marked, handel med allierede, blokade, tribut og diplomati giver flere økonomiske valg.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L158-L174",
+          "version": "repo-lines-v1:sha256:129e877ed893513842ff54ea0a94ba474c6b8fa49ab7d69a47d086946a81637e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViOTI2NzU1YWU5MTgxZWI4YjA5MWVjZTUxMWQ0MGZmOWI5ZmU2YzFjMzU3NmVhOTEzN2FhY2M0YTg5NjY5MDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxZmMxMTQzMjkxZjA1ZDFiODA1MWNlMGIwMzc1NGE2NzliYzUyM2UyNTA2ZTkwOTE4NDVlZjczYjg2MjAyNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYyM2IwYjBhOTdiYzU5M2QyMzQ2ZWRhNWMyZjBlZDkyZjNiMDA3OWI0YjQwNzM2NGFkZGUxNGQzZDg1ZGJmMGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f12ebfee958b427daf4eac61f032d2cc",
+      "statement": "Enhedslinjer, fælles opgraderinger, måltyper og skift i hærsammensætning bidrager til militær styrke.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L175-L194",
+          "version": "repo-lines-v1:sha256:5427199f5ef8d9b22c8bb0838a7d570e4b3009f64f43cd2cb60370ad7d1b0c68:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiMTM1ZjgyZjY1ODIwNmYyN2Q1MzY5YzI2MmY3NjM5ZmUwZTdjZWY1YTMxNDBiZjYxNTA2M2E1YzdlOGI5MTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjZTY0YjdmYmI0YTkzZjg1YTQzZTFhN2FlMDg5M2JjNTRjYTZmNzU1ZjNhMGY5ODg0NjljY2M5ZDlkYTFkYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyNDI1ZmE5NjJkNWFiOTJkNDBiOWY2YjBmZGZkZDNiMDdkNTIxY2FkMzQ5MTZlZjI5ZmJkNWM2NThhZjM4Y2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e5558a20c01b492baf2b7f2d2a6f18d4",
+      "statement": "Stilling, formation, rute, højde og projektilers flugt kan ændre udfaldet af et slag.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L195-L213",
+          "version": "repo-lines-v1:sha256:5d267f71f1943439036954f92e3a239d71b15f35ccfffbd7efa24180a174e8e5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2MzEyYzI3NjI2OWZjNmQ2ZWE1MmMwZjRiZGM3YmRjYmRmMDlkNmY0ZWFmZWYwNTExM2MzMWJmOGE4ODUyNmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY3ZjE4NTEyNTViZTZhNGU0MzMzMWYyYzQwYTM4ZTY3Y2FlMTliMDg3ZGYzNjA1MjNjN2ZiOWMzNzcxOTc4OWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmMTM4YzU3Mzk5N2ZjNDZhMTE3ODliMDhmNTg4N2IxMTkxOTMxZGFiODJiNWM4MzhmZjAyMTJiODkzZDk2NDIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b92eab66589646aa87d425ba0a968176",
+      "statement": "Belejring og søkrig stiller krav til beskyttelse, transport, havnens tid og opgraderinger.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L214-L233",
+          "version": "repo-lines-v1:sha256:1a6912425b5c960c42c38fcc3bb3a06479758ef69aa5862e40573481d458c063:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4ZGFhMDRhMjYzYTRmY2M5YjY5M2YwM2JkZjNmMWRlYzIzMzU1ZmVjZWZhMWY3ZDNkMzQwZTQ3YzJkMDc5ZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxOTg1NTVkOGMyZDBjN2EzZTAzZGFlZWNlMWZkNWJjYzNhNGFlOTc1NDQ4N2JlNTJkNDE3ODY4NDg4Mzg1ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3ZTA0Y2Q2MWI0YjcwYjA0NDIxMTY5YzU4ZDZmZGExNzQxMmI2MTI2NTZhNTc0ZjM2NTFjOTg2ZWY2ZTA5ZDgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_30ddc5be83534db69ba69eeda660f631",
+      "statement": "Alderskrav, teknologikæder og civilisationsvalg stiller spilleren over for flere mulige investeringer.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L234-L250",
+          "version": "repo-lines-v1:sha256:c6e64dfdba3ecaefbdcbb7f047569aa433f587748c2bf1f2b6ac0090527f3405:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzMjc0MjhmNDkxYzc2MTk4NTQzMzM3ODI4NmFjYWVjYjEwNmU4YjRkMmNkN2U2ZWFkNGQ0YzY0OGZhMmZlNzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkOWFhOTg4ZWVkNzQwNGYzY2MxMDAzMGQzNGUwMzhiYThkMjAxODEyOWM1YmNmY2Y1ZmUzODA0NzgzYTUzYTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyNGQ2ZjBlMGExMTIzMDBjMjE0ZjJmZThhYjg1MTI1NzNlMWUxOWE1MDg5MjE4ZTQ1YmM3YmFkNWI0NWVjZTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b4edb2443354d86ba8fed37905760b9",
+      "statement": "Munke kan hele og omvende. Relikvier kombinerer transport, indtægt og mulige sejrsbetingelser.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L251-L265",
+          "version": "repo-lines-v1:sha256:34a346c977a0f1317eaadb9d20eb0d2d484477adcb2a5b8efd6585c30ea2fb67:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwZDIzNGEzNjBlZTlmYTA2N2QwZWE5MjU5NDcyNjIyMmMwMmM0M2IzZjVlMTNjNjMwNDdlNjc4YmQxOTVjYWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjMjZjODRmYjhjODM5MjE2YWM2NDBmYzZkZWVkM2IxMjAxYTUxYzIzNzMyMWQyOTgwNmU1YzczN2RkM2QxZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGRlZThhZTJkODFmNDRhMjBmMWEwZjMyZGU3NTM3N2M2YjM2MmJmOTFkN2VlYTVmN2VmMGZiYWMwZjk2ZWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2d36e47d9d0240f5bbedbdd1e62a8d22",
+      "statement": "Sejrskrav og spilformer varierer. Statistik, genafspilning og egne scenarier støtter læring.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L266-L288",
+          "version": "repo-lines-v1:sha256:f84e5bf464baf35308b7136fcf47dff1a18b228707a2dbb2283cb644fc79514d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0MzRhYmE2OWZkNmU0ZjBmMWYzNWU4MGI4ZDg4MzQ1YWRjMDQ1YWE1ZDRkYjFlMzBlMmQ5NWFiMTcwOTdkOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM3YzkwMzM5NzI2ZTZhMWRlODk0MzdkZjc4YmRmOTc0ZTQ5OWUzYzNiMjRjMDIwOTlhNTcxMDA4YmM5NDJmZTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzZDQ5YjdlNzc1MDRhZDc1ZDQ0MWZmODA2MWE1YWZlZDFmNTY2MGU2OGNjZjUxMGZjNzc2ZmIyYWE0NDY2Y2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_787fe642bec84ab49ab0028869a3c261",
+      "statement": "Ni strategier illustrerer samspil mellem reglerne, herunder tidligt pres og et hurtigt aldersskift.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/aoe2.md#L289-L303",
+          "version": "repo-lines-v1:sha256:b2b6fd07f021fd8bd1b7df07a4c41e5660b9e6ed33739fdb286e6ba893a80748:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MTdlOWE0Y2M5YTdkMmEyN2E5MTA5MzkzMzQ1OThhMTRmNDRjMDAwMTRkODRmYzZlNTJkYzI3ZTc5NmEyYWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiYzNiODIyYzNhMTBhNmU4NmIyNDRmOWFmMzVmYWFhYzEzOTkzNTk2MDM0YjJhMzA5YTdiNGYyMjRmYWZkY2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3NmZkYzAzY2IwODhiMTk1N2QyNzE4Mjc1MTJjNDAxYmEyZDExYzk3NmI1OWQ5ZGY3YjlmZGUzOTExYTgwZjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a73dbfefa1e64bc79eb0a2ae0899662c",
+      "statement": "Oplægget for Danernes Tidsalder sammenligner fjorten designvalg med opslag fra alle tre spil.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/tre-spil.md#L27-L49",
+          "version": "repo-lines-v1:sha256:fae5a964da6170cb10186224d7e54393fda8ce1e235a9bd6a885a2acae29f8b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiMDhlZWNlMDllNmYyNGI2YzUxNzg1NWQ0ZmY4MmU5NDU2OWNlZjcxMjQ5ZTg0ZGJiOThlMWQ0NWEyZmYwZTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyMDBlMTU0NjllMGQ3MWE3MDU5NmU2ZTNlMzExNzBlZDk3NWE3MDMzNGQ5NTViZGEyMGRjZDk2ODM1NTg1YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM0ZDJlZDdlY2ZkMjBmMzBkOTEwNzc2MzliNzVlODFhMmNkMGMyMzIzM2Q3MWUwNzllZjllYTNmMjE5N2MwYzAifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T15:09:10.899Z"
+  }
+}

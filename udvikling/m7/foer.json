@@ -1,0 +1,26 @@
+{
+  "format": "gdd-code-snapshot/0.1",
+  "files": {
+    "Cargo.lock": "9873b074cdf7aed6eadc1dbd777728cdd4981a3279781b3eafc877a5aad3305f",
+    "Cargo.toml": "2c450d17df9d7f1a5cc83eb7cc4e7f1921d9105c9fb9bef84d8ffa14ce19797b",
+    "byg.py": "05d6476eee31e17c7ddde46badf0822bc8cc04f6c5017b57f58dc4b9da60cb71",
+    "src/kort.rs": "90f7a291bf1396486fe9703d1bc3ad1e32d2b6c5a2a9c2e3f42f304cf472279b",
+    "src/lib.rs": "ac2353f2b1a14fb1d3d939be45927588908ee4689592d241d8c01c3db0c59d45",
+    "src/vad/arbejde.rs": "8993bccf1abc8707d6335600dee31d46a85130822b8cefacceceb8c8a4d17d6f",
+    "src/vad/mod.rs": "6d51d890f4ca72478eeca6b6c02e0ff48ec4c8fcdd9610297f8cb18aeb87deb7",
+    "src/vad/slag.rs": "35fcf03cc3f70d53a3f20d723a42988a95340004558037083362cdf54f68d6ba",
+    "src/vad/vej.rs": "96a55666913430d360092496582097e75d8db182bf5790882c601c089c63c102",
+    "wasm.toml": "25aa0d0e25fb9e54a2522591a9b3cbe19863f5a1b443efdfc8da7c8f1e11d455",
+    "web/eng.js": "e090812a991e3394b412022154344060eadac8c8aa4ca9fdbc3dd50401a4363f",
+    "web/kort.js": "70b248932cb0194967780a85ac4a280474808d1b36b3ec70d0293304ac2584c2",
+    "web/krone.css": "c4aa5878e302f4753e350d9ba00dac1837c90fb0fe7b7fd4dea5279cedc932ee",
+    "web/magt.css": "5de6ac8e759b340551c959054f4a758131278e45817a1a9775d24eda7348eea0",
+    "web/magt.js": "69c7551a571d3d95d43aa64483d87be8d08ac333c2f88e0e7d2b2f8917901df5",
+    "web/spil.css": "eaad39c6d47e19798d23d65f3f73ac91bf57b34aa858273f8d83bf35b2ea9469",
+    "web/spil.html": "8db85300a564d6f6b0e10c3a6494b8c1a17fa6f5daada7849fc9906e64c38fd5",
+    "web/spil.js": "ff5cf3fd57103e105206096357d1b14aae52ecf94e792f770b950022b747821a",
+    "web/vad.css": "29039e2281f27852e2b9d0dba740c9c19fa5d3e041f5e3a7f6ae44cf7896881d",
+    "web/vad.js": "d374702bd049f62829391c0b4fb16db6bca4409d671e495f9c5e5d43940c037a"
+  },
+  "revision": "sha256:64b5392f5647b21819ed4d686c4ffa40f1864fa10c887aa22199f3f8b3de035b"
+}

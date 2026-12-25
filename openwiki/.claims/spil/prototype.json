@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:aadfcb96e01e806731ba91c34dcd32d0cfff471d3078106ebcf8c78aa441c749",
+  "claims": [
+    {
+      "id": "claim_0b65f1eec4e04675b22f54121b4a15e4",
+      "statement": "De ni forslag, isometrisk grafik og dansk humor stammer fra oplægget. Det første omfang og første udgivelsesplatform er åbne, mens Rust og Bevy er valgt.",
+      "evidence": [
+        {
+          "resource": "repo://gdd.json#L624-L630",
+          "version": "repo-lines-v1:sha256:7a4bb54546991aedee958c1dc14a589f2406f0fb3605d23e4d192ba5fd4d30cc:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUyN2U5ODRmOTQxY2IzMTE3OWNiNmY3YjA0YTJiMDJkZGYzZGI2NzgzMTEyZDYyNjIzZjgzNmNhZDc1OGZkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWEzZTEwOGI3YTA0MGU5M2Y1NjE0MTExYTA5YmY1ZGI1OWZlYTU4MzE5YWJjYWRjMzM2NjYxZTI5OTU4NWM2MCJ9"
+        },
+        {
+          "resource": "repo://gdd.json#L673-L678",
+          "version": "repo-lines-v1:sha256:b66353dd4bb7aa68e3b0d0997edfbdc80f4ab170b5779a0553b0768ceb5d46b8:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTkwYTRhYTQ1NDQ2ZjA3YjFiOTdmMTA1MGNhYmZhY2ExODg1MWIwNjliMmUwNDA4ODBlNzQ1MzAzYzE3MTNhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDhmYmZjNzJiZjQyOTgzN2YxOGY0Mjc5YWU3N2M1ZWMwZmFlMDdiZmFmMzVlYjFmMTkzNjU0ZjVmMjJjNWIwYyJ9"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L99-L132",
+          "version": "repo-lines-v1:sha256:cf59eb31b692149ef9f731e6fbe34005d4ff09186ad1518a57b96c25afe9e13c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyYjcwMDIyYWY4YzdiNzkzNzliZDg0MzZjMjJjYWNkMjc1YjBjOTQxODI0MzI5OTQwMjM1ZDBhYmZmODI4ZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwMjc2MzdmYzgzNTMwNjY2NWFhMWY4YjU1ZWM5MDIxZTRmYTNlOTdiMjJmYzNjYzU0OGFkOGIwOGY3OTViOGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyM2U0ODhkZjI3YmIxZjQyYmJhNWE4Zjk1M2ZlZTY0Nzk4NTRjMGU5MWJiNmJlNTlkNDk2Y2I5Y2YwZGY0NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://kilder/teknologivalg.md#L7-L13",
+          "version": "repo-lines-v1:sha256:9b291cd2d06d472aa51b211f4898e9aa021373cfc6ada2ea948a09a3ea8e1fa4:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMzOGM0YmY1ZDY5NjNhY2JhNjk2ZGFjNGFmMWRkMzUzM2Q1Y2FiYzJiZTdiNWEyYTU2MDQ5M2Q3NTY5YWM2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWU4Y2M4ZmIyM2ZkNTI3YmZmN2ZlOWQ4ZDgwZWFiMmQ3YWVjMWNlMjBlM2U3NjIwMTVkNThlZmU5YTg0YmFiNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWZkZTI4ZWI5OTEzMzMyOTM2OTQxMGE2ZTYxNjM0YTA5OTAyYWRkNGJlZDI2OTU0OGViNjgyMGY4YzZhZDQ5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDVjM2MwNTFjNzAzMzg3NzEzNjg0OWZhNzg4ZjFkMDBjNWQ1NGEwY2NmNThkYzM0Y2E5MzdkMzE5NjQ5NzllOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_129c88fe4953400ab491ddb153e096aa",
+      "statement": "Kortets afstande kan tilpasses, mens et åbent bælt stadig hindrer passage til fods i forslaget.",
+      "evidence": [
+        {
+          "resource": "repo://gdd/prototype.json#L197-L213",
+          "version": "repo-lines-v1:sha256:545dffca23118c2a172a6986d1945e8fdd4af070dbf8898bf614182161f35611:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4ZGY1ZmZkZTliMTJiM2IzY2U3OTQxYTcwOThkZmU1YTljMzg5YjBlMDYyYzI4OWIzYzMzNjU2ZjFhMDRjZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwMjliODg0OGZlYWI3NjNlYjk1YjIxNmVmODYxMDkwMjRhNjM4MTZjYTgxMWJjZWU1MGNiMTQyNDU2ZjQwMGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0Mjc0YjcxODc4YWRjMDc5YjM5MGUxNDcwY2EyOTQzMzQyNWRlZDgzOWExZDEyZGFhZDQ2NmJjZmYyMjgzOWEifQ"
+        },
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L9-L20",
+          "version": "repo-lines-v1:sha256:b31239b111d2769ddfe9a2468ddbe04bef32d392b4edd3c7ccfef562c15a3549:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4Yzg5MDRiNTFjYjE2NzY1MDkzMjhlZTllZjdkNjVmN2JhYWM1M2ExODVlMDMyMzk1MWM3NmFiM2E2ZTA2MDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5NGQ4MDgyMjY0OTFkZGVjMTkzY2U5OTY2NzQ5YjM0OGIxZjk4NjRhODI1ZWZjMGEyZTUxNjY5ZDlkNTZmMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlNTIxOWEwYWNiNjM3NGJmZmNhZGNjOGFjM2M0NjIyMmQ2MTUyYTBiY2E0ZWU2MjM3ZTZlMjJhYjdlMGFiMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4MmY1MGJmNjRlMzE1MTExNDJjZTgxY2Q3NzZjMTUzYTMyNDk4YjNjZTllZWE5NDlhMTRmOGQ3YjdlZWFiNjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4043e7b4db0b44d596c83e0fd8cb488b",
+      "statement": "Af de ti herskere er Harald, Svend, Absalon og Margrete tilgængelige i første udvalg. Godkendelsen er åben.",
+      "evidence": [
+        {
+          "resource": "repo://gdd.json#L618-L623",
+          "version": "repo-lines-v1:sha256:262e7a92f17daec5732681d4ae765351a9988d0fe370aecc19a6c11c016fe2a0:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNThjZDI1NWU2NDE5YmUzZjM1NjkxY2M1ZDQ5ODlkZDg3MTQwMTFjZDcyM2JmMGJjOGNlMTU4NDQyY2U3Y2Y4ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjQ3YTIxN2QxNzMxZDE0MjU3Y2VlMzY3NjM1YjY1NTE3NDNiYjU5MDkwNDMyZGNkYjgzOWRhNDQ4NThmY2YzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzcxMDBmYjY4Y2IwNThmOWRjNzk4ODRjOTc5YTViZjU5MjMzY2Q4Nzg3NTgzNDhmMzcwNWJiYmQ3N2I4M2ViZSJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L259-L274",
+          "version": "repo-lines-v1:sha256:5d47de1c6d2cfc95ba7364cd1f472093849c48f43fff756ee9ef75a22df0cfc2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjYTFiZTA2MGUzMTI4MTI1ZDZkYzZmNWUzOTQ3MDIxOTg4NTExMjQ2YTZlNGYyMmRmODUxNDI0NmRiMjRkMjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlOGZkYzUwNDNlMmYwMzY3MWIwNjE4YzljZGZmMzQyMzgxMWNiN2I5MDI4MjlkMmVjYjUxODM1ZWYwZjI4OTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkZGQyMTYwN2FhNjY1OGJjZWMzMWE5YWZkOWY4MmQ2NGE5OTYwMWEyMTA2ZmJmMzhmOTJjN2U1NTBhMzg2NzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyNDJmNDc5NTIwMGRhZWIxNThjMTdkZWUyZTNjYWU4YjljNDE4YzVkMTFlN2MyZmM3NjA1ODQ0MGEzOWY2MjcifQ"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L40-L42",
+          "version": "repo-lines-v1:sha256:1952306b9fcb1c5ca2ab89d8eb56a334fd70b4a2f053de75831af7c885e90c09:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODFlNjg2NmExZGY3MGZkZDIzMWQ0MDFjMDUyNTI3MmQzYjMyYjM3MTg5YjkwYmEyMjRiNzA2OGZkMTcyOGNiMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjhhYTUyYWJjZGM0MzllYjk0ZGE2NjI5MjdjNzY1MTQyZmUzM2Q0MzJkM2E2NTU2YTA0ZjhjYzkyYzI4YWU3ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDY5MGFhNTkzZjhjODk4NTA2YWIyNjhmNjk2NDZiZTU1YmM0OGNkOWU0NjI5YjVjNDAwMjFiODZhYmRmMjc1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWM0ODg2OWI3MDFkMDdhZTg1YWE1OTAwNjAxYTY2ZWEzZTBmMTJjMTY5N2RmNmQ4YTEzYzI4Mzk1NTBkYTg1YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4ca4cea296784586b05f445230067d7e",
+      "statement": "Den foreslåede første ordre viser træindsamling uden at hæve lageret. Ordren kan ikke gives til en modstander.",
+      "evidence": [
+        {
+          "resource": "repo://gdd.json#L612-L617",
+          "version": "repo-lines-v1:sha256:1a9eba2f9e1250e568c91fdfa95f270cfb7900fa219d6bf47bfbe9491aaf1390:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODM0MzBkNThhYWUxN2IzZmE4ZTdhY2YwYjY3NjcxZDc1YmM3MjQ5MjgzNzI1MGIxOTBlMjE4YmU2ZjFkNmNkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODgwYzZkYmFjM2JkMzZiMzkzZmUwNmYzMWUxZTIxMGM0ZTEzYzJjM2FkMjhlYWViMTczMWJiMGVlMTExZWNkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmY2ODYzMDUxNTg0MDIzMzAzNGYyZmNlYzc3MzQ2NWRkMWE5N2Q5N2NjZGY4Y2E5Yjc5NGFhMjgxOTM4Y2NmMCJ9"
+        },
+        {
+          "resource": "repo://gdd/prototype.json#L376-L397",
+          "version": "repo-lines-v1:sha256:2cbb2e03e1a3272f16a64a7c79a46a8469046c0f496240a7e1389dcd63be8ea8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2YzgyNGY3OTcyYTg4ZDc3ZjYyOTE1MDI0MGQxMzMyNGQ1NjgxY2QyYzAxOThmNDcyYjIzODI2YjQ3OTA5MGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwMjliODg0OGZlYWI3NjNlYjk1YjIxNmVmODYxMDkwMjRhNjM4MTZjYTgxMWJjZWU1MGNiMTQyNDU2ZjQwMGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljODc5ODc4MDk1ZTJjMmRlYzY3ODI5MDU4ZWE5YTA2ZjQyZDlmODRjMjM4N2E0NGRkZmM5YzkwNWRhNTQ0MjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_61062fef468b4679a5dd30f490653699",
+      "statement": "Indsamlingsforsøget begrænser overførslen til den resterende mængde ved kilden.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L83-L92",
+          "version": "repo-lines-v1:sha256:0a353d60247567b6c93556b4e0a0a8b770ed90da4b29a0d191ee774ae0eebc47:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZjU1NDlkZmIwNmZjOGVhNTFmMzQxNGZjNzA1ZWI5Y2YxZTdkMDIwNjEzNDI3ZmJhOGFmZGFkODk4ZDM5OWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4MzY5Yzk4ZjQ2MDVhY2ZlMGE1OTczNzRjNjNiYWQ1ZTdhMDczNTRmZmY3Y2NjMDYxMTIwNTM1MzMyNjUzZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVmY2U2YTFjNGMwYTQ3YWU4NjM4Yjk3ZjI5MzU1MDQ1NGI0OGNkNDI2OGJlYTA4MGQzMmEwYjAzZGY5YzIyMmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5YWMzNDZiNWYxYWJmNWQ4MWYxMDQ0ZTczYjk3MzU5OTFjMDNiMDJkZTA1MThkNDMwMTZhMGE4YzRkN2VmYTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_883886696b3f415d9af772d7007611ab",
+      "statement": "En bygge- eller soldaterordre kan i forslaget kun gennemføres ved fuld betaling.",
+      "evidence": [
+        {
+          "resource": "repo://gdd/prototype.json#L612-L633",
+          "version": "repo-lines-v1:sha256:5dcff7098c3a0804b5c8e0eced977d865287ec8f478fc286521bf8d1b4befb99:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiMDIwMzg3YzdmZWM1NzZlYjk2NzhiZDJlYzVhYzUyMzJkY2U5OTZmMzZlN2Q5NTRkM2NlOTFhZGNmMDlhYzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwMjliODg0OGZlYWI3NjNlYjk1YjIxNmVmODYxMDkwMjRhNjM4MTZjYTgxMWJjZWU1MGNiMTQyNDU2ZjQwMGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4OGIxNzJkYTEzYzk4YmIyYjgyMWQ3MTAyYzEzZmE1ZDgzNmUyNWQ5NjMxYTkxZWQyMjgxYzE0ODY1ODBlODcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2c1bbb63a5c549f9ba3382876a44d765",
+      "statement": "Transportprøven dækker indskibning, fuld last, krigsskib uden pladser og landsætning.",
+      "evidence": [
+        {
+          "resource": "repo://gdd/prototype.json#L731-L752",
+          "version": "repo-lines-v1:sha256:4e58a812a3a8e11c47c85d66d33baa4ed7ea677d51445e4754f31ddb4460534d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwZWFiZTcxYTk4OTMyYjliZmVlMTQ2NDBiNTNiOTUzOTkyNmE5YmQ3N2E0MDVmNDU4MjRiOTAzMTA0NDkwYzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwMjliODg0OGZlYWI3NjNlYjk1YjIxNmVmODYxMDkwMjRhNjM4MTZjYTgxMWJjZWU1MGNiMTQyNDU2ZjQwMGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljOWEwMzYyYTdjNTUyNTZlM2I1ODY5NTg1ODE2OWVkZGZhNGU2MDJmMmYwMmJkYWU3YTE4MzUyY2I3MjViZGEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ec14f8a2d05e49a8b458a3d3f2816c5a",
+      "statement": "Modstanderens direkte angreb kræver aktuel kontakt. Allierede deler udsyn. Mistet kontakt efterlader en tidsmærket markør.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L311-L313",
+          "version": "repo-lines-v1:sha256:b5681ddd5535c0dc95b4633c0fe118d25e422f7f37e7bc1a9a977154ea5d6e86:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGYzMWQzMTlhMDQ2MzlmMTViMTFkYTI2ZWE2YTNhYWNmM2RhMDNiYWE0Mzk0NmFhODVlN2QwMGEwNTAzZWQ4NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGE2NjgyYTYwOTkzZmNjODQzMWM4YjY1Y2JiZDYwMTAwNzU4MGY0MWVhMGVkZGRhOTc2NDJkNDBlN2I1NjBhZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWVjMGYwNmVkMjY4MmNlZjhiMzQ5MmViZjJmYWE3M2FlZDNmODRjYmRkMjlhMzdkNGY1YTBjOWI4M2Y2ZGY4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmU2MTQ2NmZlZDkxMTEzZmIwOWU3Y2U0NjA5MTVkYzVlMzZiMDIzNjYxMDg0NWM3OWUzYzljZDIxNGJmNmNjZSJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L73-L75",
+          "version": "repo-lines-v1:sha256:c2befc826aeb9592071b799d527eca309648128ca202c2c88871371a58f6df4b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDE3OWMyMDkxZmM0NGNlMTliNjU4Mjg0MzgwNDk4Yjg3M2M0N2Y2MGEzMTQ2MWIzMTFiNGI5Nzg4MmM0OTZjNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBkOGQwMjhiYmY2NmZjOTI4M2UwZDc1MTZkNGM2ZWUwODU1NGZkOTdhNTA3OGU3ZGY1NWUzYzEyMmQ1MjQ4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWM3NjhjZTBjMTFlMzIyZDZhMzBjMjQ1MTUwYjcyZGFhYzI1OWVhZmEwZWYwOWRhNjk3MjJhNTAxMDhlNDBlMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWVkZjViYTNiNGUyOWRkN2VjYWE4YTIzMTU5NDhlNmY3MjRlZTQ1OTZkM2NlMWE1ZWNiZDYxYTIzYmJmMjk1YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a297c74f423049b79f3dcb00c9afcccc",
+      "statement": "Kameraet skal kunne flyttes og zoomes uden at ændre byens placering.",
+      "evidence": [
+        {
+          "resource": "repo://gdd/prototype.json#L1068-L1089",
+          "version": "repo-lines-v1:sha256:f8da19a779cc589b6e300381e2e8fc657c27f8c4f876294850adae4c171d4aaf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0YTVlNDA2ZDMyZjY0ODA5NjIyMDFlNGY2ZDVjNmEzNDlmM2I2Zjc5NzczNzE4NzM2NjA5NzIzOGE3ZTAxOWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwMjliODg0OGZlYWI3NjNlYjk1YjIxNmVmODYxMDkwMjRhNjM4MTZjYTgxMWJjZWU1MGNiMTQyNDU2ZjQwMGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmMTQ4ZDBjNWM5NmE0N2UyYThiNjY0ZTQ0YTVhODBmMjY2NjhiYmU4MjU0OTNhMmNiZjZiZDUxNmQwMjU0M2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fd9190e8b0cf4e9aac343dbb69071407",
+      "statement": "Efter 45 gyldige sekunder får byen én ny ejer. Den formelle godkendelse af byreglen er åben.",
+      "evidence": [
+        {
+          "resource": "repo://gdd.json#L643-L648",
+          "version": "repo-lines-v1:sha256:5439156d3a56fe4e45a4259605f7e0237ac9894bf4ec8294b31fc41195fa1db6:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTdjOWFjMGM3OTcyMjFiZjBjY2NlZTNmMjA0ZDdmZjY1MmYzYmIwNjA5NTA0ODM1NDg1YjU3ZTBhN2IxYzVmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYwY2RiOTcyYTdiZmI3ZWQyNDZmOWZmNjcyMzg1ZTU1ZjQ5NjhmYzExMDQzZGM1YjY4NGQ1MWRmYTMxZGJjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5YWM2ZmNmMjg4ZjJiOTM0NDIwNzRmM2RhOTJhN2NiYWMwYzY4MDlkMTY1MjFkMWZkMTFmOTU5YjU2N2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGZiODMzYjhlMDkzNzY0MjY2OTdiMjhmMjAwZGNhMTYxNzI0MmJkMDlkNmE2OTkxNTlhYTVjMjI1NDhjNzdiOCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L192-L201",
+          "version": "repo-lines-v1:sha256:8eb13d62bbf948a57392e1d8b20737bd0b58ef1ceb7af1b201e6853cc19396bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyY2VmYWIzNGM1NmJiNmE4MGNmNTg4MDEwOTljZTEyMWVjYzAwMDgyZjMzN2IwMjUzNTI5ZWNlZWQ1ZGI3MmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4YWMyYzYzMGZiMjcyNTdmYzM0ODQ4YWJkZmU5ZTE3OGE1NjM5MTNiYTMzOGNjN2EwMTFkOTA3MWI3NjQ0MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlOTdjNzIxY2UzNzcxYWVjNjA0NThiNWQxMzlmMjkwNGJhYmRjNDVhMGVlNjYyY2ZiYzcxZjE4ZmMwMjZhM2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3ZDk1ZmIyZTUwMTY4Nzk0NmZhYzZlMDgyNmUxNjdmMThmMDljNzJkZGM0YjJhMzc0MWY5NGIyNWNhOWZmZGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1c7b114e05024312b8937e8549ad133a",
+      "statement": "I version 1 går to træ pr. fem arbejdssekunder direkte på lageret så længe kilden rækker.",
+      "evidence": [
+        {
+          "resource": "repo://regler/spilleregler.md#L84-L92",
+          "version": "repo-lines-v1:sha256:67355540bc928fb0aba79014f57003ca0488a70dd37ae42ef9d694577def782f:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTllNDM2ZDJiYWJkNjM4YWRlODY3OTFlMTYyZTdkZTVhNmIxYjMxMjhjNmFlOWVkOTM1MDRmYmYzYzUzZGM5MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODgzNjljOThmNDYwNWFjZmUwYTU5NzM3NGM2M2JhZDVlN2EwNzM1NGZmZjdjY2MwNjExMjA1MzUzMzI2NTNlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODRhMDdkOTJhOTQxNGZjMWIxMjBlZjBmNTlkMDdiZWZiNmJjZDM3N2NmNGI5MmNkYjNjZDEzNDgwNjY2NjYwMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDlhYzM0NmI1ZjFhYmY1ZDgxZjEwNDRlNzNiOTczNTk5MWMwM2IwMmRlMDUxOGQ0MzAxNmEwYThjNGQ3ZWZhOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_60f0b52d77cb4309aced92606563e542",
+      "statement": "Prøven i Bevy ECS kører valgte dele af Helsingør uden grafik.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/rust-og-bevy.md#L13-L20",
+          "version": "repo-lines-v1:sha256:42b7e3a4001b746f65a464d689ea083f89c957b08fde44fc2ba7682c9f367e9f:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ViZTNjYzljYzdkZGNhOTJkODg2YTNkOGMxYzdkMjAzYjQ2ZWJhOGJlZDRiZDkxYzAwNjlhMzliMGU0ZTJlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDgyZTdlMGE5NDM1YWVjNWUyNzM2M2VlNmY4YmQ3MzQ3MjMzNzQ0YmNlMDkzMGNlYWIzZmMxYTc1ZTA3YjkxMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODA4NjA5MTk4ZDYwNDhjODhjNWZmY2VjYTNjOTJjNTBkZTYzOTk0MGQ2NzZhYWUyMjllMWY2OTM4MDE1ZjQyMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWNlNmI2ZjI3MjJmMzQzZTQxZGJlMTU4Yzk1NDcyNWVmMDFjOTdmM2E2NTAyODVkNTViYjI4MGI5NjJhNzdmOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4b638e54e3ce49adb843a81ec6977e78",
+      "statement": "Fredericia blev anlagt i 1650. På et kort over en tidligere periode er et moderne stednavn et pejlemærke.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/riget.md#L18-L24",
+          "version": "repo-lines-v1:sha256:53e72a319fd65dbbc453c3464066ce390d423698dd9115c3f70f82ebd2550750:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmVlNmQ1NDdhNzNlMzU1ZTc3MmEyMDRmNzM3OWY4MTdiNGFkM2Y2ZmYxZmRjMmIzYjg2YWU5ZmJjMWY2ZmYyZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU5NjIzNDg1MzYzZWM5NTJlNDJlYTBlYmQ5NTJiODJiMWI1M2EwZDUzY2Y2YTg3YjgxNWVlOGE1NWM2YzVjOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDYzNTVkNmI1NGQzNzc5ZjkzODFiYjgzZmFiZTk3YmE5ZDg0MGQyYWMwYjNjNjYzMjY4ZTExY2M0ODZkYzE2ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQyZTcxODc3NGMyM2JhMTE2NzRiZTAzNjVjOWE4OGYxNDMxZDU1ZDQ3MjEwOGI0MDZkNzFiNjA1ODk0MWU1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c75cffdff2a943d6be308a181f4836ad",
+      "statement": "Opgaven om vinteren 1658 sammenstiller den historiske rute med Lillebælt som eneste isvej i spillet.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/laering.md#L148-L161",
+          "version": "repo-lines-v1:sha256:4190fc7848436d664359ca3104197393bb329005d167d2f1c433d346e0b0057d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlZjYxZmE3Yzc2ZjVmNjVkNzk4NzFkYzAxOTJiODdiMzc4MzA4NzMxODBlOWFmZWRiMjMxNjA3OTJkODhhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyZjg3M2RjMGM3NzU5ZTNiMTRmNTcxNzM0YWJjYWNjYWZmNWY4NGE1ZmZmOGM4ODdmOTdkMTdhMjdhY2U5MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjOGVkNDk0ZWEzZDFlODE4MzM0YTU1M2JhNWNlMTFlNDBiNWI4MjVmOWRjMDRjN2YwM2VhYTU0ZGU4Y2UyZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5Mjk2ZjMzMzA4NzdkYjYzODk4ZDA2MDc3NjM5NGFhYzFmZTg5YjNkNmE5ZDk5ZDdmZDcyOWIwYmNiOWZiMGEifQ"
+        },
+        {
+          "resource": "repo://kilder/historie/riget.md#L52-L56",
+          "version": "repo-lines-v1:sha256:ead1a17dea5ab08d9c0ba19bf4e6a9e93af8fb9ed2b6de3449125a1b70b35517:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTVmMDM1NWQ3NjE5MzFkYzNlNTY1OWEzMzI3MDE3NGFjMGJjODI0MGUwNTgwYjU1OWMyNmM3N2ZlNGU0ZWMwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2FhYzFkMjc0ZDI1ODA4OTAzYWY0ZjNiMTA0MWViMDU3ZGFlYjllMTc3NjdhYTJlY2Y0NTQ2MGU4YTY0Nzg4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzJiYzA4OTM2M2M2MmFlZWQ2ZmM2MzA4NDc0ODg3YTE0NjkxOGQ4YWUyYjI2NDExZGU5ZDc0YzcxZTQ5M2EwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQzMmYyOTk4YmYyODhjYTZiNzUxM2UyOGU0MGQ2ZWEwNmViNWIwNzMxM2YyODBhYWY0MTdmMzcxMDhhMDkwMiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L165-L167",
+          "version": "repo-lines-v1:sha256:990173742fc97235d008b05d27e8bd1c5efbefe2d3fe00f10eb3347d4789b83e:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2M5NmQ4NTk3ZTE0ZjMyZDU2YTAyYjg0Zjk0MWVjNjQ1ZDg0N2U5OWFlZDBmNzYzY2YyZTQzOTBiMWZhZTJlZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTkyMjJlMjE4OTcyNTU1YTQ2YmYwNjA4OTljOTE2NGYzMmM0YzMxZjZmODE5MTlmN2U5YTMzZGU3MWQ1MzdhOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b329a0f38e846bd8647b0384e144984",
+      "statement": "En visning af Jelling i Haralds tid må ikke låne kirkens nuværende tårn, der dateres til omkring 1500.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L69-L74",
+          "version": "repo-lines-v1:sha256:755c1a730aa852e10a8d29c5d406f47bd029e44e213529590835144b8411d5b5:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTA4ZTYwOTFlYmQyMTQ5ZWFkYWFlNTFiNTkyZGJiMjMyMjU2YjdmZGFlODljZjBlYTdiNDIzMWJjODAxNTEyMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDQ4MTM0YjhlYzJmN2I4MmRlNGMxOGRlYzFlY2FmYWYyNDZmZjRkNzNlMmM4YmEzNWVkMTBkMjQwNjlhNzNhOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTllZmEwODY1NjA1ZDdjYTI3YWJlMDE1N2M4Y2I2MmVhOWNhMWIxYmVmMWQzNDJhY2IyOWQ5MzczM2Q4N2E2ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDc1ZjQwNjJkOTc3MWFmZWZkMjVhYWUzZTljNzhhMTA5YTIzNjcwOGYwNDFlMDA3ZDdkZjIwMTM0Yzk5YTEwNCJ9"
+        },
+        {
+          "resource": "repo://kilder/kroenike/byggeri.md#L21-L33",
+          "version": "repo-lines-v1:sha256:ef229a6663938188f2f2b939fcbaf5a7ef1c677e9047f228ed0edba606697f9b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2NGRkNDQzOGIzZWFhZGQ5ZjEzNTY1MzlhOTgzZThlMDkzNDU3YzM0NmZlNWRlM2Q5NWU0ODNhMGJmYzYyNzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkZTY2NWRhYWZiOTFjODgxNDk0MmMwNTQyM2IzMTliZjg5N2I0Y2E0MjkyMjhmZDRlYmYwMGQyZWJlYWI0NWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxZGVjZjg4ZGNkZmVjYTFjMDBlODBhYmU0Njg4MjkzOTM4YWUxMzdmOTg0ZTgwNjM3YzU1MDZhYWRjODg5MDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc1YWYwYjc4ZjFjZmU1MWZjNDBiMTk1YWUxYzU1N2VlN2Q4MDZlODY4ZDM2NjU1YzYzMTMyMzMyM2UwYTNmMmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a651dbd64bb549b9a979a9216129267d",
+      "statement": "Sydhavn er første grafiske arbejdsprøve med 38 motivfamilier, efterfulgt af kampen om Helsingør.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L11-L28",
+          "version": "repo-lines-v1:sha256:29482f8e6bcdf15c614a22308532e94dafdcb2b7dbe855fc4a85ebaafd0e87ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkY2IzNzY1ZmIzODYyMzFkN2IwZGExMjNjMTgxODUwMTg1YjJiZTQyNDE0MTg0NDY1ZDNlZWRiNGIyNmFiY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkNmViZGFlNDU2Njg3NjE2YTI0YjZmZTYzYjRlZjBmNjE1MjgxZTI5OGE5ZWQ0ZTczMmRjMTA3MmMxNWZhYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4OTVkNjhlMDBlYWQ1ODgzMjZlM2VlYjc4Y2QwYTEzNmM2Njk5Mjc0YWI3ZWZiMmFlZGQxODA2NzZhMmM4ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2MzYyNTg5OGM1Mzc2NTE1OWI3YmM5ZDVkZDQ4NWJiYjM5MDY1MWM1MmMxNjkxODE1MzBjYTE1OTNmMjU3OWEifQ"
+        },
+        {
+          "resource": "repo://regler/grafik/katalog.md#L5-L14",
+          "version": "repo-lines-v1:sha256:7ab8ee7c97c396637d76b87af74d145d6e6262bcbdd6b04b6b5555a7d19f0eda:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmY2UxN2ZkODgwZDFkZTFjYjNiYmZlYjE2YWUyY2U3MGU1NmZlYTdmNWEzMGUwY2E4ZTZmNDRhOWU3ZTYzMDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwM2ExZjAxN2I5ZWJiYjIyMTFmODk3Mzk3M2RhNzgzMGQxMjI3N2U0MDMxOWQ0OGQ1NmIzZGVjYmMzYTc4ZWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhNWUxODBmOWM4NzQ4MzQwYzgyODJkOTg1ZWJkYWE0N2E4NjYzZTIwMjgwMjQxNGVhYzg3OTA1MTk4ZDY4YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNiMTZhYWQ2YWU1OGRiNGJjZWNkNmI3YWZjMzk1Nzg3MTcyYzViNzc0ZWQzNGUxNTA4YmMzOGVhNjFhNmEwNzcifQ"
+        },
+        {
+          "resource": "repo://regler/grafik/produktion.md#L5-L16",
+          "version": "repo-lines-v1:sha256:985fa0201dff9d3ba3b8f6b7d964818e41b06ae3cc3675d1f0c98d78eedfb0b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiY2ZmYjE4MDU0YzdkZTc4ZDM4ZTBkN2QwZjE2ZjU2ZjM2NjJhZWRkYzk5ZDFlMzNkZTkwZDMxM2U1ZTJhZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2ZTFhMmVkYTFiY2Y5YmVhZDA2YjE0MWI4OTYwZDUyNTdiODhkZmEwNWU0OTQxMTYxZmNhOGMyMGFjNGY0NWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkxOGZmZjg1ZDUwODQ1NDc1ODNlOWIwNjMzOTFhZGE1ZjAxYmM4NjI3NWY3YWM2M2RkYmJjYmUwZTcyN2Q4NjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ1YzdkNDYzZDk4Y2QwNjdlMmJjYzAzOTJmYzE5ZDIyYzU3ZDMzMDRhODI5MTcyMTI5NWVmM2U3MjM0OTUwZmQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T19:12:10.525Z"
+  }
+}

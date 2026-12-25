@@ -1,0 +1,105 @@
+"""Byg den selvstændige lokale spilfil uden server eller eksterne billedkald."""
+import argparse
+from base64 import b64encode
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+ROD = Path(__file__).resolve().parent
+WEB = ROD / "web"
+SPIL = "Danernes-Tidsalder.html"
+
+
+def kod(fil):
+    return b64encode(fil.read_bytes()).decode("ascii")
+
+
+def indlejret(kode):
+    # Et indlejret dokument bruger about:srcdoc. Et tomt script-src kan ikke
+    # opløses relativt til denne adresse. Begge moduler indlæses via initSync.
+    return kode.replace('new URL(document.currentScript.src, location.href).toString()',
+                        '(document.currentScript.src || document.baseURI)')
+
+
+def webkerne(d, offline):
+    # Cargo indregner en lokal afhængighed uden for et workspace med dens
+    # absolutte sti. Giv begge pakker relative id'er i et isoleret workspace.
+    shutil.copyfile(ROD / "wasm.toml", d / "Cargo.toml")
+    shutil.copyfile(ROD / "Cargo.lock", d / "Cargo.lock")
+    for navn in ("spil", "riget"):
+        kilde = ROD.parent / navn
+        shutil.copytree(kilde / "src", d / navn / "src")
+        shutil.copyfile(kilde / "Cargo.toml", d / navn / "Cargo.toml")
+    env = os.environ.copy()
+    if "RUSTFLAGS" not in env and "CARGO_ENCODED_RUSTFLAGS" not in env:
+        cache = Path(env.get("CARGO_HOME", Path.home() / ".cargo")).resolve()
+        env["CARGO_ENCODED_RUSTFLAGS"] = f"--remap-path-prefix={cache}=/cargo"
+    target = ROD / "target"
+    subprocess.run(["cargo", "build", "--quiet", "--locked", "--release", "--lib",
+                    "-p", "danmarkskort", "--target-dir", target,
+                    "--target", "wasm32-unknown-unknown", *(["--offline"] if offline else [])],
+                   cwd=d, env=env, check=True)
+    return target / "wasm32-unknown-unknown/release/danmarkskort.wasm"
+
+
+def byg(maal, offline, bindgen):
+    if not shutil.which(bindgen):
+        raise SystemExit("Installér wasm-bindgen-cli 0.2.130 eller angiv stien med --bindgen.")
+    if subprocess.check_output([bindgen, "--version"], text=True).strip() != "wasm-bindgen 0.2.130":
+        raise SystemExit("Brug wasm-bindgen-cli 0.2.130 som i Cargo.lock.")
+    with TemporaryDirectory() as mappe:
+        d = Path(mappe)
+        wasm = webkerne(d, offline)
+        subprocess.run([bindgen, "--target", "no-modules", "--remove-name-section",
+                        "--out-dir", d, wasm], check=True)
+        html = (WEB / "spil.html").read_text(encoding="utf-8")
+        html = html.replace("@@CSS@@", "\n".join((WEB / sti).read_text(encoding="utf-8")
+                                                 for sti in ("spil.css", "magt.css", "krone.css", "vad.css", "fyn.css", "rivaler.css")))
+        html = html.replace("@@BINDGEN@@", (d / "danmarkskort.js").read_text(encoding="utf-8"))
+        html = html.replace("@@WASM@@", kod(d / "danmarkskort_bg.wasm"))
+        for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler"):
+            html = html.replace("@@" + modul + "@@", (WEB / (modul + ".js")).read_text(encoding="utf-8"))
+        for navn in ("kyst", "byer"):
+            html = html.replace("@@" + navn + "@@", (ROD / "assets" / (navn + ".json")).read_text())
+        kamp = ROD.parent / "helsingoer"
+        with TemporaryDirectory() as bane:
+            fil = Path(bane) / "Hold-Helsingoer.html"
+            subprocess.run([sys.executable, kamp / "byg.py", "--ud", fil, "--bindgen", bindgen,
+                            *(["--offline"] if offline else [])], check=True, stdout=subprocess.DEVNULL)
+            tekst = indlejret(fil.read_text(encoding="utf-8"))
+            # Terræn og skibe følger kun med én gang. Gendan billedadresserne fra hovedsiden ved åbning.
+            for id_, png in (("kystland", "sundet"), ("skibe", "skibe")):
+                data = "data:image/png;base64," + kod(kamp / "assets" / (png + ".png"))
+                if data not in tekst:
+                    raise ValueError(f"Mangler {png} i den indlejrede bane")
+                tekst = tekst.replace(data, "BILLEDE-" + id_)
+            html = html.replace("@@KAMP@@", b64encode(tekst.encode()).decode())
+        billeder = {
+            "jord": ROD / "assets/jord.png",
+            "kystland": kamp / "assets/sundet.png",
+            "steder": ROD / "assets/steder.png",
+            "vadet": ROD / "assets/vadet.png",
+            "landsby": ROD / "assets/landsby.png",
+            "skibe": kamp / "assets/skibe.png",
+            "lager": ROD.parent / "grafik/proever/atlas/ressourcer-64.png",
+        }
+        for navn, sti in billeder.items():
+            html = html.replace("@@png-" + navn + "@@", "data:image/png;base64," + kod(sti))
+        if "@@" in html:
+            raise ValueError("Udfyld alle pladsholdere")
+        maal.parent.mkdir(parents=True, exist_ok=True)
+        maal.write_text(indlejret(html), encoding="utf-8")
+        print(maal)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ud", type=Path, default=ROD / "dist" / SPIL)
+    parser.add_argument("--offline", action="store_true")
+    lokal = ROD.parent / "sydhavn" / "target/vaerktoej/bin/wasm-bindgen"
+    parser.add_argument("--bindgen", default=str(lokal) if lokal.is_file() else "wasm-bindgen")
+    args = parser.parse_args()
+    byg(args.ud.resolve(), args.offline, args.bindgen)

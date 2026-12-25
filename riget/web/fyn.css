@@ -1,0 +1,375 @@
+/* Danmarkskort, rute og slag i samme felttog */
+#indhold .hovedvalg.front7 {
+  background:
+    linear-gradient(95deg, #093844fa 3%, #154458ed 39%, #174b4720 80%),
+    var(--kort) center 63% / cover;
+  min-height: 6.5em;
+}
+#indhold .front7 svg {
+  background: #11354b;
+}
+.par7 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65em;
+}
+#indhold .par7 .hovedvalg {
+  min-height: 5.7em;
+  padding: 0.6em 1em;
+  gap: 0.72em;
+}
+#indhold .par7 .hovedvalg b {
+  font-size: 1.27em;
+}
+#indhold .par7 .hovedvalg small {
+  font-size: 0.87em;
+  text-shadow: 0 1px 3px #000;
+}
+#indhold .par7 .hovedvalg:after {
+  display: none;
+}
+#indhold .par7 .hovedvalg svg {
+  width: 2.4em;
+  height: 2.4em;
+  padding: 0.45em;
+}
+#indhold .par7 .front6 {
+  background:
+    linear-gradient(90deg, #0e2e33fc, #0a242cc4 60%, #123b3250),
+    var(--vad) center 58% / cover;
+}
+#indhold .par7 .fortid6 {
+  background:
+    linear-gradient(90deg, #59291dfc, #552218b5 70%, #45251b44),
+    var(--kort) 70% 45% / cover;
+}
+body.m7 #lager > span:nth-child(-n + 3) {
+  display: flex;
+  padding-inline: clamp(4px, 1vw, 22px);
+}
+.m7 #lager > span:nth-child(n + 4) {
+  display: none;
+}
+@media (min-width: 700px) {
+  .m7 #uret:after {
+    content: '/ 60:00';
+    color: #dec8a1;
+  }
+}
+.m7 #lager {
+  flex: 0 1 auto;
+}
+.m7 header {
+  justify-content: space-between;
+}
+#fyn7 {
+  gap: 1em;
+  background: radial-gradient(ellipse at 100% 34%, #29474c, #10292f 62%, #091d25);
+}
+#fyn7 > * {
+  flex-shrink: 0;
+}
+#faner7 h1 {
+  font: bold clamp(20px, 1.8vw, 32px)/1.07 var(--serif);
+  margin: 0.42em 0 0.58em;
+}
+.byvalg7 {
+  display: grid;
+  grid-template-columns: 1.23fr 1fr 1fr;
+  gap: 4px;
+}
+.byvalg7 button {
+  min-width: 0;
+  padding: 0.6em 0;
+  font-size: 0.81em;
+}
+.byvalg7 .peger7 {
+  border-color: #ffce71;
+  color: #ffdd93;
+  box-shadow: inset 0 -3px #e8ad4c;
+}
+.byvalg7 .egen7 {
+  background: #10594d;
+  color: #ddffe1;
+}
+#lejr7,
+#maal7,
+#send7 {
+  display: grid;
+  gap: 0.62em;
+}
+#landsby7,
+#styrke7,
+#sted7,
+.rad7,
+.top7 {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  justify-content: space-between;
+  gap: 0.5em;
+}
+#landsby7 {
+  overflow: hidden;
+  padding: 0.6em 0 0.6em 1em;
+  position: relative;
+  min-height: 5.9em;
+  background: linear-gradient(95deg, #113430 10%, #344b3966), #496448;
+  box-shadow:
+    inset 0 0 0 3px #0e242275,
+    inset 0 0 0 4px #edba6d66;
+}
+#landsby7 span {
+  position: relative;
+  z-index: 1;
+  text-shadow: 1px 1px 3px #111;
+}
+#hus7 {
+  position: absolute;
+  right: 2%;
+  bottom: -1%;
+  width: 41%;
+}
+#landsby7 b,
+#sted7 b {
+  font: bold 1.47em/1.1 var(--serif);
+  display: block;
+}
+#landsby7 small,
+#sted7 small {
+  display: block;
+  color: #ffde9e;
+  margin-bottom: 0.3em;
+}
+#styrke7 {
+  gap: 0.4em;
+  font-size: 0.94em;
+}
+#styrke7 span {
+  margin-left: auto;
+  font-size: 0.88em;
+}
+#tropper7 {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  min-height: 0;
+}
+#tropper7 span {
+  position: relative;
+  flex: 0 1 3.2em;
+  min-width: 0;
+  background: radial-gradient(ellipse at 50% 70%, #556458, #18333b);
+  border: 1px solid #e6b57077;
+  border-radius: 50% 50% 3px 3px;
+  padding-bottom: 5px;
+}
+#tropper7 canvas {
+  width: 100%;
+  display: block;
+}
+#tropper7 i {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  background: #89d3a3;
+}
+#tropper7:empty {
+  display: none;
+}
+@media (max-height: 735px), (max-width: 800px) {
+  #tropper7,
+  #maal7 .over,
+  #lejr7 .over {
+    display: none;
+  }
+}
+#sted7 {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0.2em 0;
+  justify-content: flex-start;
+  gap: 0.9em;
+}
+#sted7:after {
+  content: '›';
+  font: 1.5em var(--serif);
+  color: var(--guld);
+  margin-left: auto;
+}
+#motiv7 {
+  width: 4.7em;
+}
+#rute7 {
+  padding: 0.52em 0.15em;
+  font-size: 0.92em;
+  min-height: 2.55em;
+}
+#raad7 {
+  margin: 0;
+  color: #eadbbe;
+  font-size: 0.96em;
+  line-height: 1.45;
+}
+#angrib7 {
+  font: bold 1.25em var(--serif);
+  min-height: 2.68em;
+  padding: 0.5em;
+}
+#gang7 {
+  width: 100%;
+  height: 0.5em;
+}
+.rad7,
+.top7 {
+  padding: 0.58em 0.06em;
+  border-bottom: 1px solid #deb77a42;
+  font-variant-numeric: tabular-nums;
+}
+.rad7 b {
+  color: #fbdb98;
+  text-align: right;
+}
+.top7 {
+  padding: 1em;
+  border: 1px solid #e4b66e;
+  border-radius: 4px;
+  background:
+    linear-gradient(90deg, #113433f5, #18332990),
+    var(--vad) center/cover;
+  text-shadow: 1px 1px 4px #000;
+}
+.top7 strong {
+  font: bold 1.4em var(--serif);
+}
+#maal6 .rad7 {
+  font-size: 0.9em;
+  padding: 0.6em 0 0;
+  border: none;
+}
+#indhold button[data-fyn] {
+  justify-content: flex-start;
+  text-align: left;
+  font-weight: bold;
+}
+#indhold button[data-fyn] small {
+  font-weight: 400;
+}
+@media (max-width: 1050px), (max-height: 740px) {
+  #fyn7 {
+    font-size: 14px;
+    gap: 10px;
+  }
+  #landsby7 {
+    min-height: 5em;
+  }
+  #motiv7 {
+    width: 3.85em;
+  }
+  #styrke7 span {
+    font-size: 0.85em;
+  }
+}
+@media (max-height: 590px), (max-width: 800px) {
+  #fyn7 {
+    font-size: 12px;
+    gap: 6px;
+    padding: 8px calc(7px + var(--side)) 7px 7px;
+  }
+  #lejr7,
+  #maal7,
+  #send7 {
+    gap: 4px;
+  }
+  #faner7 .over {
+    display: none;
+  }
+  #faner7 h1 {
+    font-size: 16px;
+    margin: 0 0 5px;
+  }
+  .byvalg7 button {
+    font-size: 10px;
+    min-height: 29px;
+    padding: 0.3em 0;
+  }
+  #landsby7 {
+    min-height: 46px;
+    padding: 4px 9px;
+  }
+  #landsby7 b,
+  #sted7 b {
+    font-size: 16px;
+  }
+  #landsby7 small,
+  #sted7 small {
+    font-size: 11px;
+    margin: 0;
+  }
+  #hus7 {
+    width: 32%;
+  }
+  #styrke7,
+  #rute7 {
+    min-height: 30px;
+    font-size: 11px;
+    padding: 4px 5px;
+  }
+  #sted7 {
+    gap: 6px;
+    padding: 0;
+  }
+  #motiv7 {
+    width: 41px;
+  }
+  #raad7 {
+    font-size: 11px;
+    line-height: 1.17;
+  }
+  #angrib7 {
+    font-size: 15px;
+    min-height: 35px;
+    padding: 4px 1px;
+  }
+  #maal6 .rad7 {
+    padding: 3px 0 0;
+    font-size: 11px;
+  }
+  #indhold .hovedvalg.front7 {
+    min-height: 4.2em;
+    padding: 0.7em;
+  }
+  #indhold .par7 .hovedvalg {
+    min-height: 4.1em;
+    padding: 0.5em 0.7em;
+  }
+  #indhold .par7 .hovedvalg b {
+    font-size: 1.1em;
+  }
+  #indhold .par7 .hovedvalg small {
+    font-size: 0.78em;
+  }
+}
+@media (max-height: 356px) {
+  #faner7 h1,
+  #raad7 {
+    display: none;
+  }
+  #fyn7 {
+    gap: 4px;
+    padding-block: 6px;
+  }
+  #indhold .par7 .hovedvalg small {
+    display: none;
+  }
+  #indhold .par7 .hovedvalg {
+    min-height: 3em;
+  }
+}

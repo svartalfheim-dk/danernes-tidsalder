@@ -1,0 +1,477 @@
+{
+  "format": "gdd/0.3",
+  "project": {
+    "id": "project.danernes-tidsalder",
+    "title": "Danernes Tidsalder",
+    "goal": "Saml Danmark i et isometrisk strategispil i realtid. Lad de samme forsyninger, folk og søveje påvirke erobring, handel og politisk støtte.",
+    "scope": "Rust og Bevy er fundamentet for Danernes Tidsalder. Spilleregler 1 fastlægger den fælles kamp, særregler for prøver og kampagner samt de kontroller, der skal fange afvigelser. Historiske oplæg og sammenligninger er bevaret som kilder.",
+    "assumptions": [
+      "Kapitel 01 er fælles for alle ordrer. Hver handling beskriver ét beregningstrin i den autoritative rækkefølge. Tilstandsændringer anvendes én gang ved trinets afslutning.",
+      "Kontrollerne kræver den navngivne startopstilling. Nye udfyldninger er versionsbestemte arbejdsvalg. De åbne produktspørgsmål kræver stadig særskilt stillingtagen."
+    ]
+  },
+  "nodes": {
+    "component.knowledge": {
+      "kind": "component",
+      "label": "Projektviden",
+      "description": "Forbinder grafen med konkrete afsnit i OpenWiki.",
+      "maturity": "specified",
+      "interfaces": ["action.check-reference"],
+      "boundary": {
+        "responsibility": "Gør det muligt at følge en grafhenvisning til et afsnit i vidensbasen.",
+        "rationale": "Henvisninger kan kontrolleres lokalt, før nogen spilregel er fastlagt.",
+        "excludes": ["Faglig kildekritik og beslutninger om spillets indhold."]
+      },
+      "source_refs": [
+        {"source":"source.decisions","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Projektets beslutninger / Arbejdsform"}},
+        {"source":"source.notes","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Fra kilde til spilidé / En kildenote"}}
+      ]
+    },
+    "action.check-reference": {
+      "kind": "action",
+      "label": "Kontrollér en henvisning",
+      "description": "Undersøg, om grafens henvisning til projektnavnet rammer det angivne afsnit.",
+      "maturity": "specified",
+      "source_refs": [{"source":"source.decisions","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Projektets beslutninger / Projektnavn"}}],
+      "contract": {
+        "input": {"heading_path":{"type":"string","min_length":1}},
+        "context": {"markdown":{"type":"string"}},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Siden kan læses, og hver fuld overskriftssti forekommer højst én gang."],
+        "postconditions": ["Kontrollen godkender henvisningen præcis når den fulde overskriftssti findes på siden."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Opslaget bruger kun det allerede tilgængelige dokument.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Gentagne opslag i samme tekst ændrer ingen data.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"En tilgængelig side kan mangle det pågældende afsnit.","scenarios":["scenario.missing-heading"]},
+          "concurrency": {"relevant":false,"rationale":"Kontrollen læser én fast tekst ad gangen.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Der skrives ikke til projektet ved opslag.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Læs hierarkiet af overskrifter i den givne tekst. Sammenlign den fulde sti med den ønskede sti. Returnér sand ved fund og falsk ved manglende afsnit."
+    },
+    "rule.reference": {
+      "kind": "rule",
+      "description": "En kildehenvisning i grafen skal kunne følges helt frem til det valgte afsnit.",
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En eksisterende fil alene er utilstrækkelig. Den valgte overskriftssti skal findes.",
+        "blocking": true,
+        "verification": ["wiki_heading"]
+      },
+      "source_refs": [{"source":"source.method","purpose":"provenance","selector":{"kind":"markdown-heading","value":"GDD og PDD / Kontrol af en henvisning"}}],
+      "annotations": {
+        "gdd.pdd": {
+          "wiki_heading": {
+            "kind": "test",
+            "claims": {"action.check-reference":[0]},
+            "assumptions": ["Den registrerede Markdown-side kan læses og har entydige overskriftsstier."],
+            "outside": ["Kildens troværdighed, fortolkningen af afsnittet og spillets funktion."]
+          }
+        }
+      }
+    },
+    "scenario.project-name": {
+      "kind": "scenario",
+      "description": "Afsnittet om projektnavnet kan findes.",
+      "scenario": {
+        "category": "normal",
+        "given": "Beslutningssiden indeholder afsnittet Projektnavn.",
+        "when": "Grafens henvisning til Projektets beslutninger / Projektnavn kontrolleres.",
+        "then": "Henvisningen godkendes og afsnittet viser Danernes Tidsalder."
+      }
+    },
+    "scenario.missing-heading": {
+      "kind": "scenario",
+      "description": "Filen findes, men grafen peger på en forkert overskrift.",
+      "scenario": {
+        "category": "negative",
+        "given": "En isoleret kopi har samme beslutningsside som projektet.",
+        "when": "Kun grafens henvisning ændres til et afsnit, der mangler.",
+        "then": "GDD markerer den ændrede henvisning som broken og afslutter kontrollen med kode 1."
+      }
+    },
+    "component.game": {
+      "kind": "component",
+      "label": "Spillets forløb",
+      "description": "Afvikl kampen i Rust med Bevy ECS. Anvend ordrer, aldersskift, diplomati og sejr i fast rækkefølge uafhængigt af grafikken.",
+      "maturity": "specified",
+      "interfaces": ["action.age","action.research","action.order","action.upgrade","action.dannebrog","action.tick","action.treaty","action.scholar"],
+      "boundary": {
+        "responsibility": "Afvikl kampen i Rust med Bevy ECS. Anvend ordrer, aldersskift, diplomati og sejr i fast rækkefølge uafhængigt af grafikken.",
+        "rationale": "Det samme Danmarkskort kan bruges ved forskellige sejrsvilkår og med forskellige herskere.",
+        "excludes": ["Kortets geometri, ressourceregnskabet og det konkrete valg af udgivelsesplatform."]
+      },
+      "source_refs": [
+        {"source":"source.motor","purpose":"contract","selector":{"kind":"markdown-heading","value":"Rust og Bevy i Danernes Tidsalder / Fundament"}},
+        {"source":"source.engine-choice","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Valg af Rust og Bevy / Mikkels beslutning"}},
+        {"source":"source.engine-wiki","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Rust og Bevy / Motorvalg og afgrænsning"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🇩🇰 Danmarks Herredømme"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🎮 Spiltilstande"}},
+        {
+          "source": "source.vision",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Visionsoplæg / Hvordan kunne vi rent faktisk bygge det?"}
+        },
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Teknologi og tone"}},
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 14 · Sejr, nederlag og samtidighed"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Tre veje til kronen"}},
+        {"source":"source.mandate","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Fra samlet oplæg til spilleregler / Bestilling"}},
+        {
+          "source": "source.ruleswiki",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Regler for Danernes Tidsalder / Sådan læses en regel"}
+        }
+      ]
+    },
+    "action.first-action": {
+      "kind": "action",
+      "label": "Første spillerhandling",
+      "description": "Introduktionens første ordre sender en egen ledig landsbyboer efter træ. Lageret ændres først ved leveringen.",
+      "maturity": "specified",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 03 · Ordrer, bevægelse og oplysninger"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Hvad kan den nuværende model allerede beskrive?"}
+        },
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Første ordre"}},
+        {
+          "source": "source.vision",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}
+        },
+        {"source":"source.decisions","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Projektets beslutninger / Første spillerhandling"}},
+        {"source":"source.method","purpose":"provenance","selector":{"kind":"markdown-heading","value":"GDD og PDD / Fra beslutning til regel"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/19"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/20"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/21"}}
+      ],
+      "contract": {
+        "input": {"worker":{"type":"string","min_length":1},"wood_source":{"type":"string","min_length":1}},
+        "context": {"own_worker":{"type":"boolean"},"reachable":{"type":"boolean"},"wood_left":{"type":"integer","minimum":0},"stock":{"type":"integer","minimum":0}},
+        "output": {
+          "type": "object",
+          "properties": {"accepted":{"type":"boolean"},"task":{"type":"string","min_length":1,"nullable":true},"stock":{"type":"integer","minimum":0}},
+          "required": ["accepted","task","stock"]
+        },
+        "errors": {},
+        "preconditions": [
+          "Både landsbyboer og skov er fundet. Spillet har allerede afgjort ejerskab og adgang.",
+          "Ordren vedrører en ledig bonde og en kendt skov. Ordregiveren er identificeret."
+        ],
+        "postconditions": [
+          "Ordren accepteres præcis når landsbyboeren er ens egen, kilden er tilgængelig og der er træ tilbage.",
+          "En accepteret ordre viser opgaven som træindsamling. Et afslag giver ingen ny opgave. Lageret ændres ikke ved bestilling."
+        ],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Ordren eller udsynet er knyttet til en bestemt spiller.","scenarios":["scenario.first-action.control"]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Samme skov og lager, men landsbyboeren tilhører en modstander.","scenarios":["scenario.first-action.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Accepter en ordre til en egen landsbyboer ved en tilgængelig kilde med træ tilbage. Vis den valgte opgave ved accept. Bevar lageret, indtil der faktisk samles træ.",
+      "annotations": {"danernes.version":{"chapter":3,"origin":"grundmodel","cases":["first-action.1","first-action.2","first-action.3"]}}
+    }
+  },
+  "edges": [
+    {"id":"edge.knowledge","from":"action.check-reference","relation":"owned_by","to":"component.knowledge"},
+    {"id":"edge.reference","from":"rule.reference","relation":"constrains","to":"action.check-reference"},
+    {"id":"edge.project-name.exercise","from":"scenario.project-name","relation":"exercises","to":"action.check-reference"},
+    {"id":"edge.project-name.verify","from":"scenario.project-name","relation":"verifies","to":"rule.reference"},
+    {"id":"edge.missing-heading.exercise","from":"scenario.missing-heading","relation":"exercises","to":"action.check-reference"},
+    {"id":"edge.missing-heading.verify","from":"scenario.missing-heading","relation":"verifies","to":"rule.reference"},
+    {"id":"edge.game","from":"action.first-action","relation":"owned_by","to":"component.game"}
+  ],
+  "sources": {
+    "source.brief": {
+      "role": "input",
+      "title": "Projektstart",
+      "uri": "kilder/projektstart.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {"sha256":"71676cab08e954f97d1f13155526e71b617ccfaf4db6f0f00b0043aeaac298ad"}
+    },
+    "source.start": {"role":"knowledge","title":"Danernes Tidsalder","uri":"openwiki/quickstart.md","format":"text/markdown","normative":false},
+    "source.decisions": {
+      "role": "knowledge",
+      "title": "Projektets beslutninger",
+      "uri": "openwiki/projekt/beslutninger.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.brief","revision":{"sha256":"71676cab08e954f97d1f13155526e71b617ccfaf4db6f0f00b0043aeaac298ad"}}]
+    },
+    "source.notes": {"role":"knowledge","title":"Fra kilde til spilidé","uri":"openwiki/arbejdsgange/kilder.md","format":"text/markdown","normative":false},
+    "source.method": {"role":"knowledge","title":"GDD og PDD","uri":"openwiki/arbejdsgange/gdd-og-pdd.md","format":"text/markdown","normative":false},
+    "source.pitch": {
+      "role": "input",
+      "title": "Danmarks Herredømme · oprindeligt oplæg",
+      "uri": "kilder/danmarks-herredoemme.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {"sha256":"60713603931b78057719eb94a918211c3474f57e1c00616e2d64d74b1fdf8651"}
+    },
+    "source.vision": {
+      "role": "knowledge",
+      "title": "Visionsoplæg",
+      "uri": "openwiki/spil/vision.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.pitch","revision":{"sha256":"60713603931b78057719eb94a918211c3474f57e1c00616e2d64d74b1fdf8651"}}]
+    },
+    "source.prototype": {
+      "role": "knowledge",
+      "title": "Første spilbare version",
+      "uri": "openwiki/spil/prototype.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.pitch","revision":{"sha256":"60713603931b78057719eb94a918211c3474f57e1c00616e2d64d74b1fdf8651"}}]
+    },
+    "source.realm": {
+      "role": "knowledge",
+      "title": "Kampen om Danmark",
+      "uri": "openwiki/spil/riget.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.pitch","revision":{"sha256":"60713603931b78057719eb94a918211c3474f57e1c00616e2d64d74b1fdf8651"}}]
+    },
+    "source.ideas-notes": {
+      "role": "input",
+      "title": "Kildenoter · Spilmekanikker i Age of Empires II",
+      "uri": "kilder/research/aoe2.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {"sha256":"a9fce5198590461937f539b27521101ff9cf078520e45e71c4ebd9d92a7ab658"}
+    },
+    "source.ideas": {
+      "role": "knowledge",
+      "title": "Udvikling og magt",
+      "uri": "openwiki/research/udvikling.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.ideas-notes","revision":{"sha256":"a9fce5198590461937f539b27521101ff9cf078520e45e71c4ebd9d92a7ab658"}}]
+    },
+    "source.mechanics": {
+      "role": "knowledge",
+      "title": "Spilmekanikker i Age of Empires II",
+      "uri": "openwiki/research/mekanikker.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.ideas-notes","revision":{"sha256":"a9fce5198590461937f539b27521101ff9cf078520e45e71c4ebd9d92a7ab658"}}]
+    },
+    "source.code-notes": {
+      "role": "input",
+      "title": "Kildenoter · Fire åbne kodeprojekter",
+      "uri": "kilder/research/kode.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {"sha256":"527f62325682f1eaa26ab49f99c095480f3b5fe6f4f62167fef134e309a0279e"}
+    },
+    "source.code": {
+      "role": "knowledge",
+      "title": "Fire åbne kodeprojekter",
+      "uri": "openwiki/research/kildekode.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.code-notes","revision":{"sha256":"527f62325682f1eaa26ab49f99c095480f3b5fe6f4f62167fef134e309a0279e"}}]
+    },
+    "source.trees-notes": {
+      "role": "input",
+      "title": "Kildenoter · Teknologitræerne i tal",
+      "uri": "kilder/research/teknologier.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {"sha256":"85c5d04402f8fc051b78e5de193408a1976c1c6f9ea3444c73c621e3fa90aeb0"}
+    },
+    "source.trees": {
+      "role": "knowledge",
+      "title": "Teknologitræerne i tal",
+      "uri": "openwiki/research/teknologier.md",
+      "format": "text/markdown",
+      "normative": false,
+      "derived_from": [{"source":"source.trees-notes","revision":{"sha256":"85c5d04402f8fc051b78e5de193408a1976c1c6f9ea3444c73c621e3fa90aeb0"}}]
+    },
+    "source.book": {
+      "role": "knowledge",
+      "title": "Danernes Tidsalder · Spilleregler 1",
+      "uri": "regler/spilleregler.md",
+      "format": "text/markdown",
+      "normative": true,
+      "revision": {"sha256":"6ef605920c3f5d4bc5602b421f9d6ef6001d4289b99f6ded16e57f0246682dd5"},
+      "derived_from": [
+        {"source":"source.mandate","revision":{"sha256":"d236e73fdad535022e2311b423f6458aa46cf7ce285746a8712b50ebfce3f193"}},
+        {"source":"source.trio","revision":{"sha256":"0e518ccac2d8a729b17ab8d51e9651971743537c16328fe6f9c074f9998dfa33"}},
+        {"source":"source.pitch","revision":{"sha256":"60713603931b78057719eb94a918211c3474f57e1c00616e2d64d74b1fdf8651"}}
+      ]
+    },
+    "source.trio": {
+      "role": "knowledge",
+      "title": "Tre spil og kampen om Danmark",
+      "uri": "kilder/tre-spil.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {"sha256":"0e518ccac2d8a729b17ab8d51e9651971743537c16328fe6f9c074f9998dfa33"}
+    },
+    "source.mandate": {
+      "role": "input",
+      "title": "Fra samlet oplæg til spilleregler",
+      "uri": "kilder/regelgrundlag.md",
+      "format": "text/markdown",
+      "normative": false,
+      "revision": {"sha256":"d236e73fdad535022e2311b423f6458aa46cf7ce285746a8712b50ebfce3f193"}
+    },
+    "source.ruleswiki": {"role":"knowledge","title":"Regler for Danernes Tidsalder","uri":"openwiki/spil/regler.md","format":"text/markdown","normative":false},
+    "source.examples": {
+      "role": "design",
+      "title": "Faste inddata og forventede resultater",
+      "uri": "pdd/eksempler.json",
+      "format": "application/json",
+      "normative": true,
+      "revision": {"sha256":"89a4982d21f0309ff44caade0687867a84a5de6653f7bb70fbcb781349d392d8"}
+    },
+    "source.engine-choice": {
+      "role": "input",
+      "title": "Valg af Rust og Bevy",
+      "uri": "kilder/teknologivalg.md",
+      "format": "text/markdown",
+      "normative": true,
+      "revision": {
+        "sha256": "816b3ebf75fcd178543611adcf291033c2e65496abfcb5c51eca074acddc2498"
+      }
+    },
+    "source.motor": {
+      "role": "knowledge",
+      "title": "Rust og Bevy i Danernes Tidsalder",
+      "uri": "regler/rust-og-bevy.md",
+      "format": "text/markdown",
+      "normative": true,
+      "revision": {
+        "sha256": "f4b9968962cae8df8fdd3584d36da40f926aeccf5eab4e0cc4d6bf98e1f7ccd4"
+      },
+      "derived_from": [
+        {
+          "source": "source.engine-choice",
+          "revision": {
+            "sha256": "816b3ebf75fcd178543611adcf291033c2e65496abfcb5c51eca074acddc2498"
+          }
+        },
+        {
+          "source": "source.book",
+          "revision": {
+            "sha256": "6ef605920c3f5d4bc5602b421f9d6ef6001d4289b99f6ded16e57f0246682dd5"
+          }
+        }
+      ]
+    },
+    "source.engine-wiki": {
+      "role": "knowledge",
+      "title": "Rust og Bevy",
+      "uri": "openwiki/projekt/rust-og-bevy.md",
+      "format": "text/markdown",
+      "normative": false
+    }
+  },
+  "questions": {
+    "question.first-action": {
+      "statement": "Hvad skal spilleren kunne gøre først i Danernes Tidsalder, og hvilken forskel skal spilleren kunne se bagefter?",
+      "targets": ["action.first-action"],
+      "blocks": ["implementation","acceptance"],
+      "status": "open"
+    },
+    "question.roster": {
+      "statement": "Hvilke fire af de ti herskere skal være med i den første prøve, og hvordan skelner vi deres spillestil?",
+      "targets": ["action.choose-ruler"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.platform": {
+      "statement": "Hvilket sprog og hvilken spilmotor skal danne fundamentet for prototypen?",
+      "targets": ["component.game"],
+      "blocks": ["acceptance"],
+      "status": "resolved",
+      "resolution": {"decision":"decision.platform-bevy"}
+    },
+    "question.map": {
+      "statement": "Hvilke byer, ruter, kystlinjer og afstande skal med på det første kort?",
+      "targets": ["action.map","action.fleet"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.economy": {
+      "statement": "Hvilke af de seks ressourcer skal med fra start, og går udbytte direkte til lager eller via aflevering?",
+      "targets": ["action.gather","action.production"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.city": {
+      "statement": "Hvad afgør kontrollen over en by ved forsvar, tilbagetog eller samtidige angreb?",
+      "targets": ["action.capture"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.victory": {
+      "statement": "Hvilket scenarie prøver vi først, og hvornår giver land, handel, alliancer eller et kongevalg sejr?",
+      "targets": ["action.victory","action.election"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.ages": {
+      "statement": "Hvordan påvirker de fire tidsaldre herskere på tværs af århundreder, og hvad kræver et skift?",
+      "targets": ["action.age","action.progress"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.wonder": {
+      "statement": "Hvordan skal de otte nævnte vidundere fordeles eller suppleres til ti herskere?",
+      "targets": ["action.wonder"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.progression": {
+      "statement": "Skal forskning alene koste ressourcer og tid, eller skal viden optjenes særskilt? Skal militær styrke være en måling, en adgangsbetingelse eller begge dele?",
+      "targets": ["action.research","action.upgrade","action.progress"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    },
+    "question.scope": {
+      "statement": "Hvilke dele af de ni foreslåede funktioner er nødvendige for den første spilbare prøve?",
+      "targets": ["component.game"],
+      "blocks": ["acceptance"],
+      "status": "open"
+    }
+  },
+  "record_files": ["records.json"],
+  "includes": [
+    "gdd/prototype.json",
+    "gdd/riget.json",
+    "gdd/udvikling.json",
+    "gdd/kamp.json",
+    "gdd/arbejde.json",
+    "gdd/slag.json",
+    "gdd/overfart.json",
+    "gdd/laerdom.json",
+    "gdd/magt.json",
+    "gdd/spilformer.json",
+    "gdd/bevy.json"
+  ]
+}

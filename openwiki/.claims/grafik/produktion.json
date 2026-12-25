@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f06c589228856d6e2b1d5ae0991c45d5d1643c20095cb0c11bebd470de7b07c5",
+  "claims": [
+    {
+      "id": "claim_eda13d6372414326932ef30f388f946c",
+      "statement": "Projektets prøve består af en SolidCraft-bro med en separat gengivelse og originale lagerikoner.",
+      "evidence": [
+        {
+          "resource": "repo://grafik/proever/README.md#L7-L17",
+          "version": "repo-lines-v1:sha256:ea5a0dcff298caaa212a1182b77873d0a05738bf5e191262e05380b66e6352a6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjNWFjZTUyMjBlNTI1OGJhMTc0ZmE3YzcyNzRiNTdjZTViYmFmOWMyMzYxNTdkMmU3YTllZmI0ZjMyYTJkNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkY2EzMDFiNzA5NzAyNThmMTc5ZWYxMGZkNDMwNjVkNGVkZGU0MTI3ZTgyZTFjMGY5NzUxYmIwYWM5ZjgxMjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlODI5ZDNhN2Q4YjM4YThmNjBjYjNlZDhiNGJjNTc3ZGYzZGE4MjNlYWUzNTFlZTViMTZlMDc5MzYwMWMxZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBjNzlmNjA4N2FjNDgyOGMwMTM1NGQ1NGZlYzNmN2MzMjI1NjdiZTgxMjQzZWZjYmFiYTU3NWNjN2M5ZmVlOWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f422c08d218c4b89bf664a45203f84da",
+      "statement": "De fire trin begynder med en scene i Sydhavn og går videre via Helsingør til det samlede udvalg.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L5-L16",
+          "version": "repo-lines-v1:sha256:985fa0201dff9d3ba3b8f6b7d964818e41b06ae3cc3675d1f0c98d78eedfb0b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiY2ZmYjE4MDU0YzdkZTc4ZDM4ZTBkN2QwZjE2ZjU2ZjM2NjJhZWRkYzk5ZDFlMzNkZTkwZDMxM2U1ZTJhZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2ZTFhMmVkYTFiY2Y5YmVhZDA2YjE0MWI4OTYwZDUyNTdiODhkZmEwNWU0OTQxMTYxZmNhOGMyMGFjNGY0NWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkxOGZmZjg1ZDUwODQ1NDc1ODNlOWIwNjMzOTFhZGE1ZjAxYmM4NjI3NWY3YWM2M2RkYmJjYmUwZTcyN2Q4NjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ1YzdkNDYzZDk4Y2QwNjdlMmJjYzAzOTJmYzE5ZDIyYzU3ZDMzMDRhODI5MTcyMTI5NWVmM2U3MjM0OTUwZmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6805acc728bb48a69bba2ba86f7ff98e",
+      "statement": "En konkret bestilling indeholder afhængigheder, leverancer og selvstændig status for historie, teknik og spiltest.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L18-L34",
+          "version": "repo-lines-v1:sha256:808587d5c9733d00bf4d9b8c80144dfaf2e372c2c003c0f1d1359eab0b2e1e16:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMzM5YTAzZWE5OGNlMTE0YzkwODhiYzJlZWY5NTA2Yzk2YTBiZTUyZTBkNjc4ZjBkOWZkMjE0MWJjZGE1ZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0YzY3OWI3ZTY2MDc1MTg3Mjg0MGE0N2RmZDQ0NjU1YmUxY2ZmNmVkNzUzN2RlYmUxOGZmZjIzZGI2MDlkY2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmOGMxYTA0MGM5NjgyMmMwNWRjYjM3NTFkMjMwNjE2Y2FhYmM4NDNiOGFhNTUyNjcyNjNiZmEwZjZlMWJjNWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0NWYwNjgzOWI5ODc0YzEzMTgzZmJjYTQ0YTk3MzdmMjU4MTc2ZjNiYTA1NzdlYzUwOWM0NmYxYWY1MGM0YzgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3a453c487b29446eb738c01dc3836b8e",
+      "statement": "Kilder og billedvalg gennemgås med angivelse af belæg og ophav.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L36-L41",
+          "version": "repo-lines-v1:sha256:3f0378825702c08c1a4cf9ee4339536a9d8e41efdb2b45fb0cf5b2179e469e71:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQxNTE3ZjY2MjA1MmVkNTBkZWMyN2IxNGFmMWI3ZmY4MzFhNTc5MDRiMTE5ODI3MWI2YjNiZWEzNTMyNTY4MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzkxYjZjNjBiMGVjZDBiNzg5ODgzYTViNzljZjk1ZTc5NjFjYzQ5MzMwMWMxMTY5M2FhNDkyNjU0M2IwOTRhZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWMwOTg1ZTc3ZWYwYTcwMzBmNTkxNTllZTcxMGE4NjhjYzE0MWYxMWQ4OGRhZTU1NTkxMWFjNTNiMGViOTdiMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWE4NzZkNWZiMmYzMmFjYWJmY2Y3OTc1MDY4YThiM2RkM2M5ZWZlZDBiYjFjZjFkMTY5ODJiZjI4YWUzMjNjZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_43ee6eb8a3ee48269173c9be011de061",
+      "statement": "Al formgivning og eksport af modelgeometri foregår i SolidCraft.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L43-L58",
+          "version": "repo-lines-v1:sha256:755b195b07eb88dd0c39282b4a99f09f43deea60cd9c1014e790ee3869f84769:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliMjk0MjA5MjgyMDEzYTAzMjAxODM2ZjRiMDRlNzlhMTIzNDc5OTNjMTJiMGMxNDAxZTJlZTc2OWRkODlhNDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzZGI1NjgwM2VlOWEzZjllOGYwODljYTIwOWZkNTVjNjMzMDJjMjYzYjYwY2I5YWMyZjBmZWM2ODAxOTVhYmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzOGQzMWY4MTFlZDRlZGVlMTlmNGY2YTIzOTU2MTllMzYzMzk2ODI3NGIwMjJlOTc0Y2ViMTQ2YjkzMzNhNmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_259a3fcbd26a47478e7a4253957965ee",
+      "statement": "Blender bruges til lys, bevægelse og gengivelse af de færdige dele.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L60-L68",
+          "version": "repo-lines-v1:sha256:95dbf82a01926b1d4cb261b358572171813dc5f1977da42e2be81b53c3304363:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjViMzhmNzczZjBjNmViZWQ3OGEwNmVlZTE5YTU5MDI1ZTJlZWVkN2JjOTBlMjYwNWFkZTQ5MDc2ODVmYmUzOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRiY2QwMGJkZDdiNWJkNTQ2NjYyYzFkZDc2MjlkOGFjMTNhOWIxNjgyNThiZmNjNGIyMDJiMzllOGM5N2M1YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjgxM2IxY2E4OWFmNTRhNTcxM2JlOGM5NWQ4N2RlYjI1MDQ3ODMxMGUyNGZhYWM2MTZiMzMxODA3YWUxZWQ4ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzUwZDdmYmZiZWE0ZGQ3Nzc0Y2ExZWVhYzQyZjE4MzI4ZmEwZDllM2YzNDYzMTBkNTJkZjk2Y2Q4YzRmNzRkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1b6a3b11bd354816bcd1c0faf4a6eae8",
+      "statement": "Pakning af klip bevarer holdepunktet og må ikke udløse kampvirkninger.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L70-L76",
+          "version": "repo-lines-v1:sha256:6cf4144b973e42eb9ea75c365cf3904ff719342f2b159931f957f9c017d8e7c2:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWI5YzQwN2Y1ZWExZjExYjIxMWUwMGFjYTc4MDk1Yzk5MjAzMDc3ODQ3YjFmYTM4YjczYWQ3YTBjODhiYzJjMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmMxMDkzMWU5NmY1NDIxZjAxMjk5Nzc1ZjY2ZmYzMTBiOWE2ZTQ1MTU5ODk0NTEyMWFlMjViZTc3ODQ3MzkwNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTY0NDBhNzE2YjliZmY5MTM0Y2VmM2JlZjdiNjdhNzg4MzJiZjBiZjFiZDk4NDlhYWYzMmRjZDI4ZTYzNDVkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjYwY2I5M2RiYTBmYjRhNTZiZTZlMjIwNjdiMDA5NWEyNjgyNzIxZmFiOWU0OTg3Nzc5NDc0YTkxMmI2MDQ1NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_495847165b1843f88d5815b822ee9490",
+      "statement": "Vektorprøver, paneler og historiske illustrationer har særskilte leverancer.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L78-L90",
+          "version": "repo-lines-v1:sha256:a55c9c65bf1ae1ac959f1ff7d033f0ff3a37a49b68be0a2f921d1756f1a61ca5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzMTEyYWUzNzllM2FkYjAwOWMxNjUxZDUyNTZiMTk5MjFmNGExNDhhNjUzYTRmMTkxMjhhNDQ4NDE0ZmJkZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxYzFhMzhhMDE0MmI2YzZiZmY3ODU3ZDFlODJlM2QyMjBkNTdkZWU3ZWY2OTkzYzEwN2E5MzBjOTE2NzFhZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkMmEyYmQ4Y2M3ZGM4MTg3MGQ5NjdmNjQ4MzViZWZjNDVmM2QyMTQ3ODQzNzg4ZTczYTEyODE0NzkxMTE2NDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkZGUwZGQ0NTlmYmNkOGJiYWY4ODhmYTVlYjdlNmExMjUxYmUwMzJmODc4MTY0MTFhNTkzMTMzZWEyZWIzZTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e41bc3c1c06b4fdfb7eddcdda970c9d1",
+      "statement": "Bevy skal håndtere manglende filer uden at give oplysninger om usete mål.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L92-L107",
+          "version": "repo-lines-v1:sha256:73d20bbdf653fe303a80e03f69395d4b979961dc6c06cfa7c29eb407ed87c642:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzMTYwNzQ4NTJhOGExMzE1ZjMzZGExNmIzMTJhNTQyNDllNzVhNjY5M2E4NTQwMWRlMTc1MzkyNmY1ZjdkN2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjYjRjYmJjZjJlN2Q5YWVmMjMxZjlhYzY4ZTkyZTY4ODFhYmQxZDk1OWRhOWJhYmU4YmMyNDU1MWQ4NmVhMjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY0ZmRlNzM3OWZmZmE1MWQ2ZTUzNWYxNjc5ODBkZWFiYWMyOTUxYjE5ZWE2YzE3MDJlNDU5MmViZjBlNjJjN2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5NTRlNjY5ODg0MmY4YjIwZmE5YjA2ZTg5NTk4NmE1ZjY3MTAyZWI3MTgwY2U4NDYwZWNiYzNiNWZjNjQwNTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_edca8eb5dcb144cb88c83fd69a924ef1",
+      "statement": "En ændring kræver ny kontrol af læsbarhed og virkning på den samme simulation.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/produktion.md#L109-L113",
+          "version": "repo-lines-v1:sha256:6665e56b187853688a0da7c02c096445907bfba972a8082ea4bfbb963c574391:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODFmODY5ZmIxNWYwNTVkMzk4MTQ1MDM1Y2FmNmFhNGIyZjkwMDk1NTdlYjYxNGY4ODBmZGZhYjkyMTY1N2VkNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGFmMTYxN2QyYmEyYzdmMmE5NmQxZWJkNzQxZjIwMTE2OTQyYzYwODJhYTA0Y2QxMTc5NjIxMDI5YzVmODQ0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2QxMWVlNmI2NGRmYzMxNTJlZTRiMGI5N2FmMzEyNWU5NzBlNDE4MzE4OTFiNTZlMGI2OWI1YTE3M2Q0OTEzNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T19:12:10.525Z"
+  }
+}

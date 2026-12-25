@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/arbejdsgange/danmarkskortet.md": {
+      "pageVersion": "sha256:bb07efa0cb807cb96521e249386557df6146f9f2dcffa5e6592465715303d0ea",
+      "completedBy": "codex",
+      "completedRunId": "a0822ba0-c6fd-4d44-b25e-6965e1eef0b8",
+      "sourceFingerprint": "sha256:6838fff565c037a15b96e9991f7a01645b54a03e6c875c806a0e7b91f8c94655"
+    },
+    "/openwiki/arbejdsgange/felttoget-om-fyn.md": {
+      "pageVersion": "sha256:b92382fde09e8b4152f7aaaae611b0c3930ce4bc126f011f5487c506be1706aa",
+      "completedBy": "codex",
+      "completedRunId": "a0822ba0-c6fd-4d44-b25e-6965e1eef0b8",
+      "sourceFingerprint": "sha256:6838fff565c037a15b96e9991f7a01645b54a03e6c875c806a0e7b91f8c94655"
+    },
+    "/openwiki/arbejdsgange/gdd-og-pdd.md": {
+      "sourceFingerprint": "sha256:7c7eb2613593f6812ea8810b43ae0262c8e6eed2c58a4158800cead205ba36e8",
+      "pageVersion": "sha256:15adce866bde23ff182b267fdd130eed328517ac3af93266f733c3c21c6e5990",
+      "completedBy": "codex",
+      "completedRunId": "7d351d47-73d7-4ce1-9336-e2be2e5d56d6"
+    },
+    "/openwiki/arbejdsgange/helsingoer.md": {
+      "sourceFingerprint": "sha256:a81f46ff7c2716d8a1adda051c7183bfd75575fab160125378bea2c6afbb4ce6",
+      "pageVersion": "sha256:19239cd5a90f487dd994c454d4f5831a690cbdc47b02a596a11898e177f35d1e",
+      "completedBy": "codex",
+      "completedRunId": "e9b7af1e-6996-4788-a819-58b91dff1ae1"
+    },
+    "/openwiki/arbejdsgange/kampen-om-kronen.md": {
+      "sourceFingerprint": "sha256:a93b51ef52843ff3d79bdcee89008dea73287a7cc0d0c05d266dea62e8c2382c",
+      "pageVersion": "sha256:c21242c6aa78305acc7e1e936fd95079e9663e9b6b9a21dd715b38f9697b49df",
+      "completedBy": "codex",
+      "completedRunId": "2b9b0589-1bc8-421f-b50c-431cd6827982"
+    },
+    "/openwiki/arbejdsgange/kilder.md": {
+      "sourceFingerprint": "sha256:02c7268686d4a9a56cc6792f6f34608b900bc4e40e7341a6349e9544a3e5a640",
+      "pageVersion": "sha256:06d7d7b4296415f8a19a4ae7727957eef08184fe7452506944a2f92bf6ea0fee",
+      "completedBy": "codex",
+      "completedRunId": "9f0e1a34-17ad-4d7d-a09b-0d736af3f591"
+    },
+    "/openwiki/arbejdsgange/slaget-ved-vadet.md": {
+      "pageVersion": "sha256:13f6beac2a6104286aceb69272b3fa015b1b9c9afdcf2029be7673cc76aa9732",
+      "completedBy": "codex",
+      "completedRunId": "a0822ba0-c6fd-4d44-b25e-6965e1eef0b8",
+      "sourceFingerprint": "sha256:6838fff565c037a15b96e9991f7a01645b54a03e6c875c806a0e7b91f8c94655"
+    },
+    "/openwiki/arbejdsgange/striden-om-lillebaelt.md": {
+      "pageVersion": "sha256:a1fe9bd83a8ff7dd991089470faa80368cdb3823e149721e36f49bcd03f17c95",
+      "completedBy": "codex",
+      "completedRunId": "a0822ba0-c6fd-4d44-b25e-6965e1eef0b8",
+      "sourceFingerprint": "sha256:6838fff565c037a15b96e9991f7a01645b54a03e6c875c806a0e7b91f8c94655"
+    },
+    "/openwiki/arbejdsgange/sydhavn.md": {
+      "sourceFingerprint": "sha256:7c7eb2613593f6812ea8810b43ae0262c8e6eed2c58a4158800cead205ba36e8",
+      "pageVersion": "sha256:378162dedaefbc901b6b4ce3a841e52f478cc78b8e6d19f5a03ce55b7ce54f68",
+      "completedBy": "codex",
+      "completedRunId": "7d351d47-73d7-4ce1-9336-e2be2e5d56d6"
+    },
+    "/openwiki/arbejdsgange/viden-og-magt.md": {
+      "pageVersion": "sha256:d6aeab885b5d55bd76594395695f16d509f588228c1a987335afc8b34086e20b",
+      "completedBy": "codex",
+      "completedRunId": "a0822ba0-c6fd-4d44-b25e-6965e1eef0b8",
+      "sourceFingerprint": "sha256:6838fff565c037a15b96e9991f7a01645b54a03e6c875c806a0e7b91f8c94655"
+    },
+    "/openwiki/grafik/art-bible.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:20d053490ce21efe83b41d7c5a2b3cf2fc9538a54a2f05f1effc617b6d14e010",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/grafik/handlinger.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:819ba814c8f8418cc0bb2462c1b0e41a8c915dbf76c6645c8fdf9b25cb9f0a0c",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/grafik/katalog.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:09f4af92ee963140cc47212fc5117abfba0e58ba76267f0b151a43a4a54aa862",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/grafik/kontrol.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:70c99b8a271e03bc7ad3f5241b54d543d16ac8b0fc9d6ca8d85ecaab99877e4c",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/grafik/produktion.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:f06c589228856d6e2b1d5ae0991c45d5d1643c20095cb0c11bebd470de7b07c5",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/historie/byer.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:2e830b0627a46b66f04488f21cf1fddae3d1399a1ed3a434d90e0c70dbf99768",
+      "completedBy": "codex",
+      "completedRunId": "4992d419-87b9-4169-8504-c2d06a8c9817"
+    },
+    "/openwiki/historie/byggeri.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:d4f55332fa25d70a61bbac2ba2d3aa0497acf31654c537655346c2930cc86a71",
+      "completedBy": "codex",
+      "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
+    },
+    "/openwiki/historie/hverdag.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:6b9cade1075239bb2944e17f2fc58decd27c95e409aaa0b06b94eb05e880aaab",
+      "completedBy": "codex",
+      "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
+    },
+    "/openwiki/historie/kroenike.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:cd87f462e04c58d25bdfb9123e5c99f508bf404addf3925b9238fd1ca5123aad",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/historie/laering.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:3f04d8b499bc1abad679447aab63aade37d25934546ceee155f13ad4307722ea",
+      "completedBy": "codex",
+      "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
+    },
+    "/openwiki/historie/magt.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:76140f5fe9226cbcc4f453e8d1cba699eb8965d635493a416229dcfc7a93f3c4",
+      "completedBy": "codex",
+      "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
+    },
+    "/openwiki/historie/militaer.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:5e43e1fa9eaea11feb66dab65a0eb56ec6e0a9bd67387afc4ff0ab22db21ace0",
+      "completedBy": "codex",
+      "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
+    },
+    "/openwiki/historie/personer.md": {
+      "sourceFingerprint": "sha256:02c7268686d4a9a56cc6792f6f34608b900bc4e40e7341a6349e9544a3e5a640",
+      "pageVersion": "sha256:ed4577099b982578170beb465b3c5c753b6c0100b181947ba7d3f3d14557c4c8",
+      "completedBy": "codex",
+      "completedRunId": "9f0e1a34-17ad-4d7d-a09b-0d736af3f591"
+    },
+    "/openwiki/historie/riget.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:15779c5e9ea2b1b44e2ec924ef8bc673e780186cd427a7e0eb8146489fb47131",
+      "completedBy": "codex",
+      "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
+    },
+    "/openwiki/historie/soefart.md": {
+      "sourceFingerprint": "sha256:7dd32607545012e3b7a3f042086707af9ef3786f34798d5f9330b1881204ecc2",
+      "pageVersion": "sha256:7e6b118222eecb3d345091782e1873a52a805a1094a601a15281853e716e9061",
+      "completedBy": "codex",
+      "completedRunId": "56af89b3-7c1b-4833-90bb-f917642fc281"
+    },
+    "/openwiki/projekt/beslutninger.md": {
+      "sourceFingerprint": "sha256:7c7eb2613593f6812ea8810b43ae0262c8e6eed2c58a4158800cead205ba36e8",
+      "pageVersion": "sha256:b6ec7c6d1ae1af1cba7f60d9b6045935fca9c6c096d730d78d97d2052ba15582",
+      "completedBy": "codex",
+      "completedRunId": "7d351d47-73d7-4ce1-9336-e2be2e5d56d6"
+    },
+    "/openwiki/projekt/rust-og-bevy.md": {
+      "sourceFingerprint": "sha256:5dfd840a0623a88fe14a183996128603d6cf042e424a64599d31c2973e239f58",
+      "pageVersion": "sha256:4f5548a94ed095e6b78537f20d067f2e826fb7f26a94f3802b7dc4fe0314f07c",
+      "completedBy": "codex",
+      "completedRunId": "db4675b6-3c07-4090-b1a9-aa18cc256da6"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:1e2d63fb912388e273fbdbe5377d269cf75663d3c9f38081a45d70e46eb50381",
+      "completedBy": "codex",
+      "completedRunId": "a0822ba0-c6fd-4d44-b25e-6965e1eef0b8",
+      "sourceFingerprint": "sha256:6838fff565c037a15b96e9991f7a01645b54a03e6c875c806a0e7b91f8c94655"
+    },
+    "/openwiki/research/civilization-fremskridt.md": {
+      "sourceFingerprint": "sha256:7cb90f41734f7f4a70facfd485122a911b775f40cd3ba77c9311e100c0a30fce",
+      "pageVersion": "sha256:53d35693e38b21c9a7ba509047c3540f72908350286013260532da6ec31f41af",
+      "completedBy": "codex",
+      "completedRunId": "e753b266-c64d-4dbc-ac87-59d09346c3ef"
+    },
+    "/openwiki/research/civilization-mekanikker.md": {
+      "sourceFingerprint": "sha256:e82543b6a692b735126cfa8510dabde2cebae79ecd99f914f5b9dbf778805607",
+      "pageVersion": "sha256:60c7cd5c513156dfbe1716fcfc2036c30afc7ce42f4f9a231b31e74f943f15ee",
+      "completedBy": "codex",
+      "completedRunId": "b0cd3129-c517-400b-ad6a-5b40091cb5b7"
+    },
+    "/openwiki/research/civilization.md": {
+      "sourceFingerprint": "sha256:00f81fbaa174529902fb9580ca27125ed3deaadde9837f10f91346adf79eb126",
+      "pageVersion": "sha256:faef6d7585f1dc3e32d5dffdb0f73fb6cb6d5a529e54faa7458c5011c86f3db6",
+      "completedBy": "codex",
+      "completedRunId": "ca5b9af0-b39a-4c83-96a8-ce8ba0b18254"
+    },
+    "/openwiki/research/danerne.md": {
+      "sourceFingerprint": "sha256:fe02f094c786cf21d1da92c76d32a816a0a06fb1a7d8f6362b38d164496755b4",
+      "pageVersion": "sha256:a34b47253d264906dad1498147448eaf8596985a0e8c980f247e94b8bb96b00e",
+      "completedBy": "codex",
+      "completedRunId": "a0bebf4d-1290-4a7e-8de2-a09b61aa5a48"
+    },
+    "/openwiki/research/kildekode.md": {
+      "sourceFingerprint": "sha256:00f81fbaa174529902fb9580ca27125ed3deaadde9837f10f91346adf79eb126",
+      "pageVersion": "sha256:bfd8e6f7e22d64090b17118b03c7066eb832db564343e845d469b891a82b6538",
+      "completedBy": "codex",
+      "completedRunId": "ca5b9af0-b39a-4c83-96a8-ce8ba0b18254"
+    },
+    "/openwiki/research/mekanikker.md": {
+      "sourceFingerprint": "sha256:e82543b6a692b735126cfa8510dabde2cebae79ecd99f914f5b9dbf778805607",
+      "pageVersion": "sha256:9152144c20046a4fa2fad53f2d75381ad16d4b8b162ab0d9b82c2c1cca997bdc",
+      "completedBy": "codex",
+      "completedRunId": "b0cd3129-c517-400b-ad6a-5b40091cb5b7"
+    },
+    "/openwiki/research/rise-of-nations-fremskridt.md": {
+      "sourceFingerprint": "sha256:7cb90f41734f7f4a70facfd485122a911b775f40cd3ba77c9311e100c0a30fce",
+      "pageVersion": "sha256:3467ca57d967620e9a15e952a1b151219c6f15d3184ecfd496e40708d3c956ee",
+      "completedBy": "codex",
+      "completedRunId": "e753b266-c64d-4dbc-ac87-59d09346c3ef"
+    },
+    "/openwiki/research/rise-of-nations.md": {
+      "sourceFingerprint": "sha256:7cb90f41734f7f4a70facfd485122a911b775f40cd3ba77c9311e100c0a30fce",
+      "pageVersion": "sha256:15a2c72d26f5b79ec4a0e5ef4389864bce9e9e81455e1aa485644a0f930a4a08",
+      "completedBy": "codex",
+      "completedRunId": "e753b266-c64d-4dbc-ac87-59d09346c3ef"
+    },
+    "/openwiki/research/teknologier.md": {
+      "sourceFingerprint": "sha256:fe02f094c786cf21d1da92c76d32a816a0a06fb1a7d8f6362b38d164496755b4",
+      "pageVersion": "sha256:29261efe9aa2b22d134025ca44673a528fd49af52fa859da7b271250c8eba843",
+      "completedBy": "codex",
+      "completedRunId": "a0bebf4d-1290-4a7e-8de2-a09b61aa5a48"
+    },
+    "/openwiki/research/udvikling.md": {
+      "sourceFingerprint": "sha256:00f81fbaa174529902fb9580ca27125ed3deaadde9837f10f91346adf79eb126",
+      "pageVersion": "sha256:9bd2a70360247698e2f83bbb7d85920d4e4b44de830df7944b534c6e112f15de",
+      "completedBy": "codex",
+      "completedRunId": "ca5b9af0-b39a-4c83-96a8-ce8ba0b18254"
+    },
+    "/openwiki/spil/prototype.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:aadfcb96e01e806731ba91c34dcd32d0cfff471d3078106ebcf8c78aa441c749",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/spil/regler.md": {
+      "sourceFingerprint": "sha256:a896471f91c9e52f08a98558fc33148ed54edbd3e2ad9bd4700dfd4f6c9ad817",
+      "pageVersion": "sha256:483b3ed5a3bf77de52602cdd74f810f7b00fc305ef1d9d0f0176d91adb3f5867",
+      "completedBy": "codex",
+      "completedRunId": "3ec17b4a-e36d-4fed-8044-c5a2f0033086"
+    },
+    "/openwiki/spil/riget.md": {
+      "sourceFingerprint": "sha256:02c7268686d4a9a56cc6792f6f34608b900bc4e40e7341a6349e9544a3e5a640",
+      "pageVersion": "sha256:3ef9698691db10023962dda2e60f07407eba3460b2f3a312377973d22a8b540a",
+      "completedBy": "codex",
+      "completedRunId": "9f0e1a34-17ad-4d7d-a09b-0d736af3f591"
+    },
+    "/openwiki/spil/tre-spil.md": {
+      "sourceFingerprint": "sha256:00f81fbaa174529902fb9580ca27125ed3deaadde9837f10f91346adf79eb126",
+      "pageVersion": "sha256:23a498c73b8b7c8b5741d1b5aca97b911e340ebf11f5e5e6c9b1a23c66b53419",
+      "completedBy": "codex",
+      "completedRunId": "ca5b9af0-b39a-4c83-96a8-ce8ba0b18254"
+    },
+    "/openwiki/spil/vision.md": {
+      "sourceFingerprint": "sha256:fd5c42025cd8c6673e309a47ff62569f9bb168018472c15c177c44bbcc9bec86",
+      "pageVersion": "sha256:28981808597944523c17aa5ae8d5f4a78940a20d1b369e010d5c455077639fdb",
+      "completedBy": "codex",
+      "completedRunId": "f02b7f1d-fce8-49cf-8deb-09070ff2a1f5"
+    }
+  }
+}

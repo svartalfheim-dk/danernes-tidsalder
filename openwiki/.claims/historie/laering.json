@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3f04d8b499bc1abad679447aab63aade37d25934546ceee155f13ad4307722ea",
+  "claims": [
+    {
+      "id": "claim_618344ec97914234893d1614f017e19c",
+      "statement": "Toldopgaven skelner mellem en opkrævning omkring 1429 og regnskabsseriens begyndelse i 1497.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/laering.md#L118-L131",
+          "version": "repo-lines-v1:sha256:633a7a176e8f0d7c1a9040c6ac41a628b8787e60e1d1ed3aa18e6a675615f8f0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDg2ZTZmNmRkOWI5MTdjNjA0YmY1ZjgxMWE5NjQwOTI4OTAwZmQ1YzFiMDVlMjJiZGQxMzE4MmZhY2ViMWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyZjg3M2RjMGM3NzU5ZTNiMTRmNTcxNzM0YWJjYWNjYWZmNWY4NGE1ZmZmOGM4ODdmOTdkMTdhMjdhY2U5MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjOGVkNDk0ZWEzZDFlODE4MzM0YTU1M2JhNWNlMTFlNDBiNWI4MjVmOWRjMDRjN2YwM2VhYTU0ZGU4Y2UyZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyNWUwYjNkODFmZjIxZjg3MTg0NTQzMDA1NmE0M2Q4ZmFhYzA4NDQ5NjUyZjU4MGVkNGE5ODBjZmU0Yzg1ZjcifQ"
+        },
+        {
+          "resource": "repo://kilder/historie/riget.md#L38-L44",
+          "version": "repo-lines-v1:sha256:654c0dfc141ff98703725d72500cebbd0f57067a95417e42b6bbda198ce4d5b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGRhOTA3N2E0OGMyMDNlYWFmYWViN2FjNjI1MjYzOWEwZjRlMmYxOGQyMGVlN2YxNDUwMDAxYzllODE1NGU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmNlN2Y3ZGE3MGJlNGZhOGE1YmE4MTJlMDdjNzc1YjVmMmQ1MzAwMWMwMjc2ZTNmZThiMzk5YjVhNTM0MjI3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjU3YmMzMDUzMGY4YTU1N2RlMTBlNTVmNjA5MTQ3NGU5MjZkZmU4OWRkN2NhN2NkNzE0YmFmZmE5MTk5NDBkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM4ZDkxMGQ0YmQwNzYwZWMwNmYwYmE5YzIyYjVmZDM0M2ViOTc0MWYzZTBkNGE2MjhhODY1YjNlMzkwNTllYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6c1020f5b96e4ee7a0caba90159c9b23",
+      "statement": "De tolv frivillige kildeopgaver findes som Markdown med spørgsmål, forklaringer og kildenoter.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/laering.md#L13-L191",
+          "version": "repo-lines-v1:sha256:2c35c17a084b0f55e00b9d8d59ff15bc4debf8deb602257ab5eeb663c289c3a2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTc5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJmNzQ3Y2QxZTYyNTAyNjVmOGQxYTU0OTFkYmY1YTYyYjcxYjk3NWE1NDkwMTY5ZmFhODJlMzA4NWZhNjFmNTc2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxMmY4NzNkYzBjNzc1OWUzYjE0ZjU3MTczNGFiY2FjY2FmZjVmODRhNWZmZjhjODg3Zjk3ZDE3YTI3YWNlOTJmIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzNTdkMWU3M2EwYWYxZjNmYTM3OTJiMGNjOWVjN2IxZDQ1NGI0NzE2ZmYyMGM5OTA1Yjg1ODg1NjE1NzhhNTg2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        },
+        {
+          "resource": "repo://kilder/historie/laering.md#L9-L11",
+          "version": "repo-lines-v1:sha256:a06b6119d64acd73bce4476d25c06514cae17a28448fbc3cf98ade49117f9a22:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTY3OTg1NGM4ZGQ0MTE4YTM0MGJiYzE0NTZkZjE3OWYwYTQ4ODZhOTZjYTZiMDIzYjgyNTczNTk1NTU5OTI3NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDg4NmZkOGFkMjVhYmYwMmI5NzRmZWFhYjFjN2YwMDNjYzUwNGQ0YWFhMGZmNTMyOWM4OTcwMjI5YWYxZDI5OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGM3NDM4NjIxODVhYzEwYTJlNmNkOThhYzZjMGY5ODcyOGRlNGM4ZGQ2MWFiODJiNzRhM2ZiY2Y2ZWZkY2ZiNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQzMmNlZTlhNzViZGY2M2M4ZmE0NDU4OGM0YzAzMmU0NmYwYjUyNTNjYzJiNWVmZmJhMGIxOGEwMmRhOGZkNiJ9"
+        },
+        {
+          "resource": "repo://kontrol/historie.md#L28-L45",
+          "version": "repo-lines-v1:sha256:8a6cac2b928ee8ca9ef11dfbb21cb0a269a738e15353bc2709bf66b293794ffb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzMDM4MzhjMjE3NzBhNTRmMmJhYzgwODNiYzVlMjMwMTY0YjA3NDYyZDQ1YzUxM2ZlYzViYTVlMzRkZmIzMTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwNTZkZTI1ODQ5ZDliOTA5YjgzMzBmYmNlZmU1ODI4YzhhYjY0OGVmNWRlNjAzOWEyMWU4Nzk1YTNjMDY4OTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhMTFjNjFlZGI4NjgxMTE5ZDY1NWI1NTFhNDc3OThkNzZlNWQ4ZTQzYjkzZmVkOGJmMmZiODk4NzQwYjk4ODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3MDI1NDQyZjQ1ZjNlOTM0MjY0MmVhOGQ0OWJmOWRiYWVmZmNhZjYzMmMwNGMxNDQzNTk3NTIzNzI5OWM1YzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_38e7ff4e333d47a68105c9c46258949d",
+      "statement": "Formidlingsforslaget viser den alternative opstilling før Grevens Fejde og adskiller kampresultat og historisk udfald.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/historie.md#L5-L26",
+          "version": "repo-lines-v1:sha256:3068c459dc824bdc2e5bf31ca5d3cf979a8b2e04ab57b0250f56edd7670e4856:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4YTQ1ZTJlZjcyZTUwNTEwMDEzY2IyZmNmMjU4MmEwMzYyNDI5YzI1MzA1ZDQzYTQwYjU3YmMyNWVlZTI3YzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5ODNkMmY0ZWVmODUxODQ5NTQ2NDkzMjM3NTkyMDkzMzk3NjE4ZDQzMWVhY2QwMDkyMDM4NmQyY2MxNmY2MGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ3MjE4ZTBkNjVmNDBjM2ViY2I5MTQyMjhiYmQ1YTNhMDk0YTQ2Mzg1YjNiN2VmMWZhYzRlYzIwMGNhMWE5YWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiNGUwMzY2MzY1YmRhODljYWVlNTE5YzQ5MjAxMGYxN2E4NjI1NWUzYzk2NjYyZWZlMzgzYjU2M2U5YmM0MzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c62d82f28fed4d34bdc0ee4f9f78d6d1",
+      "statement": "Opslag må efter forslaget hverken ændre spillets tilstand eller afsløre skjulte ordrer.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/historie.md#L21-L26",
+          "version": "repo-lines-v1:sha256:2a1c5ad833044bda34a12dc811c18656b0bfdf9b1c97e919638a7c7d03c1f813:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGI0NDFhZGNlZDk2MTJlMjQ3NTllZTM3NWQ2ZDM1OTI5ODkzOTEyMTU4YzZjZGQ1MjQyZTNiZjhjZDM2ZTA3MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk4M2QyZjRlZWY4NTE4NDk1NDY0OTMyMzc1OTIwOTMzOTc2MThkNDMxZWFjZDAwOTIwMzg2ZDJjYzE2ZjYwYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWM0NzkxYjcwMDUwOGZiNTU2NmJiMmZkZGU4NzRiOWJiOGMzYWMzMTFmYzRmOGRiZmVkMWU2ZjYyZTAzNTk0MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2I0ZTAzNjYzNjViZGE4OWNhZWU1MTljNDkyMDEwZjE3YTg2MjU1ZTNjOTY2NjJlZmUzODNiNTYzZTliYzQzNyJ9"
+        },
+        {
+          "resource": "repo://kontrol/historie.md#L53-L55",
+          "version": "repo-lines-v1:sha256:c14e4614548d96bbb531eb86d445ce55984753c342a95b5f0fab5b391d349be6:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmVkNmY2YjVhNzkxMTVlNTQ2YTZkYzAwZjhlNWQ2MDI4NjQwMWY3NDYzZjUyY2I3MjE4OGIyODJjM2UyOGI2OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjc3ZDczMGVjZjQ5MTk1ODJjMjljOGE3NWE1MzQ4MmE1NzZmYWRmYzY1MTEzMDY1ZWNmZWY3MTM4ZGJmYTg3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjI1ZjUyYzM3NzdmNTJkMmIzMjkyNTU0ZDhhYTE4M2QxMTllNGJiYmMzY2U1ZmIxYTZiMGY5NzA1YzJkM2JiYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_559c9c352bcc4b9aa39fc56f88df3393",
+      "statement": "Dokumenttesten vedrører sammenhæng og kildehenvisninger. Den foreslåede læringsprøve går fra Helsingør til København.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/historie.md#L47-L55",
+          "version": "repo-lines-v1:sha256:b75b845d83fe340ce6a233c2d0752289d278f23dc99f8ace7810fe45bd00a616:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmI1MTNmZDYwMWExMTQ5YjZlN2MyOTc4ZmIzOTY4NWFhYjgzNWFkZDczMjkyZGZiNzhmY2MxMzlkNTNkNWFiZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjc3ZDczMGVjZjQ5MTk1ODJjMjljOGE3NWE1MzQ4MmE1NzZmYWRmYzY1MTEzMDY1ZWNmZWY3MTM4ZGJmYTg3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDFlMWU5M2ZmY2RiMjI4MDc3NjgyZjJlZDRlYzEyZTc3YWU5YzJkNTA4OTg0MzhlZWVmMGFkYzU2ZDU0YWJiYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://tests/test_historie.py#L23-L84",
+          "version": "repo-lines-v1:sha256:500dacf2e59891457328bdfd1dfc78b87cd8decf82b7bc7fe85da56d43af7364:eyJzZWxlY3RlZExpbmVDb3VudCI6NjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxMmFhZDY3M2JjYWFhMjgwYTFkNjFhODQzOTNhM2Y2MTVkNjJjMGMwZTBmNzY3NDJiZjRlMzQ4YTdmYzY4Y2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmZTM4NWQxOTZmYzlhMTMwNjhiODcwMDU1Y2QyN2U4NmFlNjYwN2E2OGZjY2IyODljMTFjODJhMWE1ZjA0ZjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4NGU4MzA1ZWI5YzY4Nzk5MjA5MGU2MGI1MTcwOTY5NTIyZDZjMDdiOGM3NjZmMWY0ZmI1MjMyYjc4Nzc4ZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d3290353723b4f7a8f5da200d716138c",
+      "statement": "De tolv kildeøvelser er frit tilgængelige i Danernes Krønike. Kun de 24 emneopslag kan registreres som opdagelser i en kamp.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L64-L78",
+          "version": "repo-lines-v1:sha256:570c479352529f60b0821138658233dd2ed14b6337d299ece47c69422961a1c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0MTAyYjhkZGFhNDZiYjNjZTczNzBlYjI1MDkwMWU0ZjdhZmFiMWVmYzZlZmI1N2EzYTdjZGQzZTBmNzQwZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiMzBmZmQ4NDA5ODRmMjJjNWQ3ZmRlZGM3ZjRhMzg5MzMyNGU3MDQwYzEwNzczZTlkMGNmZGYyMTI5NDIyMTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImExNGI1YTYwODBiOTRmZjVhZWIxMTk4NmY5ODNlMjcxN2QzZjA4NDM5MTU2NzYzMWVlMzA1M2ZhNDAwNzU5ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFmMmI3NmZmNzBkNmRjNDdlMjRlNDVkMmU4MzZhM2ViNzQzYzk0NjYxZGJiNDBmNjAyNjJmODAxMTEwYTA1ZTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_79158205b37f425aa33abf30e7730357",
+      "statement": "Læsning standser ikke kampen og må hverken ændre dens forløb eller afsløre skjulte hændelser.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L5-L13",
+          "version": "repo-lines-v1:sha256:01c66cf915d5bd1d966e7e163855835d4ccbea2a3df1cfb8d7dc86b36808a8d7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQyYWE1NTMyMmU4NzY1MmJmNzBhMDQ3NjMwOTYxNzYxZTU4Nzk1ZDNkZjgwODkwMDNhOTAxZDZhZDNiZmI3ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzgzMzgzMzNjMDRjM2E2ZjgyM2ExNzFmZTVmYTU5ZjBiOGY2YWFlZjEzNzNlNWFhYjA5Y2Y1NTRkMzhmMmEzYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjQyMTU1NDZkMDQ2ZTIxOThmYTdmMjEzMGQzNTY5NzU5YzZmMGU2ZTI4Y2RlMzdkYzAzNGQwMmU5MGZkZjI1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzNmNDVkYWI2YjE2YmViMjkxMjY5YWRmOTRkMDFiZDllMDQzYmU3ODY4YjYyYjBlZDIxYzExNWY2NzdlNGFiYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T18:10:52.124Z"
+  }
+}

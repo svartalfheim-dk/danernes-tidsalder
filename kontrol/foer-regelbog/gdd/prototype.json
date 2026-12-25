@@ -1,0 +1,1011 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "component.world": {
+      "kind": "component",
+      "label": "Danmarkskort og kontrol",
+      "description": "Beskriv ruter, farvande, skibe, ejerskab og det udsnit af verden, som spilleren kan se.",
+      "maturity": "sketch",
+      "interfaces": ["action.visibility","action.capture"],
+      "boundary": {
+        "responsibility": "Beskriv ruter, farvande, skibe, ejerskab og det udsnit af verden, som spilleren kan se.",
+        "rationale": "En by har samme placering og ejer, uanset hvor mange spillere der ser på den.",
+        "excludes": ["Priser, indtægter, sejr og grafikmotor."]
+      },
+      "source_refs": [
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🗺️ Et rigtigt Danmarkskort"}},
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Danmarkskort"}}
+      ]
+    },
+    "component.economy": {
+      "kind": "component",
+      "label": "Arbejde og økonomi",
+      "description": "Beregn lager, produktionsordrer, bemanding og indtægter.",
+      "maturity": "sketch",
+      "interfaces": ["action.gather"],
+      "boundary": {
+        "responsibility": "Beregn lager, produktionsordrer, bemanding og indtægter.",
+        "rationale": "Samme beholdning bruges til både nye investeringer og militær styrke.",
+        "excludes": ["Rutevalg, krigståge og afgørelse af ejerskab."]
+      },
+      "source_refs": [
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🌾 Ressourcer"}},
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Indsamling"}}
+      ]
+    },
+    "entity.terrain": {
+      "kind": "entity",
+      "label": "Strækning på kortet",
+      "description": "Kystlinjer, øer og navngivne farvande danner grundlag for adgangen til lands og til vands.",
+      "maturity": "sketch",
+      "fields": {"id":{"type":"string","min_length":1},"surface":{"type":"enum","values":["land","vand"]},"freezable":{"type":"boolean"}},
+      "source_refs": [
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🗺️ Et rigtigt Danmarkskort"}}
+      ]
+    },
+    "entity.city": {
+      "kind": "entity",
+      "label": "By",
+      "description": "Den aktuelle kontrol over en by kan påvirke både told og sejr.",
+      "maturity": "sketch",
+      "fields": {"id":{"type":"string","min_length":1},"owner":{"type":"string","min_length":1,"nullable":true}},
+      "source_refs": [
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🗺️ Et rigtigt Danmarkskort"}}
+      ]
+    },
+    "entity.profile": {
+      "kind": "entity",
+      "label": "Herskerprofil",
+      "description": "Oplæggets ti profiler forbinder navn, startområde og særkende. Der er endnu ingen fast gruppe på fire.",
+      "maturity": "sketch",
+      "fields": {"id":{"type":"string","min_length":1},"start":{"type":"string","min_length":1},"ability":{"type":"string","min_length":1}},
+      "source_refs": [
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 👑 Spilbare historiske personer"}}
+      ]
+    },
+    "entity.stock": {
+      "kind": "entity",
+      "label": "Ressourcebeholdning",
+      "description": "Oplæggets seks ressourcearter kan bruges til blandt andet byggeri, forsyning, handel og moral.",
+      "maturity": "sketch",
+      "fields": {"resource":{"type":"enum","values":["træ","fødevarer","sten","sølv","sild","øl"]},"amount":{"type":"integer","minimum":0}},
+      "source_refs": [{"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🌾 Ressourcer"}}]
+    },
+    "community.prototype": {
+      "kind": "community",
+      "label": "Første spilbare version",
+      "description": "Ni forslag til prototypen og en mulig første ordre på kortet.",
+      "source_refs": [
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}},
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Kampens forløb"}}
+      ]
+    },
+    "action.map": {
+      "kind": "action",
+      "label": "Ruter på Danmarkskortet",
+      "description": "Afprøv, om en landstyrke kan følge den valgte rute uden skib i tøvejr.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Danmarkskort"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🗺️ Et rigtigt Danmarkskort"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}}
+      ],
+      "contract": {
+        "input": {"route":{"type":"array","items":{"type":"string","min_length":1}}},
+        "context": {"land_links":{"type":"array","items":{"type":"string","min_length":1}}},
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Ruten har mindst én strækning. Kortet angiver, hvilke strækninger der er sammenhængende land. Vandet er åbent."],
+        "postconditions": ["Ruten kan følges til fods præcis når alle strækninger i ruten er landforbindelser."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"En rute har land i begge ender og Storebælt i midten. Vandet er åbent.","scenarios":["scenario.map.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Gennemgå alle strækninger i rækkefølge. Afvis ruten, hvis blot én strækning mangler blandt landforbindelserne."
+    },
+    "rule.map": {
+      "kind": "rule",
+      "description": "Ruten kan følges til fods præcis når alle strækninger i ruten er landforbindelser.",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Danmarkskort"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ruten kan følges til fods præcis når alle strækninger i ruten er landforbindelser.",
+        "blocking": true,
+        "verification": ["test_map"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_map": {
+            "kind": "test",
+            "claims": {"action.map":[0]},
+            "assumptions": ["Ruten har mindst én strækning. Kortet angiver, hvilke strækninger der er sammenhængende land. Vandet er åbent."],
+            "outside": ["Kysternes nøjagtighed, valg af byer, rutesøgning, skibstransport og vinteris."]
+          }
+        }
+      }
+    },
+    "scenario.map.normal": {
+      "kind": "scenario",
+      "description": "To forbundne landområder ligger på Fyn. En hær følger landvejen. Hele ruten er farbar.",
+      "scenario": {"category":"normal","given":"To forbundne landområder ligger på Fyn.","when":"En hær følger landvejen.","then":"Hele ruten er farbar."}
+    },
+    "scenario.map.control": {
+      "kind": "scenario",
+      "description": "En rute har land i begge ender og Storebælt i midten. Vandet er åbent. Afstanden på kortet forkortes. Ruten afvises stadig for en hær til fods.",
+      "scenario": {
+        "category": "negative",
+        "given": "En rute har land i begge ender og Storebælt i midten. Vandet er åbent.",
+        "when": "Afstanden på kortet forkortes.",
+        "then": "Ruten afvises stadig for en hær til fods."
+      }
+    },
+    "action.choose-ruler": {
+      "kind": "action",
+      "label": "Valg af hersker",
+      "description": "Slå en hersker op i det aktuelle udvalgs fire profiler, og behold det tilhørende startområde og særkende samlet.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Herskere"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 👑 Spilbare historiske personer"}},
+        {"source":"source.trees","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Teknologitræerne i tal / To særvalg pr. civilisation"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}}
+      ],
+      "contract": {
+        "input": {"ruler":{"type":"string","min_length":1}},
+        "context": {
+          "profiles": {"type":"array","items":{"type":"object","properties":{"id":{"type":"string","min_length":1},"start":{"type":"string","min_length":1},"ability":{"type":"string","min_length":1}},"required":["id","start","ability"]}}
+        },
+        "output": {"type":"object","properties":{"id":{"type":"string","min_length":1},"start":{"type":"string","min_length":1},"ability":{"type":"string","min_length":1}},"required":["id","start","ability"],"nullable":true},
+        "errors": {},
+        "preconditions": ["Prøven bruger fire forskellige profiler fra oplægget. De fire navne kan varieres mellem prøver."],
+        "postconditions": ["Kun et id i det aktuelle udvalg kan vælges.","Startområde og særkende følger den valgte profil uanset rækkefølgen på listen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Leonora Christina findes i oplægget, men er udeladt af netop denne prøveopstilling.","scenarios":["scenario.choose-ruler.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Find profilen ved dens id. Returnér hele profilen ved fund og intet valg, hvis id'et mangler."
+    },
+    "rule.choose-ruler": {
+      "kind": "rule",
+      "description": "Kun et id i det aktuelle udvalg kan vælges.",
+      "source_refs": [{"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Herskere"}}],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun et id i det aktuelle udvalg kan vælges. Startområde og særkende følger den valgte profil uanset rækkefølgen på listen.",
+        "blocking": true,
+        "verification": ["test_choose_ruler"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_choose_ruler": {
+            "kind": "test",
+            "claims": {"action.choose-ruler":[0,1]},
+            "assumptions": ["Prøven bruger fire forskellige profiler fra oplægget. De fire navne kan varieres mellem prøver."],
+            "outside": ["Det endelige udvalg, bonussernes størrelse og historisk dokumentation."]
+          }
+        }
+      }
+    },
+    "scenario.choose-ruler.normal": {
+      "kind": "scenario",
+      "description": "En prøveopstilling indeholder Harald Blåtand. Listen er omordnet. Vælg Harald. Jelling og billigere fæstninger og forsvar følger stadig Harald.",
+      "scenario": {
+        "category": "normal",
+        "given": "En prøveopstilling indeholder Harald Blåtand. Listen er omordnet.",
+        "when": "Vælg Harald.",
+        "then": "Jelling og billigere fæstninger og forsvar følger stadig Harald."
+      }
+    },
+    "scenario.choose-ruler.control": {
+      "kind": "scenario",
+      "description": "Leonora Christina findes i oplægget, men er udeladt af netop denne prøveopstilling. Forsøg at vælge hende. Der vælges ingen hersker.",
+      "scenario": {
+        "category": "negative",
+        "given": "Leonora Christina findes i oplægget, men er udeladt af netop denne prøveopstilling.",
+        "when": "Forsøg at vælge hende.",
+        "then": "Der vælges ingen hersker."
+      }
+    },
+    "rule.first-action": {
+      "kind": "rule",
+      "description": "Ordren accepteres præcis når landsbyboeren er ens egen, kilden er tilgængelig og der er træ tilbage.",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Første ordre"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ordren accepteres præcis når landsbyboeren er ens egen, kilden er tilgængelig og der er træ tilbage. En accepteret ordre viser opgaven som træindsamling. Et afslag giver ingen ny opgave. Lageret ændres ikke ved bestilling.",
+        "blocking": true,
+        "verification": ["test_first_action"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_first_action": {
+            "kind": "test",
+            "claims": {"action.first-action":[0,1]},
+            "assumptions": ["Både landsbyboer og skov er fundet. Spillet har allerede afgjort ejerskab og adgang."],
+            "outside": ["Valg af første handling, markeringens udseende, gangtid og høstmængde."]
+          }
+        }
+      }
+    },
+    "scenario.first-action.normal": {
+      "kind": "scenario",
+      "description": "En ledig landsbyboer tilhører spilleren. En skov er inden for rækkevidde og lageret er 3. Vælg landsbyboeren og udpeg skoven. Opgaven vises som træindsamling. Lageret er stadig 3.",
+      "scenario": {
+        "category": "normal",
+        "given": "En ledig landsbyboer tilhører spilleren. En skov er inden for rækkevidde og lageret er 3.",
+        "when": "Vælg landsbyboeren og udpeg skoven.",
+        "then": "Opgaven vises som træindsamling. Lageret er stadig 3."
+      }
+    },
+    "scenario.first-action.control": {
+      "kind": "scenario",
+      "description": "Samme skov og lager, men landsbyboeren tilhører en modstander. Forsøg at give ordren. Ordren afvises og lageret er stadig 3.",
+      "scenario": {
+        "category": "negative",
+        "given": "Samme skov og lager, men landsbyboeren tilhører en modstander.",
+        "when": "Forsøg at give ordren.",
+        "then": "Ordren afvises og lageret er stadig 3."
+      }
+    },
+    "action.gather": {
+      "kind": "action",
+      "label": "Automatisk indsamling",
+      "description": "Beregn overførslen fra en ressourcekilde til det tilhørende lager i ét arbejdstrin.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Indsamling"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}},
+        {"source":"source.code","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Fire åbne kodeprojekter / Fra skoven til lageret"}}
+      ],
+      "contract": {
+        "input": {"active":{"type":"boolean"},"capacity":{"type":"integer","minimum":0}},
+        "context": {"remaining":{"type":"integer","minimum":0},"stock":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"stock":{"type":"integer","minimum":0},"remaining":{"type":"integer","minimum":0},"moved":{"type":"integer","minimum":0}},"required":["stock","remaining","moved"]},
+        "errors": {},
+        "preconditions": ["Der er én ressourceart og én landsbyboer i prøven. Aktiv betyder, at arbejdet kan udføres i dette trin. Ingen anden tilgang eller afgang forekommer."],
+        "postconditions": ["Overførslen er nul uden aktivt arbejde og ellers min(kapacitet, rest).","Kilden falder og lageret stiger med samme beløb. Ingen beholdning bliver negativ."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Kilden har 1 træ, lageret 5 og kapaciteten er 2.","scenarios":["scenario.gather.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Overfør nul ved inaktivitet. Overfør ellers det mindste af trinets kapacitet og kildens rest. Træk beløbet fra kilden og læg præcis samme beløb på lageret. Gentag på den nye tilstand uden en ny ordre."
+    },
+    "rule.gather": {
+      "kind": "rule",
+      "description": "Overførslen er nul uden aktivt arbejde og ellers min(kapacitet, rest).",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Indsamling"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Overførslen er nul uden aktivt arbejde og ellers min(kapacitet, rest). Kilden falder og lageret stiger med samme beløb. Ingen beholdning bliver negativ.",
+        "blocking": true,
+        "verification": ["test_gather"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_gather": {
+            "kind": "test",
+            "claims": {"action.gather":[0,1]},
+            "assumptions": ["Der er én ressourceart og én landsbyboer i prøven. Aktiv betyder, at arbejdet kan udføres i dette trin. Ingen anden tilgang eller afgang forekommer."],
+            "outside": ["Transporttid, flere arbejdere ved samme kilde, lagersystem og det første udvalg af ressourcer."]
+          }
+        }
+      }
+    },
+    "scenario.gather.normal": {
+      "kind": "scenario",
+      "description": "Kilden har 5 træ og lageret 1. Kapaciteten er 2 pr. trin. Lad samme opgave køre i to trin. Lageret går fra 1 til 3 til 5 og kilden fra 5 til 3 til 1.",
+      "scenario": {
+        "category": "normal",
+        "given": "Kilden har 5 træ og lageret 1. Kapaciteten er 2 pr. trin.",
+        "when": "Lad samme opgave køre i to trin.",
+        "then": "Lageret går fra 1 til 3 til 5 og kilden fra 5 til 3 til 1."
+      }
+    },
+    "scenario.gather.control": {
+      "kind": "scenario",
+      "description": "Kilden har 1 træ, lageret 5 og kapaciteten er 2. Lad opgaven køre i to trin. Først bliver lageret 6 og kilden 0. I næste trin ændres ingen af dem.",
+      "scenario": {
+        "category": "boundary",
+        "given": "Kilden har 1 træ, lageret 5 og kapaciteten er 2.",
+        "when": "Lad opgaven køre i to trin.",
+        "then": "Først bliver lageret 6 og kilden 0. I næste trin ændres ingen af dem."
+      }
+    },
+    "action.production": {
+      "kind": "action",
+      "label": "Byg og uddan",
+      "description": "Kontrollér om der er råd til en bygning eller soldat, før produktionen sættes i gang.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Bygninger og soldater"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / 🌾 Ressourcer"}},
+        {"source":"source.mechanics","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Spilmekanikker i Age of Empires II / Byggeri og forsvar"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}}
+      ],
+      "contract": {
+        "input": {"product":{"type":"enum","values":["bygning","soldat"]},"price":{"type":"array","items":{"type":"integer","minimum":0}}},
+        "context": {"stock":{"type":"array","items":{"type":"integer","minimum":0}},"eligible":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"queued":{"type":"boolean"},"stock":{"type":"array","items":{"type":"integer","minimum":0}}},"required":["queued","stock"]},
+        "errors": {},
+        "preconditions": ["Pris og lager bruger samme rækkefølge af ressourcearter. Øvrige betingelser, som en egnet produktionsbygning, er vurderet på forhånd."],
+        "postconditions": ["Kun en tilladt produktion med fuld dækning opretter én opgave.","Alle prisposter trækkes samtidigt ved accept, og ingen trækkes ved afslag."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"En soldats prøvepris er 2 fødevarer og 1 sølv. Lageret har 2 fødevarer og intet sølv.","scenarios":["scenario.production.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":true,"rationale":"Et afslag skal bevare hele beholdningen.","scenarios":["scenario.production.control"]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Kontrollér betingelserne og alle poster i prisen. Ved accept fratrækkes hele prisen og der oprettes én opgave. Ved afslag returneres lageret uændret og ingen opgave."
+    },
+    "rule.production": {
+      "kind": "rule",
+      "description": "Kun en tilladt produktion med fuld dækning opretter én opgave.",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Bygninger og soldater"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun en tilladt produktion med fuld dækning opretter én opgave. Alle prisposter trækkes samtidigt ved accept, og ingen trækkes ved afslag.",
+        "blocking": true,
+        "verification": ["test_production"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_production": {
+            "kind": "test",
+            "claims": {"action.production":[0,1]},
+            "assumptions": ["Pris og lager bruger samme rækkefølge af ressourcearter. Øvrige betingelser, som en egnet produktionsbygning, er vurderet på forhånd."],
+            "outside": ["Faktiske priser, byggetid, placering, kølængde og fremkomst af den færdige enhed."]
+          }
+        }
+      }
+    },
+    "scenario.production.normal": {
+      "kind": "scenario",
+      "description": "Et byggeprojekt er tilladt og lageret dækker prisen nøjagtigt. Bestil bygningen. Der oprettes én byggeopgave og de anvendte ressourcer går i nul.",
+      "scenario": {
+        "category": "normal",
+        "given": "Et byggeprojekt er tilladt og lageret dækker prisen nøjagtigt.",
+        "when": "Bestil bygningen.",
+        "then": "Der oprettes én byggeopgave og de anvendte ressourcer går i nul."
+      }
+    },
+    "scenario.production.control": {
+      "kind": "scenario",
+      "description": "En soldats prøvepris er 2 fødevarer og 1 sølv. Lageret har 2 fødevarer og intet sølv. Bestil soldaten. Ingen opgave oprettes og begge fødevarer bevares.",
+      "scenario": {
+        "category": "negative",
+        "given": "En soldats prøvepris er 2 fødevarer og 1 sølv. Lageret har 2 fødevarer og intet sølv.",
+        "when": "Bestil soldaten.",
+        "then": "Ingen opgave oprettes og begge fødevarer bevares."
+      }
+    },
+    "action.fleet": {
+      "kind": "action",
+      "label": "Skibe og landgang",
+      "description": "Skeln i en prøve mellem en krigsskibsordre og transport af tropper mellem øer.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Flåde"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}},
+        {"source":"source.mechanics","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Spilmekanikker i Age of Empires II / Belejring og søkrig"}}
+      ],
+      "contract": {
+        "input": {"order":{"type":"enum","values":["angrib","indskib","landsæt"]},"units":{"type":"integer","minimum":0}},
+        "context": {
+          "ship": {"type":"enum","values":["krigsskib","transportskib"]},
+          "capacity": {"type":"integer","minimum":0},
+          "aboard": {"type":"integer","minimum":0},
+          "valid_target": {"type":"boolean"}
+        },
+        "output": {"type":"object","properties":{"accepted":{"type":"boolean"},"aboard":{"type":"integer","minimum":0}},"required":["accepted","aboard"]},
+        "errors": {},
+        "preconditions": ["Et skib har i prøven én rolle. Antal om bord ligger mellem nul og kapaciteten. Målets gyldighed er givet for den konkrete ordre."],
+        "postconditions": ["Angreb kræver krigsskib og gyldigt mål. Indskibning og landgang kræver transportskib og gyldigt mål.","Godkendte flytninger ændrer antallet om bord med præcis gruppens størrelse. Det forbliver mellem nul og kapaciteten. Afslag og angreb bevarer antallet."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Skibet er fyldt. Et krigsskib befinder sig ved samme kyst.","scenarios":["scenario.fleet.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Afvis ugyldige mål. Lad krigsskibet angribe. Tillad kun transportskibet at flytte en positiv gruppe ind eller ud, når den kan være der eller allerede er om bord. Ved afslag bevares antallet."
+    },
+    "rule.fleet": {
+      "kind": "rule",
+      "description": "Angreb kræver krigsskib og gyldigt mål. Indskibning og landgang kræver transportskib og gyldigt mål.",
+      "source_refs": [{"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Flåde"}}],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Angreb kræver krigsskib og gyldigt mål. Indskibning og landgang kræver transportskib og gyldigt mål. Godkendte flytninger ændrer antallet om bord med præcis gruppens størrelse. Det forbliver mellem nul og kapaciteten. Afslag og angreb bevarer antallet.",
+        "blocking": true,
+        "verification": ["test_fleet"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_fleet": {
+            "kind": "test",
+            "claims": {"action.fleet":[0,1]},
+            "assumptions": ["Et skib har i prøven én rolle. Antal om bord ligger mellem nul og kapaciteten. Målets gyldighed er givet for den konkrete ordre."],
+            "outside": ["Kampresultat, dobbelte enhedsidentiteter, sejltid, rutevalg og endelige skibsroller."]
+          }
+        }
+      }
+    },
+    "scenario.fleet.normal": {
+      "kind": "scenario",
+      "description": "Et transportskib med to pladser er tomt. Begge kyster er tilgængelige. Indskib to soldater på Sjælland og landsæt dem på Fyn. Begge ordrer lykkes. Der er først to og dernæst nul om bord.",
+      "scenario": {
+        "category": "normal",
+        "given": "Et transportskib med to pladser er tomt. Begge kyster er tilgængelige.",
+        "when": "Indskib to soldater på Sjælland og landsæt dem på Fyn.",
+        "then": "Begge ordrer lykkes. Der er først to og dernæst nul om bord."
+      }
+    },
+    "scenario.fleet.control": {
+      "kind": "scenario",
+      "description": "Skibet er fyldt. Et krigsskib befinder sig ved samme kyst. Forsøg først at indskibe en ekstra soldat på transportskibet og dernæst på krigsskibet. Begge forsøg afvises uden ændret last.",
+      "scenario": {
+        "category": "negative",
+        "given": "Skibet er fyldt. Et krigsskib befinder sig ved samme kyst.",
+        "when": "Forsøg først at indskibe en ekstra soldat på transportskibet og dernæst på krigsskibet.",
+        "then": "Begge forsøg afvises uden ændret last."
+      }
+    },
+    "action.ai-order": {
+      "kind": "action",
+      "label": "Computerens ordre",
+      "description": "Kontrollér, at en computerstyret modstander kun vælger en lovlig ordre ud fra sin egen viden.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Modstandere"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}},
+        {"source":"source.code","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Fire åbne kodeprojekter / Byer og skjulte oplysninger"}}
+      ],
+      "contract": {
+        "input": {"candidate":{"type":"string","min_length":1}},
+        "context": {
+          "legal": {"type":"array","items":{"type":"string","min_length":1}},
+          "known_targets": {"type":"array","items":{"type":"string","min_length":1}},
+          "target": {"type":"string","min_length":1}
+        },
+        "output": {"type":"boolean"},
+        "errors": {},
+        "preconditions": ["Prøven gælder en ordre rettet mod en bestemt enhed. De lovlige ordrer og kendte mål er beregnet for samme side og spiltrin."],
+        "postconditions": ["En målrettet ordre tillades præcis når den er lovlig og målet er kendt af den computerstyrede spiller."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Ordren eller udsynet er knyttet til en bestemt spiller.","scenarios":["scenario.ai-order.control"]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"En skjult enhed findes kun i den samlede spiltilstand.","scenarios":["scenario.ai-order.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Kontrollér både, at ordren er lovlig, og at den pågældende spiller kan se målet. Tillad kun ordren, hvis begge kontroller lykkes."
+    },
+    "rule.ai-order": {
+      "kind": "rule",
+      "description": "En målrettet ordre tillades præcis når den er lovlig og målet er kendt af den computerstyrede spiller.",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Modstandere"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En målrettet ordre tillades præcis når den er lovlig og målet er kendt af den computerstyrede spiller.",
+        "blocking": true,
+        "verification": ["test_ai_order"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_ai_order": {
+            "kind": "test",
+            "claims": {"action.ai-order":[0]},
+            "assumptions": ["Prøven gælder en ordre rettet mod en bestemt enhed. De lovlige ordrer og kendte mål er beregnet for samme side og spiltrin."],
+            "outside": ["Sværhedsgrad, taktik, patruljering og ordrer til positioner uden et synligt mål."]
+          }
+        }
+      }
+    },
+    "scenario.ai-order.normal": {
+      "kind": "scenario",
+      "description": "En computerstyret hær ser en fjendtlig enhed og har en lovlig angrebsordre. Vurder angrebsordren. Ordren kan vælges.",
+      "scenario": {
+        "category": "normal",
+        "given": "En computerstyret hær ser en fjendtlig enhed og har en lovlig angrebsordre.",
+        "when": "Vurder angrebsordren.",
+        "then": "Ordren kan vælges."
+      }
+    },
+    "scenario.ai-order.control": {
+      "kind": "scenario",
+      "description": "En skjult enhed findes kun i den samlede spiltilstand. Lad computeren foreslå en ellers lovlig ordre mod enheden. Ordren afvises.",
+      "scenario": {
+        "category": "negative",
+        "given": "En skjult enhed findes kun i den samlede spiltilstand.",
+        "when": "Lad computeren foreslå en ellers lovlig ordre mod enheden.",
+        "then": "Ordren afvises."
+      }
+    },
+    "action.visibility": {
+      "kind": "action",
+      "label": "Krigståge",
+      "description": "Find de fjendtlige enheder, som en bestemt spiller må se i dette trin.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Krigståge"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}}
+      ],
+      "contract": {
+        "input": {"enemies":{"type":"array","items":{"type":"string","min_length":1}}},
+        "context": {"visible_now":{"type":"array","items":{"type":"string","min_length":1}}},
+        "output": {"type":"array","items":{"type":"string","min_length":1}},
+        "errors": {},
+        "preconditions": ["Enhederne har entydige id'er. Synsfeltet er opgjort for én spiller i det aktuelle trin."],
+        "postconditions": ["Resultatet indeholder netop de fjendtlige id'er, der er synlige for spilleren nu."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Ordren eller udsynet er knyttet til en bestemt spiller.","scenarios":["scenario.visibility.control"]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"A var synlig i sidste trin og er nu skjult for spilleren. En anden spiller ser stadig A.","scenarios":["scenario.visibility.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Filtrér fjendens enheder efter den aktuelle synlige mængde. Beregn resultatet på ny, når synsfeltet skifter."
+    },
+    "rule.visibility": {
+      "kind": "rule",
+      "description": "Resultatet indeholder netop de fjendtlige id'er, der er synlige for spilleren nu.",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Krigståge"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Resultatet indeholder netop de fjendtlige id'er, der er synlige for spilleren nu.",
+        "blocking": true,
+        "verification": ["test_visibility"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_visibility": {
+            "kind": "test",
+            "claims": {"action.visibility":[0]},
+            "assumptions": ["Enhederne har entydige id'er. Synsfeltet er opgjort for én spiller i det aktuelle trin."],
+            "outside": ["Hukommelse om udforsket terræn, allieredes udsyn og synsafstande."]
+          }
+        }
+      }
+    },
+    "scenario.visibility.normal": {
+      "kind": "scenario",
+      "description": "En spejder kan se A, mens B er skjult. Vis fjendens enheder. Kun A vises.",
+      "scenario": {"category":"normal","given":"En spejder kan se A, mens B er skjult.","when":"Vis fjendens enheder.","then":"Kun A vises."}
+    },
+    "scenario.visibility.control": {
+      "kind": "scenario",
+      "description": "A var synlig i sidste trin og er nu skjult for spilleren. En anden spiller ser stadig A. Vis første spillers kort igen. A optræder ikke i den aktuelle liste.",
+      "scenario": {
+        "category": "negative",
+        "given": "A var synlig i sidste trin og er nu skjult for spilleren. En anden spiller ser stadig A.",
+        "when": "Vis første spillers kort igen.",
+        "then": "A optræder ikke i den aktuelle liste."
+      }
+    },
+    "action.camera": {
+      "kind": "action",
+      "label": "Zoom og panorering",
+      "description": "Afgræns kameraets bevægelse til visningen af den isometriske verden.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Kamera"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}}
+      ],
+      "contract": {
+        "input": {
+          "dx": {"type":"number"},
+          "dy": {"type":"number"},
+          "zoom_factor": {"type":"number","minimum":0,"description":"Faktoren skal være strengt positiv."}
+        },
+        "context": {
+          "x": {"type":"number"},
+          "y": {"type":"number"},
+          "zoom": {"type":"number","minimum":0,"description":"Faktoren skal være strengt positiv."},
+          "world_id": {"type":"string","min_length":1}
+        },
+        "output": {"type":"object","properties":{"x":{"type":"number"},"y":{"type":"number"},"zoom":{"type":"number","description":"Positiv faktor over nul."},"world_id":{"type":"string","min_length":1}},"required":["x","y","zoom","world_id"]},
+        "errors": {},
+        "preconditions": ["Der bruges verdenskoordinater i et område uden begrænsning af kamerabevægelsen. Spillet står stille under prøven. Zoom og zoomfaktor er positive."],
+        "postconditions": ["Kameraets nye centrum er (x + dx, y + dy), og zoom er den tidligere zoom gange den positive faktor.","Kortets og enhedernes verdenstilstand bevares."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"En by er valgt og spillet står stille.","scenarios":["scenario.camera.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Læg forskydningen til kameraets centrum og gang zoom med faktoren. Behold samme reference til spiltilstanden."
+    },
+    "rule.camera": {
+      "kind": "rule",
+      "description": "Kameraets nye centrum er (x + dx, y + dy), og zoom er den tidligere zoom gange den positive faktor.",
+      "source_refs": [{"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Kamera"}}],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kameraets nye centrum er (x + dx, y + dy), og zoom er den tidligere zoom gange den positive faktor. Kortets og enhedernes verdenstilstand bevares.",
+        "blocking": true,
+        "verification": ["test_camera"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_camera": {
+            "kind": "test",
+            "claims": {"action.camera":[0,1]},
+            "assumptions": ["Der bruges verdenskoordinater i et område uden begrænsning af kamerabevægelsen. Spillet står stille under prøven. Zoom og zoomfaktor er positive."],
+            "outside": ["Zoomgrænser, perspektiv, billedhastighed, inputenhed og grafikmotor."]
+          }
+        }
+      }
+    },
+    "scenario.camera.normal": {
+      "kind": "scenario",
+      "description": "Kameraets centrum er (1, 2) med zoom 1. Flyt centrum med (3, 0) og fordobl zoom. Centrum bliver (4, 2), zoom 2 og byen bliver på sin plads.",
+      "scenario": {
+        "category": "normal",
+        "given": "Kameraets centrum er (1, 2) med zoom 1.",
+        "when": "Flyt centrum med (3, 0) og fordobl zoom.",
+        "then": "Centrum bliver (4, 2), zoom 2 og byen bliver på sin plads."
+      }
+    },
+    "scenario.camera.control": {
+      "kind": "scenario",
+      "description": "En by er valgt og spillet står stille. Zoom ind og ud, og panorér frem og tilbage med modsatte forskydninger. Kameraet vender tilbage. Byens verdensposition er uændret.",
+      "scenario": {
+        "category": "boundary",
+        "given": "En by er valgt og spillet står stille.",
+        "when": "Zoom ind og ud, og panorér frem og tilbage med modsatte forskydninger.",
+        "then": "Kameraet vender tilbage. Byens verdensposition er uændret."
+      }
+    },
+    "action.capture": {
+      "kind": "action",
+      "label": "Erobring af byer",
+      "description": "Beregn, hvem der kontrollerer en by efter et erobringsforsøg.",
+      "maturity": "sketch",
+      "source_refs": [
+        {"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Erobring"}},
+        {"source":"source.vision","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Visionsoplæg / Første spilbare version kunne indeholde:"}}
+      ],
+      "contract": {
+        "input": {"challenger":{"type":"string","min_length":1},"fulfilled":{"type":"boolean"}},
+        "context": {"city":{"type":"string","min_length":1},"owner":{"type":"string","min_length":1,"nullable":true}},
+        "output": {"type":"string","min_length":1,"nullable":true},
+        "errors": {},
+        "preconditions": ["Der behandles én by og én udfordrer. Scenariet har allerede vurderet erobringskravet."],
+        "postconditions": ["Kun et opfyldt erobringskrav kan overføre kontrollen. Den valgte by har højst én ejer efter afgørelsen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens adgang er givet inden denne delberegning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"Samme input evalueres uden at ændre det.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"B nærmer sig en by, men erobringskravet er ikke opfyldt.","scenarios":["scenario.capture.control"]},
+          "concurrency": {"relevant":false,"rationale":"Der evalueres én afgrænset situation i én spiltilstand.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Resultatet returneres samlet uden lagring.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "behavior": "Returnér udfordreren som ny ejer ved opfyldt krav. I alle andre tilfælde beholdes den tidligere ejer, også når byen er neutral."
+    },
+    "rule.capture": {
+      "kind": "rule",
+      "description": "Kun et opfyldt erobringskrav kan overføre kontrollen. Den valgte by har højst én ejer efter afgørelsen.",
+      "source_refs": [{"source":"source.prototype","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Første spilbare version / Erobring"}}],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun et opfyldt erobringskrav kan overføre kontrollen. Den valgte by har højst én ejer efter afgørelsen.",
+        "blocking": true,
+        "verification": ["test_capture"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_capture": {
+            "kind": "test",
+            "claims": {"action.capture":[0]},
+            "assumptions": ["Der behandles én by og én udfordrer. Scenariet har allerede vurderet erobringskravet."],
+            "outside": ["Erobringstid, kampformel, samtidige angribere og betingelser for sejr."]
+          }
+        }
+      }
+    },
+    "scenario.capture.normal": {
+      "kind": "scenario",
+      "description": "Helsingør tilhører A. B opfylder scenariets krav. Afgør ejerskabet. B står som eneste ejer af Helsingør.",
+      "scenario": {
+        "category": "normal",
+        "given": "Helsingør tilhører A. B opfylder scenariets krav.",
+        "when": "Afgør ejerskabet.",
+        "then": "B står som eneste ejer af Helsingør."
+      }
+    },
+    "scenario.capture.control": {
+      "kind": "scenario",
+      "description": "B nærmer sig en by, men erobringskravet er ikke opfyldt. Afgør ejerskabet. A beholder byen.",
+      "scenario": {
+        "category": "negative",
+        "given": "B nærmer sig en by, men erobringskravet er ikke opfyldt.",
+        "when": "Afgør ejerskabet.",
+        "then": "A beholder byen."
+      }
+    }
+  },
+  "edges": [
+    {"id":"edge.entity.terrain.owned_by.component.world","from":"entity.terrain","relation":"owned_by","to":"component.world"},
+    {"id":"edge.entity.city.owned_by.component.world","from":"entity.city","relation":"owned_by","to":"component.world"},
+    {"id":"edge.entity.profile.owned_by.component.game","from":"entity.profile","relation":"owned_by","to":"component.game"},
+    {"id":"edge.entity.stock.owned_by.component.economy","from":"entity.stock","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.map.owned_by.component.world","from":"action.map","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.map.member_of.community.prototype","from":"action.map","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.action.map.reads.entity.terrain","from":"action.map","relation":"reads","to":"entity.terrain"},
+    {"id":"edge.rule.map.constrains.action.map","from":"rule.map","relation":"constrains","to":"action.map"},
+    {"id":"edge.scenario.map.normal.exercises.action.map","from":"scenario.map.normal","relation":"exercises","to":"action.map"},
+    {"id":"edge.scenario.map.normal.verifies.rule.map","from":"scenario.map.normal","relation":"verifies","to":"rule.map"},
+    {"id":"edge.scenario.map.control.exercises.action.map","from":"scenario.map.control","relation":"exercises","to":"action.map"},
+    {"id":"edge.scenario.map.control.verifies.rule.map","from":"scenario.map.control","relation":"verifies","to":"rule.map"},
+    {"id":"edge.action.choose-ruler.owned_by.component.game","from":"action.choose-ruler","relation":"owned_by","to":"component.game"},
+    {
+      "id": "edge.action.choose-ruler.member_of.community.prototype",
+      "from": "action.choose-ruler",
+      "relation": "member_of",
+      "to": "community.prototype"
+    },
+    {"id":"edge.action.choose-ruler.reads.entity.profile","from":"action.choose-ruler","relation":"reads","to":"entity.profile"},
+    {
+      "id": "edge.rule.choose-ruler.constrains.action.choose-ruler",
+      "from": "rule.choose-ruler",
+      "relation": "constrains",
+      "to": "action.choose-ruler"
+    },
+    {
+      "id": "edge.scenario.choose-ruler.normal.exercises.action.choose-ruler",
+      "from": "scenario.choose-ruler.normal",
+      "relation": "exercises",
+      "to": "action.choose-ruler"
+    },
+    {
+      "id": "edge.scenario.choose-ruler.normal.verifies.rule.choose-ruler",
+      "from": "scenario.choose-ruler.normal",
+      "relation": "verifies",
+      "to": "rule.choose-ruler"
+    },
+    {
+      "id": "edge.scenario.choose-ruler.control.exercises.action.choose-ruler",
+      "from": "scenario.choose-ruler.control",
+      "relation": "exercises",
+      "to": "action.choose-ruler"
+    },
+    {
+      "id": "edge.scenario.choose-ruler.control.verifies.rule.choose-ruler",
+      "from": "scenario.choose-ruler.control",
+      "relation": "verifies",
+      "to": "rule.choose-ruler"
+    },
+    {
+      "id": "edge.action.first-action.member_of.community.prototype",
+      "from": "action.first-action",
+      "relation": "member_of",
+      "to": "community.prototype"
+    },
+    {
+      "id": "edge.rule.first-action.constrains.action.first-action",
+      "from": "rule.first-action",
+      "relation": "constrains",
+      "to": "action.first-action"
+    },
+    {
+      "id": "edge.scenario.first-action.normal.exercises.action.first-action",
+      "from": "scenario.first-action.normal",
+      "relation": "exercises",
+      "to": "action.first-action"
+    },
+    {
+      "id": "edge.scenario.first-action.normal.verifies.rule.first-action",
+      "from": "scenario.first-action.normal",
+      "relation": "verifies",
+      "to": "rule.first-action"
+    },
+    {
+      "id": "edge.scenario.first-action.control.exercises.action.first-action",
+      "from": "scenario.first-action.control",
+      "relation": "exercises",
+      "to": "action.first-action"
+    },
+    {
+      "id": "edge.scenario.first-action.control.verifies.rule.first-action",
+      "from": "scenario.first-action.control",
+      "relation": "verifies",
+      "to": "rule.first-action"
+    },
+    {"id":"edge.action.gather.owned_by.component.economy","from":"action.gather","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.gather.member_of.community.prototype","from":"action.gather","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.action.gather.reads.entity.stock","from":"action.gather","relation":"reads","to":"entity.stock"},
+    {"id":"edge.rule.gather.constrains.action.gather","from":"rule.gather","relation":"constrains","to":"action.gather"},
+    {"id":"edge.scenario.gather.normal.exercises.action.gather","from":"scenario.gather.normal","relation":"exercises","to":"action.gather"},
+    {"id":"edge.scenario.gather.normal.verifies.rule.gather","from":"scenario.gather.normal","relation":"verifies","to":"rule.gather"},
+    {"id":"edge.scenario.gather.control.exercises.action.gather","from":"scenario.gather.control","relation":"exercises","to":"action.gather"},
+    {"id":"edge.scenario.gather.control.verifies.rule.gather","from":"scenario.gather.control","relation":"verifies","to":"rule.gather"},
+    {"id":"edge.action.production.owned_by.component.economy","from":"action.production","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.production.member_of.community.prototype","from":"action.production","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.action.production.reads.entity.stock","from":"action.production","relation":"reads","to":"entity.stock"},
+    {"id":"edge.rule.production.constrains.action.production","from":"rule.production","relation":"constrains","to":"action.production"},
+    {
+      "id": "edge.scenario.production.normal.exercises.action.production",
+      "from": "scenario.production.normal",
+      "relation": "exercises",
+      "to": "action.production"
+    },
+    {
+      "id": "edge.scenario.production.normal.verifies.rule.production",
+      "from": "scenario.production.normal",
+      "relation": "verifies",
+      "to": "rule.production"
+    },
+    {
+      "id": "edge.scenario.production.control.exercises.action.production",
+      "from": "scenario.production.control",
+      "relation": "exercises",
+      "to": "action.production"
+    },
+    {
+      "id": "edge.scenario.production.control.verifies.rule.production",
+      "from": "scenario.production.control",
+      "relation": "verifies",
+      "to": "rule.production"
+    },
+    {"id":"edge.action.fleet.owned_by.component.world","from":"action.fleet","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.fleet.member_of.community.prototype","from":"action.fleet","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.action.fleet.reads.entity.terrain","from":"action.fleet","relation":"reads","to":"entity.terrain"},
+    {"id":"edge.rule.fleet.constrains.action.fleet","from":"rule.fleet","relation":"constrains","to":"action.fleet"},
+    {"id":"edge.scenario.fleet.normal.exercises.action.fleet","from":"scenario.fleet.normal","relation":"exercises","to":"action.fleet"},
+    {"id":"edge.scenario.fleet.normal.verifies.rule.fleet","from":"scenario.fleet.normal","relation":"verifies","to":"rule.fleet"},
+    {"id":"edge.scenario.fleet.control.exercises.action.fleet","from":"scenario.fleet.control","relation":"exercises","to":"action.fleet"},
+    {"id":"edge.scenario.fleet.control.verifies.rule.fleet","from":"scenario.fleet.control","relation":"verifies","to":"rule.fleet"},
+    {"id":"edge.action.ai-order.owned_by.component.game","from":"action.ai-order","relation":"owned_by","to":"component.game"},
+    {"id":"edge.action.ai-order.member_of.community.prototype","from":"action.ai-order","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.rule.ai-order.constrains.action.ai-order","from":"rule.ai-order","relation":"constrains","to":"action.ai-order"},
+    {
+      "id": "edge.scenario.ai-order.normal.exercises.action.ai-order",
+      "from": "scenario.ai-order.normal",
+      "relation": "exercises",
+      "to": "action.ai-order"
+    },
+    {"id":"edge.scenario.ai-order.normal.verifies.rule.ai-order","from":"scenario.ai-order.normal","relation":"verifies","to":"rule.ai-order"},
+    {
+      "id": "edge.scenario.ai-order.control.exercises.action.ai-order",
+      "from": "scenario.ai-order.control",
+      "relation": "exercises",
+      "to": "action.ai-order"
+    },
+    {
+      "id": "edge.scenario.ai-order.control.verifies.rule.ai-order",
+      "from": "scenario.ai-order.control",
+      "relation": "verifies",
+      "to": "rule.ai-order"
+    },
+    {"id":"edge.action.visibility.owned_by.component.world","from":"action.visibility","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.visibility.member_of.community.prototype","from":"action.visibility","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.rule.visibility.constrains.action.visibility","from":"rule.visibility","relation":"constrains","to":"action.visibility"},
+    {
+      "id": "edge.scenario.visibility.normal.exercises.action.visibility",
+      "from": "scenario.visibility.normal",
+      "relation": "exercises",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.visibility.normal.verifies.rule.visibility",
+      "from": "scenario.visibility.normal",
+      "relation": "verifies",
+      "to": "rule.visibility"
+    },
+    {
+      "id": "edge.scenario.visibility.control.exercises.action.visibility",
+      "from": "scenario.visibility.control",
+      "relation": "exercises",
+      "to": "action.visibility"
+    },
+    {
+      "id": "edge.scenario.visibility.control.verifies.rule.visibility",
+      "from": "scenario.visibility.control",
+      "relation": "verifies",
+      "to": "rule.visibility"
+    },
+    {"id":"edge.action.camera.owned_by.component.world","from":"action.camera","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.camera.member_of.community.prototype","from":"action.camera","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.rule.camera.constrains.action.camera","from":"rule.camera","relation":"constrains","to":"action.camera"},
+    {"id":"edge.scenario.camera.normal.exercises.action.camera","from":"scenario.camera.normal","relation":"exercises","to":"action.camera"},
+    {"id":"edge.scenario.camera.normal.verifies.rule.camera","from":"scenario.camera.normal","relation":"verifies","to":"rule.camera"},
+    {"id":"edge.scenario.camera.control.exercises.action.camera","from":"scenario.camera.control","relation":"exercises","to":"action.camera"},
+    {"id":"edge.scenario.camera.control.verifies.rule.camera","from":"scenario.camera.control","relation":"verifies","to":"rule.camera"},
+    {"id":"edge.action.capture.owned_by.component.world","from":"action.capture","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.capture.member_of.community.prototype","from":"action.capture","relation":"member_of","to":"community.prototype"},
+    {"id":"edge.action.capture.reads.entity.city","from":"action.capture","relation":"reads","to":"entity.city"},
+    {"id":"edge.rule.capture.constrains.action.capture","from":"rule.capture","relation":"constrains","to":"action.capture"},
+    {
+      "id": "edge.scenario.capture.normal.exercises.action.capture",
+      "from": "scenario.capture.normal",
+      "relation": "exercises",
+      "to": "action.capture"
+    },
+    {"id":"edge.scenario.capture.normal.verifies.rule.capture","from":"scenario.capture.normal","relation":"verifies","to":"rule.capture"},
+    {
+      "id": "edge.scenario.capture.control.exercises.action.capture",
+      "from": "scenario.capture.control",
+      "relation": "exercises",
+      "to": "action.capture"
+    },
+    {"id":"edge.scenario.capture.control.verifies.rule.capture","from":"scenario.capture.control","relation":"verifies","to":"rule.capture"},
+    {"id":"edge.action.ai-order.depends_on.action.visibility","from":"action.ai-order","relation":"depends_on","to":"action.visibility"}
+  ]
+}

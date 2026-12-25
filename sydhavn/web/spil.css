@@ -1,0 +1,1238 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --dyb: #0a1a21;
+  --guld: #eabd6c;
+  --bleg: #ffe3a2;
+  --lys: #fff6de;
+  --kant: #bc9556;
+  --mat: #b9c9c1;
+  --skrift: Georgia, 'Times New Roman', serif;
+  --top: clamp(58px, 7.8vh, 78px);
+  --fod: clamp(128px, 16vh, 160px);
+  --luft: clamp(12px, 1.5vw, 26px);
+  --lille: clamp(12px, 1vw, 15px);
+  --bund: linear-gradient(112deg, #18333afc, #0d232bfc 76%, #122d36fa);
+  --lager: url('@@png-lager@@');
+}
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  background: #10242a;
+  color: var(--lys);
+  font:
+    16px/1.35 'Segoe UI',
+    Arial,
+    sans-serif;
+  user-select: none;
+  touch-action: none;
+  overscroll-behavior: none;
+}
+[hidden] {
+  display: none !important;
+}
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  padding: 0;
+  border: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    filter 0.14s,
+    box-shadow 0.14s;
+}
+button:focus-visible,
+canvas:focus-visible {
+  outline: 3px solid #fff4bc;
+  outline-offset: 3px;
+}
+button:hover {
+  filter: brightness(1.23);
+}
+button:active {
+  filter: brightness(0.91);
+}
+:where(svg) {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--guld);
+}
+#spillefelt,
+#verden,
+#skygge,
+#steder,
+#venter {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#spillefelt {
+  background: radial-gradient(#264648, #091921);
+}
+#skygge {
+  box-shadow: inset 0 0 9vw #15180642;
+  background: linear-gradient(to bottom, #0f191f63 0, transparent 19%, transparent 73%, #06151ba6);
+  pointer-events: none;
+}
+#steder {
+  pointer-events: none;
+  overflow: hidden;
+}
+.sted,
+#produktion,
+#besked,
+#info {
+  background: #0b1c22ed;
+  border: 1px solid #d5ad62cb;
+  border-radius: 4px;
+  box-shadow: 0 3px 9px #080f1399;
+  color: #fff4d6;
+  text-shadow: 0 1px 3px #000;
+}
+.sted {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transform: translate(-50%, -100%);
+  pointer-events: auto;
+  font: 600 clamp(14px, 1.15vw, 19px) var(--skrift);
+  padding: 0.38em 0.7em;
+  line-height: 1;
+}
+.sted:after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  border: 5px solid transparent;
+  border-top: 6px solid var(--guld);
+  transform: translateX(-50%);
+}
+#rest {
+  color: var(--bleg);
+  font: 600 0.85em Arial;
+  border-left: 1px solid #ffffff36;
+  padding-left: 7px;
+  margin-left: 2px;
+}
+#produktion {
+  position: absolute;
+  transform: translate(-50%, 0);
+  min-width: 146px;
+  padding: 7px;
+  font: 600 13px Arial;
+  text-align: center;
+}
+#produktion progress {
+  margin-top: 5px;
+}
+header {
+  height: var(--top);
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.6vw, 32px);
+  padding: 0 var(--luft);
+  background:
+    repeating-linear-gradient(45deg, transparent 0 6px, #e6cc8b05 7px 8px),
+    linear-gradient(90deg, #112c35, #0b1d24 55%, #102830);
+  border-bottom: 2px solid #b98f54;
+  box-shadow:
+    inset 0 -3px 0 #08171b,
+    inset 0 -4px 0 #d9b37183,
+    0 3px 12px #07111a99;
+}
+#titel,
+#varer,
+#varer div,
+#befolkning,
+#ur,
+nav,
+nav button,
+#kortknapper button,
+#satpaa,
+#ekstra button,
+#maal,
+#svar,
+.etiket {
+  display: flex;
+  align-items: center;
+}
+#titel {
+  gap: 10px;
+  font: small-caps bold clamp(18px, 1.5vw, 26px)/0.93 var(--skrift);
+  letter-spacing: 0.045em;
+  text-shadow: 0 2px 3px #0e0a07;
+  color: var(--bleg);
+}
+#titel em {
+  font-style: normal;
+  letter-spacing: 0.085em;
+}
+#titel svg {
+  width: calc(var(--top) * 0.72);
+  height: calc(var(--top) * 0.72);
+  filter: drop-shadow(0 2px 1px #0007);
+}
+#varer {
+  flex: auto;
+  justify-content: space-evenly;
+  max-width: 780px;
+  margin: 0 auto;
+}
+#varer div,
+#befolkning,
+#ur {
+  font: bold clamp(18px, 1.6vw, 28px)/1 var(--skrift);
+  gap: clamp(4px, 0.54vw, 10px);
+  text-shadow: 0 2px 4px #000;
+  font-variant-numeric: tabular-nums;
+}
+#varer div {
+  flex: 1;
+  justify-content: center;
+  position: relative;
+}
+#varer div + div:before,
+#befolkning:before {
+  content: '';
+  height: 1.25em;
+  width: 1px;
+  background: linear-gradient(transparent, #d8c59699, transparent);
+  position: absolute;
+  left: 0;
+}
+.vare {
+  width: clamp(31px, 2.95vw, 52px);
+  aspect-ratio: 1;
+  display: inline-block;
+  background: var(--lager) 0 center/600% 100% no-repeat;
+  filter: drop-shadow(1px 2px 2px #050e0f);
+}
+#befolkning {
+  position: relative;
+  padding-left: 1.1em;
+}
+#befolkning span {
+  color: #d2dbc8;
+  font-size: 0.81em;
+  margin-left: -0.25em;
+}
+#ur {
+  font: 600 clamp(15px, 1.17vw, 20px)/1 Arial;
+  letter-spacing: 0.03em;
+}
+#ur svg {
+  height: 1.2em;
+  width: 1.2em;
+}
+nav {
+  gap: 6px;
+}
+nav button,
+#kortknapper button,
+#ekstra button,
+#luk,
+#ja {
+  border: 1px solid #b7a16d8a;
+  border-radius: 4px;
+  color: #ffe7b0;
+  justify-content: center;
+  box-shadow:
+    inset 0 1px #ffffff18,
+    0 2px 3px #0004;
+  background: linear-gradient(#2c464c, #172d35);
+  font-size: clamp(14px, 1.15vw, 19px);
+}
+nav button,
+#kortknapper button {
+  width: clamp(35px, 2.85vw, 51px);
+  aspect-ratio: 1;
+}
+#tempo {
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+.ramme {
+  border: 1px solid #ebc683;
+  outline: 1px solid #312518;
+  border-radius: 5px;
+  background: var(--bund);
+  box-shadow:
+    inset 0 0 0 3px #0e1e21,
+    inset 0 0 0 4px #cba5657a,
+    inset 0 0 22px #0004,
+    0 7px 20px #0007;
+}
+.ramme:before,
+.ramme:after {
+  content: '';
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: linear-gradient(120deg, #ffdfa4, #b08244);
+  box-shadow: 0 0 0 1px #443520;
+  pointer-events: none;
+}
+.ramme:before {
+  left: 1px;
+  top: 1px;
+}
+.ramme:after {
+  right: 1px;
+  bottom: 1px;
+}
+#opgave {
+  position: absolute;
+  top: calc(var(--top) + var(--luft));
+  left: var(--luft);
+  padding: clamp(17px, 1.4vw, 25px);
+  width: clamp(274px, 22vw, 358px);
+  pointer-events: none;
+  background: linear-gradient(120deg, #0e2830fa, #0a1b22eb);
+}
+.etiket {
+  font: bold clamp(11px, 0.88vw, 14px)/1 Arial;
+  letter-spacing: 0.17em;
+  color: var(--guld);
+  text-transform: uppercase;
+  gap: 9px;
+}
+.etiket i {
+  height: 1px;
+  flex: auto;
+  background: linear-gradient(90deg, #bb9b5b40, #bb9b5ba1, #bb9b5b40);
+}
+#trin {
+  letter-spacing: 0.07em;
+}
+h1,
+h2 {
+  font: normal clamp(25px, 2.03vw, 36px)/1.1 var(--skrift);
+  letter-spacing: 0.01em;
+  color: var(--lys);
+  margin: 0.37em 0 0.4em;
+  text-shadow: 0 2px 4px #0006;
+}
+#vejledning {
+  font-size: clamp(14px, 1.05vw, 17px);
+  color: #e4ede8;
+  line-height: 1.42;
+  min-height: 2.84em;
+}
+#maal {
+  justify-content: space-between;
+  font-size: var(--lille);
+  margin: 1em 0 0.38em;
+  color: #e0e5dc;
+}
+#tal {
+  color: var(--bleg);
+}
+progress {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 7px;
+  background: #06171b;
+  border: 1px solid #0008;
+  border-radius: 5px;
+  overflow: hidden;
+  color: var(--guld);
+  box-shadow: 0 1px #ffffff29;
+}
+progress::-webkit-progress-bar {
+  background: #09171d;
+}
+progress::-webkit-progress-value {
+  background: linear-gradient(#ffe69a, #d6983a);
+  border-radius: 4px;
+}
+progress::-moz-progress-bar {
+  background: var(--guld);
+}
+footer {
+  position: absolute;
+  inset: auto auto var(--luft) var(--luft);
+  height: var(--fod);
+  display: flex;
+  gap: clamp(12px, 1vw, 20px);
+  pointer-events: none;
+}
+footer section {
+  pointer-events: auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+#enhed {
+  padding: clamp(11px, 1vw, 18px);
+  gap: clamp(13px, 1.1vw, 20px);
+}
+#portraet,
+#vaelg button {
+  border: 2px solid var(--kant);
+  background-image: url('@@png-portraet@@');
+  background-position: var(--plads);
+  background-size: 200% 200%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 8px #170e06bb,
+    0 0 0 2px #15211e,
+    0 0 0 3px #c598538f,
+    0 3px 5px #0005;
+}
+#portraet {
+  height: min(91%, 7.75vw);
+  margin-left: 5px;
+}
+#person {
+  width: clamp(160px, 14vw, 245px);
+}
+#navn {
+  color: #ffebbe;
+  font: 600 clamp(19px, 1.53vw, 26px)/1.1 var(--skrift);
+  margin-bottom: 5px;
+}
+#job {
+  font-size: clamp(13px, 0.98vw, 17px);
+  color: #e0eae4;
+  white-space: nowrap;
+}
+#vaelg {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+#vaelg button {
+  width: clamp(32px, 2.78vw, 46px);
+  border: 1px solid #ad8c52aa;
+  border-radius: 3px;
+  box-shadow: inset 0 0 5px #0009;
+  position: relative;
+}
+#vaelg button[aria-pressed='true'] {
+  border-color: #ffe79c;
+  box-shadow:
+    0 0 0 1px #e6b958,
+    0 0 6px #dca144bd;
+}
+#vaelg button[data-aktiv='true']:after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  top: -3px;
+  right: -3px;
+  background: #77dccb;
+  border: 1px solid #0a161c;
+  border-radius: 50%;
+}
+kbd,
+#vaelg b {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  font: 600 11px/1.2 Arial;
+  color: #eed399;
+  border: 1px solid #a68c575c;
+  border-radius: 3px;
+  background: #081618bc;
+  min-width: 16px;
+}
+#vaelg b {
+  left: -1px;
+  top: auto;
+  bottom: -1px;
+  font-size: 10px;
+  min-width: 12px;
+}
+#ordrer {
+  padding: 11px;
+  gap: 8px;
+  align-items: stretch;
+}
+.handling {
+  width: clamp(100px, 8.35vw, 158px);
+  border: 1px solid #ad96616b;
+  border-radius: 4px;
+  background: radial-gradient(ellipse at 50% 20%, #475955, #192e33 90%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  position: relative;
+  box-shadow:
+    inset 0 1px #ffffff14,
+    0 2px 4px #0005;
+  padding: 3px 0 6px;
+}
+.handling b {
+  font: 600 clamp(15px, 1.15vw, 21px)/1.1 var(--skrift);
+  color: #ffeecc;
+}
+.handling span {
+  font: 600 clamp(12px, 0.9vw, 15px)/1.15 Arial;
+  white-space: nowrap;
+  color: #cbd9ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 1.3em;
+}
+.redskab {
+  display: block;
+  aspect-ratio: 1;
+  height: 52%;
+  background-size: 200% 200%;
+  filter: drop-shadow(1px 3px 2px #0006);
+}
+.hammer {
+  background-position: 100% 0;
+}
+.skib {
+  background-position: 0 100%;
+}
+.handling .vare {
+  width: 1.45em;
+}
+.handling[data-fejl='true'] .redskab {
+  filter: saturate(0.58) brightness(0.87) drop-shadow(0 1px 2px #0008);
+}
+.handling[data-fejl='true'] b {
+  color: #d5d9d4;
+}
+.handling[data-valg='true'],
+#ja {
+  border: 1px solid #ffdc80;
+  background: linear-gradient(130deg, #ffdf94, #d59a46 72%, #cc8d36);
+  box-shadow:
+    0 0 0 1px #48361e,
+    inset 0 0 0 2px #bb843d,
+    inset 0 0 0 3px #ffdc8380,
+    0 0 13px #d9b35833;
+  color: #30220d;
+}
+.handling[data-valg='true'] b,
+.handling[data-valg='true'] span {
+  color: #281c0c;
+}
+#ekstra {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: 1px;
+}
+#ekstra button {
+  flex: 1;
+  gap: 5px;
+  font: bold var(--lille) Arial;
+  width: clamp(74px, 6.3vw, 110px);
+}
+#kortknapper {
+  position: absolute;
+  right: calc(var(--luft) + var(--fod) * 1.61 + 10px);
+  bottom: var(--luft);
+  height: var(--fod);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#kortknapper button {
+  height: 30%;
+  width: auto;
+  background: linear-gradient(#29434a, #10252e);
+  border-color: #ceaa6c;
+  box-shadow: 0 2px 5px #0005;
+}
+#minikort {
+  position: absolute;
+  width: calc(var(--fod) * 1.61);
+  height: var(--fod);
+  bottom: var(--luft);
+  right: var(--luft);
+  padding: 8px;
+}
+#overblik {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #8a7b49;
+  display: block;
+  cursor: crosshair;
+}
+#nord {
+  position: absolute;
+  top: 13%;
+  right: 9%;
+  font: bold 12px var(--skrift);
+  color: #ffedc5;
+  text-shadow: 0 1px 2px black;
+}
+#nord:before {
+  content: '';
+  display: block;
+  margin: auto;
+  border: 4px solid transparent;
+  border-bottom: 12px solid #fff5cd;
+  width: 0;
+  filter: drop-shadow(0 2px 2px #0006);
+}
+#info,
+#besked,
+#gevinst,
+#satpaa {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 11px 20px;
+  font-size: 15px;
+  max-width: 84vw;
+  text-align: center;
+  z-index: 3;
+}
+#info {
+  bottom: calc(var(--luft) + var(--fod) + 10px);
+  font-size: 14px;
+  max-width: 385px;
+  pointer-events: none;
+}
+#infotitel {
+  display: block;
+  color: var(--bleg);
+  margin-bottom: 3px;
+}
+#besked {
+  top: calc(var(--top) + 18px);
+  border-radius: 6px;
+  pointer-events: none;
+  max-width: 42vw;
+}
+#satpaa {
+  top: 47%;
+  color: var(--bleg);
+  gap: 10px;
+  font: 600 22px var(--skrift);
+}
+#gevinst {
+  font: bold 25px var(--skrift);
+  color: #ffe396;
+  text-shadow:
+    0 2px 4px #16120d,
+    0 0 4px #211a10;
+  pointer-events: none;
+  white-space: nowrap;
+  opacity: 0;
+}
+#gevinst.vis {
+  animation: tilgang 1.25s ease-out;
+}
+@keyframes tilgang {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 35%);
+  }
+  18%,
+  65% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -68%);
+  }
+}
+dialog {
+  color: var(--lys);
+  width: min(450px, 92vw);
+  padding: 30px;
+  max-height: 92dvh;
+  overflow-y: auto;
+  touch-action: pan-y;
+}
+dialog::backdrop {
+  background: #03141972;
+  backdrop-filter: blur(2px);
+}
+h2 {
+  font-size: 30px;
+  margin-top: 18px;
+}
+#indhold {
+  line-height: 1.5;
+  font-size: 16px;
+}
+#indhold p {
+  margin: 10px 0;
+}
+#indhold b {
+  color: #ffdfa7;
+}
+#svar {
+  margin-top: 22px;
+  gap: 12px;
+}
+#luk,
+#ja {
+  padding: 12px 16px;
+  font-weight: bold;
+  flex: auto;
+}
+#venter {
+  background: #112630;
+  display: grid;
+  place-items: center;
+  z-index: 6;
+  font: 24px var(--skrift);
+  color: var(--bleg);
+  text-align: center;
+}
+#vindue.vundet {
+  margin-left: 14vw;
+  box-shadow:
+    0 6px 45px #061518ba,
+    inset 0 0 0 3px #0e1e21,
+    inset 0 0 0 4px #cba5657a;
+}
+#vindue.vundet::backdrop {
+  backdrop-filter: none;
+  background: linear-gradient(90deg, #07151b8c, transparent);
+}
+@media (max-width: 1130px) {
+  :root {
+    --fod: 118px;
+    --luft: 10px;
+  }
+  #titel span {
+    font-size: 16px;
+  }
+  #titel {
+    gap: 5px;
+  }
+  #titel svg {
+    width: 36px;
+  }
+  header {
+    gap: 12px;
+  }
+  #befolkning {
+    padding-left: 12px;
+  }
+  #varer div {
+    gap: 2px;
+  }
+  #opgave {
+    width: 245px;
+    padding: 15px;
+  }
+  #opgave h1 {
+    font-size: 22px;
+  }
+  #ordrer {
+    padding: 8px;
+    gap: 5px;
+  }
+  .handling {
+    width: 90px;
+  }
+  #ekstra button {
+    width: 64px;
+    font-size: 12px;
+  }
+  #portraet {
+    height: 68px;
+  }
+  #enhed {
+    gap: 10px;
+    padding: 10px;
+  }
+  #person {
+    width: 149px;
+  }
+  #vaelg button {
+    width: 31px;
+  }
+  #vaelg {
+    margin-top: 8px;
+  }
+}
+@media (max-width: 940px), (max-height: 620px) {
+  :root {
+    --top: 48px;
+    --fod: 100px;
+    --luft: 8px;
+  }
+  #titel span,
+  #portraet {
+    display: none;
+  }
+  header {
+    gap: 8px;
+  }
+  #titel svg {
+    width: 34px;
+  }
+  nav {
+    gap: 4px;
+  }
+  nav button {
+    width: 31px;
+  }
+  #varer div,
+  #befolkning {
+    font-size: 16px;
+  }
+  .vare {
+    width: 26px;
+  }
+  #opgave {
+    width: 219px;
+    padding: 12px;
+  }
+  #opgave h1 {
+    font-size: 19px;
+    margin: 6px 0;
+  }
+  #vejledning {
+    font-size: 13px;
+    min-height: 0;
+  }
+  #maal {
+    margin: 5px 0 4px;
+  }
+  .sted {
+    font-size: 13px;
+  }
+  #ordrer {
+    padding: 8px;
+  }
+  .handling {
+    width: 80px;
+    padding: 1px 0 3px;
+    gap: 1px;
+  }
+  .handling b {
+    font-size: 14px;
+  }
+  .handling span {
+    font-size: 11px;
+  }
+  #navn {
+    font-size: 17px;
+  }
+  #job {
+    font-size: 12px;
+  }
+  #vaelg {
+    margin-top: 5px;
+  }
+  #ekstra button {
+    width: 60px;
+  }
+  #enhed {
+    padding: 10px;
+  }
+  #minikort {
+    padding: 5px;
+  }
+  #besked {
+    font-size: 13px;
+    padding: 8px;
+    left: 56%;
+  }
+}
+@media (max-height: 500px) {
+  :root {
+    --top: 41px;
+    --fod: 87px;
+    --luft: 5px;
+  }
+  #opgave {
+    width: 208px;
+    padding: 9px 11px;
+  }
+  #opgave .etiket,
+  #opgave #maal {
+    display: none;
+  }
+  #opgave h1 {
+    font-size: 17px;
+    margin: 0 0 4px;
+  }
+  #vejledning {
+    font-size: 12px;
+    line-height: 1.2;
+  }
+  #maalbar {
+    margin-top: 5px;
+  }
+  .sted {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
+  #navn {
+    font-size: 15px;
+    margin-bottom: 2px;
+  }
+  #ordrer {
+    padding: 6px;
+  }
+  .handling {
+    width: 74px;
+  }
+  .handling .redskab {
+    height: 44%;
+  }
+  #vaelg button {
+    width: 28px;
+  }
+  #person {
+    width: 140px;
+  }
+  #ekstra button {
+    width: 53px;
+    gap: 3px;
+  }
+  #svar {
+    margin-top: 8px;
+  }
+  dialog {
+    padding: 19px;
+  }
+  #indhold {
+    font-size: 14px;
+  }
+}
+@media (max-width: 750px) {
+  #minikort,
+  #titel,
+  #befolkning:before,
+  #ur svg,
+  nav #ny {
+    display: none;
+  }
+  #kortknapper {
+    right: var(--luft);
+  }
+  #befolkning {
+    padding-left: 0;
+  }
+  #ur {
+    font-size: 13px;
+  }
+  #varer div + div:before {
+    display: none;
+  }
+  #varer div,
+  #befolkning {
+    font-size: 14px;
+  }
+  .vare {
+    width: 23px;
+  }
+  #opgave {
+    width: 204px;
+  }
+  #besked {
+    left: 64%;
+    top: calc(var(--top) + 8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+#varer div {
+  cursor: help;
+}
+@media (min-width: 941px) and (max-width: 1130px) and (min-height: 621px) {
+  #titel span {
+    font-size: 15px;
+  }
+}
+@media (max-height: 500px) {
+  #produktion {
+    font-size: 11px;
+    padding: 4px;
+    transform: translate(-50%, -55%);
+  }
+  #info {
+    display: none;
+  }
+}
+
+/* Kortet går til skærmens kant. Betjening holdes fri af kamerahuller og hjemmelinjen. */
+:root {
+  --venstre: calc(var(--luft) + env(safe-area-inset-left, 0px));
+  --hoejre: calc(var(--luft) + env(safe-area-inset-right, 0px));
+  --bundluft: calc(var(--luft) + env(safe-area-inset-bottom, 0px));
+}
+header {
+  padding-left: var(--venstre);
+  padding-right: var(--hoejre);
+}
+#opgave,
+footer {
+  left: var(--venstre);
+}
+footer,
+#kortknapper,
+#minikort {
+  bottom: var(--bundluft);
+}
+#minikort {
+  right: var(--hoejre);
+}
+#kortknapper {
+  right: calc(var(--hoejre) + var(--fod) * 1.61 + 10px);
+}
+@media (max-width: 750px), (pointer: coarse) and (max-width: 790px) {
+  #minikort {
+    display: none;
+  }
+  #kortknapper {
+    right: var(--hoejre);
+  }
+}
+@media (pointer: coarse) {
+  kbd {
+    display: none;
+  }
+  nav button {
+    min-width: 36px;
+    min-height: 36px;
+  }
+  #vaelg button {
+    min-width: 34px;
+  }
+  #person {
+    min-width: 154px;
+  }
+  #job {
+    font-size: 12px;
+  }
+  .sted {
+    min-height: 32px;
+  }
+  #ekstra button {
+    min-height: 34px;
+  }
+  #info {
+    display: none;
+  }
+  #kortknapper {
+    height: auto;
+    gap: 4px;
+  }
+  #kortknapper button {
+    width: 37px;
+    height: 37px;
+  }
+}
+@media (max-width: 625px) {
+  #opgave {
+    width: 180px;
+    padding: 8px 10px;
+  }
+  #opgave h1 {
+    font-size: 15px;
+  }
+  #vejledning {
+    font-size: 11px;
+  }
+  #kortknapper {
+    height: auto;
+    gap: 3px;
+  }
+  #kortknapper button {
+    height: 30px;
+    width: 30px;
+  }
+  #ordrer {
+    gap: 4px;
+  }
+  #ordrer .handling {
+    width: 65px;
+  }
+  #ordrer b {
+    font-size: 13px;
+  }
+  #ordrer span {
+    font-size: 10px;
+  }
+  #enhed {
+    padding: 7px;
+  }
+  #vaelg {
+    gap: 4px;
+  }
+  #person {
+    width: 145px;
+    min-width: 0;
+  }
+  #vaelg button {
+    min-width: 31px;
+  }
+  #produktion {
+    min-width: 114px;
+    font-size: 10px;
+  }
+  #vindue.vundet {
+    margin: auto;
+  }
+}
+@media (max-width: 525px) {
+  #enhed {
+    width: 85px;
+  }
+  #person {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  #vaelg {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0;
+  }
+  #navn,
+  #job,
+  #befolkning {
+    display: none;
+  }
+  header {
+    gap: 5px;
+  }
+  .vare {
+    width: 19px;
+  }
+  #kortknapper {
+    flex-direction: column;
+    bottom: var(--bundluft);
+  }
+}
+@media (max-height: 345px) {
+  #opgave {
+    padding: 8px 10px;
+  }
+  #opgave h1 {
+    display: none;
+  }
+  #produktion {
+    transform: translate(-50%, -90%);
+  }
+  #besked {
+    padding: 5px 8px;
+    top: calc(var(--top) + 5px);
+  }
+}
+#vend {
+  display: none;
+}
+@media (max-aspect-ratio: 1/1) {
+  #spillefelt,
+  header,
+  footer,
+  #venter,
+  dialog[open],
+  dialog::backdrop {
+    display: none !important;
+  }
+  #vend {
+    display: grid;
+    place-items: center;
+    position: absolute;
+    inset: 0;
+    background: #08202a;
+    isolation: isolate;
+    text-align: center;
+    padding: 22px;
+  }
+  #vendland {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    object-position: 49% 45%;
+    width: 100%;
+    height: 100%;
+    opacity: 0.58;
+    z-index: -1;
+  }
+  #vend .ramme {
+    position: relative;
+    max-width: 354px;
+    padding: 28px 20px;
+  }
+  #vend svg {
+    width: 72px;
+    height: 72px;
+  }
+  #vend .etiket {
+    justify-content: center;
+    margin-top: 12px;
+  }
+  #vend h2 {
+    margin: 12px 0;
+  }
+  #vend p {
+    margin: 0 auto;
+    max-width: 270px;
+    line-height: 1.55;
+  }
+  #ventestatus:not(:empty) {
+    display: block;
+    font-size: 14px;
+    color: var(--bleg);
+    margin-top: 14px;
+  }
+}
+
+@media (max-height: 345px) {
+  #opgave {
+    width: 205px;
+  }
+  .sted {
+    min-height: 26px;
+  }
+  #besked {
+    max-width: 39vw;
+    font-size: 12px;
+  }
+  #produktion {
+    transform: translate(-50%, -100%);
+  }
+}
+@media (min-width: 626px) and (max-width: 790px) and (pointer: coarse) {
+  #titel,
+  nav #ny {
+    display: none;
+  }
+}
+
+@media (max-height: 620px) {
+  #produktion {
+    display: none;
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:06d7d7b4296415f8a19a4ae7727957eef08184fe7452506944a2f92bf6ea0fee",
+  "claims": [
+    {
+      "id": "claim_3338d4f40abb43929ed95730fbd1f4ce",
+      "statement": "Kildenoter i kilder/ bevarer præcise holdepunkter og afgrænser oplysninger efter tid og sted, hvor det er relevant.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L7-L11",
+          "version": "repo-lines-v1:sha256:acca66dfb6e54bfff9b3c06f0260270df3f86e951a7c783a9a8d30ec7640ae13:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRmYjI0YjY5OWNiNzNhYmU2NDg5ZTQwNGEyYzE3Y2M3MDJjNWRhZGM5MTM5ZTM5MmZkOTNjMTk1OWZkMTQxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxZmU2ZGQ3MTU5OTI1ZjkwMWVhMzExZGU2ZGY5N2E2MTQ3ZWFjNzA1ZTYzZmMzYjBjZDBlZmViY2M0ZWM2ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWRmMGI0ZDM4ZmE0YzJjNjI4MjQxMjdmYjIyMDUzNTM2ZGVlYTVjNmZmOTg5ZGJkOTA2MGU0OWQyYTU0NmVkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNmY2QyZWE2NGE0N2IwYmM3NGM3MWNiOWJmNDc1ZGIzOGU1MmIwNmFmYWQ0NGYyMWFkMDNhZjAzMTUyYWRhMiJ9"
+        },
+        {
+          "resource": "repo://kilder/skabelon.md#L1-L9",
+          "version": "repo-lines-v1:sha256:5b7ec047503f6ad8005a575fb8bf956f40ec44788370d2ed470ef73a633db942:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTE3MDdjMjg3OTIwOTgxMjBmNTM0MzJjYTU4MjRjMzY4NzA1ZDZiOGNlZThkMGNkNTA2ZGJjMDVlOTRjYmNiYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmIxN2NlYzkzZGNlZWUxMzcwNmRhMTRlNTY5MjYxMzdhZDIwZGU1NGQ0NjRjYjg3OTllMDE5ZDQ3OTE0OTE5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmM4M2IxOWY1MjNiYjYxY2Q1NzE3ZWZiYTQzNjY3M2QxMzc5ZjRkOWI1OWZkYTNmYjIzMzliMDU0MzI4ODE5NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fa4a7d35417f4ce8a5760bb382e835d7",
+      "statement": "Beskeden om Danernes Tidsalder fastlægger navnet og lader valget af periode stå åbent.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/projektstart.md#L3-L7",
+          "version": "repo-lines-v1:sha256:08cd82f39489237cc7c678adffcbd2385abc6319441eed8c4b9aabd029b7e29b:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk2MWQ4ZTAyNjNjMTJmM2JkZjBjNDY1Y2Q0OTAyM2E1OWNkNDkwZTc1ZGNmN2ZiYTFmMTFjMmU4MTQ4MmJjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGYwZmUwN2FhMWZhMGIyNDJiMGYzZjdhMTUxZDlkNjE3NjYyMjk3ZGZhODQwN2Q1OTlkMmFiNDE5N2MyM2YzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTRkNGNlZjU5YzE2MzA2NDEyYzMyZTE3ZDVkMWE3YTgzNzVjNmU4NWRiYTQxMzFlOWEwZTlkNmVkMGZjMGQyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDFlNmZkNWMyMzg2ZTA1YjRkNDIwMzMyYWYyZWZiNzA3Yjg4YTA1Mjg4YzlhNzFjZTBiN2Y4YWY5MzhiMTdhYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_48fea880b7c84982899af77c486d2c0b",
+      "statement": "Ved uenighed bevares begge henvisninger, mens kildens udsagn adskilles fra fortolkning og mulig brug i spillet.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L9-L11",
+          "version": "repo-lines-v1:sha256:48118b203218986c716cfdcfcfec4a15408bccaf9a90183186abee23470cb8e0:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjAwMWRjZmRiYThhZjhlOTg2ODQ1NDcyM2Y1MWEwY2E4NzEwYzA4ZGYzNjJhMTE5ZTE5NDgyMzQ3ZjQxZGI4YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxZmU2ZGQ3MTU5OTI1ZjkwMWVhMzExZGU2ZGY5N2E2MTQ3ZWFjNzA1ZTYzZmMzYjBjZDBlZmViY2M0ZWM2ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTA3Nzg0YjU3MzJhZDY1YWQxMTMxY2I0MWVkYjg2YmM0ZDg1ODg5NGE4ZTEwZDk5ODEwMGU3OTYzZmM4MzljYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNmY2QyZWE2NGE0N2IwYmM3NGM3MWNiOWJmNDc1ZGIzOGU1MmIwNmFmYWQ0NGYyMWFkMDNhZjAzMTUyYWRhMiJ9"
+        },
+        {
+          "resource": "repo://kilder/skabelon.md#L11-L17",
+          "version": "repo-lines-v1:sha256:0e10efcb5a409ac447626158a04dca411cc1cc5effdbb393a06e27483fb64ab7:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2UzMTQyYTJjOWUzMzgyZjc3YWIzMWNlMDQ2NGQwZmY5NTIxZTI2ODM3ZTliM2Q5NWMyOGY1MzZkZWExYTIwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGYyZjRmZWIwYjMyMzhjNzRhOGE0MWRiYWFiNWQ4OWM3YWY1ZjhjYWRiNzVmNzYwM2NlOGE5N2I3ZTFkMTAzMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWY5ZTFmNzk2ZGZhZjg5MDEyZjc3OGIyZjA3NmM5YmVjZTI1ZDFjMzQ2NTY1ZmRkNDFhZmJiM2U2YzIyN2RhZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTAyNjlkN2JhMzE4OTU3ZTFhMzYxNTRjMGIxMWM0NTMwNjAyNjllMTUyMWY5YjVjZGE2NDE5OGYyZGZhMDU4YyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ac691b46513b4e618b69f6737c3e1dbf",
+      "statement": "Wikien samler noter efter emne med beslægtede navne og henvisninger. En aftalt handling kan knyttes til sin kilde i grafen.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L11-L17",
+          "version": "repo-lines-v1:sha256:c81950eb685957ba0c48b5d144615a6111ec33074c30663cf1eb43358fff190f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxZmU2ZGQ3MTU5OTI1ZjkwMWVhMzExZGU2ZGY5N2E2MTQ3ZWFjNzA1ZTYzZmMzYjBjZDBlZmViY2M0ZWM2ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTUzNzM4YjAzODgwYTUxYjk5ODI1NTQwYzM2YjNhYzQwZjgzMjk1YjYwZDY0NjM2NTBjYmVjZWJkZDNmMjM5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTM4MTdhMDM0MGI2YjNmNDMyMzI2NTQ2ZTJmYmMyM2EzZGFhNDE0NDAyNTI2NjE0MGZhZmJjYzliZjZlYjhiMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGNlOTQ5NmY2MGFiYTdiN2EyMzRiOTY2NzM3ODM5MWY1ZWEwZThkOWYwMWYwNGU3ZGRjOGM1Mjc0ZGE3ODY4MSJ9"
+        },
+        {
+          "resource": "repo://gdd.json#L14-L29",
+          "version": "repo-lines-v1:sha256:c6907fb3f22f7a9535484f182525ad773acc7ab5915f75e038e50148834b9490:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0NmU4NzUzMmQ2NmU0MmFiYzk2YjE0NDU4MzFmMmJiNDM5OTAwMDhjM2ZmYTVhNTQ4YWUwYzdlYjNhMTU5MDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkZDFjOThlMzUxNTVlNDNkMGZkMzA4MTkwMDE4ODkxZjU1ZDFmOGUxYjAzNzE3M2MyYjllODgyNGRiMDRjYWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNiMTdhMDM3ZTU2OTU3ZDVhMDAyMjMzZGY4OGFiNTBiM2M1M2E3NGJmYTViZjhlYmQ2MWFlZjkxZTY5MTNhYjAifQ"
+        },
+        {
+          "resource": "repo://kilder/skabelon.md#L15-L21",
+          "version": "repo-lines-v1:sha256:3982dba97b90dabb7be4fba462a5b73a904c9918b070667bf3252a1c86910e25:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2UwNDZiZmI0MWViODEyOWU5OTJmZmI1ZGY0NzYwOTZiOTg1N2RhNjA0YmI1M2MxM2JlNDRmOTgxMDIxMmVlZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjU1MjgwNDk4ZmY0NmUyYWI0MzUzMzUyZTU0N2EwZDQxMzVhOGY4ZDU1ZjFjYWMxMjRjOWFjMTVhN2YwN2ExMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGJhODQxYWNiZWJjY2RjZDAxNjAwZDM4NGQ3ZjBlN2ZjZTUyYWM2ODYzOWUxODU2NGQ1NzMzYmJhNGZiZWRmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ca2854847e5542798133d144512eff3b",
+      "statement": "Oplægget betegner koblingen af herskere, startområder og særlige egenskaber som kreative valg.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/danmarks-herredoemme.md#L28-L40",
+          "version": "repo-lines-v1:sha256:ecf9d0b1a2bcd0ce869a1cf9f779202fc5026ea95f5df376fa884028d39f6d69:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1ODdjNTg0NTExYmRjZTU5MTA4MDYxYmEyNmYxMTA4NzIzOTI1MGYwMmYwNjUyMDRhMjgxZTYxNTYyODRhNDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3ODM3Y2QzZDg1MDI5ZDkzODI2NGFmNDFkMzY3MGIyN2VjYjQxZDJiZGExYjdhMTFmYjY2N2NkYTQyYzE1OTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1ZDdlMDJmZTc2MDZlZDA4M2RlNDk0NzhkOWJlYjgwNWNjYTY0MTYxY2JkNGI2MTlkYTVmOTI4NTRhNzI0MGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4MTkzYzBjYzk1Y2JjYjc0NjlkNTkxYmE3MjE3ZTQxNjkwYjNjYTM1OWE1YTljN2Y4ZmEyN2U3YzdhN2RhMTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_17494a507a1248049b6b8a19e5e2546e",
+      "statement": "Kodenoten angiver de læste revisioner og adskiller læsning af kode fra afvikling.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/research/kode.md#L1-L7",
+          "version": "repo-lines-v1:sha256:bcdfac6840dff525982e54a8fee25449f8b20d184381cce92e23fbbfd981939e:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTc0YWM1MmVhZGJlMDk1ZWZhNDk1MmYwMTgzMWUwNmFhOTUxZTNmYWU1NTc1ZDBjYzg3YzgxN2M0OTk4YTQ4YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQ2OWZkZWQxNmM5NTQxMTk0ZGI1NjQ3MWI0ZjUxYmUzNWM2MGE5NDMzNDNlNjEyMDRlOGRmNjQyYWUzOWIyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWJhZTUwYTdjNDU5ZjgzN2ZjMTU4NjA3ZTAxNjIwNmQxOGVkMmU1OTMxODc1OTcxODFjMjUxM2YyYmU5MTQ5ZCJ9"
+        },
+        {
+          "resource": "repo://kilder/research/kode.md#L36-L42",
+          "version": "repo-lines-v1:sha256:42e61315c608b4fcb218a957f29e68542beeeeed574440cf17f3c1e3c4cf7159:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDMwMjI0YzZjOGVkMDgzMDQyZjJhZjMzOWRmMjkxZTQxN2Y1YmY1YmZjMGZiNGQ4MGJmMGM4Y2YyNzM4ZTAzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDY3YmExODFjZTE4M2FiNTU3NjYxY2JmNzA2M2ZkZGUxZmI0YzE1YjU2NzA2NmNhNGViZTI2NDNlNmFhYjU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWU5NjAwMGFhNzc4ZTZlMWQ4Yzk0MWViODlhMzM2Y2RiZjBlZjAxZDQxYzU3NjdmZDAzMDk4ZWVlNDJhNGZkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5ec7e6becf284f3aac51a16d7be39954",
+      "statement": "Ved ændring af reglerne dokumenteres nyt og gammelt udfald. Tallenes status i version 1 fremgår af kildenoten.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/regelgrundlag.md#L15-L17",
+          "version": "repo-lines-v1:sha256:0b697251642dcae4e38c2e94f9ce01d46fca59430b932dcd802370040aa2a4b9:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWRlOTMzZDdjNDg5MGM3NzFhMzc3ZDU0NDkzNmYyOTM5Mzk1NDFlNTMwMDkzNmFhYzBkZGM4OWM5MGNjN2ViNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTI0ODUwOGNjMTI2NzYzN2Y4YmQ5Mzc4YmU1OWU0NWZhMGZlNjgwNWY0NDQ3MjczYjQ5MTljM2U5YTIxZDM3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjc5MjRlMmE5YjNlODdjZGExODNjNTE0Y2E1ZDVlZjYwMDJkMmQ3YzBlZjAxMDJhZGMyNjZhNmI4MGVmNjc2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://pdd/README.md#L41-L46",
+          "version": "repo-lines-v1:sha256:785737120cf5bbb333ccd6240d480444788c26c5f95947f66c73f25f3f9c4a6b:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjhkMmJiMGVhOTFkZjQ3YmEzZjZjMTY1MGNmZmVkMzJjZWIwYzEyY2IzYzI1OTE0ZTkyZDgyODI0NDFlYTk0ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODZlNDM4MzU5OWU4ODg2NTMxZTFmYzFiZTllOGUxMjNiMTA0YzY2ZTkxMmViZDk2Nzc2NzZmMzA5M2U2OTYyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzZkN2Q5MWM2MjVkNTQyMzdmNGM3ZmI4ZjQ1ZDgzZDE4NzU0NGEyNTEyNDIwOWJiNGI4ZTlmNjE5YWM3YThiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWY0MTA2N2E3NzQyNzlkM2Q1NWE5MjRkOTQ1ZTU3ZTUyOTBkNzBkOWI1NDIwZDg3Njc2ZDgwOTE0ZjI0ZDY2OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_234d98232c164ed7b214823f1a869cb3",
+      "statement": "Mikkel har valgt Rust og Bevy som fundament. Første udgivelsesplatform og eventuel brug af Rune er fortsat åbne.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/teknologivalg.md#L3-L13",
+          "version": "repo-lines-v1:sha256:bb221ebb3f6800145471e6afb06063937c91cfcd2aa9aefd6d13b034bf5fabd2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjNjI2NDgwMTI5ZjNkZGNhMTMyM2I0NmUwZGQxMDQ3MzBmYmM1YzE2Nzg0OTJkZjFlNzQyNjQ1ZWZhNGYxZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlOGNjOGZiMjNmZDUyN2JmZjdmZTlkOGQ4MGVhYjJkN2FlYzFjZTIwZTNlNzYyMDE1ZDU4ZWZlOWE4NGJhYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3MGVmNDBkNGM1YWNkYTk0NmJhNjc3Zjk2Y2I5OTFjNTEwMDMxMjdjNzQ3NTIyNmRiNDNhMzc4ODQzZjg3YjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1YzNjMDUxYzcwMzM4NzcxMzY4NDlmYTc4OGYxZDAwYzVkNTRhMGNjZjU4ZGMzNGNhOTM3ZDMxOTY0OTc5ZTgifQ"
+        },
+        {
+          "resource": "repo://regler/rust-og-bevy.md#L3-L5",
+          "version": "repo-lines-v1:sha256:310ff714611289fd0b4347b98e24847403c3886b275ca4fe963d951727359137:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDYxY2E0ODY1ZGRlNWVjMDA5OWY5NDdhZjEwMDM0Mzc4YTVkMjc4ZDc5OGYzZGNjMjJhMWU3ZTVmNDU0NTRmMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2E2NTliYjExM2RkNmNkYmQ3ZjY5YzRkYjdjNDRlNTdhNjZlOTFlYmExZTE3NWQyY2JlZGQ0ODcwYjY3MjljZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDFkNTg3NWJhNGE3YWJjMGQzMjQyMGRkZjU2MjE4M2EzODA3MGExOGI4NGJkYzlmODI3OGU4MzJjNjc5NTE2NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWJmN2RjN2M0MGQ3ZWNmZDdmZGVjOGMyZWM3NDdmZGQ1NWUxZDliZjUzNzVlOTMxNWMwYjcyYTYwY2ZhYTQzMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_55c638c5bddb4aa0b5069242900bf957",
+      "statement": "Leonora Christinas fangenskab på Hammershus i 1660–1661 er belagt. Spionrollen og styret over øen er spilvalg.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L79-L85",
+          "version": "repo-lines-v1:sha256:d9c8abacff58dc2d48a1f549bb44e2d1cf03780e181dba245518f312b31afa4f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE3NmFmNzAzYmYxMzk1ZjM1NTE0NzIzNWUwM2E4NGM0MTc3NjQ5NWEyNDVlYjgwZDdlOGUzNzVmMWQ0MGFlNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjMzYTU5YTM2MWU4NDQ3NzNlY2NmMTA5MjBhMjk2NDQ0ZWFhYTk4NDVhZjAxYTg0OGViOGI5NDI2ZDkwNjAyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjg1NmYzODAzZDM1ZDQwMDE4MjI0ODcxNjk0ZmM5Zjc1OTQ4ZWQ5Mzg2ZGE0NTg2ZjJjZGE4OTU2MTEzZWY4MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmMxOTRiYjg3Zjc2NzZmYmQ1YzcxNGRiZThmZGMwM2ZkNjVjYWY1MjY5OWJmMTQ3ZWQyZDk4YWRiNmYyOWIyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4070540753bc4c95a1222ce33d77e381",
+      "statement": "Projektet bevarer to vurderinger af Roskilde Domkirkes bygherre og giver Peder Sunesen som en sandsynlig forklaring med forbehold.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L31-L37",
+          "version": "repo-lines-v1:sha256:7aca426ca157fecec71078e518c52fabd1fae0799f506b35b3d9df3957625137:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTZmZTczMWMzNjc1NGI3ZmQyYzAyMzFiMDc0ZDk0MjhiN2NhMjExOWI4ZDhhOWRjYWU0MDRmMTY3ZDgzMzdiOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U4YjEwYjZiMzczZmQxZDJhNjI0MTIzMzhmODlkNTdiZjEzMjk5ZDdlMTc4Yzk3NDIwNzkwZmYxYzQ2ZmExYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2NmNzU0MGZjODA0MDAyMmIyMzQ1OTRmNzdiMWQ5N2Q4NmIzMjEyZTY2ZjFkMzA1YjU3OTZhMWIzYzFkZmZhMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDlkODlmNWMxNTRjMDRlZWFiOTM5MWUxODY2YmUzMDU2MjBhOGMyNThkMTdmNmQzZmFjZDdiNzkzMDA1MWE4NSJ9"
+        },
+        {
+          "resource": "repo://kontrol/historie.md#L49-L51",
+          "version": "repo-lines-v1:sha256:2201b4d122aaca7f93a85f565499ef41e837088b302dc85d8fc2f45fdb57ec61:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmZkZjk4MzBhZGFkYjlkNWNiNjhlZWFmMzRhNDA1ZjNjZmYwZjllMjRkMGMzZGE4ZThlMGJlNjViYzA1NmYwYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmI0MjhlYjAwOTQ0ZmJiOWQ1OGUzNWUxYjEwMmE5M2RkNzQzNzRkZGQxZWIxNzI1NjQ5ZWRlNDI4YjE5MDgzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjcwMjU0NDJmNDVmM2U5MzQyNjQyZWE4ZDQ5YmY5ZGJhZWZmY2FmNjMyYzA0YzE0NDM1OTc1MjM3Mjk5YzVjMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmViM2E0OWNiNTM0NjRmZDlkN2VjMzc2ZjhhYTZlZWFmMDVkNWY2ZTA4NTQ5Yzg4OTYyMjlhMTdmNWJmNmM4YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_024242d43bd64b02a0d06309d090f7f0",
+      "statement": "De tolv kildeopgaver er forslag, man kan afprøve i Markdown.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/laering.md#L3-L11",
+          "version": "repo-lines-v1:sha256:0b9e57173e620549ee3bbf4c1c37b02edbc37a847e473bee0b2b02c497ddabe9:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODNhODBjYzAwYmI0ZjMwYjM2OTdjNzNjNTZhZGExMzkwYWUzZDcwODRiNGE2NGEyNzYwYTFjMDNmM2FmNjQ5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDg4NmZkOGFkMjVhYmYwMmI5NzRmZWFhYjFjN2YwMDNjYzUwNGQ0YWFhMGZmNTMyOWM4OTcwMjI5YWYxZDI5OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWIyMGQ4YjZjNmMwZmJlNjZlYjAxMGNjN2I1M2JkMmIzOWI0MjA2N2VhOGI5MTMxYjdmNWEyYTQ5NzA0NTUyOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQzMmNlZTlhNzViZGY2M2M4ZmE0NDU4OGM0YzAzMmU0NmYwYjUyNTNjYzJiNWVmZmJhMGIxOGEwMmRhOGZkNiJ9"
+        },
+        {
+          "resource": "repo://kontrol/historie.md#L28-L45",
+          "version": "repo-lines-v1:sha256:8a6cac2b928ee8ca9ef11dfbb21cb0a269a738e15353bc2709bf66b293794ffb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzMDM4MzhjMjE3NzBhNTRmMmJhYzgwODNiYzVlMjMwMTY0YjA3NDYyZDQ1YzUxM2ZlYzViYTVlMzRkZmIzMTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwNTZkZTI1ODQ5ZDliOTA5YjgzMzBmYmNlZmU1ODI4YzhhYjY0OGVmNWRlNjAzOWEyMWU4Nzk1YTNjMDY4OTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhMTFjNjFlZGI4NjgxMTE5ZDY1NWI1NTFhNDc3OThkNzZlNWQ4ZTQzYjkzZmVkOGJmMmZiODk4NzQwYjk4ODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3MDI1NDQyZjQ1ZjNlOTM0MjY0MmVhOGQ0OWJmOWRiYWVmZmNhZjYzMmMwNGMxNDQzNTk3NTIzNzI5OWM1YzAifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T17:17:58.121Z"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:13f6beac2a6104286aceb69272b3fa015b1b9c9afdcf2029be7673cc76aa9732",
+  "claims": [
+    {
+      "id": "claim_7750e4373c9f4a918414ea83f1dcaf53",
+      "statement": "M6 er et fiktivt slag i tidlig middelalder med to overgange, eget langhus og en tidsfrist på ti minutter.",
+      "evidence": [
+        {
+          "resource": "repo://riget/slaget-ved-vadet.md#L1-L13",
+          "version": "repo-lines-v1:sha256:e567b4e933cb6997b410e8814a0b0357e18c8a00fd3ce28749414f14488d9802:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1ZjBkYzkyMDZiYjRiNWU1NzdmMDE4MDU1N2MzNTBhYmZkZjZhOGU0M2RjMWEzZTM1MDk1NWVlNTM3OTViNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyZmViODIyNjk0YmUwMzFlMmZiZjE1MjAwZTdhZmZhN2FkZGRjZmRmMWJjZmI1MTNkYmM2ZjU5M2ZiYzNjZmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQwMzQ2ZmVjMzU0ZTdkZTgxYzA3YjAwNjk4ZWFjNzJhOWE1MzJjNmVlMzA0MmFlN2FmMmM0MTc3YWRlMTBmNWUifQ"
+        },
+        {
+          "resource": "repo://riget/slaget-ved-vadet.md#L50-L54",
+          "version": "repo-lines-v1:sha256:ac22d0975ce9b7d5b063309ac84a95fc0362ede4624be04ca79b33c2029875f4:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDVlYTE4M2ZkYTc5Y2NjZDcwYzU5MGM0YWExYTY2ZTc2YTdhODI2ZDg0ODc5OTYzYWU5NTdiZGU5NjdmOTUyYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTAzYzEyYzc0OTlmMDg2ZGViZDY0MjFlYjExMmQyNjQ5NTI0OGIwN2JhZDc1NzhhMTY5NjZjMTRjOTQ3NmE2NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmYzM2EzMmY3MDZmZGM3Njk0OWFiMmNlYjgxNzcxOWJlYWVmMmQ1MWQ4Y2E3ODVmNzI3NmI3NjJiYmEzYjFmZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGI1Nzk1OTJjM2M3ODAzNjU1NTFkNzI4MjEwMzljYjNiMmM3MjgxMWE0MmQ2ZmM0YjNjYjBiMTA3MWEwNDNmMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_cf0bf47d2db94ecd8f50667af7715470",
+      "statement": "Bønder skaffer varer og bygger. En bemandet gård høster mad og et tårn med vagt kan skyde.",
+      "evidence": [
+        {
+          "resource": "repo://riget/slaget-ved-vadet.md#L27-L42",
+          "version": "repo-lines-v1:sha256:9eaa5f3f7c880ffee13e8da8869b7fbe4fcebb5eaa4e2643bf74744cdc1163b0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2MjFkZWYwN2Y5NGZmZTNkNGUzZDViMjczNzBlYjM3YzJiODU4M2E1ZGE5MDE2YTc3ZjdmZDM0MmNjZmM1ZTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2NjIyOGZkYWJkNWVjMzFjODJhNmYxMmRkYjk5MGVhMGFkMzhlMGI3OTI0NGExM2UzYTIwZDRkNThhY2Y3ZDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIwYzg0MzE2YmFiZWEzOTkxOTFkM2YyOTQ2NDUxOGYyMWM1N2JiOGJlOGQyZjM0NjM1ZTg0NmNmNDMzNjA5NWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFjYmEyZGExYmM1YmYxYmViZmRiMTE3MGQ2Zjg0ZmI4ODJhODQxODRhNDQ4NzM1NWNhMDY4MzJkMWNkN2NjM2EifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/arbejde.rs#L115-L178",
+          "version": "repo-lines-v1:sha256:1280701c9c832d15d9ea9bdd3bebdd8005105d8450eeaa4dce862b288ccf621a:eyJzZWxlY3RlZExpbmVDb3VudCI6NjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyNDYxZTkzMWIxN2Q5Nzc2OTcwOWY4NWU1NzNkZDRjMTYwZjI1ZGIyMzYwNWU2MzI4MTIyNWJjZDI1ZWU4NmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiMDljZWM1Y2YzNGFiZWRmZjRkM2U5NDFjMzQ1MzYwZmYwMDgyZmMxMzAyZmE3OWZlMWYzYmZlYjdkZGE1NDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0Y2MxN2EwMDJiZTZmMDM0MmZmYmY0YTAxNmY4NTY5OWE1NTQ1M2VkYzc1ZjliMmM3NDc2NTE5MDc0MzhjODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFjMGUxMWUxYzIxYWM5ODI4ZTQzZDJjOTAxMzY2ZTlhYTkwNzI5N2M5NDVjZTdhMzczZDFkOTM2YzIyMjQ4NmIifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/slag.rs#L109-L124",
+          "version": "repo-lines-v1:sha256:472e67ae526d8ba9eac1c3150b78fe5e93e0f8169b74a3777dc06a7aa0852865:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2MTA2MDU2OTZhMjEyY2JjMjNjZTgwZDFlNWQ1ZTgzMWQyOWZjNThhZWU5Mzg3YzRmMGY3MzdlZDA3NmZjZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3MDE2OWVjMThjYWRlNzI3NGFlZmFlMTYwZjk5ZTIzNzRlZWExYjUwYTcwZDI2MWVjY2IzMjNiYmQ1MTg4ODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMyNTdlMzRmZmZmYmJhOGZkYTBlZDFhZTY3Mzk2MmUwNmNlMmFmZTBlYjM1NWUxYjQ2NzljZTg5ZDk4OWQ0OGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9711a26ae0f8400098e39ffccb5477d5",
+      "statement": "Torvet kræver brudt værn, proviant og 45 sekunders overtal af øksekrigere. Mangel på mad pauser optællingen, mens lige styrke nulstiller den.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/slag.rs#L178-L205",
+          "version": "repo-lines-v1:sha256:f962f4327e4b31e3b6e280828677be4595054a4efb75bd37936fa1c0d93e2216:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhZGViZWExOTI2MjA0N2U2YTUwMDk4YTFmMGJlMGMzMGY3MzgzYWJjM2M4N2YwZTIwZmQzZmU5NzNkNWYxMjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4OWJlMWE4NmQxYjU2OTA3ZjVkMDRjYjVkMDQzODliZjU3YmYwMGI3ZGMzMGM0YmI5NjY1MTYyNDVkYTlhMjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUzYThjZjczYzI0ZTJjYWU3NGEwN2ViOTE3ZDYyYTBmOTliYjYzMGVjZmVjMDhjNTgxZWNkNmU4M2FiYTk2YTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxNTY2NDY3ZjdlMGE4NGJkMjg0N2Y3NGYwNWI4NzhjYTMxY2E0MjVjN2ZjMThjYmI5Y2NjNDgxMmNiNWM0ZmMifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/slag.rs#L231-L250",
+          "version": "repo-lines-v1:sha256:48d1b6c085c0ea10066b84d5131bedf3b265508c8c9207cbe384949f37ea19c4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjZGJjZTM1MTA5Mzg4OTVmYzJhZTkyMTBlMGQ4ZTViOGViYzJhMzAwNjdjODc2YmM2NzVjZmJmM2I3ZjRjOTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2YjQwOWMxYTE2YWY3ZDU0NWQzMzdmYzJkMmQ3ZmFmZThlZWY0MWIzMzIwNWVlNTVkOGVlODY5NGI4ZjY5ODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIwZDhlN2E3OTYyZmYwODk3NjE4MjRkMjdiNzJlMWY0MTVkZjgwM2RhOThmMGI3ZTJjNDY4YzMxNGEwNDJhNjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhODE3YmMwMmM4YWIwZjVmNjQ3NjExMTM3Njk5ZjA2MTUxMTBmODFiZTk2MmYyMmRiZjUyYTYzNWRkYzI1MTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_512c0972f4454c12bf45644146359c2f",
+      "statement": "De to gemte stillinger starter efter 60 og 114 sekunder. M6 har sin egen lokale plads.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/slaget-ved-vadet.md#L46-L48",
+          "version": "repo-lines-v1:sha256:cca2bfbdbc43a8e1c2923e773a3b779e8eeb56602d50372971dbd88c76292673:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTRhYTRjNzQ5NmY3NjYwODRlYTk4YmUxYjM1Y2RkNTlmYmI0YjllYmZiNWU2ZWU2YjZiNzI0NGQ5NmZhYzJmOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU1OTcyOTRhZjQ4ZDUxMDY3YTEwNmViMzAwMDJhMDc0ZDc5OWExZGQzMDdhYmFmZTk3N2UxZTcwZWVkZjFhZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmNkY2RjMjFmNjZlZmJlNjgzNjI3NDUyNmQzZTZjOGI5YTVhZjdmYzgwNzRiNTJlOTQ5M2VkMzM3YjA2MTQ5NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGE5ZDY5YjJjNzNmOTQ3OTk1NGY4YTI5Yzg5YjQ5ODEyMmNhMTliNWZjNzE0MTI0Y2Y1NmNhMGU2MjU4YzQxZiJ9"
+        },
+        {
+          "resource": "repo://riget/slaget-ved-vadet.md#L44-L48",
+          "version": "repo-lines-v1:sha256:68807645a1608b05c54ddd9bf38d3a0b50e9669db0c0f04cd3b003c16a8a5fb3:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzJmY2MwZjBmN2UyZTRlNjIyM2UzNDI1ZGVmZDE1MTA4ZWM0ZmZjOWU5NzRkNjhkZDY3ZWZhNjg2ZTBkM2NhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTY1MmQ0MzJkMmNkN2ZhODJiZjY1YjY2YTRlMmQ5OWUyOWIyYjUyYmYyM2I5YWRkNjRkN2M1ZDkzOTliMzU4NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjVhNjEzMzY5NDc2YjNhNTg1ZDMxMTMxN2UzNmE4MTA3YjNhZmY2NjA4YzBjYzM2Y2Q3NTY3ZWFlYTEzNTVkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2FlZTdhOTJmNDQ2MmM4N2ZhODk3MGI3YWM5MDdiYTZhOGFkOTNhNzFjYzA0OWJlZGQ2MzFjNTM3OThmODQwZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_90117549e8584363bc1390b8b74e21aa",
+      "statement": "Bevy ECS afvikler seks trin pr. sekund. Rust kontrollerer genoptagelse til sejr ved 173. Tre browsere gav også tab ved 124.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/slaget-ved-vadet.md#L9-L19",
+          "version": "repo-lines-v1:sha256:d21cc71c883360695ab25da3b0ff9a52ead7922b20199a7fed9cb7593a2301de:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyZTI1MWNlZmE3NWViMjc2YjEzYWMxNDUxMjYxMmRmM2E2OTYwNTg0ZjE4NjcyOTAwMzEyMTBkZmQ1MzM4Y2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiOWEwMmM2ZTk1YTJiMDBhY2Y2ZmNjNGFiZTAzOTI3MWU1NTU2ZWM5OWE5Y2ZmMDBlZmVlOGYzNzhlZWMyYjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2NDI1Zjg0ZmVjMTZiMzVmMjFiMzg0ZDBjMGNlOGNjYTZjNDE1NTJkMzE2OGNiYWZlZjhlNThhYjhiZDAxODkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmOTJlODM3NzViYjVmMzQ3MDBhZDgzNGZiMGVlZDc1OWIxMzdlNTM3NjcxMmIyODViNzk5NzE1MGY1ODg4OTUifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/mod.rs#L372-L402",
+          "version": "repo-lines-v1:sha256:55bbcc48d86c28c59b4b07b6e1949e05f5a350259ec13af8b133bfb7e006cccf:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwMzdkODYyODc1OWMzODdhNjI5Y2VkOWQ3MTU4M2VhOWM2NjlkNzE4OWE0MDA3MTNlODExMTQ3Mzc4ZGEyZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxNzg2MjliOGZlMWM1YTI1MjJjYTY1MGMyNjNjYTdkMzdkMmU4YzVjNDhjMGQ2ZGE1NDlkNjQ1YjcyZTRhODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllYTYwZmY0YTc1MmMwNTUwNjY0OTYwZGRiZTFhYjc2Njg1NWNiZjk4OGZkNzY0ZmZiMzE1OWE4MzFhNzg1NDYifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/tests.rs#L32-L68",
+          "version": "repo-lines-v1:sha256:0f3d26ed15fa08e57b854bff0d7ac520988bf43def5b36c3198cf65a93f81c66:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzNDJhY2VkNjE0ZDQ4OGY2MzQ1M2E0NWU4ZjU5ZjY1Y2Y4MzgwMTA0ZTg4YTdkN2IxYjRhNTNmMmQ1ODkxMGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzMTI3MDQ4NzVhYjg3ZTc2YmI2N2RkZjRjNWIzNzFhNGIzMDQyOGZkYzkwZDVhYmM5YTg5ZmQ2YzQ5NWZhMmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBjMmM0NGZmN2Y5NmRhOTlmYjIwNjdkYjI0Y2FmZjRhMjEyNTY5YjRhNDU2MGU3YWQwYWEzNmZmMzdjYWI3ZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRkYmU2NzM1OTMyYzUxZGUyMjYyZjM4OTJmYjU5YjkzNWUyNTlhM2U0OGI0MTY3MTVmNTc1MzdjZjExZTFhYTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_622666e255f44c24b5d9c4ebc91c1f75",
+      "statement": "GDD 2.5.0 knytter den nye plan til 33 valgte handlinger. Den formelle evidens for hele modellen er fortsat åben.",
+      "evidence": [
+        {
+          "resource": "repo://udvikling/m6/README.md#L45-L47",
+          "version": "repo-lines-v1:sha256:f48afec8ab3cbb2da4a70a80374ac93c29659972c7c66c2201ee2acff6675915:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzVlZjRiMGVlY2NjOTdiOGE2ZTZjZTNmOGQwZGNiOTlkNDg1OWFiM2JjZGE2MzUzZmQzZDE1MjQ4ZTkwMjVkYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjAxZDkzYTZhZWM2MTY3NzUwNDdmNjkzMTUzOGNhNjg4Y2NiNDUwMzBkMWNjZmU2OWE5YTJmZTNlM2U5N2E2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTJkZTJkN2Y1MDgwZjhhYjIyODNkYjMwNDdhMDQ2OGYxZjVkNjM5YWRjZjViNzYyODY4NTA0MjE2NjZlZDU2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://udvikling/m6/README.md#L7-L14",
+          "version": "repo-lines-v1:sha256:b88fc285e7062e0ab971af27f17b0813c5cf0f5ffdc6f1ddde2b43585f2b5263:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDI1MjQxNjc0YzlkYWU3MWE2NDE4YWNkYTk1NDIyMWM2NDdjZDMyMzBjYWQ0OWIwYTRjZmRlYjYxYTdlMWJmMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjM0YzNkMWVkMTk0NzE1NzY5OTc5MmE4MTQ3ZTU3OTc2ZmM4M2NiNmJkNDA5NTI3ZmNiYjEzMGM0MGNiZTYxOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmQzZGE2NGQyZTQ4OWYxN2EwZjIzNjMxYTM5MGEyNGIyMmI2MDAxNGIxYjYzMGI3YzhhYWI0ODIwYmE4ODg3YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjYwYzBmOTM3ZDc4MjkwZmI1NTI5MDcyZjRiYzdmOWY4MmQyZTEwYjRmMWI4N2QwMWQxMmE4MDA2NzYwNzVkMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a7ccf9faf8784fc5970f0038af7f648c",
+      "statement": "I M7 er den første forsyning betalt før torvordren, og ved 45 sekunder skifter byen ejer på kortet.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/felttog/tests.rs#L62-L98",
+          "version": "repo-lines-v1:sha256:59cf0bae465ec9e892a079bcf570eaf53f53f9994f2a64422de4f8571763a41f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwZTY1ODcyMmFkMmE5MDU4NmJkZTNhY2QxMzQwMWJhODg5NzFiZWNhMzYxMDRlODI3ZGI3ODc3ZTk2OGI2OTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3Njk4ZWE0YzE2ZmExOTdhMDQwZDRlOTY1NGEwM2M3NTM1MjIwMGEyY2M2NGJhMTBkOWI0ODdmODJhZDk4NjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhMTk4M2UyMjEwMjEzODgyYmY0YWFmZjY0NDU4NzlmOWFlNTQxOWZmYzI1YTAyMDFlOGU2MzUzMGQ5MDMxNmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0ZTlkYmNlMTZkYmNkYmQyZDUxNWQ1MWE0ZmEwZDI0NDA5YzdhNTY1Yzg5M2FhN2EyZmJjYjkxYTcxZDcxYjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7498e4a065294c60b97b557894647436",
+      "statement": "Ved forsvar i M8 er det fjendens overtal ved langhuset og fjendens proviant, der afgør om den angrebne by falder.",
+      "evidence": [
+        {
+          "resource": "repo://riget/src/vad/felttog/rivaler/forsvar.rs#L30-L64",
+          "version": "repo-lines-v1:sha256:94e81a6f594be847d78a2f8e180fbeb0e16fe72052c3f9cd9df3fc4a4031a58d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhMDZkMGZmMzUxZDdlMjMxY2U0MDdjNzExOWI5MGQxNTY3NDE1ZDNjZDg3ZGE0MTI1NWNhMzgzMGI4YmYwZTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViOGRlMzUxMzYwMzdlMmQxZGFmZjBiYTliYzE3ZTA0MDZjYTE5Y2RmYzBmYzViMmMxMjcxYjcwNWExMGFmNTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVhN2M1NTIzYTE3NmYxOTZiZmM4MDFmMjA4MzI5ZjhkOGE4ZWRlNzFhOWZjNDYyMDU2MTdjNjk1NTM1NWQwMjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4NDlkNTQ5YzZhYTBhZWRiYzFmNDM5N2Y3MzEyZTZlY2VkNzk3YWMzN2E4MDJmNzI1ZjEzNzE4ZWZkOGQ0MGIifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/slag.rs#L181-L204",
+          "version": "repo-lines-v1:sha256:dc675119096acd6e2f08068fe50665115e9e5884a207b33ebeea6687da56ddf5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI5NDVhNTFhNGU4ZmM2M2M5ZWM5Y2M4MDU0NDBiYzhkNTM0ZTI3YTQwMTY3M2MwN2I4MjJkNzBjODBmODk3NTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4OTkwYzQ0ZWU0Njk0YzBkNjIxYzljZjAyNDFjNWZkZDk3ZTg1MmU4YzAyYTQ0ZGJkMzA1NTllOGNkMWI5YmUifQ"
+        },
+        {
+          "resource": "repo://riget/src/vad/slag.rs#L231-L242",
+          "version": "repo-lines-v1:sha256:a2dc7317c1d65817de6155b3f09f9ec0d1e9e0f8a62d5048d65ea860080632ba:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjZGJjZTM1MTA5Mzg4OTVmYzJhZTkyMTBlMGQ4ZTViOGViYzJhMzAwNjdjODc2YmM2NzVjZmJmM2I3ZjRjOTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0MTU3OTBjMWQ4NmNlMjhiMDhjYzY5NWFkYmQwZTllMDBkNzk5NmIzMTJiMzMwYWQwZDJmZGU0ZGUxNmE2MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIwZDhlN2E3OTYyZmYwODk3NjE4MjRkMjdiNzJlMWY0MTVkZjgwM2RhOThmMGI3ZTJjNDY4YzMxNGEwNDJhNjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRlMjQzODNiYzgzNDNhMDVlODVkZGNmZjI1NGRkMWE4MTA2YmE0YTUxOWMyYTc2NjM3MGIxMTU5N2Q1NWM1ZjcifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-25T10:25:43.526Z"
+  }
+}

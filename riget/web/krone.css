@@ -1,0 +1,564 @@
+/* Rigets tre krav */
+#indhold .hovedvalg {
+  justify-content: flex-start;
+  gap: 1.15em;
+  min-height: 6.25em;
+  padding: 1em 1.35em;
+  border: 1px solid #e8b867;
+  background:
+    linear-gradient(100deg, #51261afc 4%, #68271fee 41%, #3f2a2494 72%, #0a1a1f22),
+    var(--kort) center 55% / cover;
+  box-shadow:
+    inset 0 0 0 3px #24170d70,
+    inset 0 0 0 4px #dca85558,
+    0 3px 6px #0005;
+  color: #ffe7ae;
+}
+#indhold .hovedvalg:after {
+  content: '›';
+  margin-left: auto;
+  font: 2em Georgia;
+  color: #ffdd97;
+}
+#indhold .hovedvalg b {
+  font: bold 1.7em/1.1 var(--serif);
+}
+#indhold .hovedvalg small {
+  font-size: 1em;
+  color: #ffebcc;
+  margin-top: 0.32em;
+}
+#indhold .hovedvalg svg {
+  width: 3.3em;
+  height: 3.3em;
+  color: #ffd782;
+  border: 1px solid #d5ae66;
+  border-radius: 50%;
+  padding: 0.46em;
+  background: #431e14;
+}
+#indhold .profil5 button {
+  padding: 1.2em;
+  align-items: flex-start;
+}
+#indhold .profil5 svg {
+  color: var(--guld);
+}
+#indhold .profil5 small {
+  line-height: 1.38;
+  margin-top: 0.32em;
+}
+#lag #tingknap {
+  background: linear-gradient(#8c3826, #4a1f1a);
+  border-color: #ffd986;
+  color: #ffe8b6;
+  font-weight: bold;
+}
+#tingknap svg {
+  color: var(--guld);
+}
+#frister5 {
+  position: absolute;
+  right: var(--pad);
+  top: var(--pad);
+  display: grid;
+  gap: 4px;
+  justify-items: end;
+  z-index: 2;
+}
+#frister5 button {
+  border-color: #e0bb71;
+  font-size: 0.88em;
+  color: #fff4d1;
+  padding: 0.42em 0.66em;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px #03172290;
+}
+#frister5 .egen {
+  background: linear-gradient(#19586a, #103747);
+}
+#frister5 .modstander {
+  background: linear-gradient(#863528, #481a1b);
+}
+#frister5 svg {
+  color: #ffd988;
+}
+#dyst .maal5,
+#dyst .aabn5 {
+  display: flex;
+  gap: 0.36em;
+}
+#dyst .maal5 button,
+#dyst .aabn5 button {
+  flex: 1;
+  align-items: center;
+  text-align: center;
+  padding: 0.5em 0.2em;
+}
+#dyst .maal5 button {
+  flex-flow: column;
+  gap: 0.28em;
+}
+#dyst .maal5 svg {
+  color: var(--guld);
+  font-size: 1.24em;
+}
+#dyst .maal5 b {
+  line-height: 1.32;
+}
+#dyst .maal5 small {
+  font-size: 0.87em;
+}
+#modal.raad5 {
+  width: min(94vw, 58em);
+  height: min(91dvh, 44em);
+  padding: 1.15em 1.45em 1em;
+  background: radial-gradient(ellipse at 30% 0%, #25444b 0%, #0d252c 54%, #081d24 100%);
+}
+#modal.raad5[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+#modal.raad5 .over {
+  font-size: 0.74em;
+}
+#modal.raad5 h2 {
+  margin: 0.28em 0 0.45em;
+  color: var(--tekst);
+  font: bold 1.8em var(--serif);
+}
+.raad5 #indhold {
+  display: flex;
+  flex-flow: column;
+  flex: 1;
+  min-height: 0;
+  gap: 0;
+}
+#indhold .faner5 {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2px;
+  border-bottom: 1px solid #c79953;
+}
+#indhold .faner5 button {
+  justify-content: center;
+  text-align: center;
+  padding: 0.65em 0.12em;
+  border: none;
+  border-radius: 4px 4px 0 0;
+  color: #c7d7d4;
+  background: #091f27;
+  box-shadow: none;
+}
+#indhold .faner5 .valgt {
+  color: #fff1cd;
+  background: linear-gradient(#825335, #67371e);
+  box-shadow: inset 0 3px 0 #f7c565;
+}
+#raadsal5 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.66em;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  flex: 1;
+  min-height: 0;
+  padding: 0.85em 0.42em 0.9em 0.1em;
+  scrollbar-color: #aa8348 #132e38;
+}
+#raadsal5 > * {
+  flex-shrink: 0;
+}
+#raadsal5 p {
+  line-height: 1.4;
+  margin: 0;
+  color: #e5e9dd;
+}
+#raadsal5 small {
+  line-height: 1.3;
+}
+#raadsal5 button {
+  justify-content: center;
+  text-align: center;
+  line-height: 1.14;
+  min-height: 2.6em;
+}
+#raadsal5 .guld small {
+  color: inherit;
+}
+#raadsal5 summary {
+  cursor: pointer;
+  color: var(--guld);
+  padding: 0.35em 0;
+}
+#raadsal5 details button {
+  margin-top: 0.4em;
+}
+#raadsal5 .advar5,
+#raadsvar.advar5 {
+  color: #ffb595;
+}
+.svar5 {
+  border-top: 1px solid #896d42;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  padding-top: 0.7em;
+}
+#raadsvar {
+  font-size: 0.96em;
+  line-height: 1.24;
+  color: #cdebdb;
+}
+#indhold #raadluk {
+  width: auto;
+  min-width: 9.6em;
+  text-align: center;
+  justify-content: center;
+  padding: 0.5em 0.92em;
+}
+#raadluk span {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+#raadluk small {
+  color: inherit;
+}
+.res5,
+.krav5,
+.skat5,
+.par5,
+.ruter5,
+.valg5,
+.byvalg5,
+.linje5,
+.log5 {
+  display: grid;
+  gap: 0.58em;
+}
+.res5 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffdf9a;
+  padding: 0.15em 0;
+}
+.res5 b {
+  font: bold 1.24em var(--serif);
+}
+.krav5 {
+  grid-template-columns: repeat(auto-fit, minmax(min(18em, 100%), 1fr));
+}
+.krav5 > div {
+  border: 1px solid #ae794a;
+  background: #3a261c;
+  padding: 0.6em 0.8em;
+  border-radius: 4px;
+}
+.krav5 progress,
+.kontrakt5 progress {
+  width: 100%;
+  margin: 0.5em 0;
+  height: 0.42em;
+  display: block;
+}
+.valg5,
+.skat5,
+.ruter5 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.par5 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#raadsal5 .valg5 button {
+  flex-flow: column;
+  justify-content: flex-start;
+  align-items: start;
+  gap: 0.68em;
+  padding: 1.15em;
+  text-align: left;
+  background: linear-gradient(124deg, #2c5358, #14313a);
+}
+#raadsal5 .valg5 button:nth-child(2) {
+  background: linear-gradient(124deg, #2e5444, #123535);
+}
+#raadsal5 .valg5 button:nth-child(3) {
+  background: linear-gradient(124deg, #73382a, #371e1e);
+}
+#raadsal5 .valg5 svg {
+  color: var(--guld);
+  font-size: 1.52em;
+}
+.valg5 b,
+.linje5 b,
+.kontrakt5 h3 {
+  font: bold 1.2em var(--serif);
+  color: var(--guld);
+}
+#raadsal5 .valg5 small {
+  color: #edf0e3;
+  font-size: 0.97em;
+  margin-top: 0.6em;
+}
+.byvalg5 {
+  grid-template-columns: repeat(auto-fit, minmax(7.7em, 1fr));
+}
+.kontrakt5 {
+  position: relative;
+  background: linear-gradient(#183a41, #0a2229);
+  border-radius: 5px;
+  border: 1px solid #5b7876;
+  padding: 0.85em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.46em;
+}
+.kontrakt5.klart5 {
+  border-color: #75c399;
+}
+.kontrakt5 h3 {
+  margin: 0.15em 0 0.24em;
+  line-height: 1.2;
+  font-size: 1.08em;
+}
+.segl5 {
+  display: grid;
+  place-items: center;
+  width: 1.82em;
+  height: 1.82em;
+  border: 1px solid #f1cf8c;
+  border-radius: 50%;
+  font-weight: bold;
+  background: #5a3621;
+  color: #ffda8b;
+  font-family: var(--serif);
+}
+.klart5 .segl5 {
+  background: #1b674f;
+  color: #c1ffd9;
+  border-color: #96ebba;
+}
+.fart5 {
+  margin-top: auto;
+}
+.linie5 {
+  height: 0.42em;
+  background: #081c1e;
+  margin: 0.5em 0;
+  border-radius: 3px;
+}
+.linje5 {
+  grid-template-columns: 1fr 1.25fr 1fr;
+  align-items: center;
+  background: #06192088;
+  border: 1px solid #37545a;
+  padding: 0.55em 0.82em;
+  border-radius: 4px;
+}
+.linje5 small {
+  margin-top: 0.22em;
+}
+.linje5 button b {
+  font: bold 1em Arial;
+  color: inherit;
+}
+.pagt5 {
+  grid-template-columns: 1.5fr 1fr 1fr;
+}
+.fare5 {
+  color: #ffbb98;
+}
+.vores5 {
+  border-color: #729e7e;
+  background: #133e36;
+}
+.stemme5 {
+  text-align: center;
+}
+.venter5 {
+  padding: 0.48em 0.36em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  text-align: center;
+  color: #bce6cf;
+  border: 1px solid #376157;
+  background: #17372e;
+  border-radius: 4px;
+  min-height: 2.6em;
+}
+.lager5 {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.lager5 th,
+.lager5 td {
+  padding: 0.37em 0.6em;
+  border-bottom: 1px solid #28494e;
+  text-align: right;
+}
+.lager5 th:first-child {
+  text-align: left;
+}
+.lager5 thead {
+  color: var(--guld);
+  background: #19353b;
+}
+.log5 {
+  gap: 0.22em;
+}
+@media (max-width: 950px), (max-height: 640px) {
+  #modal.raad5 {
+    height: 95dvh;
+    max-height: 95dvh;
+    width: 96vw;
+    padding: 0.72em 0.95em;
+  }
+  #modal.raad5 .over {
+    display: none;
+  }
+  #modal.raad5 h2 {
+    font-size: 1.27em;
+    margin: 0.04em 0 0.36em;
+  }
+  #modal.raad5 #luk {
+    top: 0.4em;
+    right: 0.8em;
+    width: 2.15em;
+    height: 2.15em;
+  }
+  #raadsal5 {
+    gap: 0.46em;
+    padding: 0.6em 0.25em 0.6em 0.08em;
+  }
+  #raadsal5 .valg5 button {
+    padding: 0.72em;
+  }
+  .svar5 {
+    padding-top: 0.44em;
+  }
+  #indhold .faner5 button {
+    padding: 0.48em 0.1em;
+  }
+  .kontrakt5 {
+    padding: 0.52em;
+    gap: 0.3em;
+  }
+  .kontrakt5 h3 {
+    font-size: 1em;
+    margin: 0 0 0.18em;
+  }
+  .kontrakt5 .segl5 {
+    display: none;
+  }
+  .klart5 h3:before {
+    content: '✓ ';
+    color: #9aedaf;
+  }
+  .kontrakt5 progress,
+  .linie5 {
+    margin: 0.18em 0;
+  }
+  .res5 b,
+  .linje5 b {
+    font-size: 1.04em;
+  }
+  .linje5 {
+    padding: 0.35em 0.6em;
+  }
+  .linje5 button b {
+    font-size: 0.96em;
+  }
+  .byvalg5 {
+    grid-template-columns: repeat(auto-fit, minmax(6.6em, 1fr));
+  }
+  #indhold .hovedvalg {
+    min-height: 4.75em;
+    padding: 0.62em 1em;
+  }
+  #indhold .hovedvalg b {
+    font-size: 1.3em;
+  }
+  #indhold .hovedvalg small {
+    font-size: 0.9em;
+  }
+  #indhold .hovedvalg svg {
+    font-size: 0.8em;
+  }
+  #frister5 button {
+    font-size: 0.83em;
+  }
+  #frister5 {
+    gap: 2px;
+  }
+}
+@media (max-height: 500px) {
+  #modal.velkomst h2 {
+    font-size: 1.5em;
+    margin: 0.16em 0;
+  }
+  #modal.velkomst .over {
+    display: none;
+  }
+  #modal.velkomst .stort {
+    min-height: 5.5em !important;
+  }
+  #modal.velkomst .under {
+    font-size: 1em;
+    margin-bottom: 0.3em;
+  }
+  #indhold .profil5 button {
+    padding: 0.72em;
+  }
+  #modal.velkomst #indhold .starter button {
+    padding: 0.57em;
+  }
+  #indhold .starter {
+    gap: 0.5em;
+  }
+  #frister5 button {
+    font-size: 11px;
+  }
+  .m5 #lag #lagvalg {
+    display: none;
+  }
+}
+@media (max-width: 725px) {
+  .m5 #lag #lagvalg {
+    display: none;
+  }
+  #frister5 svg {
+    display: none;
+  }
+  #frister5 button {
+    font-size: 10px;
+  }
+  #indhold #raadluk {
+    min-width: 7em;
+    padding: 0.55em;
+  }
+  #raadluk svg {
+    display: none;
+  }
+  #raadsvar {
+    font-size: 0.88em;
+  }
+  .res5 {
+    flex-wrap: wrap;
+    gap: 0.22em;
+  }
+  #dyst #noeglebyer .maal5 button {
+    font-size: 0.72em;
+  }
+}
+@media (min-height: 695px) and (max-height: 800px) {
+  .m5 #dyst #noeglebyer .maal5 svg,
+  .m5 #dyst #noeglebyer .maal5 small {
+    display: none;
+  }
+}

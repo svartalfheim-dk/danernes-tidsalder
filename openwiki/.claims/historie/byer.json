@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2e830b0627a46b66f04488f21cf1fddae3d1399a1ed3a434d90e0c70dbf99768",
+  "claims": [
+    {
+      "id": "claim_02505ab6ed574e8bbb38229fb760fd38",
+      "statement": "Markedet fandtes allerede før den tid, vi plejer at kalde vikingetiden. På pladsen arbejdede blandt andre kammagere og folk, der fremstillede glasperler. Små mønter er et andet spor efter handelen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L7-L19",
+          "version": "repo-lines-v1:sha256:31b428d300122e945382c8815f50a3b015d39f7203aaba3cca51f06ec9a28668:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhNzcyZWMxM2MzYmUzZjYzNTQ3ZTY5ZmYxNWQzMmNkYWIzYWU0MjZhMDg5OGVjMDY3MDY4YTQ3NWYwNDg4MTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmYTZmYWJmMDkzNTljZWZlOTVlODI3Mzk0NDA2YzE1NDhlN2YxN2RiMWM3OGIxZTIyMGVkYjFhY2UyNWJjYTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5MDZkNTMwYzgzODU5NDc5NzllYzcyOWUwNGVhMTMxZTM4ZGFjYTVmMDU1NDU3MWRkNGRjOWQwMWI4OTVkMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxNThjMGRlMjJmZDQxM2JjODU1OTA3ZjBjYmE4MzE2ZGE5YzhlNDE4ZTRmMWZjYmI2ZDQ3MTRmMzdkZjM4OWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fc8fc254f8c4481593b61b5a8f075c9f",
+      "statement": "Odense lå ved en å, som skibe kunne benytte. I 1288 var passagen på den øvre strækning blevet vanskelig. En havn nærmere fjorden gav skibene adgang igen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L21-L33",
+          "version": "repo-lines-v1:sha256:4fd6fd90d6895710bcce263f82776ff17bf1fa5f3953d99161237d6eab24e46e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkNzRiYWJhMzI1NGEyMzkwNmIwMDM5YmI0NjQ0NjViZmJmOTk0MDA3ZWFjMDg1NWJmN2Q2NzRmODY0OTRkZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxNzUyYTZhYzE0OGFlNDhhODA3YzI4YTEzNjMwNGQxMjc1YWQ2NmM2NjE4NDYxODEyMjljMjZkM2I4OTFmNGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxMTZhOTI4M2ZlMmFlOTgwYmJiY2FhN2E2YjNlNzk2Nzc5YWVkZTYyYTg3ZjM0NWFlMjhhNmMwMjc1MjkwZGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExODUxOTBjNTk3ODhmMjhkMmZkNGQ2MGUxMTFhNjMzZmE2ZjJiOWUyYjIzM2I3MmU3OTJlZjQzMjY0MDU5ODMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3d8d15c981ca49918bec066c21cd5a51",
+      "statement": "I 1360 aftalte kongen og rigets stormænd, at de næste tre års møder skulle holdes i Kalundborg. Derefter pegede planen på Nyborg. Kongemagt kunne kræve både rejser og forhandling.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L35-L47",
+          "version": "repo-lines-v1:sha256:e6077f3b65ff76f4e5dcfdd1efdabc0bca50c24cc3528e859b8542c635c70850:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNjliYWMwYjk1ZDNmNmRmMzFiZTQ1ZTY1YmE4MjFiNGE2ODNkZjc2MzJjM2M2NDcwZjU1MjQ1M2FmNjlkNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3NTU4NGY4YTI5YmE0YjhkNWE0ODQ1MDE1NWFlZGI2ZjhkMmViOTJjZTExOGFkNTlhODhjNzYyOTJkMGFiOTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0YTM2NTY4ZDE4YzY0NzkwNTQ3ZjkzOGM0Zjk5ODJjNDExNmJmMzUwNzUyMGZhMmI4ZjBjNjBmNmE4ODNhZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkMGNhNmJjZThkYjBlZmNiNzQ4NzAxZmE3MzY5ZWNlMDc2ZTI4Y2ZlMzQ0YjI1MTg1MjY4N2E2NWViYTc3OWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f2b8499656ee47ecac16c4e28cc3c8c0",
+      "statement": "Nyborg blev også toldsted i 1560 for skibe, der brugte Storebælt i stedet for Øresund. Den virkelige omvej kunne derfor stadig føre skibet hen til en tolder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L49-L61",
+          "version": "repo-lines-v1:sha256:f2abe3bce984d39fdbed2bfcf644a60657432ea578eafe12c18b2ba0fa9039e3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzZDliMjg0ZjMxYWRjM2JmZmY1ZDNjMzA0NjM0MzY1NWIxMTcwNDU0M2IzYmM5ODc5NmEzNzcyM2MxZmYwMWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyY2YzMmJjMTg4OWVmZjQwM2Y3ZmY1MDczYmRiYWY0ZmY4NmRlYWM0YmNlNjVjYjk5ODQzZDg0OTU5MjI4NzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3OGI3NzljOWZiM2M2YmVlZjI3ZTg4MTE2MjMxNjlmZTk5NmI5YzJmMzU2MWI1MmVmZGEwNjA1NDliNzkxOWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkODcyYmRkYmUzZDM5NWZmMjJjOTFiOGZmODJhZWJiMmIwOWNkOGUxNTQ2ZTQ3ZjhjMzFlYTZhZGQ3NTcyOTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8ceef447b5464faea6cbc159aefbb4c8",
+      "statement": "I Byerne gennem fire spilaldre følger de fire tilbud spilalder og bekræftet effekt. De kan også læses direkte i registeret.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L30-L35",
+          "version": "repo-lines-v1:sha256:24a8720758f203b122ee63448ac8fabbff456e7e42823d28194cab4cc64d146e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDI3ZjVkZWFkNzljMzM1NjRmZWU4Y2EzNmJlNjMxZjAyYzVmYzdmYjk5NzEyYmMyMmQ0NDg5MWY2Y2NlZTcwMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTkxMzYzNmJkYzdlMGE3OThlNDM5ODI2NmRjYmQzZWU3MDMyMmRjN2ZlNzAyZWVmMTJjYzUyNDkyOWI1YmJiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2Y1OGU0ZTg4OWVhNDkzNDY5MWIyZTc0ZDU5OGY5OGZmMDU5MzlmNjcxNDVjN2E4N2I5MTk5MTBjNzE4NjQ3OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJmMDNjYzRmYWM0MGJkZjZlN2ViZmU5YWNhZTQ0YzMxMmY4YzQyYzcwNTk4ZWZlMmQ1YTY4N2Q2YzMzYTE0OSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L47-L50",
+          "version": "repo-lines-v1:sha256:6bbfa0ad1ce87f1a2ac1f42321f6fba72b906e31467d32ba53e61cec1af0418a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTMyOWY1NGUwZDlhZDdkODlhYjc4OTVlNWY4ZjZlOGE4MjlhYzhjYzI2ODI5NWNkMTVlZDRkYjMxMWRkYWFmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY4NWRkZTkzMTdmNzExYjQxOTQxMGM4ZmZiMDI0YmVlY2E4MWViMWIwMWQ1ZThjZWE4YTg4MWZjNTMxZGJjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGVkNWY4MjMxODgyNTE0MDBmZDBlYTg3ZTU4NjcyYzA1ZGZhZTMzYzg2YjIxNjg5MGI3MzU1MmRlMGFkYzEyMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmVhN2I2MGNmOTQxM2JiZDE5ZmUwMjM4OGJiNWI0MTVhMTNmN2QyMjY1OWYyZGE1YjdlZjk1ZWZlNmVhMjIwMSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L64-L66",
+          "version": "repo-lines-v1:sha256:8667ae4761ad271cab4eb9f83bbe337a54d990d85739afffcaf0aa942995d4d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQxMDJiOGRkYWE0NmJiM2NlNzM3MGViMjUwOTAxZTRmN2FmYWIxZWZjNmVmYjU3YTNhN2NkZDNlMGY3NDBmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTRiODRmNWY0YmVhOGY5ZDVkYjk0YTA4NjhjMGRjOWZlMDZiMDZjMTU2NjY0ZmNhYzBjZjJjM2VkMDBhNjdjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTE0YjVhNjA4MGI5NGZmNWFlYjExOTg2Zjk4M2UyNzE3ZDNmMDg0MzkxNTY3NjMxZWUzMDUzZmE0MDA3NTlkOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTk1YWY5YTEyZTNkMTNhY2EwNjk0NjBjZTJiMzdiYmJhYzZiYmIzM2VjMjZiNjZjYmY4NDNmMTU3MTliNjZiYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f2d1a67b9ac0455593a1e32796bb09c2",
+      "statement": "Byoversigten sammenholder alle 18 steder med fire spilaldre og skelner geografiske pejlemærker fra belæg for en by.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L63-L88",
+          "version": "repo-lines-v1:sha256:7b0b0d544f58742c23e0768533668c00616e8c2a2904119a01b7c967dc2d5dc1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzNzc3MDg5OGE3MjlmYjI0N2QyYzRmNTZkOGQzYmViNDcyZTQzMzMwNTFhYmQxYjZjOWViOWEyYmFiNTlmNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmYjg4ZDVjMWM1ZjljMjQ0MjNmZDk1YWZhY2YzZTkxZGRlNGU0Yjk3NDNlNzQ2MTQzZWUwMzExNTJlODYyNWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcwMjg5NTQzMmUxMjIxZDE4NWEwYTFhMWZkOTkxYWY5ZTYwZWY3NGU5NjczMmE5MTFkOTFjNjVjNGFhODFlOWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1MTM2Y2RhMWRhMDk2OGRhOGYzMGQwNjQzMjVlMGE5ZjIyZjU4OTdjZWY0ODUxMTEwYzdhNzg2NjBmNWExMjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7eebb0a6c34f4c8d8e0cd42388029919",
+      "statement": "Kilderne angiver både 1248 og 1268 for Koldinghus. Projektet bruger foreløbig den forsigtige datering omkring 1268.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L90-L92",
+          "version": "repo-lines-v1:sha256:6afeaf73663295ed5b61d5c4814ee212a81605d4bede512a5f5398e4da637a49:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDI2ZTA1MDRiNjA5NWU4OGIzZjg2NGU5YTBmZTI3YmZjYzM3OGIyZGFjNzZiOTk0ZmNkYmY1MDVmNjYwYmJmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRhZDE2NWZiYTM5YjQwYjY0MWY4OWM1MGRhMGUzZDJjNGRiOWZhMTE3OTg3MGI3YzhkOTlhZGI0MDIyNmJmNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDk0NzcyYjc0OThiNjNmMDQ4Y2ViMmI4ZTEzZDU1MjQ3NThiZmE5Yjk2MTg2MDM5MGRmZjYxMzU2NjgwMzJmZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDFlYmVjODFlNzQwNTAwODI0YzU2MmYwZmNjN2IzZTBkMzAwYjgwZmY3YzA5NGY1N2JhZDJhYTlkNzUxMjgwMSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T18:18:08.726Z"
+  }
+}

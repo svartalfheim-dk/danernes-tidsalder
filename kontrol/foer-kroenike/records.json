@@ -1,0 +1,1037 @@
+{
+  "format": "gdd-records/0.2",
+  "project_id": "project.danernes-tidsalder",
+  "records": {
+    "check.wiki-heading-vision-v1-bevy": {
+      "kind": "check",
+      "description": "Find afsnittet om projektnavnet. Udskift derefter kun henvisningen i en kopi og kontrollér, at den markeres som brudt.",
+      "scope": ["rule.reference","scenario.project-name","scenario.missing-heading"],
+      "method": "wiki_heading",
+      "required_environment": ["gdd","python3"],
+      "negative_controls": ["missing-heading"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.map-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Kontrollér kun rutens endepunkter, så åbent vand kan springes over. Sammenlign desuden med map.1 til map.2 i de faste eksempler.",
+      "scope": ["rule.map","scenario.map.normal","scenario.map.control"],
+      "method": "test_map",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-map"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.choose-ruler-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Slå op i alle ti profiler, eller hent bonus fra den tidligere listeplads. Sammenlign desuden med choose-ruler.1 til choose-ruler.2 i de faste eksempler.",
+      "scope": ["rule.choose-ruler","scenario.choose-ruler.normal","scenario.choose-ruler.control"],
+      "method": "test_choose_ruler",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-choose-ruler"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.first-action-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad ordre til en fremmed landsbyboer, eller giv træ allerede ved klik. Sammenlign desuden med first-action.1 til first-action.3 i de faste eksempler.",
+      "scope": ["rule.first-action","scenario.first-action.normal","scenario.first-action.control"],
+      "method": "test_first_action",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-first-action"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.gather-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tilskriv fuld kapacitet ved en næsten tom kilde, eller gentag sidste udbytte efter udtømning. Sammenlign desuden med gather.1 til gather.4 i de faste eksempler.",
+      "scope": ["rule.gather","scenario.gather.normal","scenario.gather.control"],
+      "method": "test_gather",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-gather"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.production-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Træk fødevarer før kontrollen af sølv, eller godkend en delvist betalt opgave. Sammenlign desuden med production.1 til production.3 i de faste eksempler.",
+      "scope": ["rule.production","scenario.production.normal","scenario.production.control"],
+      "method": "test_production",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-production"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.fleet-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad en soldat ud over kapaciteten eller behandl alle skibe som transportskibe. Sammenlign desuden med fleet.1 til fleet.4 i de faste eksempler.",
+      "scope": ["rule.fleet","scenario.fleet.normal","scenario.fleet.control"],
+      "method": "test_fleet",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-fleet"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.ai-order-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Giv computeren adgang til alle fjendens enheder gennem det fælles verdenskort. Sammenlign desuden med ai-order.1 til ai-order.3 i de faste eksempler.",
+      "scope": ["rule.ai-order","scenario.ai-order.normal","scenario.ai-order.control"],
+      "method": "test_ai_order",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-ai-order"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.visibility-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Genbrug sidste trins eller en anden spillers synlige enheder. Sammenlign desuden med visibility.1 til visibility.2 i de faste eksempler.",
+      "scope": ["rule.visibility","scenario.visibility.normal","scenario.visibility.control"],
+      "method": "test_visibility",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-visibility"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.camera-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Flyt byernes verdenskoordinater sammen med kameraet. Sammenlign desuden med camera.1 til camera.2 i de faste eksempler.",
+      "scope": ["rule.camera","scenario.camera.normal","scenario.camera.control"],
+      "method": "test_camera",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-camera"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.capture-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Skift ejer ved første kontakt selv om kravet ikke er opfyldt. Sammenlign desuden med capture.1 til capture.3 i de faste eksempler.",
+      "scope": ["rule.capture","scenario.capture.normal","scenario.capture.control"],
+      "method": "test_capture",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-capture"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.toll-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Afregn to gange for samme passage eller vælg den tidligere ejer. Sammenlign desuden med toll.1 til toll.3 i de faste eksempler.",
+      "scope": ["rule.toll","scenario.toll.normal","scenario.toll.control"],
+      "method": "test_toll",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-toll"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.levy-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tilføj soldater uden at fjerne deres arbejdskraft fra markerne. Sammenlign desuden med levy.1 til levy.3 i de faste eksempler.",
+      "scope": ["rule.levy","scenario.levy.normal","scenario.levy.control"],
+      "method": "test_levy",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-levy"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.ice-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Åbn alt vand om vinteren, eller behold en isvej efter tøbrud. Sammenlign desuden med ice.1 til ice.3 i de faste eksempler.",
+      "scope": ["rule.ice","scenario.ice.normal","scenario.ice.control"],
+      "method": "test_ice",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-ice"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.raid-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Kreditér byttet allerede ved afrejse. Sammenlign desuden med raid.1 til raid.3 i de faste eksempler.",
+      "scope": ["rule.raid","scenario.raid.normal","scenario.raid.control"],
+      "method": "test_raid",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-raid"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.revolt-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Udløs altid oprør ved høj skat. Sammenlign desuden med revolt.1 til revolt.3 i de faste eksempler.",
+      "scope": ["rule.revolt","scenario.revolt.normal","scenario.revolt.control"],
+      "method": "test_revolt",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-revolt"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.election-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Tillad valg med én stemme for lidt, eller forkast præcist opfyldt krav. Sammenlign desuden med election.1 til election.3 i de faste eksempler.",
+      "scope": ["rule.election","scenario.election.normal","scenario.election.control"],
+      "method": "test_election",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-election"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.dannebrog-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Læg bonussen til for hvert trin eller lad den overleve begivenheden. Sammenlign desuden med dannebrog.1 til dannebrog.2 i de faste eksempler.",
+      "scope": ["rule.dannebrog","scenario.dannebrog.normal","scenario.dannebrog.control"],
+      "method": "test_dannebrog",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-dannebrog"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.age-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Spring over en periode baseret på herskerens navn eller begynd forfra efter sidste periode. Sammenlign desuden med age.1 til age.3 i de faste eksempler.",
+      "scope": ["rule.age","scenario.age.normal","scenario.age.control"],
+      "method": "test_age",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-age"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.wonder-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Giv alle profiler uden tildeling det første vidunder i kataloget. Sammenlign desuden med wonder.1 til wonder.2 i de faste eksempler.",
+      "scope": ["rule.wonder","scenario.wonder.normal","scenario.wonder.control"],
+      "method": "test_wonder",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-wonder"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.victory-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Brug alle spiltilstandes mål på én gang eller kræv alle tre veje i Kampen om kronen. Sammenlign desuden med victory.1 til victory.2 i de faste eksempler.",
+      "scope": ["rule.victory","scenario.victory.normal","scenario.victory.control"],
+      "method": "test_victory",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-victory"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.research-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Se kun på gennemført forskning og ignorér opgaver i andre køer. Sammenlign desuden med research.1 til research.4 i de faste eksempler.",
+      "scope": ["rule.research","scenario.research.normal","scenario.research.control"],
+      "method": "test_research",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-research"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.upgrade-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Ændr grundskabelonen for alle spillere eller kun nyproducerede enheder. Sammenlign desuden med upgrade.1 til upgrade.4 i de faste eksempler.",
+      "scope": ["rule.upgrade","scenario.upgrade.normal","scenario.upgrade.control"],
+      "method": "test_upgrade",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-upgrade"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.progress-v1-bevy": {
+      "kind": "check",
+      "description": "Afprøv begge scenarier. Indfør denne fejl i en kopi og forvent afvisning. Lad militærscore alene udløse et aldersskift. Sammenlign desuden med progress.1 til progress.4 i de faste eksempler.",
+      "scope": ["rule.progress","scenario.progress.normal","scenario.progress.control"],
+      "method": "test_progress",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-progress"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.tick-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for ét sekund og pause med hvert scenarie. Modprøven skal opdage følgende ændring. Lad nedtællingen køre under pause. Sammenlign desuden med tick.1 til tick.3 i de faste eksempler.",
+      "scope": ["rule.tick","scenario.tick.normal","scenario.tick.control"],
+      "method": "test_tick",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-tick"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.order-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for afsender og gengangere med hvert scenarie. Modprøven skal opdage følgende ændring. Lad samme pakke købe skibet to gange. Sammenlign desuden med order.1 til order.5 i de faste eksempler.",
+      "scope": ["rule.order","scenario.order.normal","scenario.order.control"],
+      "method": "test_order",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-order"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.priority-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for konkurrence om sidste plads med hvert scenarie. Modprøven skal opdage følgende ændring. Brug netværkets ankomstrækkefølge. Sammenlign desuden med priority.1 til priority.3 i de faste eksempler.",
+      "scope": ["rule.priority","scenario.priority.normal","scenario.priority.control","scenario.priority.simultaneous"],
+      "method": "test_priority",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-priority"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.setup-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for valg og låsning af kamp med hvert scenarie. Modprøven skal opdage følgende ændring. Tildel samme by til begge. Sammenlign desuden med setup.1 til setup.3 i de faste eksempler.",
+      "scope": ["rule.setup","scenario.setup.normal","scenario.setup.control"],
+      "method": "test_setup",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-setup"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.mission-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for prøvekampens afslutning med hvert scenarie. Modprøven skal opdage følgende ændring. Afslut først ved 599 eller før afregningen. Sammenlign desuden med mission.1 til mission.3 i de faste eksempler.",
+      "scope": ["rule.mission","scenario.mission.normal","scenario.mission.control"],
+      "method": "test_mission",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-mission"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.waypoint-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for ruter og fart med hvert scenarie. Modprøven skal opdage følgende ændring. Flyt alligevel gennem den lukkede kant. Sammenlign desuden med waypoint.1 til waypoint.2 i de faste eksempler.",
+      "scope": ["rule.waypoint","scenario.waypoint.normal","scenario.waypoint.control"],
+      "method": "test_waypoint",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-waypoint"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.commands-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for markering og ordrekø med hvert scenarie. Modprøven skal opdage følgende ændring. Tilføj kun til den første. Sammenlign desuden med commands.1 til commands.3 i de faste eksempler.",
+      "scope": ["rule.commands","scenario.commands.normal","scenario.commands.control"],
+      "method": "test_commands",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-commands"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.sight-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for aktuelt syn og gammel markør med hvert scenarie. Modprøven skal opdage følgende ændring. Flyt en skjult fjendes markør med skibet. Sammenlign desuden med sight.1 til sight.3 i de faste eksempler.",
+      "scope": ["rule.sight","scenario.sight.normal","scenario.sight.control"],
+      "method": "test_sight",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-sight"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.alerts-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for varsling og kortfokus med hvert scenarie. Modprøven skal opdage følgende ændring. Røbe fjendens koordinater ved dobbeltklik. Sammenlign desuden med alerts.1 til alerts.3 i de faste eksempler.",
+      "scope": ["rule.alerts","scenario.alerts.normal","scenario.alerts.control"],
+      "method": "test_alerts",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-alerts"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.work-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for arbejdsplads og leverance med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl vandring som færdigt arbejde. Sammenlign desuden med work.1 til work.3 i de faste eksempler.",
+      "scope": ["rule.work","scenario.work.normal","scenario.work.control","scenario.work.simultaneous"],
+      "method": "test_work",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-work"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.harvest-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for høst og indkaldelse med hvert scenarie. Modprøven skal opdage følgende ændring. Giv høst til indkaldte eller rejsende. Sammenlign desuden med harvest.1 til harvest.4 i de faste eksempler.",
+      "scope": ["rule.harvest","scenario.harvest.normal","scenario.harvest.control","scenario.harvest.simultaneous"],
+      "method": "test_harvest",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-harvest"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.upkeep-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for forsørgelse med hvert scenarie. Modprøven skal opdage følgende ændring. Rund behovet for fem ned til en. Sammenlign desuden med upkeep.1 til upkeep.3 i de faste eksempler.",
+      "scope": ["rule.upkeep","scenario.upkeep.normal","scenario.upkeep.control"],
+      "method": "test_upkeep",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-upkeep"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.population-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for levende og reserverede pladser med hvert scenarie. Modprøven skal opdage følgende ændring. Glem dem der står i kø. Sammenlign desuden med population.1 til population.3 i de faste eksempler.",
+      "scope": ["rule.population","scenario.population.normal","scenario.population.control"],
+      "method": "test_population",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-population"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.site-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for byggegrund og fundament med hvert scenarie. Modprøven skal opdage følgende ændring. Godkend to havne på samme grund. Sammenlign desuden med site.1 til site.4 i de faste eksempler.",
+      "scope": ["rule.site","scenario.site.normal","scenario.site.control","scenario.site.simultaneous"],
+      "method": "test_site",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-site"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.queue-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for kø, afbrydelse og tab med hvert scenarie. Modprøven skal opdage følgende ændring. Godskriv den fulde pris efter start. Sammenlign desuden med queue.1 til queue.3 i de faste eksempler.",
+      "scope": ["rule.queue","scenario.queue.normal","scenario.queue.control"],
+      "method": "test_queue",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-queue"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.train-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for opførsel og uddannelse med hvert scenarie. Modprøven skal opdage følgende ændring. Træk træ før køprøven. Sammenlign desuden med train.1 til train.3 i de faste eksempler.",
+      "scope": ["rule.train","scenario.train.normal","scenario.train.control"],
+      "method": "test_train",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-train"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.quay-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for havnens specialisering med hvert scenarie. Modprøven skal opdage følgende ændring. Rund 9,6 ned til ni. Sammenlign desuden med quay.1 til quay.2 i de faste eksempler.",
+      "scope": ["rule.quay","scenario.quay.normal","scenario.quay.control"],
+      "method": "test_quay",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-quay"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.exchange-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for bytte og brygning med hvert scenarie. Modprøven skal opdage følgende ændring. Genbrug de reserverede madvarer til handel. Sammenlign desuden med exchange.1 til exchange.2 i de faste eksempler.",
+      "scope": ["rule.exchange","scenario.exchange.normal","scenario.exchange.control"],
+      "method": "test_exchange",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-exchange"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.target-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for rækkevidde og måltype med hvert scenarie. Modprøven skal opdage følgende ændring. Tillad affyring på ethvert nært mål. Sammenlign desuden med target.1 til target.4 i de faste eksempler.",
+      "scope": ["rule.target","scenario.target.normal","scenario.target.control"],
+      "method": "test_target",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-target"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.damage-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for skade pr. træffer med hvert scenarie. Modprøven skal opdage følgende ændring. Træk tillæg fra to gange eller giv negativ skade. Sammenlign desuden med damage.1 til damage.4 i de faste eksempler.",
+      "scope": ["rule.damage","scenario.damage.normal","scenario.damage.control"],
+      "method": "test_damage",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-damage"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.volley-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for samtidig skade og dødsfald med hvert scenarie. Modprøven skal opdage følgende ændring. Fjern den langsomste før dens besluttede angreb. Sammenlign desuden med volley.1 til volley.3 i de faste eksempler.",
+      "scope": ["rule.volley","scenario.volley.normal","scenario.volley.control","scenario.volley.simultaneous"],
+      "method": "test_volley",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-volley"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.repair-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for heling og reparation med hvert scenarie. Modprøven skal opdage følgende ændring. Overskrid skibets grundliv. Sammenlign desuden med repair.1 til repair.4 i de faste eksempler.",
+      "scope": ["rule.repair","scenario.repair.normal","scenario.repair.control"],
+      "method": "test_repair",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-repair"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.return-home-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for hjemsendelse med hvert scenarie. Modprøven skal opdage følgende ændring. Skab en ny bonde som erstatning for en falden. Sammenlign desuden med return-home.1 til return-home.2 i de faste eksempler.",
+      "scope": ["rule.return-home","scenario.return-home.normal","scenario.return-home.control"],
+      "method": "test_return_home",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-return-home"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.tax-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for skat og uro med hvert scenarie. Modprøven skal opdage følgende ændring. Tildel otte sølv under oprøret. Sammenlign desuden med tax.1 til tax.4 i de faste eksempler.",
+      "scope": ["rule.tax","scenario.tax.normal","scenario.tax.control"],
+      "method": "test_tax",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-tax"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.festival-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for fest og moral med hvert scenarie. Modprøven skal opdage følgende ændring. Lad effekten vare til næste mulige fest. Sammenlign desuden med festival.1 til festival.2 i de faste eksempler.",
+      "scope": ["rule.festival","scenario.festival.normal","scenario.festival.control"],
+      "method": "test_festival",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-festival"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.rebels-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for oprørsvarsel med hvert scenarie. Modprøven skal opdage følgende ændring. Udløs oprør på et forældet varsel. Sammenlign desuden med rebels.1 til rebels.3 i de faste eksempler.",
+      "scope": ["rule.rebels","scenario.rebels.normal","scenario.rebels.control"],
+      "method": "test_rebels",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-rebels"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.season-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for frost og redning med hvert scenarie. Modprøven skal opdage følgende ændring. Behold en skjult isvej indtil vinterens sidste sekund. Sammenlign desuden med season.1 til season.3 i de faste eksempler.",
+      "scope": ["rule.season","scenario.season.normal","scenario.season.control"],
+      "method": "test_season",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-season"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.expedition-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for udrejse og hjemkomst med hvert scenarie. Modprøven skal opdage følgende ændring. Betal trods tab af alle havne. Sammenlign desuden med expedition.1 til expedition.4 i de faste eksempler.",
+      "scope": ["rule.expedition","scenario.expedition.normal","scenario.expedition.control"],
+      "method": "test_expedition",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-expedition"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.banner-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for dannebrogs udløsning med hvert scenarie. Modprøven skal opdage følgende ændring. Forny perioden ved hvert ejerskifte. Sammenlign desuden med banner.1 til banner.3 i de faste eksempler.",
+      "scope": ["rule.banner","scenario.banner.normal","scenario.banner.control"],
+      "method": "test_banner",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-banner"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.load-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for pladser og last med hvert scenarie. Modprøven skal opdage følgende ændring. Træk mad før pladskontrol. Sammenlign desuden med load.1 til load.6 i de faste eksempler.",
+      "scope": ["rule.load","scenario.load.normal","scenario.load.control","scenario.load.simultaneous"],
+      "method": "test_load",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-load"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.blockade-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for åben eller spærret kyst med hvert scenarie. Modprøven skal opdage følgende ændring. Medtag et fjendtligt skib på afstand fire. Sammenlign desuden med blockade.1 til blockade.3 i de faste eksempler.",
+      "scope": ["rule.blockade","scenario.blockade.normal","scenario.blockade.control","scenario.blockade.simultaneous"],
+      "method": "test_blockade",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-blockade"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.voyage-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for afgang, ventetid og skibstab med hvert scenarie. Modprøven skal opdage følgende ændring. Lad passagererne gå fra borde efter skibets tab. Sammenlign desuden med voyage.1 til voyage.3 i de faste eksempler.",
+      "scope": ["rule.voyage","scenario.voyage.normal","scenario.voyage.control","scenario.voyage.simultaneous"],
+      "method": "test_voyage",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-voyage"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.delivery-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for én virkelig levering med hvert scenarie. Modprøven skal opdage følgende ændring. Brug beskednummer som ny tur. Sammenlign desuden med delivery.1 til delivery.5 i de faste eksempler.",
+      "scope": ["rule.delivery","scenario.delivery.normal","scenario.delivery.control"],
+      "method": "test_delivery",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-delivery"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.export-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for køberens betaling med hvert scenarie. Modprøven skal opdage følgende ændring. Godskriv seks efter tidligere betaling af to. Sammenlign desuden med export.1 til export.4 i de faste eksempler.",
+      "scope": ["rule.export","scenario.export.normal","scenario.export.control"],
+      "method": "test_export",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-export"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.settle-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for fordeling ved toldstedet med hvert scenarie. Modprøven skal opdage følgende ændring. Fordel efter gårsdagens ejer eller betal to gange. Sammenlign desuden med settle.1 til settle.5 i de faste eksempler.",
+      "scope": ["rule.settle","scenario.settle.normal","scenario.settle.control","scenario.settle.simultaneous"],
+      "method": "test_settle",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-settle"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.supply-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for mad ved torvet med hvert scenarie. Modprøven skal opdage følgende ændring. Fjern lasten ved delvis plads. Sammenlign desuden med supply.1 til supply.3 i de faste eksempler.",
+      "scope": ["rule.supply","scenario.supply.normal","scenario.supply.control"],
+      "method": "test_supply",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-supply"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.majority-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for flertal af fodfolk med hvert scenarie. Modprøven skal opdage følgende ændring. Regn lighed for nok eller medtag skibe. Sammenlign desuden med majority.1 til majority.4 i de faste eksempler.",
+      "scope": ["rule.majority","scenario.majority.normal","scenario.majority.control"],
+      "method": "test_majority",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-majority"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.siege-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for besættelsesuret med hvert scenarie. Modprøven skal opdage følgende ændring. Behandl tab af overtal som pause. Sammenlign desuden med siege.1 til siege.5 i de faste eksempler.",
+      "scope": ["rule.siege","scenario.siege.normal","scenario.siege.control","scenario.siege.simultaneous"],
+      "method": "test_siege",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-siege"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.pause-siege-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for standsning og genforsyning med hvert scenarie. Modprøven skal opdage følgende ændring. Lad belejringen fortsætte uden mad. Sammenlign desuden med pause-siege.1 til pause-siege.4 i de faste eksempler.",
+      "scope": ["rule.pause-siege","scenario.pause-siege.normal","scenario.pause-siege.control"],
+      "method": "test_pause_siege",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-pause-siege"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.transfer-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for overtagelse af anlæg med hvert scenarie. Modprøven skal opdage følgende ændring. Overfør en automatisk stemme. Sammenlign desuden med transfer.1 til transfer.2 i de faste eksempler.",
+      "scope": ["rule.transfer","scenario.transfer.normal","scenario.transfer.control"],
+      "method": "test_transfer",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-transfer"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.study-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for lærd og forskningskø med hvert scenarie. Modprøven skal opdage følgende ændring. Kontrollér kun den lokale kø. Sammenlign desuden med study.1 til study.4 i de faste eksempler.",
+      "scope": ["rule.study","scenario.study.normal","scenario.study.control","scenario.study.simultaneous"],
+      "method": "test_study",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-study"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.breakthrough-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for første sikre levering med hvert scenarie. Modprøven skal opdage følgende ændring. Giv en bonus pr. tur i stedet for pr. rige. Sammenlign desuden med breakthrough.1 til breakthrough.6 i de faste eksempler.",
+      "scope": ["rule.breakthrough","scenario.breakthrough.normal","scenario.breakthrough.control","scenario.breakthrough.simultaneous"],
+      "method": "test_breakthrough",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-breakthrough"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.scholar-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for pause og genoptagelse med hvert scenarie. Modprøven skal opdage følgende ændring. Nulstil ved tab af bygning eller overfør de ti overskydende. Sammenlign desuden med scholar.1 til scholar.4 i de faste eksempler.",
+      "scope": ["rule.scholar","scenario.scholar.normal","scenario.scholar.control"],
+      "method": "test_scholar",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-scholar"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.advance-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for to grene og betaling med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl gentagne eller gamle projekter. Sammenlign desuden med advance.1 til advance.6 i de faste eksempler.",
+      "scope": ["rule.advance","scenario.advance.normal","scenario.advance.control"],
+      "method": "test_advance",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-advance"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.council-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for rådets tidskrav med hvert scenarie. Modprøven skal opdage følgende ændring. Skift ved bestilling frem for færdiggørelse. Sammenlign desuden med council.1 til council.3 i de faste eksempler.",
+      "scope": ["rule.council","scenario.council.normal","scenario.council.control"],
+      "method": "test_council",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-council"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.treaty-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for tilbud, fred og alliance med hvert scenarie. Modprøven skal opdage følgende ændring. Accepter et udløbet tilbud. Sammenlign desuden med treaty.1 til treaty.3 i de faste eksempler.",
+      "scope": ["rule.treaty","scenario.treaty.normal","scenario.treaty.control"],
+      "method": "test_treaty",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-treaty"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.mandate-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for opgave og eksklusiv stemme med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl leverancer i stedet for unikke mandater. Sammenlign desuden med mandate.1 til mandate.4 i de faste eksempler.",
+      "scope": ["rule.mandate","scenario.mandate.normal","scenario.mandate.control","scenario.mandate.simultaneous"],
+      "method": "test_mandate",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-mandate"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.promise-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for brud, udløb og stemmetal med hvert scenarie. Modprøven skal opdage følgende ændring. Lås stemmerne ved indkaldelse. Sammenlign desuden med promise.1 til promise.4 i de faste eksempler.",
+      "scope": ["rule.promise","scenario.promise.normal","scenario.promise.control","scenario.promise.simultaneous"],
+      "method": "test_promise",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-promise"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.spy-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for undersøgelse og modspion med hvert scenarie. Modprøven skal opdage følgende ændring. Giv fuldt udsyn eller overse et tilkommet forsvar. Sammenlign desuden med spy.1 til spy.3 i de faste eksempler.",
+      "scope": ["rule.spy","scenario.spy.normal","scenario.spy.control"],
+      "method": "test_spy",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-spy"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.perk-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for herskerens præcise fordel med hvert scenarie. Modprøven skal opdage følgende ændring. Giv rabatten til alle bygninger. Sammenlign desuden med perk.1 til perk.3 i de faste eksempler.",
+      "scope": ["rule.perk","scenario.perk.normal","scenario.perk.control"],
+      "method": "test_perk",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-perk"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.monument-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for bygge og genvinde vidunder med hvert scenarie. Modprøven skal opdage følgende ændring. Ryd byggehistorikken ved ødelæggelse. Sammenlign desuden med monument.1 til monument.3 i de faste eksempler.",
+      "scope": ["rule.monument","scenario.monument.normal","scenario.monument.control"],
+      "method": "test_monument",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-monument"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.wonder-effect-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for varig eller enkeltstående virkning med hvert scenarie. Modprøven skal opdage følgende ændring. Giv ubegrænset uroreduktion ved genindtagelse. Sammenlign desuden med wonder-effect.1 til wonder-effect.3 i de faste eksempler.",
+      "scope": ["rule.wonder-effect","scenario.wonder-effect.normal","scenario.wonder-effect.control"],
+      "method": "test_wonder_effect",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-wonder-effect"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.unite-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for hele landet med hvert scenarie. Modprøven skal opdage følgende ændring. Sammenlign kun listens længde. Sammenlign desuden med unite.1 til unite.3 i de faste eksempler.",
+      "scope": ["rule.unite","scenario.unite.normal","scenario.unite.control"],
+      "method": "test_unite",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-unite"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.military-win-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for militært varsel med hvert scenarie. Modprøven skal opdage følgende ændring. Brug antallet fra før ejerskiftet. Sammenlign desuden med military-win.1 til military-win.4 i de faste eksempler.",
+      "scope": ["rule.military-win","scenario.military-win.normal","scenario.military-win.control"],
+      "method": "test_military_win",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-military-win"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.pledge-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for pant og adgang til handelssejr med hvert scenarie. Modprøven skal opdage følgende ændring. Lad tre ens ruter starte varslet. Sammenlign desuden med pledge.1 til pledge.4 i de faste eksempler.",
+      "scope": ["rule.pledge","scenario.pledge.normal","scenario.pledge.control"],
+      "method": "test_pledge",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-pledge"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.trade-win-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for nye ruter under handelsvarslet med hvert scenarie. Modprøven skal opdage følgende ændring. Genbrug tidligere ruter eller afvis sidste sekund. Sammenlign desuden med trade-win.1 til trade-win.5 i de faste eksempler.",
+      "scope": ["rule.trade-win","scenario.trade-win.normal","scenario.trade-win.control","scenario.trade-win.simultaneous"],
+      "method": "test_trade_win",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-trade-win"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.vote-win-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for kongevalg ved fristen med hvert scenarie. Modprøven skal opdage følgende ændring. Lad oprindeligt flertal eller et udløbet tilsagn tælle. Sammenlign desuden med vote-win.1 til vote-win.4 i de faste eksempler.",
+      "scope": ["rule.vote-win","scenario.vote-win.normal","scenario.vote-win.control"],
+      "method": "test_vote_win",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-vote-win"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.result-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for fælles afgørelse og slutlås med hvert scenarie. Modprøven skal opdage følgende ændring. Lad første kontrollerede vej vinde alene. Sammenlign desuden med result.1 til result.3 i de faste eksempler.",
+      "scope": ["rule.result","scenario.result.normal","scenario.result.control","scenario.result.simultaneous"],
+      "method": "test_result",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-result"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.exit-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for udtræden og tilbageværende hold med hvert scenarie. Modprøven skal opdage følgende ændring. Glem overlevende passagerer. Sammenlign desuden med exit.1 til exit.3 i de faste eksempler.",
+      "scope": ["rule.exit","scenario.exit.normal","scenario.exit.control"],
+      "method": "test_exit",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-exit"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.campaign-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for særlige kampagnemål med hvert scenarie. Modprøven skal opdage følgende ændring. Giv sejr blot for at holde Aalborg. Sammenlign desuden med campaign.1 til campaign.3 i de faste eksempler.",
+      "scope": ["rule.campaign","scenario.campaign.normal","scenario.campaign.control"],
+      "method": "test_campaign",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-campaign"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.ai-plan-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for maskinens beslutning med hvert scenarie. Modprøven skal opdage følgende ændring. Giv frie ordrer mellem to beslutninger. Sammenlign desuden med ai-plan.1 til ai-plan.2 i de faste eksempler.",
+      "scope": ["rule.ai-plan","scenario.ai-plan.normal","scenario.ai-plan.control"],
+      "method": "test_ai_plan",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-ai-plan"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.session-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for genforbindelse og overtagelse med hvert scenarie. Modprøven skal opdage følgende ændring. Brug større end i stedet for mindst 60. Sammenlign desuden med session.1 til session.2 i de faste eksempler.",
+      "scope": ["rule.session","scenario.session.normal","scenario.session.control"],
+      "method": "test_session",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-session"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.replay-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for genafspilning og versionskontrol med hvert scenarie. Modprøven skal opdage følgende ændring. Genstart med tomt register for ture. Sammenlign desuden med replay.1 til replay.3 i de faste eksempler.",
+      "scope": ["rule.replay","scenario.replay.normal","scenario.replay.control"],
+      "method": "test_replay",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-replay"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.stats-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for efterkampens regnskab med hvert scenarie. Modprøven skal opdage følgende ændring. Tæl en dublet eller ændr vinderen ved højere indtægt. Sammenlign desuden med stats.1 til stats.2 i de faste eksempler.",
+      "scope": ["rule.stats","scenario.stats.normal","scenario.stats.control"],
+      "method": "test_stats",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-stats"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.guard-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for hold stilling og patrulje med hvert scenarie. Modprøven skal opdage følgende ændring. Forfølg en lokkende spejder. Sammenlign desuden med guard.1 til guard.2 i de faste eksempler.",
+      "scope": ["rule.guard","scenario.guard.normal","scenario.guard.control"],
+      "method": "test_guard",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-guard"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.upgrade-buy-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for køb af enhedsforbedring med hvert scenarie. Modprøven skal opdage følgende ændring. Påfør virkningen ved bestilling. Sammenlign desuden med upgrade-buy.1 til upgrade-buy.3 i de faste eksempler.",
+      "scope": ["rule.upgrade-buy","scenario.upgrade-buy.normal","scenario.upgrade-buy.control"],
+      "method": "test_upgrade_buy",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-upgrade-buy"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.cooldown-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for nedkøling og første slag med hvert scenarie. Modprøven skal opdage følgende ændring. Nulstil nedkøling ved målopdatering. Sammenlign desuden med cooldown.1 til cooldown.2 i de faste eksempler.",
+      "scope": ["rule.cooldown","scenario.cooldown.normal","scenario.cooldown.control"],
+      "method": "test_cooldown",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-cooldown"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.port-lease-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for lejet afsenderleje med hvert scenarie. Modprøven skal opdage følgende ændring. Betal leje ved et afvist forsøg. Sammenlign desuden med port-lease.1 til port-lease.3 i de faste eksempler.",
+      "scope": ["rule.port-lease","scenario.port-lease.normal","scenario.port-lease.control"],
+      "method": "test_port_lease",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-port-lease"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.courier-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for forsyning ad land med hvert scenarie. Modprøven skal opdage følgende ændring. Giv samme mad til hæren og byen. Sammenlign desuden med courier.1 til courier.2 i de faste eksempler.",
+      "scope": ["rule.courier","scenario.courier.normal","scenario.courier.control"],
+      "method": "test_courier",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-courier"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.power-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for faktisk militær rækkevidde med hvert scenarie. Modprøven skal opdage følgende ændring. Antag alle ni kan forsvare torvet. Sammenlign desuden med power.1 til power.2 i de faste eksempler.",
+      "scope": ["rule.power","scenario.power.normal","scenario.power.control"],
+      "method": "test_power",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-power"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.economy-view-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for disponibelt og bundet med hvert scenarie. Modprøven skal opdage følgende ændring. Træk pantet endnu en gang ved visning. Sammenlign desuden med economy-view.1 til economy-view.2 i de faste eksempler.",
+      "scope": ["rule.economy-view","scenario.economy-view.normal","scenario.economy-view.control"],
+      "method": "test_economy_view",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-economy-view"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.carry-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for overgang mellem scenarier med hvert scenarie. Modprøven skal opdage følgende ændring. Kopier hele rigets tidligere beholdning. Sammenlign desuden med carry.1 til carry.3 i de faste eksempler.",
+      "scope": ["rule.carry","scenario.carry.normal","scenario.carry.control"],
+      "method": "test_carry",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-carry"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-k1-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for k1 · bavner med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K1. Sammenlign desuden med project-k1.1 til project-k1.3 i de faste eksempler.",
+      "scope": ["rule.project-k1","scenario.project-k1.normal","scenario.project-k1.control","scenario.project-k1.locked"],
+      "method": "test_project_k1",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-k1"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-t1-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for t1 · ledingsliste med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T1. Sammenlign desuden med project-t1.1 til project-t1.3 i de faste eksempler.",
+      "scope": ["rule.project-t1","scenario.project-t1.normal","scenario.project-t1.control","scenario.project-t1.locked"],
+      "method": "test_project_t1",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-t1"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-s1-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for s1 · færgeleje med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S1. Sammenlign desuden med project-s1.1 til project-s1.3 i de faste eksempler.",
+      "scope": ["rule.project-s1","scenario.project-s1.normal","scenario.project-s1.control","scenario.project-s1.locked"],
+      "method": "test_project_s1",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-s1"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-l1-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for l1 · søkort med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L1. Sammenlign desuden med project-l1.1 til project-l1.3 i de faste eksempler.",
+      "scope": ["rule.project-l1","scenario.project-l1.normal","scenario.project-l1.control","scenario.project-l1.locked"],
+      "method": "test_project_l1",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-l1"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-k2-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for k2 · vagtplan med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K2. Sammenlign desuden med project-k2.1 til project-k2.3 i de faste eksempler.",
+      "scope": ["rule.project-k2","scenario.project-k2.normal","scenario.project-k2.control","scenario.project-k2.locked"],
+      "method": "test_project_k2",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-k2"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-t2-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for t2 · tingfred med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T2. Sammenlign desuden med project-t2.1 til project-t2.3 i de faste eksempler.",
+      "scope": ["rule.project-t2","scenario.project-t2.normal","scenario.project-t2.control","scenario.project-t2.locked"],
+      "method": "test_project_t2",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-t2"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-s2-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for s2 · sildemarked med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S2. Sammenlign desuden med project-s2.1 til project-s2.3 i de faste eksempler.",
+      "scope": ["rule.project-s2","scenario.project-s2.normal","scenario.project-s2.control","scenario.project-s2.locked"],
+      "method": "test_project_s2",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-s2"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-l2-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for l2 · årbog med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L2. Sammenlign desuden med project-l2.1 til project-l2.3 i de faste eksempler.",
+      "scope": ["rule.project-l2","scenario.project-l2.normal","scenario.project-l2.control","scenario.project-l2.locked"],
+      "method": "test_project_l2",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-l2"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-k3-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for k3 · borgtjeneste med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K3. Sammenlign desuden med project-k3.1 til project-k3.3 i de faste eksempler.",
+      "scope": ["rule.project-k3","scenario.project-k3.normal","scenario.project-k3.control","scenario.project-k3.locked"],
+      "method": "test_project_k3",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-k3"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-t3-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for t3 · købstadsbrev med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T3. Sammenlign desuden med project-t3.1 til project-t3.3 i de faste eksempler.",
+      "scope": ["rule.project-t3","scenario.project-t3.normal","scenario.project-t3.control","scenario.project-t3.locked"],
+      "method": "test_project_t3",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-t3"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-s3-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for s3 · konvoj med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S3. Sammenlign desuden med project-s3.1 til project-s3.3 i de faste eksempler.",
+      "scope": ["rule.project-s3","scenario.project-s3.normal","scenario.project-s3.control","scenario.project-s3.locked"],
+      "method": "test_project_s3",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-s3"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-l3-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for l3 · landmåling med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L3. Sammenlign desuden med project-l3.1 til project-l3.3 i de faste eksempler.",
+      "scope": ["rule.project-l3","scenario.project-l3.normal","scenario.project-l3.control","scenario.project-l3.locked"],
+      "method": "test_project_l3",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-l3"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-k4-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for k4 · kystbatteri med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af K4. Sammenlign desuden med project-k4.1 til project-k4.3 i de faste eksempler.",
+      "scope": ["rule.project-k4","scenario.project-k4.normal","scenario.project-k4.control","scenario.project-k4.locked"],
+      "method": "test_project_k4",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-k4"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-t4-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for t4 · håndfæstning med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af T4. Sammenlign desuden med project-t4.1 til project-t4.3 i de faste eksempler.",
+      "scope": ["rule.project-t4","scenario.project-t4.normal","scenario.project-t4.control","scenario.project-t4.locked"],
+      "method": "test_project_t4",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-t4"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-s4-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for s4 · toldbod med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af S4. Sammenlign desuden med project-s4.1 til project-s4.3 i de faste eksempler.",
+      "scope": ["rule.project-s4","scenario.project-s4.normal","scenario.project-s4.control","scenario.project-s4.locked"],
+      "method": "test_project_s4",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-s4"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.project-l4-v1-bevy": {
+      "kind": "check",
+      "description": "Sammenhold resultatet for l4 · søopmåling med hvert scenarie. Modprøven skal opdage følgende ændring. Gør virkningen tilgængelig før færdiggørelse af L4. Sammenlign desuden med project-l4.1 til project-l4.3 i de faste eksempler.",
+      "scope": ["rule.project-l4","scenario.project-l4.normal","scenario.project-l4.control","scenario.project-l4.locked"],
+      "method": "test_project_l4",
+      "required_environment": ["simulation","rust","bevy_ecs"],
+      "negative_controls": ["defect-project-l4"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "check.bevy-core-v1": {
+      "kind": "check",
+      "description": "Efterse at spillet bruger Rust og Bevy ECS. Kør alle 353 facitprøver samt de sammenhængende forløb med grafik, uden grafik og efter genindlæsning. Afvis forkert toldmodtager, ekstra kampsekund, gentaget betaling og manglende svar.",
+      "scope": ["rule.bevy","scenario.bevy.headless","scenario.bevy.order","scenario.bevy.wrong-order","scenario.bevy.replay"],
+      "method": "bevy_core",
+      "required_environment": ["rust","cargo","bevy_ecs","simulation","client","python3"],
+      "negative_controls": ["duty-before-transfer","render-advances-clock","replay-double-payment","missing-result"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef"
+    },
+    "decision.platform-bevy": {
+      "kind": "decision",
+      "topic": "model_change",
+      "scope": ["component.game"],
+      "spec_revision": "sha256:0744e8aeb198ff96ec46180c7ff7964784d1c5b0df7ee4a490684ef7300a18ef",
+      "policy_revision": "sha256:816b3ebf75fcd178543611adcf291033c2e65496abfcb5c51eca074acddc2498",
+      "actor": {
+        "id": "mikkel",
+        "kind": "human"
+      },
+      "outcome": "accepted",
+      "description": "Den 24. december 2026 valgte Mikkel Rust og Bevy som fundament for Danernes Tidsalder.",
+      "rationale": "Mikkels udtrykkelige valg i kilder/teknologivalg.md afgør question.platform. Beslutningen vedrører sprog og motor. Udgivelsesplatform, Rune og accept af implementering ligger uden for valget."
+    }
+  }
+}

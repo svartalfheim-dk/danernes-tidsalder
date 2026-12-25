@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:cd87f462e04c58d25bdfb9123e5c99f508bf404addf3925b9238fd1ca5123aad",
+  "claims": [
+    {
+      "id": "claim_75244adda48c4ed4b3a917b400cebf6b",
+      "statement": "Mikkel har valgt Danernes Krønike som frivillig historiebog i Danernes Tidsalder.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/opdrag.md#L3-L9",
+          "version": "repo-lines-v1:sha256:4a32fa7c89112c250e7020c4b1e066b6071a434a458f5653ff7a322f36b76002:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2M2MjY0ODAxMjlmM2RkY2ExMzIzYjQ2ZTBkZDEwNDczMGZiYzVjMTY3ODQ5MmRmMWU3NDI2NDVlZmE0ZjFmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWM4MWRiNTkwYjI5NjU1MTk5ZjU4MDFhNGRiMTZkZjc2Y2UzNzQ1NTc3NjE4NTdhYTI3ODZiZjJkYzc0NWQ5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDk2MDdmMDAzZTYxODZhMTgxNzdjODIzNWIwYjIyYTBiOThhNjFmYjIyM2YzOGRjZGNhOTM3ZWYxYTA4MDAyNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjE0YzVkMWVmYmM4ZGQwMmZhNTlkOTZkYzBkNzgwNWQ5ZmM5YTJlMWI1ZDc3ZTllNmNhODY0ZTliMTdhYzIxMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e8cab06259314dd38255ea9b74332cfe",
+      "statement": "I spillet er omvejen afgiftsfri. Nyborg blev også toldsted i 1560 for sejlads gennem Storebælt.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/kroenike/byer.md#L49-L61",
+          "version": "repo-lines-v1:sha256:f2abe3bce984d39fdbed2bfcf644a60657432ea578eafe12c18b2ba0fa9039e3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzZDliMjg0ZjMxYWRjM2JmZmY1ZDNjMzA0NjM0MzY1NWIxMTcwNDU0M2IzYmM5ODc5NmEzNzcyM2MxZmYwMWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyY2YzMmJjMTg4OWVmZjQwM2Y3ZmY1MDczYmRiYWY0ZmY4NmRlYWM0YmNlNjVjYjk5ODQzZDg0OTU5MjI4NzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3OGI3NzljOWZiM2M2YmVlZjI3ZTg4MTE2MjMxNjlmZTk5NmI5YzJmMzU2MWI1MmVmZGEwNjA1NDliNzkxOWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkODcyYmRkYmUzZDM5NWZmMjJjOTFiOGZmODJhZWJiMmIwOWNkOGUxNTQ2ZTQ3ZjhjMzFlYTZhZGQ3NTcyOTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c5649a8a516d401b91856649e905336f",
+      "statement": "Krøniken mærker Grevens Fejde som alternativ historie og Dannebrog som sagn, også ved fravalg af tilbud.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L15-L26",
+          "version": "repo-lines-v1:sha256:34171bb312dd965a79d98202006ddf839c979898dd21059c640fb499fd6f636f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MzhiZGMxNmMxMGM5MjBhZjM2Nzc5ZWMxZDdkZGZkN2UyNTZiY2IwMzNkMTAyOThlMzg0NDcxNDJhM2E0MGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NDliYWQ1ZGY3YjJjZDE1MWVjYjJiZjY1NjJlYzM2NjQ2MmQ1YzhiYmRjOGMxODZkZTNmMzlkMTRmODQ3ZjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjliNzU3ZWMyMDNiMmEwNjUwNjMxOGFmMjU1YzQ3MWEzNjYxN2Q1ZTdlYmQ2NzhmNWVkMDIwMjA2NjAyOTUwOTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmNThlNGU4ODllYTQ5MzQ2OTFiMmU3NGQ1OThmOThmZjA1OTM5ZjY3MTQ1YzdhODdiOTE5OTEwYzcxODY0NzgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_31e1404e614045769f49a34388805b9f",
+      "statement": "Krøniken afleder lokale markeringer fra bekræftede, synlige hændelser uden at ændre kampen. Fravalg af tilbud fjerner ikke markeringen.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L28-L35",
+          "version": "repo-lines-v1:sha256:f5b92e4f7be9d6a44d15e163ad403c342ead21a91ebcc5c332555704f0328216:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTNmOTI4NGY3MzU1Y2JkZmVhOTM0ZTQ0MDJjZTA1MGY2N2MwYzk1NmE4MDE3NDU1YmZhNDgwNGFjMDM3YjFmMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTkxMzYzNmJkYzdlMGE3OThlNDM5ODI2NmRjYmQzZWU3MDMyMmRjN2ZlNzAyZWVmMTJjYzUyNDkyOWI1YmJiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWY0ZjYyYjE0YTEzOWVjNDkyYjNiODJlMGMyYWE1OGFlODFhODdkM2ViOWU5MmE3OGRjMzc0ODhhMzNiMDRkMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJmMDNjYzRmYWM0MGJkZjZlN2ViZmU5YWNhZTQ0YzMxMmY4YzQyYzcwNTk4ZWZlMmQ1YTY4N2Q2YzMzYTE0OSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L47-L50",
+          "version": "repo-lines-v1:sha256:6bbfa0ad1ce87f1a2ac1f42321f6fba72b906e31467d32ba53e61cec1af0418a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTMyOWY1NGUwZDlhZDdkODlhYjc4OTVlNWY4ZjZlOGE4MjlhYzhjYzI2ODI5NWNkMTVlZDRkYjMxMWRkYWFmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY4NWRkZTkzMTdmNzExYjQxOTQxMGM4ZmZiMDI0YmVlY2E4MWViMWIwMWQ1ZThjZWE4YTg4MWZjNTMxZGJjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGVkNWY4MjMxODgyNTE0MDBmZDBlYTg3ZTU4NjcyYzA1ZGZhZTMzYzg2YjIxNjg5MGI3MzU1MmRlMGFkYzEyMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmVhN2I2MGNmOTQxM2JiZDE5ZmUwMjM4OGJiNWI0MTVhMTNmN2QyMjY1OWYyZGE1YjdlZjk1ZWZlNmVhMjIwMSJ9"
+        },
+        {
+          "resource": "repo://regler/kroenike.md#L5-L13",
+          "version": "repo-lines-v1:sha256:01c66cf915d5bd1d966e7e163855835d4ccbea2a3df1cfb8d7dc86b36808a8d7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQyYWE1NTMyMmU4NzY1MmJmNzBhMDQ3NjMwOTYxNzYxZTU4Nzk1ZDNkZjgwODkwMDNhOTAxZDZhZDNiZmI3ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzgzMzgzMzNjMDRjM2E2ZjgyM2ExNzFmZTVmYTU5ZjBiOGY2YWFlZjEzNzNlNWFhYjA5Y2Y1NTRkMzhmMmEzYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjQyMTU1NDZkMDQ2ZTIxOThmYTdmMjEzMGQzNTY5NzU5YzZmMGU2ZTI4Y2RlMzdkYzAzNGQwMmU5MGZkZjI1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzNmNDVkYWI2YjE2YmViMjkxMjY5YWRmOTRkMDFiZDllMDQzYmU3ODY4YjYyYjBlZDIxYzExNWY2NzdlNGFiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6a98bcbdfb9f4480a3276d1f67e9d4d6",
+      "statement": "De 24 emneopslag og 12 kildeøvelser er tilgængelige fra start. Min kamp filtrerer til egne opdagelser i én kamp.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L64-L78",
+          "version": "repo-lines-v1:sha256:570c479352529f60b0821138658233dd2ed14b6337d299ece47c69422961a1c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0MTAyYjhkZGFhNDZiYjNjZTczNzBlYjI1MDkwMWU0ZjdhZmFiMWVmYzZlZmI1N2EzYTdjZGQzZTBmNzQwZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiMzBmZmQ4NDA5ODRmMjJjNWQ3ZmRlZGM3ZjRhMzg5MzMyNGU3MDQwYzEwNzczZTlkMGNmZGYyMTI5NDIyMTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImExNGI1YTYwODBiOTRmZjVhZWIxMTk4NmY5ODNlMjcxN2QzZjA4NDM5MTU2NzYzMWVlMzA1M2ZhNDAwNzU5ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFmMmI3NmZmNzBkNmRjNDdlMjRlNDVkMmU4MzZhM2ViNzQzYzk0NjYxZGJiNDBmNjAyNjJmODAxMTEwYTA1ZTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a4dcfd646a684b9fa746749410b390b9",
+      "statement": "Svar åbnes frivilligt. Den lokale kildenote forbliver tilgængelig ved tab af netforbindelse.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L80-L88",
+          "version": "repo-lines-v1:sha256:16285f05ea898b77a47668a2c675976148a7583bf9fae249ded1caead8d4734f:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzdjNTRlZTk3OTg2YWI1MDZhMzQyODUwZmI3MTNiYzcxNTU4MjBhYTIwYzdmODFiOTRlMWFiMzFlZDEwNDBjYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkyODBhNmQzMjVlMzQ3OTI2OTRhMDYzMGE5ZmU4YmVhNWYzMTNjMzAwZDdhOWRhYmRkNWVmMTIxZTZkYWY1YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWZkM2Q2MDQ3NWQ2MTE2OWNlNjhkZjg1YWJiMTAyYTc0NzE4ZjQ2MzExYTYwZDZlYTc2NWRmMWEyNjRmNjYxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTEyZjUxM2JiYTAxYmU1MTMzM2M4MTI0M2I0NTliODJiNmUzMmY3NmVhZDQ4MDU2M2JjNTM5OTEyNGY4YTU1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4fb7ad7e2ef446768226077eed8cbbf2",
+      "statement": "Den historiske forklaring efter kampen er uafhængig af spillerens sejr eller nederlag.",
+      "evidence": [
+        {
+          "resource": "repo://regler/kroenike.md#L90-L94",
+          "version": "repo-lines-v1:sha256:2df1c8c92aeffd3f80c721015566556f6bacf7ab2f285f9079276dc2e2be812b:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGFmZTAzODU5OTBmNzE3ZjZhZGNlNjMxY2M0OTFmYjkyM2ZiYWZjZGM1NzE4NzAzMTlmMTRiOTNlN2ZiOGJhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzk0YWQyODlkYTM2MTM3YzI1MTc3M2VhZjdhYWU1OWEyNmY0ZmQ3ZTYxOGNkYWNiMzU0YzliNGExN2JkZDc0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjljYmQzMzE4MmY1NDRiZTAzNTAyOWQ3NjFmNjExMzYwMTNkNGZjNmY5YzBmOWM2NmFmMmVhMWJhOWM3NGI3YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDNlMDBiMWU0ZWU1YzU0ZmViZThkOWEzM2FjMGU2MTdiMTY5MzNhZGM4MmNhYTY5ZWZhMjZlZGQ0NzZmODU5MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7a4af1d4c2c247d3b477eb12a0e0e147",
+      "statement": "De seks kapitler henviser til 81 forskellige eksterne adresser. Inklusive de tidligere noter er der 115.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/kroenike.md#L36-L39",
+          "version": "repo-lines-v1:sha256:065a69379098f302d4051068e3ee808034e9d452b13885c28a43dbb36ad40415:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmE0NDI3ZDc3MzQ0OWE5MmU5NmY0YzA5MmZlZDljZjBhNWVhYWIzMDk5NDRkMjE3ZmRkYmNlY2MxNWVhZGQ4NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQyNThlNzA3ZWI1NDllMmY4MGIwOWQzOTkzNDNhYzlhYmQzYWQ0YjRkNWI5MmQ2YjBlZGY4NWQ2MTcwNDNlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2ExYWU1NmQzZTM1YjVlMWNmNjZjYTYzMzhhMDNjNmM5ZGFiMjcwNDAzZWU5Njc4NjQwNTZjY2ViYjYyYzNiOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDI2NzNjNWVkNGVkMmI4MzYyZmM4Y2RiODYxNjliNTBjODA5MjIxMjE3MWUzMTVjZGQzNGE2NDVhNjFlY2IxMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1b890866164a44139447a1f070930b1a",
+      "statement": "De 64 prøver af de seks handlinger og 20 scenarier er efterregnet lokalt. En afprøvning med spillere udestår.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/kroenike.md#L35-L45",
+          "version": "repo-lines-v1:sha256:64ad0fe1bcfb6180e0249a44f590f0980d7bdbc0fa145229586f4921a74e0621:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwZjVjYzhiMzNiMWVlNzRjOGJlOGE1MDZlMzE2NWRhNWE5NGE2YjkzZWViNTA5OWM3OTk5ZjI3YzBjOTczNjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxNDU1MjY0OTM3YWFhZGNiNjlkNWVhN2Y0MzkxMmEyYTM1MzUwZGJhOWFiOWMxYmY1M2MyYzNmODUwZTNhOWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://kontrol/kroenike.md#L5-L9",
+          "version": "repo-lines-v1:sha256:03d3b7dd4bb0ad4a3a29403054e9a81835795cac919f6ee73f641a4fa99e7557:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGI2ZTUzMWJiMzI5NDJjMzM4ODM2ZjIyNzA0MDBhZmY0ZTg5M2NlNjViZTk2ZGRjZjUwMjZkOWI5MjdmM2E5YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODFhMjI5ZDg3OGNiOWE0NGQyODNkNWE3OTNiYWM3YzMwODUwMDc1MmY2YzFkNWMwZTgyMDFkMWVmOWU3NjEzMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWQ0MDZlMjc5YjhlYTMwN2M4MmFjYjhiYzkwMTA2YTZiNzFlOGRlMjRmNTgzMGY0ZGYwMDM0YWQ4Yzg5MGFkNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTBkNzJmNDQ1NGJiYzRkMzAwYzQ0MGI4OWIwMzUzYmE4YThjOTJkNGFlMTczNzNjNWE4NzQ5MzIwZGNjZTFjNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_301da5b18f694603ae79b202cea0cc40",
+      "statement": "Hvert opslag har en illustration i to faser. O-B04 tilføjer Nyborg og årstallet efter svar. Også den alternative tekst skal holde svaret tilbage.",
+      "evidence": [
+        {
+          "resource": "repo://kontrol/grafik.md#L122-L134",
+          "version": "repo-lines-v1:sha256:90a49b033a26d30657557e60e254cb624de0018aa4c914bb2d1cb3682b3aaf3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2ZGUxZDU2MzE1NzlkNGU5NzdkN2Q3ODQ4YjM5NTdjZGQ2MmYxMzJkNDFhZWFhNDQxNDM4NDEyZWZlNmNjODMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4ODgxY2JhZmQ1MzU5MzRiNjhiMWI3NThhMDU5YWNmNjY0NDliMTM4NjAwM2VlYjliY2QyNWZkZDBlOGY2YzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmYTE1NTI4NDZlNzM2YjA2ZTY5ODIyZDNkN2U3YjIxOTA3NWJkZDE4MjhiN2RkNTBhYTk4MTAwZGE3OWU0ZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkY2FlNTIyODUwMjRmNWNiYzBmM2MwMzNkNGUwZWYyNzcyYzAwOTM3NjcwOTNiMWU1NDFmMDA3ZTllYzk0OWQifQ"
+        },
+        {
+          "resource": "repo://regler/grafik/katalog.md#L269-L273",
+          "version": "repo-lines-v1:sha256:11ffa7021fffddb2631de032c9085b366ca72f7906fdf165d1f3bd9c18a3bae4:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU0MGUwMmE3NWY1ODZlODAyMjRjODY5NDBjNGFmYWMwNTJkZmY3Yzc3M2U1MzVmZmYxNDBlZTNkMTU5Nzc4MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkzZjcyOWQxMTNjODA4NzI2N2UyMDAxZDYxMDc5MWI0MmU1YWY4MmEwMThhYWRhODM1NDZkMWI1MmU0ZjVhMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjg1NDg4ZjQ4YzFkNGRjYTBkMDRkYThlZjIxZGYzOWNkNDA5ZDgzYzQxYzM1NWZjNmZmMjdjZmZhY2MwOWU4YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjk2ZWY0OTFjYmE4Mzc4ZTNmYzM4MDA1ODg3YjlhNTUwMDJmYWZiYTIwZDk4YThiMzJiZTAzMjIyNjhhZGEzMiJ9"
+        },
+        {
+          "resource": "repo://regler/grafik/katalog.md#L286-L286",
+          "version": "repo-lines-v1:sha256:2a880dba747b2db3300792d530c574dfd2668151bf32b19e078bbece758a2184:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmE4ODBkYmE3NDdiMmRiMzMwMDc5MmQ1MzBjNTc0ZGZkMjY2ODE1MWJmMzJiMTllMDc4YmJlY2U3NThhMjE4NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmE4ODBkYmE3NDdiMmRiMzMwMDc5MmQ1MzBjNTc0ZGZkMjY2ODE1MWJmMzJiMTllMDc4YmJlY2U3NThhMjE4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWU0MTU4YjY0MmI1NGY0YjIyM2YzYjU3YzczMWZjYmQ3MGEyZjA1NWM1NWRkYWYzMGNmMzE1ZDk5N2MzMDJkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjJjN2QyMjJhMjdjZGJkODMxNjc5Y2FjOTI0OThjOGM5ZjdjMzRiNWM3Yjg1MzJmMzFlYzAxNmE2NWQ5NGU3NiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T19:12:10.525Z"
+  }
+}

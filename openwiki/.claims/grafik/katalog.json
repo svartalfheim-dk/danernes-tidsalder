@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:09f4af92ee963140cc47212fc5117abfba0e58ba76267f0b151a43a4a54aa862",
+  "claims": [
+    {
+      "id": "claim_28b853eb4ec44d5ba2729997f9dcc494",
+      "statement": "Kataloget har 210 motivfamilier fordelt på 12 grupper. Trinene har 38, 35, 96 og 41 familier ved første brug.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L5-L16",
+          "version": "repo-lines-v1:sha256:b25f89a93301b2bb8ab27824a874b109c51fe30df8e238864965402c0b92a7be:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmY2UxN2ZkODgwZDFkZTFjYjNiYmZlYjE2YWUyY2U3MGU1NmZlYTdmNWEzMGUwY2E4ZTZmNDRhOWU3ZTYzMDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0MTFjZWE0MzIwMWJhMjIyZWZiYjU3MDRhYWM3YjBkNDliOWUzNjRlNzVlMDI4YjlkMDMwNGQyOTVmYjQ4YzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhNWUxODBmOWM4NzQ4MzQwYzgyODJkOTg1ZWJkYWE0N2E4NjYzZTIwMjgwMjQxNGVhYzg3OTA1MTk4ZDY4YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhNDNhMTYwMzlmNWIzNjk5YTE4MGEzMzczZTUwZTY3ZTQ3NGRjOWNjMGE0OGZhZjM5ODg0NjVjMGZhN2QxMGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e69578be25c34d63b34b8420cb324e76",
+      "statement": "Terrænet omfatter 14 familier. Sydhavn er første opgave.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L18-L37",
+          "version": "repo-lines-v1:sha256:81c88ed49fcc2f5918a59c619b79293ea012b7e07167119998a7cbb3221ac0f2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA1YThmNWFlYWY5NDIxM2NiMjU1YWQ5MTQ1ZGQwYjI1YWUxNTVkMGFkZjBkZGMwZDg1OWY0MmUzNTc3ZTgwOTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1NjE2MjMyYmJkMWM0ZTU3MmMwYmY5N2ZkZjdjODMwZWM2ZjIyYjFmYThjMjZiOGMyN2I2MThiZDQ4NjhhZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNiMTZhYWQ2YWU1OGRiNGJjZWNkNmI3YWZjMzk1Nzg3MTcyYzViNzc0ZWQzNGUxNTA4YmMzOGVhNjFhNmEwNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyY2RlYWM0MTA3ZWU1YjkzY2JmZWYwMjQxZGNmOWM2ZDY5NWQzYjMzNjY2ZGM0MWQ4NDZiY2Y0MDMwODA2YjIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_08faa07fa9b24905b70c2e7ebab39176",
+      "statement": "Arkitekturen dækker 13 bygninger og otte sæt bygningsdele og byggefaser.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L39-L65",
+          "version": "repo-lines-v1:sha256:958a3bb6a4b73b4813d87105c682cb23f4bd97cf74dee6a11fe6baa69302ad4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkYjdkNjdjYzE2ZTc3NjNkM2UzNzY5MzQ4Y2YzZGRkMzNhZDYwODY1OGRjNjg5ZGM1MjBlN2M4ZDYyN2EyMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyNjhiNmRhOTkxYTZmNDIxOTIwYzA2ZWM5ZGIzNDliNzJlZjU4ZDg1OWJhOTY3NjYwMDJkMjk0MzgxZGM1MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2MWE4NmZjMmJiMjBiMjc3ODhjMDYxNGRhYjE5MDU0YzgwY2M4YjllMWQ1N2RmMjQ0YTQ5OTNkZmY4ZjhiMWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ1YWY0N2RjMmQ2ZjVlMzk0YTI2YjhiY2E4MzYzNWM1MDBhNzRiYTFmNmVhOGI4YTM3Y2Q1ZjI5ZDFmZGQzYTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e76be5c2d6664bddaea8f67b76c3406c",
+      "statement": "Der er 18 familier til personer, krigsmateriel og udstyr.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L67-L90",
+          "version": "repo-lines-v1:sha256:40f70ff209fc9055bc1a3c50a020a53431045cc7db75126c63a35f371910c08d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxNzMwZGI2NDI3NDVmOTNhYTQ0N2M0YThkYTQ3NGE2ZTk2MGVlYTQwMzc0ZTRkMmY2MzU2ZmFhMDhjMGU1NjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4NmVmMjYzYTZkYjJiYTNhMDk3ZTFlNmZlNmIzYzE3YTA3MzI5YzA3YmEzODQyOWQ3MzQyYjBhNzRjMjEyYjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ3Yjk3M2U3YzViNWE1ZDFiOGM2ZTc2MWEwZmZmOGE2ZTdkZjg2N2E5NGI1ZmU2MDEyYTBhYTExMjhhMDA5NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4YjhjN2E5ZDcyZDk3OTY0YzFhYjU4MDljZTQ1ZWNjYmFlOGM0NDE3NWU2YzBiZDY5ZGNkNDQ2YThjNDEyOWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4aaf3dacbc084bcea73c5b95012884ca",
+      "statement": "Søfart dækker både fartøjer, last, havnetrafik og forbedringer.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L92-L108",
+          "version": "repo-lines-v1:sha256:4ddbc57108c16b50c1089cfca24a19e2dafb71dcdd9ec3e8a9a072d74671a24c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkZmQxNTBiMmZlZGI2OGRkMjNmYmZjMzUxNzBjMTAxMjgxYjhkMzc4NzA5NDk2MWRlMTdjZDljYWYwNjBmYzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiYWNjODMxOTU3MmU4YjkyNzM1NjM1ODMzNDVlMjg0N2E5MGM2MWUxZmQ2MDE1Y2ZjZDUwMGZkMjRlZTlhZGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlmZjViZTk2ZmQ2ODM1YTUwM2M4MDhhMTc1YjhiY2Y4ODc3ZTIwMjc4ODAwZjhlMzZlMTU1YjJkZWRhZTVhOTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiYjRiM2ZjNzcxYWJkODVlNTk5MmI2NDNhOWQ3Mjk4YTVlMTRlZGE3MTBjMDkzMmM2ZjY1YmI5YzUwNzAyOTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_78c8138215c543168ce7626d2cc9cdd4",
+      "statement": "Seks varetegn og fem materialefamilier skal holdes adskilt.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L110-L126",
+          "version": "repo-lines-v1:sha256:8712ba5642c31a7f3ebec373710b2a01f1bcd3b6a459e30ed6afb79330dfef44:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwZmM0NDJiMWZjMDhlZTAzZWYzNmMxZTJjMzIyZTU1OGI4YjdkYTFjODY1NTUxNzBiNmRkMDMyYzc3MmM2NmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxMDIyNTMyZGY2YjcwNWJlNDFmMWI0MmNiNjNmY2NiNGM3Mjg1YmExOGE3ODY4Zjc5MDdkOWNkMDJiNmMyZWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5Y2QzMzVjNThjYTUwOTJiODJiNjcxOWNhMmRjYzA3NTMwNTE4NWUwOGQ3N2ViNDNlNTdhMzAwMDhjMWY3MDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxNTViZTViYzM4NzI4ZjFkMzdhYTE1MTIxMzllMDI4NzhkNTMwYWYwOThiOTQ2ZTliNjZmM2JkMzI3YWRkYmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9d3453d151a241f5b38cc3ed63128b15",
+      "statement": "Ti portrætter er knyttet til ti vidundere.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L128-L153",
+          "version": "repo-lines-v1:sha256:b1ada13987da4d658bad91d3a08c229ac682e9ce4ca4815796683aba08602c54:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwZTEzYTZkYTAwODUzMzhmNmIyZGI1MGJiNDI3Zjc1YzQxNWEzNjNmZjkyZGJlYWZiZTVmZGY3Nzg4NWJlOWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0NjllZjhmMzAwMzFlYWI1M2EyNmZjMDE3NzZmY2JmMmE0MjIzZjM2MDZjMjhhOTdlZTM0YzJjMDgyMTFjOGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1MzlmMzI2NzJiZWEyZmQ0ZTEzMjE1YmQ0NTYwOTZkMDk1MzAyODI1MmU5MDFlZTg2YzcxYWJhNjFkMmZiM2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkZTc1YTk4MGNkNWM3ZmJhMjUxM2M0YzE4MTVhMDk2ZTE2ZDFmMTg4YmY4ZjBmMTc2MmFiNjM3OTQ4M2ZiNmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_497043938466442cbc1e66e7d4ea2e68",
+      "statement": "De 18 steder har hver en opgave til tegneren og en kontrol af motivet.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L155-L178",
+          "version": "repo-lines-v1:sha256:26347a27ff6fc962e838ea650fbfc058b15be869932bdb3d0b5c45dce6e47d7a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYjM4ZmQ1NDNhNjY1Y2M1ZWY5YjE5N2IwNjdjNGUyYTQyMzVhYjFiMjgxNWI3Njk1NjNjOGJkMWJlNjA4YjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5ZTA3OGRhY2FmNmI0NzM3NzI2NGI0YjE1NTkwNGExZjM2NjEzYzNmZTRhNDU0OGZhOTdjY2NkNjJiNTM2YTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlYzIyYTMwOGU0ODU2ODFiMzczMDU0ODRjNzA1MDRjZDg5Y2ZmMmRjM2JjMDliNTZiMjQxMjM0NDg3NzFjOTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4Y2Q0MmNlMzVjODA0NjI1NGI0M2FhZGEyM2NlYTIxOTkxOWMwZDM0NDAxM2RiNzE3ZDkyODFhNGJmOWU2MDQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cb747f6e7c7547bc8a7e9a2ae3e361e2",
+      "statement": "Hvert af de 16 projekter har sit eget synlige motiv og sin kontrol.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L180-L201",
+          "version": "repo-lines-v1:sha256:36aac5ca43ba9bfc32c05178ead8b045207845bc25bfb100b1a5bbe0a7ca0561:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwMWFjYTA3NTI3NTZlYzMwMzA3NDczYjc5OTQ2ZDk4NmZmOGEwZGJhNjY4N2MwYzU0Nzc1YTg5MGFhMzAxYmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhYzdlOWQwZjc5MTJkMjE4OGE3M2Q1MGZkYTFkNjRiYWFiZjUxZGVlNDBmZjFkYmFlOGM3OWJjNzM4ZDAzYjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4YWY1ZTcyZjUxODBmY2ViNWNmNTBiZGJmZmIwMWNkZGE4YWU4MDZkMGJmYWYzMjJmZWJlZWU0NjhkM2E1ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRkYmI3NDIzMjMxMjU5YWRhZWQ0MGVmZTE0NjQyNWQxYTdmZWQ0YjJkNGUxZjIzNGY3ODA4NGM1ZDgzNzM0NjIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa2399710e4f4921bb28d7333c019903",
+      "statement": "14 familier dækker fælles tegn og virkninger.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L203-L222",
+          "version": "repo-lines-v1:sha256:1a5fc2bd54730423e62cd1bdef289fecdb8e33f158772417e763d1b969af814c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiYzY3MWQyYTY0NTJmNGNmNTY4YWI2YzgyODBlNjU3Y2NhZjg2ZmVjODY0Zjg1NjljODI0MjZiOGY2ZjUwZjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZWY3N2UzZWZlNzQ1ZGUyMDBlNGY0N2I5NWRhZDIzYWNkNGFhZTRkYWI4M2M2ZDFkMmE0MjFkYWNkMTAyNDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg4OTVlNjc1NzYwMmNjYTdlNTJkMGViZTc5N2EyNDFhZmE0N2RjMjk3ODkyZWVhNjZhODIyMjRhYmNlY2MzNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI0MjhiOThhOTUxYjFmODFkZGViMWRkMjljOWQ0MGMwMDNiZjExZWYxM2EzMzNhYTRhYzhhMTgwNzgxMTNjODAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d8b04ede8d1a492689042df921a5bfc8",
+      "statement": "Betjeningen er opdelt i 22 visuelle familier.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L224-L251",
+          "version": "repo-lines-v1:sha256:a59cf941973476fea9e69cfb6d38098b419c2ec265d1dc35627f2ebe5e1f0f03:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2ODcwYzg5ZDhiODZmOWM4YjJjNjJkNjYzZGY3OWExZWM5ZjgzYTBmY2ZmMDhkM2EwNjc0ODkyNTMyNTQyNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3MTI0MTk3NjAxNjVkZTMxNWI3NWFlYTAxMWViNmVlMjg3NDljZWUzZmZjOGVmMzRiNzY5YjExMWIwZjY4M2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU4ODg5MzU3NWJhYjM1MWE1NzY3NjliMWE5NDZmZWY5MTg4MzA5NWJiMDJlNDQ5ZTJiNWY5Njg5OGZkOWRkNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1MWYxZWViOThlMDIzNzljNjk2OTJmMDkxMWIyYjg0MDMxNjk1N2MzMTYzNDg2YjFhNmZlMGY4NTVjNzYzY2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3bdf92c296aa4da48bc6258c92aab92a",
+      "statement": "Ni motivfamilier knytter sig til spilforløb og kampagner.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L253-L267",
+          "version": "repo-lines-v1:sha256:3e0c338df0fefdb3d069fdd68ac9b0b0510b5cf5669cdb71a11e6b30f5739be7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmNmZlZTcyNWRlZmVmMzFhMDg4OTE0ODhkNzJlZjVjM2JiOGRmNGMyNjk4ZTFiYjAwZTdjODcwOTc0ZTYwMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYTZmMjk2ZjQ1MjI0OWJiMGVkZmQzMDA2NzYwYWM0NmRhODI2NDFmOTdiODlmOGQ4NWRiN2UwMzA0ZjZiYjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1NWYyMDQ1ZDQzMmEwOGEwOGVlZWY0MzdhMTczMGJhODU4ZDE4MGZkM2Y4YjA2OTNhNmMwYmE5MWUyMTAxYWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2MjAyYTA5YTViZjI5OGU0YmU5OGI4ZDEwMjU1MjBlOTE0MDFhMzZkNTBhNGQ3ZjQzYTQ0NmUzMzczZWYzM2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7b69a5093243477ba4f779b15a842e10",
+      "statement": "De 36 opslag har en indledende illustration og en plan for, hvad der må tilføjes i forklaringen.",
+      "evidence": [
+        {
+          "resource": "repo://regler/grafik/katalog.md#L269-L310",
+          "version": "repo-lines-v1:sha256:4a7f75db9cf43e00ff8b66dee1b33e6bd7b214e09b9592f59fb22e121b09b2ba:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1NDBlMDJhNzVmNTg2ZTgwMjI0Yzg2OTQwYzRhZmFjMDUyZGZmN2M3NzNlNTM1ZmZmMTQwZWUzZDE1OTc3ODMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNzQ1NzNlYzhkMWE5YTY3OWRhNTJlMzgxOWZlZDVhY2RhNWRiYTMwNDc1YTUyMWRhNzQ3MThiYTA4OWVkZTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4NTQ4OGY0OGMxZDRkY2EwZDA0ZGE4ZWYyMWRmMzljZDQwOWQ4M2M0MWMzNTVmYzZmZjI3Y2ZmYWNjMDllOGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T19:12:10.525Z"
+  }
+}

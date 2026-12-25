@@ -1,0 +1,1671 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "community.ch08": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "08 · Færger, last og blokader",
+      "description": "Handlinger i Færger, last og blokader. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}}
+      ]
+    },
+    "community.ch09": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "09 · Levering, handel og told",
+      "description": "Handlinger i Levering, handel og told. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        }
+      ]
+    },
+    "community.ch10": {
+      "kind": "community",
+      "maturity": "specified",
+      "label": "10 · Torv, forsyning og ejerskab",
+      "description": "Handlinger i Torv, forsyning og ejerskab. Se spillereglerne for rækkefølge, værdier og undtagelser.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        }
+      ]
+    },
+    "action.load": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Pladser og last",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/136"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/137"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/138"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/139"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/140"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/141"}}
+      ],
+      "description": "En varelast, et tungt våben eller to personer fylder to pladser. Afvis blanding, pladsmangel og følgeskibe atomisk.",
+      "behavior": "En varelast, et tungt våben eller to personer fylder to pladser. Afvis blanding, pladsmangel og følgeskibe atomisk.",
+      "contract": {
+        "input": {"persons":{"type":"integer","minimum":0},"heavy":{"type":"integer","minimum":0},"cargo":{"type":"string","min_length":1}},
+        "context": {"transport":{"type":"boolean"},"free":{"type":"integer","minimum":0},"stock":{"type":"integer","minimum":0},"available":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"accepted":{"type":"boolean"},"used":{"type":"integer","minimum":0},"debit":{"type":"integer","minimum":0}},
+          "required": ["accepted","used","debit"]
+        },
+        "errors": {},
+        "preconditions": ["Brug samme tur-id fra pålæsning til afslutning. Afgang og ankomst vurderes på de faktiske kyster."],
+        "postconditions": ["En varelast, et tungt våben eller to personer fylder to pladser. Afvis blanding, pladsmangel og følgeskibe atomisk."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Én person er allerede om bord.","scenarios":["scenario.load.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.load.simultaneous"]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.load.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":8,"origin":"regelbog","cases":["load.1","load.2","load.3","load.4","load.5","load.6"]}}
+    },
+    "rule.load": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "En varelast, et tungt våben eller to personer fylder to pladser. Afvis blanding, pladsmangel og følgeskibe atomisk.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/136"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/137"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/138"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/139"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/140"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/141"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En varelast, et tungt våben eller to personer fylder to pladser. Afvis blanding, pladsmangel og følgeskibe atomisk.",
+        "blocking": true,
+        "verification": ["test_load"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_load": {
+            "kind": "test",
+            "claims": {"action.load":[0]},
+            "assumptions": ["Brug samme tur-id fra pålæsning til afslutning. Afgang og ankomst vurderes på de faktiske kyster."],
+            "outside": ["Enkeltprøven dækker pladser og last. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.load.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En tom færge og fire mad ved egen åben kaj. Indskib en madlast. To optagne pladser, fire mad bundet.",
+      "scenario": {"category":"normal","given":"En tom færge og fire mad ved egen åben kaj.","when":"Indskib en madlast.","then":"To optagne pladser, fire mad bundet."}
+    },
+    "scenario.load.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En tom færge og fire mad ved egen åben kaj. Ændr forsøget. Én person er allerede om bord. Indskib en madlast. Én plads stadig optaget, ingen mad trukket.",
+      "scenario": {
+        "category": "negative",
+        "given": "En tom færge og fire mad ved egen åben kaj. Ændr forsøget. Én person er allerede om bord.",
+        "when": "Indskib en madlast.",
+        "then": "Én plads stadig optaget, ingen mad trukket."
+      }
+    },
+    "scenario.load.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Der er to pladser, fire mad og to ordrer om fuld last. Indskib i ét interval. Én betalt last og præcis nul mad.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "Der er to pladser, fire mad og to ordrer om fuld last.",
+        "when": "Indskib i ét interval.",
+        "then": "Én betalt last og præcis nul mad."
+      }
+    },
+    "action.blockade": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Åben eller spærret kyst",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/142"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/143"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/144"}}
+      ],
+      "description": "Tæl overlevende krigsskibe inden for tre inklusive, og luk kun ved strengt fjendtligt overtal. Input er afstande.",
+      "behavior": "Tæl overlevende krigsskibe inden for tre inklusive, og luk kun ved strengt fjendtligt overtal. Input er afstande.",
+      "contract": {
+        "input": {
+          "enemy": {"type":"array","items":{"type":"integer","minimum":0}},
+          "own": {"type":"array","items":{"type":"integer","minimum":0}},
+          "allied": {"type":"array","items":{"type":"integer","minimum":0}}
+        },
+        "context": {"radius":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"closed":{"type":"boolean"}},"required":["closed"]},
+        "errors": {},
+        "preconditions": ["Brug samme tur-id fra pålæsning til afslutning. Afgang og ankomst vurderes på de faktiske kyster."],
+        "postconditions": ["Tæl overlevende krigsskibe inden for tre inklusive, og luk kun ved strengt fjendtligt overtal. Input er afstande."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Et allieret skib på 3 hjælper.","scenarios":["scenario.blockade.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.blockade.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":8,"origin":"regelbog","cases":["blockade.1","blockade.2","blockade.3"]}}
+    },
+    "rule.blockade": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Tæl overlevende krigsskibe inden for tre inklusive, og luk kun ved strengt fjendtligt overtal. Input er afstande.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/142"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/143"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/144"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Tæl overlevende krigsskibe inden for tre inklusive, og luk kun ved strengt fjendtligt overtal. Input er afstande.",
+        "blocking": true,
+        "verification": ["test_blockade"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_blockade": {
+            "kind": "test",
+            "claims": {"action.blockade":[0]},
+            "assumptions": ["Brug samme tur-id fra pålæsning til afslutning. Afgang og ankomst vurderes på de faktiske kyster."],
+            "outside": ["Enkeltprøven dækker åben eller spærret kyst. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.blockade.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fjendtlige afstande 2 og 3, ét eget på 2. Afgør anløb. Kysten er lukket.",
+      "scenario": {"category":"normal","given":"Fjendtlige afstande 2 og 3, ét eget på 2.","when":"Afgør anløb.","then":"Kysten er lukket."}
+    },
+    "scenario.blockade.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fjendtlige afstande 2 og 3, ét eget på 2. Ændr forsøget. Et allieret skib på 3 hjælper. Afgør anløb. To mod to giver åben kyst.",
+      "scenario": {
+        "category": "negative",
+        "given": "Fjendtlige afstande 2 og 3, ét eget på 2. Ændr forsøget. Et allieret skib på 3 hjælper.",
+        "when": "Afgør anløb.",
+        "then": "To mod to giver åben kyst."
+      }
+    },
+    "scenario.blockade.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Sidste blokerende krigsskib synker i ankomstintervallet. Gennemfør kampen og losningen. Åben kaj kan modtage den overlevende færge.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "Sidste blokerende krigsskib synker i ankomstintervallet.",
+        "when": "Gennemfør kampen og losningen.",
+        "then": "Åben kaj kan modtage den overlevende færge."
+      }
+    },
+    "action.voyage": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Afgang, ventetid og skibstab",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/145"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/146"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/147"}}
+      ],
+      "description": "En overlevende transport beholder lasten under blokade. Sænkning før ankomst fjerner last og levering.",
+      "behavior": "En overlevende transport beholder lasten under blokade. Sænkning før ankomst fjerner last og levering.",
+      "contract": {
+        "input": {"ship":{"type":"integer","minimum":0},"journey":{"type":"integer","minimum":0}},
+        "context": {"alive":{"type":"boolean"},"blocked":{"type":"boolean"},"arrival":{"type":"boolean"},"aboard":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"state":{"type":"string","min_length":1},"lost":{"type":"integer","minimum":0}},"required":["state","lost"]},
+        "errors": {},
+        "preconditions": ["Brug samme tur-id fra pålæsning til afslutning. Afgang og ankomst vurderes på de faktiske kyster."],
+        "postconditions": ["En overlevende transport beholder lasten under blokade. Sænkning før ankomst fjerner last og levering."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Færgen synker i ankomstintervallet.","scenarios":["scenario.voyage.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.voyage.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":8,"origin":"regelbog","cases":["voyage.1","voyage.2","voyage.3"]}}
+    },
+    "rule.voyage": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "En overlevende transport beholder lasten under blokade. Sænkning før ankomst fjerner last og levering.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/145"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/146"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/147"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En overlevende transport beholder lasten under blokade. Sænkning før ankomst fjerner last og levering.",
+        "blocking": true,
+        "verification": ["test_voyage"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_voyage": {
+            "kind": "test",
+            "claims": {"action.voyage":[0]},
+            "assumptions": ["Brug samme tur-id fra pålæsning til afslutning. Afgang og ankomst vurderes på de faktiske kyster."],
+            "outside": ["Enkeltprøven dækker afgang, ventetid og skibstab. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.voyage.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To soldater er på en levende færge ved en blokeret kyst. Forsøg anløb. Vent med to om bord.",
+      "scenario": {"category":"normal","given":"To soldater er på en levende færge ved en blokeret kyst.","when":"Forsøg anløb.","then":"Vent med to om bord."}
+    },
+    "scenario.voyage.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "To soldater er på en levende færge ved en blokeret kyst. Ændr forsøget. Færgen synker i ankomstintervallet. Forsøg anløb. To tab, ingen landgang eller ny hændelse.",
+      "scenario": {
+        "category": "negative",
+        "given": "To soldater er på en levende færge ved en blokeret kyst. Ændr forsøget. Færgen synker i ankomstintervallet.",
+        "when": "Forsøg anløb.",
+        "then": "To tab, ingen landgang eller ny hændelse."
+      }
+    },
+    "scenario.voyage.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En færge med to personer rammes dødeligt i ankomstintervallet. Afslut først slaget. Ingen person optræder på land.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "En færge med to personer rammes dødeligt i ankomstintervallet.",
+        "when": "Afslut først slaget.",
+        "then": "Ingen person optræder på land."
+      }
+    },
+    "action.delivery": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Én virkelig levering",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/151"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/152"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/153"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/154"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/155"}}
+      ],
+      "description": "Kun fysisk losset last ved ny lovlig rejse mellem to forskellige steder skaber et bevis. Én kvittering pr. tur.",
+      "behavior": "Kun fysisk losset last ved ny lovlig rejse mellem to forskellige steder skaber et bevis. Én kvittering pr. tur.",
+      "contract": {
+        "input": {"journey":{"type":"integer","minimum":0},"origin":{"type":"integer","minimum":0},"destination":{"type":"integer","minimum":0}},
+        "context": {
+          "survived": {"type":"boolean"},
+          "unloaded": {"type":"boolean"},
+          "allowed": {"type":"boolean"},
+          "cargo": {"type":"boolean"},
+          "used": {"type":"array","items":{"type":"integer","minimum":0}}
+        },
+        "output": {"type":"object","properties":{"receipt":{"type":"boolean"}},"required":["receipt"]},
+        "errors": {},
+        "preconditions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+        "postconditions": ["Kun fysisk losset last ved ny lovlig rejse mellem to forskellige steder skaber et bevis. Én kvittering pr. tur."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.delivery.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Tur 17 er allerede losset.","scenarios":["scenario.delivery.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.delivery.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":9,"origin":"regelbog","cases":["delivery.1","delivery.2","delivery.3","delivery.4","delivery.5"]}}
+    },
+    "rule.delivery": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Kun fysisk losset last ved ny lovlig rejse mellem to forskellige steder skaber et bevis. Én kvittering pr. tur.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/151"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/152"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/153"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/154"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/155"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kun fysisk losset last ved ny lovlig rejse mellem to forskellige steder skaber et bevis. Én kvittering pr. tur.",
+        "blocking": true,
+        "verification": ["test_delivery"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_delivery": {
+            "kind": "test",
+            "claims": {"action.delivery":[0]},
+            "assumptions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+            "outside": ["Enkeltprøven dækker én virkelig levering. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.delivery.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tur 17 ankommer med sild og godkendt aftale. Forsøg losning hos køberen. Én kvittering for tur 17.",
+      "scenario": {"category":"normal","given":"Tur 17 ankommer med sild og godkendt aftale.","when":"Forsøg losning hos køberen.","then":"Én kvittering for tur 17."}
+    },
+    "scenario.delivery.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tur 17 ankommer med sild og godkendt aftale. Ændr forsøget. Tur 17 er allerede losset. Forsøg losning hos køberen. Intet nyt bevis, heller ikke ved ny besked-id.",
+      "scenario": {
+        "category": "negative",
+        "given": "Tur 17 ankommer med sild og godkendt aftale. Ændr forsøget. Tur 17 er allerede losset.",
+        "when": "Forsøg losning hos køberen.",
+        "then": "Intet nyt bevis, heller ikke ved ny besked-id."
+      }
+    },
+    "action.export": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Køberens betaling",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/156"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/157"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/158"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/159"}}
+      ],
+      "description": "Ved første godkendte salg modtages kun restbeløbet og eventuel godkendt handelsbonus. Et anløb uden salg giver nul.",
+      "behavior": "Ved første godkendte salg modtages kun restbeløbet og eventuel godkendt handelsbonus. Et anløb uden salg giver nul.",
+      "contract": {
+        "input": {"gross":{"type":"integer","minimum":0},"withheld":{"type":"integer","minimum":0}},
+        "context": {"sold":{"type":"boolean"},"settled":{"type":"boolean"},"profileBonus":{"type":"integer","minimum":0}},
+        "output": {"type":"object","properties":{"income":{"type":"integer","minimum":0}},"required":["income"]},
+        "errors": {},
+        "preconditions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+        "postconditions": ["Ved første godkendte salg modtages kun restbeløbet og eventuel godkendt handelsbonus. Et anløb uden salg giver nul."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.export.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Skibet returnerer usolgt.","scenarios":["scenario.export.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":9,"origin":"regelbog","cases":["export.1","export.2","export.3","export.4"]}}
+    },
+    "rule.export": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ved første godkendte salg modtages kun restbeløbet og eventuel godkendt handelsbonus. Et anløb uden salg giver nul.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/156"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/157"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/158"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/159"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ved første godkendte salg modtages kun restbeløbet og eventuel godkendt handelsbonus. Et anløb uden salg giver nul.",
+        "blocking": true,
+        "verification": ["test_export"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_export": {
+            "kind": "test",
+            "claims": {"action.export":[0]},
+            "assumptions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+            "outside": ["Enkeltprøven dækker køberens betaling. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.export.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Direkte salg til seks, to allerede i told, ingen bonus. Afslut leverancen. Fire til sælgeren.",
+      "scenario": {"category":"normal","given":"Direkte salg til seks, to allerede i told, ingen bonus.","when":"Afslut leverancen.","then":"Fire til sælgeren."}
+    },
+    "scenario.export.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Direkte salg til seks, to allerede i told, ingen bonus. Ændr forsøget. Skibet returnerer usolgt. Afslut leverancen. Ingen indtægt.",
+      "scenario": {
+        "category": "negative",
+        "given": "Direkte salg til seks, to allerede i told, ingen bonus. Ændr forsøget. Skibet returnerer usolgt.",
+        "when": "Afslut leverancen.",
+        "then": "Ingen indtægt."
+      }
+    },
+    "action.settle": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Fordeling ved toldstedet",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/160"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/161"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/162"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/163"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/164"}}
+      ],
+      "description": "Brug ejer efter eventuelt skift. Tag to af seks på første direkte toldpligtige rejse. Egen, fri eller afregnet passage får ingen ny hævning.",
+      "behavior": "Brug ejer efter eventuelt skift. Tag to af seks på første direkte toldpligtige rejse. Egen, fri eller afregnet passage får ingen ny hævning.",
+      "contract": {
+        "input": {"trip":{"type":"integer","minimum":0},"merchant":{"type":"integer","minimum":0}},
+        "context": {
+          "owner": {"type":"integer","minimum":0},
+          "exempt": {"type":"boolean"},
+          "seen": {"type":"array","items":{"type":"integer","minimum":0}},
+          "crossed": {"type":"boolean"},
+          "direct": {"type":"boolean"},
+          "priorBalance": {"type":"integer","minimum":0}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"recipient":{"type":"integer","minimum":0},"duty":{"type":"integer","minimum":0},"balance":{"type":"integer","minimum":0}},
+          "required": ["recipient","duty","balance"]
+        },
+        "errors": {},
+        "preconditions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+        "postconditions": ["Brug ejer efter eventuelt skift. Tag to af seks på første direkte toldpligtige rejse. Egen, fri eller afregnet passage får ingen ny hævning."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {
+            "relevant": true,
+            "rationale": "Én tur, reservation eller afgørelse må højst have én virkning for det relevante formål.",
+            "scenarios": ["scenario.settle.control"]
+          },
+          "boundaries": {"relevant":true,"rationale":"Genmodtag tur 17 efter næste ejerskifte.","scenarios":["scenario.settle.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.settle.simultaneous"]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.settle.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":9,"origin":"regelbog","cases":["settle.1","settle.2","settle.3","settle.4","settle.5"]}}
+    },
+    "rule.settle": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Brug ejer efter eventuelt skift. Tag to af seks på første direkte toldpligtige rejse. Egen, fri eller afregnet passage får ingen ny hævning.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/160"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/161"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/162"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/163"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/164"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Brug ejer efter eventuelt skift. Tag to af seks på første direkte toldpligtige rejse. Egen, fri eller afregnet passage får ingen ny hævning.",
+        "blocking": true,
+        "verification": ["test_settle"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_settle": {
+            "kind": "test",
+            "claims": {"action.settle":[0]},
+            "assumptions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+            "outside": ["Enkeltprøven dækker fordeling ved toldstedet. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.settle.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "B overtager fra A ved passage 17, en tredjepart sælger til seks. Fordel værdien af en ny passage. B får to, A får nul og sælger har fire til gode.",
+      "scenario": {
+        "category": "normal",
+        "given": "B overtager fra A ved passage 17, en tredjepart sælger til seks.",
+        "when": "Fordel værdien af en ny passage.",
+        "then": "B får to, A får nul og sælger har fire til gode."
+      }
+    },
+    "scenario.settle.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "B overtager fra A ved passage 17, en tredjepart sælger til seks. Ændr forsøget. Genmodtag tur 17 efter næste ejerskifte. Fordel værdien af en ny passage. Ingen ny debitering, tidligere tilgodehavende uændret.",
+      "scenario": {
+        "category": "negative",
+        "given": "B overtager fra A ved passage 17, en tredjepart sælger til seks. Ændr forsøget. Genmodtag tur 17 efter næste ejerskifte.",
+        "when": "Fordel værdien af en ny passage.",
+        "then": "Ingen ny debitering, tidligere tilgodehavende uændret."
+      }
+    },
+    "scenario.settle.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Helsingør skifter fra 1 til 2 i intervallet med handelspassage 17. Afregn med en tredje spiller som købmand. Ejer 2 får to af seks, ingen anden ejer krediteres.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "Helsingør skifter fra 1 til 2 i intervallet med handelspassage 17.",
+        "when": "Afregn med en tredje spiller som købmand.",
+        "then": "Ejer 2 får to af seks, ingen anden ejer krediteres."
+      }
+    },
+    "action.supply": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Mad ved torvet",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/173"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/174"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/175"}}
+      ],
+      "description": "En betalt portion på fire giver 60 sekunder ved overlevende egne fodfolk. Afvis hele portionen over lagergrænsen 120.",
+      "behavior": "En betalt portion på fire giver 60 sekunder ved overlevende egne fodfolk. Afvis hele portionen over lagergrænsen 120.",
+      "contract": {
+        "input": {"portions":{"type":"integer","minimum":0}},
+        "context": {"remaining":{"type":"integer","minimum":0},"present":{"type":"boolean"},"sourcePaid":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"seconds":{"type":"integer","minimum":0},"accepted":{"type":"boolean"}},"required":["seconds","accepted"]},
+        "errors": {},
+        "preconditions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+        "postconditions": ["En betalt portion på fire giver 60 sekunder ved overlevende egne fodfolk. Afvis hele portionen over lagergrænsen 120."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Der resterer 61.","scenarios":["scenario.supply.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":true,"rationale":"Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.","scenarios":["scenario.supply.control"]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":10,"origin":"regelbog","cases":["supply.1","supply.2","supply.3"]}}
+    },
+    "rule.supply": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "En betalt portion på fire giver 60 sekunder ved overlevende egne fodfolk. Afvis hele portionen over lagergrænsen 120.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/173"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/174"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/175"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "En betalt portion på fire giver 60 sekunder ved overlevende egne fodfolk. Afvis hele portionen over lagergrænsen 120.",
+        "blocking": true,
+        "verification": ["test_supply"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_supply": {
+            "kind": "test",
+            "claims": {"action.supply":[0]},
+            "assumptions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+            "outside": ["Enkeltprøven dækker mad ved torvet. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.supply.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Der resterer 60 og der kommer én betalt portion. Los før forbruget. 120 sekunder til rådighed før intervallet.",
+      "scenario": {
+        "category": "normal",
+        "given": "Der resterer 60 og der kommer én betalt portion.",
+        "when": "Los før forbruget.",
+        "then": "120 sekunder til rådighed før intervallet."
+      }
+    },
+    "scenario.supply.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Der resterer 60 og der kommer én betalt portion. Ændr forsøget. Der resterer 61. Los før forbruget. Behold 61 og lad lasten blive om bord.",
+      "scenario": {
+        "category": "negative",
+        "given": "Der resterer 60 og der kommer én betalt portion. Ændr forsøget. Der resterer 61.",
+        "when": "Los før forbruget.",
+        "then": "Behold 61 og lad lasten blive om bord."
+      }
+    },
+    "action.majority": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Flertal af fodfolk",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/176"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/177"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/178"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/179"}}
+      ],
+      "description": "Kræv faldet værn og flere berettigede fodfolk på stedet end alle andre tilsammen. Andre typer holdes ude.",
+      "behavior": "Kræv faldet værn og flere berettigede fodfolk på stedet end alle andre tilsammen. Andre typer holdes ude.",
+      "contract": {
+        "input": {"challenger":{"type":"integer","minimum":0}},
+        "context": {"own":{"type":"integer","minimum":0},"others":{"type":"integer","minimum":0},"defense":{"type":"integer","minimum":0},"hostile":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"qualified":{"type":"boolean"}},"required":["qualified"]},
+        "errors": {},
+        "preconditions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+        "postconditions": ["Kræv faldet værn og flere berettigede fodfolk på stedet end alle andre tilsammen. Andre typer holdes ude."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Der er to angribere og to andre.","scenarios":["scenario.majority.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":10,"origin":"regelbog","cases":["majority.1","majority.2","majority.3","majority.4"]}}
+    },
+    "rule.majority": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Kræv faldet værn og flere berettigede fodfolk på stedet end alle andre tilsammen. Andre typer holdes ude.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/176"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/177"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/178"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/179"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Kræv faldet værn og flere berettigede fodfolk på stedet end alle andre tilsammen. Andre typer holdes ude.",
+        "blocking": true,
+        "verification": ["test_majority"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_majority": {
+            "kind": "test",
+            "claims": {"action.majority":[0]},
+            "assumptions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+            "outside": ["Enkeltprøven dækker flertal af fodfolk. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.majority.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre angribere, én vagt og én neutral, intet værn. Vurdér udfordreren. Tre er større end to.",
+      "scenario": {"category":"normal","given":"Tre angribere, én vagt og én neutral, intet værn.","when":"Vurdér udfordreren.","then":"Tre er større end to."}
+    },
+    "scenario.majority.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Tre angribere, én vagt og én neutral, intet værn. Ændr forsøget. Der er to angribere og to andre. Vurdér udfordreren. Ingen udfordrer selv med et skib i havnen.",
+      "scenario": {
+        "category": "negative",
+        "given": "Tre angribere, én vagt og én neutral, intet værn. Ændr forsøget. Der er to angribere og to andre.",
+        "when": "Vurdér udfordreren.",
+        "then": "Ingen udfordrer selv med et skib i havnen."
+      }
+    },
+    "action.siege": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Besættelsesuret",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/180"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/181"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/182"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/183"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/184"}}
+      ],
+      "description": "Start ved nul ved ny udfordrer, nulstil ved tabt flertal og pausér kun ved sult. Højst ét sekund pr. trin. Overfør ved 45.",
+      "behavior": "Start ved nul ved ny udfordrer, nulstil ved tabt flertal og pausér kun ved sult. Højst ét sekund pr. trin. Overfør ved 45.",
+      "contract": {
+        "input": {"challenger":{"type":"integer","minimum":0}},
+        "context": {"previous":{"type":"integer","minimum":0},"seconds":{"type":"integer","minimum":0},"food":{"type":"integer","minimum":0},"majority":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"next":{"type":"integer","minimum":0},"food":{"type":"integer","minimum":0},"transfer":{"type":"boolean"}},
+          "required": ["next","food","transfer"]
+        },
+        "errors": {},
+        "preconditions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+        "postconditions": ["Start ved nul ved ny udfordrer, nulstil ved tabt flertal og pausér kun ved sult. Højst ét sekund pr. trin. Overfør ved 45."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Forsvareren opnår lige styrke i dette trin.","scenarios":["scenario.siege.control"]},
+          "concurrency": {"relevant":true,"rationale":"Samme interval kan afgøres forskelligt ved forkert rækkefølge.","scenarios":["scenario.siege.simultaneous"]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":10,"origin":"regelbog","cases":["siege.1","siege.2","siege.3","siege.4","siege.5"]}}
+    },
+    "rule.siege": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Start ved nul ved ny udfordrer, nulstil ved tabt flertal og pausér kun ved sult. Højst ét sekund pr. trin. Overfør ved 45.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/180"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/181"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/182"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/183"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/184"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Start ved nul ved ny udfordrer, nulstil ved tabt flertal og pausér kun ved sult. Højst ét sekund pr. trin. Overfør ved 45.",
+        "blocking": true,
+        "verification": ["test_siege"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_siege": {
+            "kind": "test",
+            "claims": {"action.siege":[0]},
+            "assumptions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+            "outside": ["Enkeltprøven dækker besættelsesuret. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.siege.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Samme udfordrer har 44, ét madsekund tilbage og overtal. Afslut besættelsestrinet. Overdrag og ryd ur og rest.",
+      "scenario": {
+        "category": "normal",
+        "given": "Samme udfordrer har 44, ét madsekund tilbage og overtal.",
+        "when": "Afslut besættelsestrinet.",
+        "then": "Overdrag og ryd ur og rest."
+      }
+    },
+    "scenario.siege.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Samme udfordrer har 44, ét madsekund tilbage og overtal. Ændr forsøget. Forsvareren opnår lige styrke i dette trin. Afslut besættelsestrinet. Nul tid og ingen overdragelse.",
+      "scenario": {
+        "category": "negative",
+        "given": "Samme udfordrer har 44, ét madsekund tilbage og overtal. Ændr forsøget. Forsvareren opnår lige styrke i dette trin.",
+        "when": "Afslut besættelsestrinet.",
+        "then": "Nul tid og ingen overdragelse."
+      }
+    },
+    "scenario.siege.simultaneous": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En forsvarer ankommer ved 44 med ét sekund mad tilbage og skaber lige styrke. Opdatér før overtagelsen. Uret nulstilles uden ændring af ejer.",
+      "scenario": {
+        "category": "concurrency",
+        "given": "En forsvarer ankommer ved 44 med ét sekund mad tilbage og skaber lige styrke.",
+        "when": "Opdatér før overtagelsen.",
+        "then": "Uret nulstilles uden ændring af ejer."
+      }
+    },
+    "action.pause-siege": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Standsning og genforsyning",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/185"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/186"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/187"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/188"}}
+      ],
+      "description": "Ved uændret overtal optjenes kun forsynede sekunder. En ny sending kan fortsætte fra den bevarede tid.",
+      "behavior": "Ved uændret overtal optjenes kun forsynede sekunder. En ny sending kan fortsætte fra den bevarede tid.",
+      "contract": {
+        "input": {"elapsed":{"type":"integer","minimum":0}},
+        "context": {"clock":{"type":"integer","minimum":0},"food":{"type":"integer","minimum":0},"stable":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"clock":{"type":"integer","minimum":0},"food":{"type":"integer","minimum":0},"transfer":{"type":"boolean"}},
+          "required": ["clock","food","transfer"]
+        },
+        "errors": {},
+        "preconditions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+        "postconditions": ["Ved uændret overtal optjenes kun forsynede sekunder. En ny sending kan fortsætte fra den bevarede tid."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Ingen mad før første sekund.","scenarios":["scenario.pause-siege.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {"relevant":false,"rationale":"Delberegning uden uafhængig lagring eller delvis skrivning.","scenarios":[]}
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":10,"origin":"regelbog","cases":["pause-siege.1","pause-siege.2","pause-siege.3","pause-siege.4"]}}
+    },
+    "rule.pause-siege": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Ved uændret overtal optjenes kun forsynede sekunder. En ny sending kan fortsætte fra den bevarede tid.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Nye prøver før reglerne vedtages"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/185"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/186"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/187"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/188"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Ved uændret overtal optjenes kun forsynede sekunder. En ny sending kan fortsætte fra den bevarede tid.",
+        "blocking": true,
+        "verification": ["test_pause_siege"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_pause_siege": {
+            "kind": "test",
+            "claims": {"action.pause-siege":[0]},
+            "assumptions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+            "outside": ["Enkeltprøven dækker standsning og genforsyning. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.pause-siege.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Nul på uret og ti sekunders mad til 20 uforstyrrede sekunder. Beregn det sammenhængende forløb. Ti optjent og 35 tilbage.",
+      "scenario": {
+        "category": "normal",
+        "given": "Nul på uret og ti sekunders mad til 20 uforstyrrede sekunder.",
+        "when": "Beregn det sammenhængende forløb.",
+        "then": "Ti optjent og 35 tilbage."
+      }
+    },
+    "scenario.pause-siege.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Nul på uret og ti sekunders mad til 20 uforstyrrede sekunder. Ændr forsøget. Ingen mad før første sekund. Beregn det sammenhængende forløb. Nul optjent trods 20 sekunders overtal.",
+      "scenario": {
+        "category": "negative",
+        "given": "Nul på uret og ti sekunders mad til 20 uforstyrrede sekunder. Ændr forsøget. Ingen mad før første sekund.",
+        "when": "Beregn det sammenhængende forløb.",
+        "then": "Nul optjent trods 20 sekunders overtal."
+      }
+    },
+    "action.transfer": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Overtagelse af anlæg",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/189"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/190"}}
+      ],
+      "description": "Overdrag først efter fuldt ur. Ryd gamle produktionsjob og rester. Stemmer overføres aldrig med byen.",
+      "behavior": "Overdrag først efter fuldt ur. Ryd gamle produktionsjob og rester. Stemmer overføres aldrig med byen.",
+      "contract": {
+        "input": {"winner":{"type":"integer","minimum":0}},
+        "context": {
+          "owner": {"type":"integer","minimum":0},
+          "queueCount": {"type":"integer","minimum":0},
+          "supplies": {"type":"integer","minimum":0},
+          "granted": {"type":"boolean"}
+        },
+        "output": {
+          "type": "object",
+          "properties": {"owner":{"type":"integer","minimum":0},"lostJobs":{"type":"integer","minimum":0},"votesGained":{"type":"integer","minimum":0}},
+          "required": ["owner","lostJobs","votesGained"]
+        },
+        "errors": {},
+        "preconditions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+        "postconditions": ["Overdrag først efter fuldt ur. Ryd gamle produktionsjob og rester. Stemmer overføres aldrig med byen."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"B har kun 44 af 45 og kravet er falsk.","scenarios":["scenario.transfer.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.transfer.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":10,"origin":"regelbog","cases":["transfer.1","transfer.2"]}}
+    },
+    "rule.transfer": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Overdrag først efter fuldt ur. Ryd gamle produktionsjob og rester. Stemmer overføres aldrig med byen.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/189"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/190"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Overdrag først efter fuldt ur. Ryd gamle produktionsjob og rester. Stemmer overføres aldrig med byen.",
+        "blocking": true,
+        "verification": ["test_transfer"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_transfer": {
+            "kind": "test",
+            "claims": {"action.transfer":[0]},
+            "assumptions": ["Overlevende fodfolk er optalt inden for torvets radius efter kamp. Tiden betegner optjente hele sekunder."],
+            "outside": ["Enkeltprøven dækker overtagelse af anlæg. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.transfer.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "A har to betalte bygninger i kø, B er ny lovlig ejer. Afslut byskiftet. To job bortfalder og B får nul stemmer automatisk.",
+      "scenario": {
+        "category": "normal",
+        "given": "A har to betalte bygninger i kø, B er ny lovlig ejer.",
+        "when": "Afslut byskiftet.",
+        "then": "To job bortfalder og B får nul stemmer automatisk."
+      }
+    },
+    "scenario.transfer.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "A har to betalte bygninger i kø, B er ny lovlig ejer. Ændr forsøget. B har kun 44 af 45 og kravet er falsk. Afslut byskiftet. Ingen ny ejer eller mistede job.",
+      "scenario": {
+        "category": "negative",
+        "given": "A har to betalte bygninger i kø, B er ny lovlig ejer. Ændr forsøget. B har kun 44 af 45 og kravet er falsk.",
+        "when": "Afslut byskiftet.",
+        "then": "Ingen ny ejer eller mistede job."
+      }
+    },
+    "action.port-lease": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Lejet afsenderleje",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/165"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/166"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/167"}}
+      ],
+      "description": "På en udpeget eksportkontrakt tillades én afgang for én sølv fra en neutral eller aftalt fremmed havn. Kræv åben kaj.",
+      "behavior": "På en udpeget eksportkontrakt tillades én afgang for én sølv fra en neutral eller aftalt fremmed havn. Kræv åben kaj.",
+      "contract": {
+        "input": {"origin":{"type":"integer","minimum":0},"destination":{"type":"integer","minimum":0}},
+        "context": {"own":{"type":"boolean"},"neutral":{"type":"boolean"},"trade":{"type":"boolean"},"silver":{"type":"integer","minimum":0},"open":{"type":"boolean"}},
+        "output": {"type":"object","properties":{"allowed":{"type":"boolean"},"cost":{"type":"integer","minimum":0}},"required":["allowed","cost"]},
+        "errors": {},
+        "preconditions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+        "postconditions": ["På en udpeget eksportkontrakt tillades én afgang for én sølv fra en neutral eller aftalt fremmed havn. Kræv åben kaj."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":true,"rationale":"Kontrollér hvem der råder over de berørte enheder, adgang eller plads.","scenarios":["scenario.port-lease.control"]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Kysten er blokeret.","scenarios":["scenario.port-lease.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.port-lease.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":9,"origin":"regelbog","cases":["port-lease.1","port-lease.2","port-lease.3"]}}
+    },
+    "rule.port-lease": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "På en udpeget eksportkontrakt tillades én afgang for én sølv fra en neutral eller aftalt fremmed havn. Kræv åben kaj.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/165"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/166"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/167"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "På en udpeget eksportkontrakt tillades én afgang for én sølv fra en neutral eller aftalt fremmed havn. Kræv åben kaj.",
+        "blocking": true,
+        "verification": ["test_port_lease"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_port_lease": {
+            "kind": "test",
+            "claims": {"action.port-lease":[0]},
+            "assumptions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+            "outside": ["Enkeltprøven dækker lejet afsenderleje. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.port-lease.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En sølv, neutral åben Aarhus og aftalt vej til Fredericia. Brug lejet afsenderleje. Afgang koster én.",
+      "scenario": {"category":"normal","given":"En sølv, neutral åben Aarhus og aftalt vej til Fredericia.","when":"Brug lejet afsenderleje.","then":"Afgang koster én."}
+    },
+    "scenario.port-lease.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En sølv, neutral åben Aarhus og aftalt vej til Fredericia. Ændr forsøget. Kysten er blokeret. Brug lejet afsenderleje. Ingen afgang eller betaling.",
+      "scenario": {
+        "category": "negative",
+        "given": "En sølv, neutral åben Aarhus og aftalt vej til Fredericia. Ændr forsøget. Kysten er blokeret.",
+        "when": "Brug lejet afsenderleje.",
+        "then": "Ingen afgang eller betaling."
+      }
+    },
+    "action.courier": {
+      "kind": "action",
+      "maturity": "specified",
+      "label": "Forsyning ad land",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/168"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/169"}}
+      ],
+      "description": "Reservér én madportion eller én øl ved afgang og aflevér kun én gang ved det aftalte sted. Død mister lasten.",
+      "behavior": "Reservér én madportion eller én øl ved afgang og aflevér kun én gang ved det aftalte sted. Død mister lasten.",
+      "contract": {
+        "input": {"carrier":{"type":"integer","minimum":0},"goods":{"type":"string","min_length":1}},
+        "context": {"stock":{"type":"integer","minimum":0},"slots":{"type":"integer","minimum":0},"arrived":{"type":"boolean"},"alive":{"type":"boolean"}},
+        "output": {
+          "type": "object",
+          "properties": {"paid":{"type":"integer","minimum":0},"dropped":{"type":"boolean"},"delivered":{"type":"boolean"}},
+          "required": ["paid","dropped","delivered"]
+        },
+        "errors": {},
+        "preconditions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+        "postconditions": ["Reservér én madportion eller én øl ved afgang og aflevér kun én gang ved det aftalte sted. Død mister lasten."],
+        "external_effects": [],
+        "effects_complete": true,
+        "dependencies_complete": true,
+        "risks": {
+          "authorization": {"relevant":false,"rationale":"Spillerens råderet kontrolleres ved ordrebehandlingen før denne beregning.","scenarios":[]},
+          "idempotency": {"relevant":false,"rationale":"En funktion af ét afgrænset øjeblik. Ordre-id og trin optages kun én gang.","scenarios":[]},
+          "boundaries": {"relevant":true,"rationale":"Soldaten falder før ankomst.","scenarios":["scenario.courier.control"]},
+          "concurrency": {"relevant":false,"rationale":"Forudsætter den ordnede tilstand ved dette trin, ikke selvstændige opdateringer.","scenarios":[]},
+          "atomicity": {
+            "relevant": true,
+            "rationale": "Kontrollér samlet resultat og fravær af delvis betaling, overgang eller levering.",
+            "scenarios": ["scenario.courier.control"]
+          }
+        },
+        "error_cases": {}
+      },
+      "annotations": {"danernes.version":{"chapter":9,"origin":"regelbog","cases":["courier.1","courier.2"]}}
+    },
+    "rule.courier": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "Reservér én madportion eller én øl ved afgang og aflevér kun én gang ved det aftalte sted. Død mister lasten.",
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 09 · Levering, handel og told"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        },
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/168"}},
+        {"source":"source.examples","purpose":"contract","selector":{"kind":"json-pointer","value":"/169"}}
+      ],
+      "rule": {
+        "category": "invariant",
+        "scope": "targeted",
+        "statement": "Reservér én madportion eller én øl ved afgang og aflevér kun én gang ved det aftalte sted. Død mister lasten.",
+        "blocking": true,
+        "verification": ["test_courier"]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "test_courier": {
+            "kind": "test",
+            "claims": {"action.courier":[0]},
+            "assumptions": ["Turen tilhører en bestemt kamp, afsender og modtager. Afregn kun med det låste tur-id."],
+            "outside": ["Enkeltprøven dækker forsyning ad land. Grafik, transmission og balancen over en hel kamp afprøves separat."]
+          }
+        }
+      }
+    },
+    "scenario.courier.normal": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En fodsoldat er betalt med fire mad til torvet og når frem. Prøv aflevering. Præcis én portion.",
+      "scenario": {"category":"normal","given":"En fodsoldat er betalt med fire mad til torvet og når frem.","when":"Prøv aflevering.","then":"Præcis én portion."}
+    },
+    "scenario.courier.control": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "En fodsoldat er betalt med fire mad til torvet og når frem. Ændr forsøget. Soldaten falder før ankomst. Prøv aflevering. Ingen mad frem og ingen tilbagebetaling.",
+      "scenario": {
+        "category": "negative",
+        "given": "En fodsoldat er betalt med fire mad til torvet og når frem. Ændr forsøget. Soldaten falder før ankomst.",
+        "when": "Prøv aflevering.",
+        "then": "Ingen mad frem og ingen tilbagebetaling."
+      }
+    },
+    "entity.trip": {
+      "kind": "entity",
+      "label": "En registreret overfart",
+      "description": "En registreret overfart. Beregn næste tilstand efter den angivne fase i kapitel 01.",
+      "fields": {
+        "id": {"type":"integer","minimum":0},
+        "carrier": {"type":"integer","minimum":0},
+        "origin": {"type":"integer","minimum":0},
+        "destination": {"type":"integer","minimum":0},
+        "load": {"type":"string","min_length":1},
+        "status": {"type":"string","min_length":1},
+        "settled": {"type":"boolean"},
+        "delivered": {"type":"boolean"}
+      },
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 08 · Færger, last og blokader"}
+        },
+        {"source":"source.trio","purpose":"provenance","selector":{"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / En kamp om Helsingør"}}
+      ],
+      "maturity": "specified"
+    },
+    "entity.siege": {
+      "kind": "entity",
+      "label": "Torvets besættelse",
+      "description": "Torvets besættelse. Beregn næste tilstand efter den angivne fase i kapitel 01.",
+      "fields": {
+        "city": {"type":"integer","minimum":0},
+        "owner": {"type":"integer","minimum":0},
+        "challenger": {"type":"integer","minimum":0},
+        "clock": {"type":"integer","minimum":0},
+        "food": {"type":"integer","minimum":0},
+        "majority": {"type":"boolean"}
+      },
+      "source_refs": [
+        {
+          "source": "source.book",
+          "purpose": "contract",
+          "selector": {"kind":"markdown-heading","value":"Danernes Tidsalder · Spilleregler 1 / 10 · Torv, forsyning og ejerskab"}
+        },
+        {
+          "source": "source.trio",
+          "purpose": "provenance",
+          "selector": {"kind":"markdown-heading","value":"Tre spil og kampen om Danmark / Når by, told og loyalitet skifter hænder"}
+        }
+      ],
+      "maturity": "specified"
+    }
+  },
+  "edges": [
+    {"id":"edge.action.fleet.member_of.community.ch08","from":"action.fleet","relation":"member_of","to":"community.ch08"},
+    {"id":"edge.action.capture.member_of.community.ch10","from":"action.capture","relation":"member_of","to":"community.ch10"},
+    {"id":"edge.action.toll.member_of.community.ch09","from":"action.toll","relation":"member_of","to":"community.ch09"},
+    {"id":"edge.action.load.owned_by.component.world","from":"action.load","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.load.member_of.community.ch08","from":"action.load","relation":"member_of","to":"community.ch08"},
+    {"id":"edge.action.load.depends_on.action.fleet","from":"action.load","relation":"depends_on","to":"action.fleet"},
+    {"id":"edge.rule.load.constrains.action.load","from":"rule.load","relation":"constrains","to":"action.load"},
+    {"id":"edge.scenario.load.normal.exercises.action.load","from":"scenario.load.normal","relation":"exercises","to":"action.load"},
+    {"id":"edge.scenario.load.normal.verifies.rule.load","from":"scenario.load.normal","relation":"verifies","to":"rule.load"},
+    {"id":"edge.scenario.load.control.exercises.action.load","from":"scenario.load.control","relation":"exercises","to":"action.load"},
+    {"id":"edge.scenario.load.control.verifies.rule.load","from":"scenario.load.control","relation":"verifies","to":"rule.load"},
+    {"id":"edge.scenario.load.simultaneous.exercises.action.load","from":"scenario.load.simultaneous","relation":"exercises","to":"action.load"},
+    {"id":"edge.scenario.load.simultaneous.verifies.rule.load","from":"scenario.load.simultaneous","relation":"verifies","to":"rule.load"},
+    {"id":"edge.action.blockade.owned_by.component.world","from":"action.blockade","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.blockade.member_of.community.ch08","from":"action.blockade","relation":"member_of","to":"community.ch08"},
+    {"id":"edge.action.blockade.depends_on.action.volley","from":"action.blockade","relation":"depends_on","to":"action.volley"},
+    {"id":"edge.rule.blockade.constrains.action.blockade","from":"rule.blockade","relation":"constrains","to":"action.blockade"},
+    {"id":"edge.scenario.blockade.normal.exercises.action.blockade","from":"scenario.blockade.normal","relation":"exercises","to":"action.blockade"},
+    {"id":"edge.scenario.blockade.normal.verifies.rule.blockade","from":"scenario.blockade.normal","relation":"verifies","to":"rule.blockade"},
+    {"id":"edge.scenario.blockade.control.exercises.action.blockade","from":"scenario.blockade.control","relation":"exercises","to":"action.blockade"},
+    {"id":"edge.scenario.blockade.control.verifies.rule.blockade","from":"scenario.blockade.control","relation":"verifies","to":"rule.blockade"},
+    {
+      "id": "edge.scenario.blockade.simultaneous.exercises.action.blockade",
+      "from": "scenario.blockade.simultaneous",
+      "relation": "exercises",
+      "to": "action.blockade"
+    },
+    {"id":"edge.scenario.blockade.simultaneous.verifies.rule.blockade","from":"scenario.blockade.simultaneous","relation":"verifies","to":"rule.blockade"},
+    {"id":"edge.action.voyage.owned_by.component.world","from":"action.voyage","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.voyage.member_of.community.ch08","from":"action.voyage","relation":"member_of","to":"community.ch08"},
+    {"id":"edge.action.voyage.depends_on.action.load","from":"action.voyage","relation":"depends_on","to":"action.load"},
+    {"id":"edge.action.voyage.depends_on.action.blockade","from":"action.voyage","relation":"depends_on","to":"action.blockade"},
+    {"id":"edge.action.voyage.depends_on.action.waypoint","from":"action.voyage","relation":"depends_on","to":"action.waypoint"},
+    {"id":"edge.rule.voyage.constrains.action.voyage","from":"rule.voyage","relation":"constrains","to":"action.voyage"},
+    {"id":"edge.scenario.voyage.normal.exercises.action.voyage","from":"scenario.voyage.normal","relation":"exercises","to":"action.voyage"},
+    {"id":"edge.scenario.voyage.normal.verifies.rule.voyage","from":"scenario.voyage.normal","relation":"verifies","to":"rule.voyage"},
+    {"id":"edge.scenario.voyage.control.exercises.action.voyage","from":"scenario.voyage.control","relation":"exercises","to":"action.voyage"},
+    {"id":"edge.scenario.voyage.control.verifies.rule.voyage","from":"scenario.voyage.control","relation":"verifies","to":"rule.voyage"},
+    {"id":"edge.scenario.voyage.simultaneous.exercises.action.voyage","from":"scenario.voyage.simultaneous","relation":"exercises","to":"action.voyage"},
+    {"id":"edge.scenario.voyage.simultaneous.verifies.rule.voyage","from":"scenario.voyage.simultaneous","relation":"verifies","to":"rule.voyage"},
+    {"id":"edge.action.delivery.owned_by.component.economy","from":"action.delivery","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.delivery.member_of.community.ch09","from":"action.delivery","relation":"member_of","to":"community.ch09"},
+    {"id":"edge.action.delivery.depends_on.action.voyage","from":"action.delivery","relation":"depends_on","to":"action.voyage"},
+    {"id":"edge.rule.delivery.constrains.action.delivery","from":"rule.delivery","relation":"constrains","to":"action.delivery"},
+    {"id":"edge.scenario.delivery.normal.exercises.action.delivery","from":"scenario.delivery.normal","relation":"exercises","to":"action.delivery"},
+    {"id":"edge.scenario.delivery.normal.verifies.rule.delivery","from":"scenario.delivery.normal","relation":"verifies","to":"rule.delivery"},
+    {"id":"edge.scenario.delivery.control.exercises.action.delivery","from":"scenario.delivery.control","relation":"exercises","to":"action.delivery"},
+    {"id":"edge.scenario.delivery.control.verifies.rule.delivery","from":"scenario.delivery.control","relation":"verifies","to":"rule.delivery"},
+    {"id":"edge.action.export.owned_by.component.economy","from":"action.export","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.export.member_of.community.ch09","from":"action.export","relation":"member_of","to":"community.ch09"},
+    {"id":"edge.action.export.depends_on.action.delivery","from":"action.export","relation":"depends_on","to":"action.delivery"},
+    {"id":"edge.rule.export.constrains.action.export","from":"rule.export","relation":"constrains","to":"action.export"},
+    {"id":"edge.scenario.export.normal.exercises.action.export","from":"scenario.export.normal","relation":"exercises","to":"action.export"},
+    {"id":"edge.scenario.export.normal.verifies.rule.export","from":"scenario.export.normal","relation":"verifies","to":"rule.export"},
+    {"id":"edge.scenario.export.control.exercises.action.export","from":"scenario.export.control","relation":"exercises","to":"action.export"},
+    {"id":"edge.scenario.export.control.verifies.rule.export","from":"scenario.export.control","relation":"verifies","to":"rule.export"},
+    {"id":"edge.action.settle.owned_by.component.economy","from":"action.settle","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.settle.member_of.community.ch09","from":"action.settle","relation":"member_of","to":"community.ch09"},
+    {"id":"edge.action.settle.depends_on.action.toll","from":"action.settle","relation":"depends_on","to":"action.toll"},
+    {"id":"edge.action.settle.depends_on.action.capture","from":"action.settle","relation":"depends_on","to":"action.capture"},
+    {"id":"edge.rule.settle.constrains.action.settle","from":"rule.settle","relation":"constrains","to":"action.settle"},
+    {"id":"edge.scenario.settle.normal.exercises.action.settle","from":"scenario.settle.normal","relation":"exercises","to":"action.settle"},
+    {"id":"edge.scenario.settle.normal.verifies.rule.settle","from":"scenario.settle.normal","relation":"verifies","to":"rule.settle"},
+    {"id":"edge.scenario.settle.control.exercises.action.settle","from":"scenario.settle.control","relation":"exercises","to":"action.settle"},
+    {"id":"edge.scenario.settle.control.verifies.rule.settle","from":"scenario.settle.control","relation":"verifies","to":"rule.settle"},
+    {"id":"edge.scenario.settle.simultaneous.exercises.action.settle","from":"scenario.settle.simultaneous","relation":"exercises","to":"action.settle"},
+    {"id":"edge.scenario.settle.simultaneous.verifies.rule.settle","from":"scenario.settle.simultaneous","relation":"verifies","to":"rule.settle"},
+    {"id":"edge.action.supply.owned_by.component.world","from":"action.supply","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.supply.member_of.community.ch10","from":"action.supply","relation":"member_of","to":"community.ch10"},
+    {"id":"edge.action.supply.depends_on.action.delivery","from":"action.supply","relation":"depends_on","to":"action.delivery"},
+    {"id":"edge.rule.supply.constrains.action.supply","from":"rule.supply","relation":"constrains","to":"action.supply"},
+    {"id":"edge.scenario.supply.normal.exercises.action.supply","from":"scenario.supply.normal","relation":"exercises","to":"action.supply"},
+    {"id":"edge.scenario.supply.normal.verifies.rule.supply","from":"scenario.supply.normal","relation":"verifies","to":"rule.supply"},
+    {"id":"edge.scenario.supply.control.exercises.action.supply","from":"scenario.supply.control","relation":"exercises","to":"action.supply"},
+    {"id":"edge.scenario.supply.control.verifies.rule.supply","from":"scenario.supply.control","relation":"verifies","to":"rule.supply"},
+    {"id":"edge.action.majority.owned_by.component.world","from":"action.majority","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.majority.member_of.community.ch10","from":"action.majority","relation":"member_of","to":"community.ch10"},
+    {"id":"edge.action.majority.depends_on.action.volley","from":"action.majority","relation":"depends_on","to":"action.volley"},
+    {"id":"edge.rule.majority.constrains.action.majority","from":"rule.majority","relation":"constrains","to":"action.majority"},
+    {"id":"edge.scenario.majority.normal.exercises.action.majority","from":"scenario.majority.normal","relation":"exercises","to":"action.majority"},
+    {"id":"edge.scenario.majority.normal.verifies.rule.majority","from":"scenario.majority.normal","relation":"verifies","to":"rule.majority"},
+    {"id":"edge.scenario.majority.control.exercises.action.majority","from":"scenario.majority.control","relation":"exercises","to":"action.majority"},
+    {"id":"edge.scenario.majority.control.verifies.rule.majority","from":"scenario.majority.control","relation":"verifies","to":"rule.majority"},
+    {"id":"edge.action.siege.owned_by.component.world","from":"action.siege","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.siege.member_of.community.ch10","from":"action.siege","relation":"member_of","to":"community.ch10"},
+    {"id":"edge.action.siege.depends_on.action.majority","from":"action.siege","relation":"depends_on","to":"action.majority"},
+    {"id":"edge.action.siege.depends_on.action.supply","from":"action.siege","relation":"depends_on","to":"action.supply"},
+    {"id":"edge.rule.siege.constrains.action.siege","from":"rule.siege","relation":"constrains","to":"action.siege"},
+    {"id":"edge.scenario.siege.normal.exercises.action.siege","from":"scenario.siege.normal","relation":"exercises","to":"action.siege"},
+    {"id":"edge.scenario.siege.normal.verifies.rule.siege","from":"scenario.siege.normal","relation":"verifies","to":"rule.siege"},
+    {"id":"edge.scenario.siege.control.exercises.action.siege","from":"scenario.siege.control","relation":"exercises","to":"action.siege"},
+    {"id":"edge.scenario.siege.control.verifies.rule.siege","from":"scenario.siege.control","relation":"verifies","to":"rule.siege"},
+    {"id":"edge.scenario.siege.simultaneous.exercises.action.siege","from":"scenario.siege.simultaneous","relation":"exercises","to":"action.siege"},
+    {"id":"edge.scenario.siege.simultaneous.verifies.rule.siege","from":"scenario.siege.simultaneous","relation":"verifies","to":"rule.siege"},
+    {"id":"edge.action.pause-siege.owned_by.component.world","from":"action.pause-siege","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.pause-siege.member_of.community.ch10","from":"action.pause-siege","relation":"member_of","to":"community.ch10"},
+    {"id":"edge.action.pause-siege.depends_on.action.siege","from":"action.pause-siege","relation":"depends_on","to":"action.siege"},
+    {"id":"edge.rule.pause-siege.constrains.action.pause-siege","from":"rule.pause-siege","relation":"constrains","to":"action.pause-siege"},
+    {
+      "id": "edge.scenario.pause-siege.normal.exercises.action.pause-siege",
+      "from": "scenario.pause-siege.normal",
+      "relation": "exercises",
+      "to": "action.pause-siege"
+    },
+    {"id":"edge.scenario.pause-siege.normal.verifies.rule.pause-siege","from":"scenario.pause-siege.normal","relation":"verifies","to":"rule.pause-siege"},
+    {
+      "id": "edge.scenario.pause-siege.control.exercises.action.pause-siege",
+      "from": "scenario.pause-siege.control",
+      "relation": "exercises",
+      "to": "action.pause-siege"
+    },
+    {"id":"edge.scenario.pause-siege.control.verifies.rule.pause-siege","from":"scenario.pause-siege.control","relation":"verifies","to":"rule.pause-siege"},
+    {"id":"edge.action.transfer.owned_by.component.world","from":"action.transfer","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.transfer.member_of.community.ch10","from":"action.transfer","relation":"member_of","to":"community.ch10"},
+    {"id":"edge.action.transfer.depends_on.action.capture","from":"action.transfer","relation":"depends_on","to":"action.capture"},
+    {"id":"edge.action.transfer.depends_on.action.siege","from":"action.transfer","relation":"depends_on","to":"action.siege"},
+    {"id":"edge.rule.transfer.constrains.action.transfer","from":"rule.transfer","relation":"constrains","to":"action.transfer"},
+    {"id":"edge.scenario.transfer.normal.exercises.action.transfer","from":"scenario.transfer.normal","relation":"exercises","to":"action.transfer"},
+    {"id":"edge.scenario.transfer.normal.verifies.rule.transfer","from":"scenario.transfer.normal","relation":"verifies","to":"rule.transfer"},
+    {"id":"edge.scenario.transfer.control.exercises.action.transfer","from":"scenario.transfer.control","relation":"exercises","to":"action.transfer"},
+    {"id":"edge.scenario.transfer.control.verifies.rule.transfer","from":"scenario.transfer.control","relation":"verifies","to":"rule.transfer"},
+    {"id":"edge.action.port-lease.owned_by.component.economy","from":"action.port-lease","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.port-lease.member_of.community.ch09","from":"action.port-lease","relation":"member_of","to":"community.ch09"},
+    {"id":"edge.action.port-lease.depends_on.action.treaty","from":"action.port-lease","relation":"depends_on","to":"action.treaty"},
+    {"id":"edge.action.port-lease.depends_on.action.blockade","from":"action.port-lease","relation":"depends_on","to":"action.blockade"},
+    {"id":"edge.rule.port-lease.constrains.action.port-lease","from":"rule.port-lease","relation":"constrains","to":"action.port-lease"},
+    {"id":"edge.scenario.port-lease.normal.exercises.action.port-lease","from":"scenario.port-lease.normal","relation":"exercises","to":"action.port-lease"},
+    {"id":"edge.scenario.port-lease.normal.verifies.rule.port-lease","from":"scenario.port-lease.normal","relation":"verifies","to":"rule.port-lease"},
+    {
+      "id": "edge.scenario.port-lease.control.exercises.action.port-lease",
+      "from": "scenario.port-lease.control",
+      "relation": "exercises",
+      "to": "action.port-lease"
+    },
+    {"id":"edge.scenario.port-lease.control.verifies.rule.port-lease","from":"scenario.port-lease.control","relation":"verifies","to":"rule.port-lease"},
+    {"id":"edge.action.courier.owned_by.component.economy","from":"action.courier","relation":"owned_by","to":"component.economy"},
+    {"id":"edge.action.courier.member_of.community.ch09","from":"action.courier","relation":"member_of","to":"community.ch09"},
+    {"id":"edge.action.courier.depends_on.action.waypoint","from":"action.courier","relation":"depends_on","to":"action.waypoint"},
+    {"id":"edge.rule.courier.constrains.action.courier","from":"rule.courier","relation":"constrains","to":"action.courier"},
+    {"id":"edge.scenario.courier.normal.exercises.action.courier","from":"scenario.courier.normal","relation":"exercises","to":"action.courier"},
+    {"id":"edge.scenario.courier.normal.verifies.rule.courier","from":"scenario.courier.normal","relation":"verifies","to":"rule.courier"},
+    {"id":"edge.scenario.courier.control.exercises.action.courier","from":"scenario.courier.control","relation":"exercises","to":"action.courier"},
+    {"id":"edge.scenario.courier.control.verifies.rule.courier","from":"scenario.courier.control","relation":"verifies","to":"rule.courier"},
+    {"id":"edge.action.capture.depends_on.action.siege","from":"action.capture","relation":"depends_on","to":"action.siege"},
+    {"id":"edge.action.fleet.depends_on.action.map","from":"action.fleet","relation":"depends_on","to":"action.map"},
+    {"id":"edge.entity.trip.owned_by.component.world","from":"entity.trip","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.load.reads.entity.trip","from":"action.load","relation":"reads","to":"entity.trip"},
+    {"id":"edge.action.voyage.reads.entity.trip","from":"action.voyage","relation":"reads","to":"entity.trip"},
+    {"id":"edge.action.delivery.reads.entity.trip","from":"action.delivery","relation":"reads","to":"entity.trip"},
+    {"id":"edge.action.settle.reads.entity.trip","from":"action.settle","relation":"reads","to":"entity.trip"},
+    {"id":"edge.action.export.reads.entity.trip","from":"action.export","relation":"reads","to":"entity.trip"},
+    {"id":"edge.action.blockade.reads.entity.trip","from":"action.blockade","relation":"reads","to":"entity.trip"},
+    {"id":"edge.entity.siege.owned_by.component.world","from":"entity.siege","relation":"owned_by","to":"component.world"},
+    {"id":"edge.action.majority.reads.entity.siege","from":"action.majority","relation":"reads","to":"entity.siege"},
+    {"id":"edge.action.siege.reads.entity.siege","from":"action.siege","relation":"reads","to":"entity.siege"},
+    {"id":"edge.action.pause-siege.reads.entity.siege","from":"action.pause-siege","relation":"reads","to":"entity.siege"},
+    {"id":"edge.action.supply.reads.entity.siege","from":"action.supply","relation":"reads","to":"entity.siege"},
+    {"id":"edge.action.transfer.reads.entity.siege","from":"action.transfer","relation":"reads","to":"entity.siege"}
+  ]
+}

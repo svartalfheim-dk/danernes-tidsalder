@@ -1,0 +1,9 @@
+# Midlertidigt Cargo-workspace for de to eksisterende pakker, kun til webbygningen.
+[workspace]
+resolver = "3"
+members = ["spil", "sydhavn"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

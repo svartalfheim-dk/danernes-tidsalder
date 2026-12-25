@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ed4577099b982578170beb465b3c5c753b6c0100b181947ba7d3f3d14557c4c8",
+  "claims": [
+    {
+      "id": "claim_6e383bb87fd34f2da0a2e3c2aaf2766b",
+      "statement": "Harald taler gennem den store sten. Hans far Gorm rejste den lille.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L7-L13",
+          "version": "repo-lines-v1:sha256:72e1b3cdd475c7fb5aff961663a1399db23acd0b075be26846ed540793db7c64:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTA1YjBlMjBmMjEzOTAwZDUwZTZmNjExZTliYzMzNzEwMjgyYzI1YmMzYzM5MDliODU5NmE1YzA3MmZiZjY2NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjFlOThhMjE1ZTAzZjEzMzA5YmUzNTk4N2Q5NjBmYWU1ZGY2YWM4YTIxNmVhMGYzNzVkMTZmZGVhZTVlZDIxNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTNiZmMxMjhkNGFlNDVmZTk3MThhYmJhZTUxMWQwNDEyMjU2ZjNmNjI4N2JlODc3MzRmOTQ5YTU3ZTQ5YzE1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjc3MzE4YzcwNzMzYTI2MTlhZDMzNTc2ODQ2N2I3ZmRhMDdhMjkyOGMzMjBiYWIxNDUyZTUyZGEwYmRiZTVmMCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L265-L265",
+          "version": "repo-lines-v1:sha256:fb15ea667f534b271a47899caba018c6b83233a6ccbac2e678cb3f3038933711:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmIxNWVhNjY3ZjUzNGIyNzFhNDc4OTljYWJhMDE4YzZiODMyMzNhNmNjYmFjMmU2NzhjYjNmMzAzODkzMzcxMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmIxNWVhNjY3ZjUzNGIyNzFhNDc4OTljYWJhMDE4YzZiODMyMzNhNmNjYmFjMmU2NzhjYjNmMzAzODkzMzcxMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2ExMDgwODg5MjkwNTAwMmU4ZWY5NWVhNDhhODI1NzUwYWMyZmM5MzI1YjBkNDM4MmM3YTQxOWQxODhiZDdkZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjlhMTRmOTU0ZmUzYTE5ZmYyYTFjNjQ1NGUwMjg1NzU2ZGRjYWFiODZiNGVkMTliYjQxODM0NzZhNTQ5YmY2NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6dc39ab8f5964c15907b0dc55e1e7753",
+      "statement": "Svend førte togter mod England. Ringborgen ved Slagelse forbindes med hans far Harald.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L15-L21",
+          "version": "repo-lines-v1:sha256:643b89bf650745deccc0f9a3423a5a3352c663b31b9e69a944e471cda8521ed4:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2VjMzgzZmYyYjUxNTU2ZmMxODg1OTUyNjQ1OWIzMDQ0Njk1Mjk3OGY1M2YzOGY4MWQ5NTg2ZmRhNjc1YjM3MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDYzODRiMThlZmEwOWUzOTU5MTRhZjJmODE4MjY5MzdkZDM0ZWUwYzhjNGI4YzAyNTEzNTFkZDhhMWQ5ZmI1NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTAxYmNmZGQxMGYyNDIxNGFkYTU3YjNiY2RhZjcwOGI0ZTUxY2MwNjhkOWQ0YjQ1MmE0NWYwNTMyM2Q1OWQ4YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM3OGE2NmRiYmY3Y2ZkZjk5ZWM2NWI5MzQzMDgyM2FlMmZhYmI0ZDQ2ZTA2ZGJlYWVmZWZiOTM2ODY0NjQ4YyJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L266-L266",
+          "version": "repo-lines-v1:sha256:ed8e6b7773b656849f7bd6badc25650c638d50cfe6733f0b32c7e8b9cef47ceb:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWQ4ZTZiNzc3M2I2NTY4NDlmN2JkNmJhZGMyNTY1MGM2MzhkNTBjZmU2NzMzZjBiMzJjN2U4YjljZWY0N2NlYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWQ4ZTZiNzc3M2I2NTY4NDlmN2JkNmJhZGMyNTY1MGM2MzhkNTBjZmU2NzMzZjBiMzJjN2U4YjljZWY0N2NlYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTZlYzRhNWE2NGVkNGE4NGRhODEwYTdhZGZkODRhOWU5NTViMGRmOTQwODlkZTVkMzg2Y2U5MDQwNWQ1ZWU1MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTA3YjcxZmNlYTM2YTQ0ZTI4YTZiNWRhOGRlNjg5ZjkwY2U2YjQxOTk3Nzc0MjBiNjc0OGZlOTQwY2M3OGNkMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0d2123639bc744f0b81d442567049061",
+      "statement": "Knud blev dræbt i Odense i 1086. Frederik 2. lod Kronborg opføre næsten 500 år senere.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L23-L29",
+          "version": "repo-lines-v1:sha256:97374ede5a08f214fa3c66588a83503e1c5ed28050da45b6011327da304d2fb9:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDMzY2YzNDkzZjY2MjJkMThhNGZhZTk4MDgxNTA0MDFiYjQwMDUxMGI0N2ZjMTY3OTMwNWI5MDJhNjc1NGVmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODhmMjIwNjMxYmU1NGI2ZGZkZjhkZDZlMmUzMDkxMzgzYzk5Zjc3NzZkOGViYTI1OTk0YjliNjIyNjBjMWU4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGU1NTA2Zjg0NjQ5Nzg5NjlkN2IxMGI5YmI5NDIwMDRkOGNiNzc5Y2Q1N2EyYmI5MmE3YTE0ZGE4MjIxNTZiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzRmNTczODRmOTQ0NjFmZWRhYzJhYTNiNzZkZWUxN2I0MmY1ODBiMzVhNzc3MDllY2RiYjY2MjYzNzY0ZTY0YiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L274-L274",
+          "version": "repo-lines-v1:sha256:5e8fdc5043e2f03671b0618c9cdff3423811cb7b902829d2ecb51835ef0f2894:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWU4ZmRjNTA0M2UyZjAzNjcxYjA2MThjOWNkZmYzNDIzODExY2I3YjkwMjgyOWQyZWNiNTE4MzVlZjBmMjg5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWU4ZmRjNTA0M2UyZjAzNjcxYjA2MThjOWNkZmYzNDIzODExY2I3YjkwMjgyOWQyZWNiNTE4MzVlZjBmMjg5NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWU1MTg1ODRjNzllMjhkZmJlNDFiY2ZhYzNjZjBlNmFjM2VjYjc0N2UzNjAxNGY5ZTU4Yjk5M2Q5YzY5NTk2ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTI0MmY0Nzk1MjAwZGFlYjE1OGMxN2RlZTJlM2NhZThiOWM0MThjNWQxMWU3YzJmYzc2MDU4NDQwYTM5ZjYyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_84165b1a7d5941759e477d56f6d0c17e",
+      "statement": "Biskoppen fik Havn, hvor der allerede boede mennesker. Hvem der først byggede den nuværende domkirke, er omdiskuteret.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L31-L37",
+          "version": "repo-lines-v1:sha256:7aca426ca157fecec71078e518c52fabd1fae0799f506b35b3d9df3957625137:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTZmZTczMWMzNjc1NGI3ZmQyYzAyMzFiMDc0ZDk0MjhiN2NhMjExOWI4ZDhhOWRjYWU0MDRmMTY3ZDgzMzdiOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U4YjEwYjZiMzczZmQxZDJhNjI0MTIzMzhmODlkNTdiZjEzMjk5ZDdlMTc4Yzk3NDIwNzkwZmYxYzQ2ZmExYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2NmNzU0MGZjODA0MDAyMmIyMzQ1OTRmNzdiMWQ5N2Q4NmIzMjEyZTY2ZjFkMzA1YjU3OTZhMWIzYzFkZmZhMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDlkODlmNWMxNTRjMDRlZWFiOTM5MWUxODY2YmUzMDU2MjBhOGMyNThkMTdmNmQzZmFjZDdiNzkzMDA1MWE4NSJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L267-L267",
+          "version": "repo-lines-v1:sha256:b96836c85493cd57a4273397d81cc27e2b59793b9f1317cb1ab81689e5db30d0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk2ODM2Yzg1NDkzY2Q1N2E0MjczMzk3ZDgxY2MyN2UyYjU5NzkzYjlmMTMxN2NiMWFiODE2ODllNWRiMzBkMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk2ODM2Yzg1NDkzY2Q1N2E0MjczMzk3ZDgxY2MyN2UyYjU5NzkzYjlmMTMxN2NiMWFiODE2ODllNWRiMzBkMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmZkZmEwNGVlMTA1NjU1NzQ5NDYxNjE1YWNhMDVjZmI5M2FhYmEwYzBlNjEyNGQ0M2UyYjE1NzJmMGFkMTM2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWUyZDRhZTBiYjE4MDJjNWZmMTljMTM3ZTVmMGI1OWE2MGQwZTE3YTAzNjc0N2UwZWViZjkyOGEzZDVkMjcxMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b8e63f236114c6d9d71ef9ac07e17bc",
+      "statement": "Jyske Lov blev ifølge fortalen givet i Vordingborg i 1241. Dannevirkes teglfront knyttes til Valdemar den Store.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L39-L45",
+          "version": "repo-lines-v1:sha256:f1b87bd11598940ebfe72eb3dff9c7cc27e1b829f989f520eefa2be64123b142:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDRiYjg3N2M4YWY1MGJlMGQ5ZGM1ZmZmOGU2OGM2OTYyNjJhZjM2YWU5NmFiOTg3YmViMjVlNGExNWU2ZTgyZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODEyOGFmYWY5ODFjYzdkYTdmZmM3ZDc2MTNlYzk5NmJjNjkxMDhlYjJhMTU3ODdkMDZlYjIyOGQzMmI2ZWZhMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGVkZDkxNWViMzhjMjg3N2NkZDRlMjllYTc4M2E2Y2RiMGEwMDIyYzZiNWI3NjFhMjQyOWYzMDI1NzBlMzE4MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjk3NzlkOTY2NDFjZDIyYzFlMDA2ODc4NGRhZTZkNDdkYjVmOGZmODY3MWFhOTM5MDM4NDk3YmVmMjQyOGFhZCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L269-L269",
+          "version": "repo-lines-v1:sha256:808bf682f2816f1a95d936cf70f0d1fd8e0c27c793ff7671b816ada872197287:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODA4YmY2ODJmMjgxNmYxYTk1ZDkzNmNmNzBmMGQxZmQ4ZTBjMjdjNzkzZmY3NjcxYjgxNmFkYTg3MjE5NzI4NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODA4YmY2ODJmMjgxNmYxYTk1ZDkzNmNmNzBmMGQxZmQ4ZTBjMjdjNzkzZmY3NjcxYjgxNmFkYTg3MjE5NzI4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjlhMTRmOTU0ZmUzYTE5ZmYyYTFjNjQ1NGUwMjg1NzU2ZGRjYWFiODZiNGVkMTliYjQxODM0NzZhNTQ5YmY2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzgwYWQ5MWQyYjJhZjcxY2Q4Y2VmNmUxNWVhMzljYmNjNGI3ZTFmMWRmODFmYWZlMGVlNmZkMmUwZTlkZTQ3YyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2c94583d61a5443dabbbe5b98b90af54",
+      "statement": "Væbneren dræbte grev Gert i Randers i 1340. Motivet er usikkert. Slottets historie begynder først i 1500-tallet.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L47-L53",
+          "version": "repo-lines-v1:sha256:aa2e8e6dbfb9c8373e29a0fd49716f3166ad0a8acc772d36b67ec701b6a84a18:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzU0ZDJiOTNjYTdkNWUyNWQ5YzE0MzIyNDQwODg0ZDFlNjc1MTc3Y2Q0MmIxZmZmYjc4Yjc4NTQxNjZkYjVkNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNThjNGM3YTUwNzZkMGFlYmZmZTVlMjZiOGI4MDFlNTk4MjE0ZDU3MDBkODdlNDVmMDgxM2Y2Yzc3ZDljMGZhMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWQzNzMwMTdkODY4NGY2M2QxMTc1Njk0NGU2YTM0MWVlNDAyNjM1MzRlNDhmM2E4ZGE0M2Y0ODQ0YjdlM2RkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNiNjViODA5N2QwNzNkNWQ5NDBiOTQyYjE2NmYzMGI2Y2Q2NGE2MzRkYjMxYzJmMmYxYzVhMDI1NTU3MjcxZiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L272-L272",
+          "version": "repo-lines-v1:sha256:aa0d09c53fe2e1928e0cbbb315600cc26d6b46313559dda856cd54db5eece8f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWEwZDA5YzUzZmUyZTE5MjhlMGNiYmIzMTU2MDBjYzI2ZDZiNDYzMTM1NTlkZGE4NTZjZDU0ZGI1ZWVjZThmMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWEwZDA5YzUzZmUyZTE5MjhlMGNiYmIzMTU2MDBjYzI2ZDZiNDYzMTM1NTlkZGE4NTZjZDU0ZGI1ZWVjZThmMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjAzNzM2ZmZiNDNiOTA4ZWIwM2VlNDI3M2Q0ZGM0N2EzN2UxYjM5YThlNmQ0YWNjODdlNDhlYzYwN2U5MTYyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjgzYWFmMjZiMGJmM2E3ZDUzNTkzZjk4OGFmZWU4YWZmNTU1YTU1NGRlNGZkZTc0MTFlN2FmMThkNTcxMWEwYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_54ef608d1dfa4bbe8c36c316fac2c512",
+      "statement": "Margrete stod centralt i Kalmarunionen. Erik af Pommern blev kronet i 1397. Monumentet er spillets.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L55-L61",
+          "version": "repo-lines-v1:sha256:f678127ecc65f4135bbb08de36e32cbf77304c3c6a1d7c9b51bb0c9ea0d2d58c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjFmMTZlOTEyMjY5YjA1YmUyYzEyNDAyNDU2YWQyZmNjMjA3YzkwZWEzYTkyMDZkYzdhZWIzOWQ3MWU2NTA3MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDhhZDE4MmVmMDU2MzgwZGQ3MTVkODliYjY2ZjZmNzE4MzFlOGQ2NzYyNTdiYzNjZTVkOTBjN2I4MTIwM2U4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTM4Nzg5OGEzNDJiNjgxMmVkNDBjODNmY2VlYzk3ZjMyMjU0MmJmNjRmN2Q0NGIzNjQwZjg3ZWUzNGYwNzU2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODYyMjdmYjAzNWNhNzgzZDgwOTViMDM1NjBlZDNmMTFiZmEwMGVlYWE2YjY0OTQ3NzAzMTgyZjA4NTEyYzI5MyJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L268-L268",
+          "version": "repo-lines-v1:sha256:85cc6f8034d78f6b28a1f435de3c803433336716a162c24831984ebfc17e093c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODVjYzZmODAzNGQ3OGY2YjI4YTFmNDM1ZGUzYzgwMzQzMzMzNjcxNmExNjJjMjQ4MzE5ODRlYmZjMTdlMDkzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODVjYzZmODAzNGQ3OGY2YjI4YTFmNDM1ZGUzYzgwMzQzMzMzNjcxNmExNjJjMjQ4MzE5ODRlYmZjMTdlMDkzYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTBlM2RkZmUzMmQzMTI0YzE3MjgxZjA5NWMxYTY0NGY1ZjI2MThmODE3NThlYTU4MjVkY2Y2MGQyMDJlZmJiYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjAzNzM2ZmZiNDNiOTA4ZWIwM2VlNDI3M2Q0ZGM0N2EzN2UxYjM5YThlNmQ0YWNjODdlNDhlYzYwN2U5MTYyZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0bee3480de5742e084ddabaf557d5897",
+      "statement": "Clement forsvarede Aalborg i 1534. Spillets skanse er ikke dokumenteret som et bestemt anlæg her.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L63-L69",
+          "version": "repo-lines-v1:sha256:beb1f20864c7dab30296a0a201c64ab91218448ae7c174e061100480b27d257e:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmMxNTRhNTg2NTcxYjdjNmU0MDM0NGViNDE0YmE5MjkxNGZiOTM3ODUwZGI3Y2M3ZTg3YTg1YTZlNjJlNjgwMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWZlMWQ4M2ZhYTQxYWZkNjEwOThlNGFmM2NiYjI2ODYwNTc1YTljMmY4ZDZhNmFhYmZlZTFjMGU3OTI1NzJhYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDYwNmI0MzdjNTIwNTNhYTc3NjE0MTI0MTY1MzAwN2FkZTRiNTczM2ZlYjZjNjcyZTRjMjY2NzExZjMwN2UyMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2U0MDhjOTMwYWQ5MTMxZjk0M2NjNWJkZmQyYTcwYjYzNDgxNmUyMzc4ODJjYTg4YjVjZTA2YzA1NGRjZWNhNiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L271-L271",
+          "version": "repo-lines-v1:sha256:92a67ae91b3223389ae2658bfce8704eca3721f39ae807560c808d1d7036c857:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJhNjdhZTkxYjMyMjMzODlhZTI2NThiZmNlODcwNGVjYTM3MjFmMzlhZTgwNzU2MGM4MDhkMWQ3MDM2Yzg1NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJhNjdhZTkxYjMyMjMzODlhZTI2NThiZmNlODcwNGVjYTM3MjFmMzlhZTgwNzU2MGM4MDhkMWQ3MDM2Yzg1NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWUyZDRhZTBiYjE4MDJjNWZmMTljMTM3ZTVmMGI1OWE2MGQwZTE3YTAzNjc0N2UwZWViZjkyOGEzZDVkMjcxMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmRhMTMxOTE2MjgxM2NlMzgyNDE4OWNmNWFkM2Q0MWJmZDQ4OGQ4MTJkNDk1ODJkNWE4YzlhOGMyZGM0YjUzOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_804f38a04904454ea03edf9032b962ee",
+      "statement": "Kongen blev født på Frederiksborg i 1577. Hans observatorium blev opført i København i 1637–1642.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L71-L77",
+          "version": "repo-lines-v1:sha256:31dcd6f7e1624f516aca6f7d9195d512bd23a9f5a35b6137f632e407ec3055d5:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODBmOThlNGM0OGZkMTJmMWViNzFhNTFjMjFjYWRmMWJhYjIxYjNjMjliNDI0ZjRkZTQxZTllNmYyZTgxMTMzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTlkMmNlY2YwNDg4ZmE3ODYwMDkyMTdkMjlmMDMwMTVkODUwMjI4ZTNlMzc2MjhiNTRkNjYzMWRmMzAzMjcxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzc4OTIyY2Q1YmFlZmJmZmEzNzkyYTQwNGNmODE4ZTU0MGNjNzY0MWUwZDdhMjk1ZmIyNWY2MzQ2NTI4Nzg3ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2UxNGUzMzg3ZDg2OWYzODk0Y2MwYTQ4N2QwMmM2NjFjZDJjNDU4YjY4NDMyMjQ5MzM5NDcxZjUxM2Y1NmY3MCJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L270-L270",
+          "version": "repo-lines-v1:sha256:11a4c3843aee8757a6f439963ee0eb7b9c20a496cf1fcf704a7e31ddcbefeed8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTFhNGMzODQzYWVlODc1N2E2ZjQzOTk2M2VlMGViN2I5YzIwYTQ5NmNmMWZjZjcwNGE3ZTMxZGRjYmVmZWVkOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTFhNGMzODQzYWVlODc1N2E2ZjQzOTk2M2VlMGViN2I5YzIwYTQ5NmNmMWZjZjcwNGE3ZTMxZGRjYmVmZWVkOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTA3YjcxZmNlYTM2YTQ0ZTI4YTZiNWRhOGRlNjg5ZjkwY2U2YjQxOTk3Nzc0MjBiNjc0OGZlOTQwY2M3OGNkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWU1MTg1ODRjNzllMjhkZmJlNDFiY2ZhYzNjZjBlNmFjM2VjYjc0N2UzNjAxNGY5ZTU4Yjk5M2Q5YzY5NTk2ZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4481bf8aef044db28394fd4041d152cf",
+      "statement": "Forfatteren sad fængslet på Hammershus i 1660–1661. Magten over øen er spillerens frihed.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L79-L85",
+          "version": "repo-lines-v1:sha256:d9c8abacff58dc2d48a1f549bb44e2d1cf03780e181dba245518f312b31afa4f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE3NmFmNzAzYmYxMzk1ZjM1NTE0NzIzNWUwM2E4NGM0MTc3NjQ5NWEyNDVlYjgwZDdlOGUzNzVmMWQ0MGFlNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjMzYTU5YTM2MWU4NDQ3NzNlY2NmMTA5MjBhMjk2NDQ0ZWFhYTk4NDVhZjAxYTg0OGViOGI5NDI2ZDkwNjAyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjg1NmYzODAzZDM1ZDQwMDE4MjI0ODcxNjk0ZmM5Zjc1OTQ4ZWQ5Mzg2ZGE0NTg2ZjJjZGE4OTU2MTEzZWY4MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmMxOTRiYjg3Zjc2NzZmYmQ1YzcxNGRiZThmZGMwM2ZkNjVjYWY1MjY5OWJmMTQ3ZWQyZDk4YWRiNmYyOWIyNyJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L273-L273",
+          "version": "repo-lines-v1:sha256:7e98169902747da75670d2089d57737c6f587b20d134c7df2800e3f2f51d8427:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2U5ODE2OTkwMjc0N2RhNzU2NzBkMjA4OWQ1NzczN2M2ZjU4N2IyMGQxMzRjN2RmMjgwMGUzZjJmNTFkODQyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2U5ODE2OTkwMjc0N2RhNzU2NzBkMjA4OWQ1NzczN2M2ZjU4N2IyMGQxMzRjN2RmMjgwMGUzZjJmNTFkODQyNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzgwYWQ5MWQyYjJhZjcxY2Q4Y2VmNmUxNWVhMzljYmNjNGI3ZTFmMWRmODFmYWZlMGVlNmZkMmUwZTlkZTQ3YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWRmY2QxNzBiNDQ3ZmRhNTA1YWVkZWU0N2Y4ZGRjN2EzNjFjODljOGRhYjRlZDRkNzBjNmM3MzlkMjM5NjU1YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_cfa7dc01193e47f499c3ddac34e90b0c",
+      "statement": "I 1534 stod Clement på Christian 2.s side, mens Johan Rantzau førte Christian 3.s hær. Grevens Fejde med Christian 4. er et alternativt forløb.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L63-L77",
+          "version": "repo-lines-v1:sha256:cea9a4dfedff883affa2e2d65fe103a49e5a75cc22e20282cc7681091dff37d7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjMTU0YTU4NjU3MWI3YzZlNDAzNDRlYjQxNGJhOTI5MTRmYjkzNzg1MGRiN2NjN2U4N2E4NWE2ZTYyZTY4MDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5ZDJjZWNmMDQ4OGZhNzg2MDA5MjE3ZDI5ZjAzMDE1ZDg1MDIyOGUzZTM3NjI4YjU0ZDY2MzFkZjMwMzI3MTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2MDZiNDM3YzUyMDUzYWE3NzYxNDEyNDE2NTMwMDdhZGU0YjU3MzNmZWI2YzY3MmU0YzI2NjcxMWYzMDdlMjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNlMTRlMzM4N2Q4NjlmMzg5NGNjMGE0ODdkMDJjNjYxY2QyYzQ1OGI2ODQzMjI0OTMzOTQ3MWY1MTNmNTZmNzAifQ"
+        },
+        {
+          "resource": "repo://kontrol/historie.md#L15-L19",
+          "version": "repo-lines-v1:sha256:3f7fc039baf47f736c9995e102ffeb9b1924ae229dd51c25f9f67748c9115b23:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2IxNmYyY2Y0MzFjNTRhN2U3NGM3ZTc4NmMxYmRiY2EzMmY5MDdmMDZmNWEzZTBhZjMyY2NlY2JjNDhkODI1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDJhZWY4OWFkY2RiYTVjNGM1MGUzOWVkYjNhOWE3NzM4YjZlMjk4NDI4ZGEzNzAyODlmZTM3ZTYwNTY1YTZmZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmU3ZjcwZDQxNGU1NjcxOTA2YWIzNWMxODJkY2Y2MWVhMjBlMzcyOTQ2OTk5NmZiNDg0Y2Y5ZjBhODVlZmI0OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWZjODg4YWRjZWNiZWExYjRkZDBjZTRlMmNiN2I5NGMyOGFmYTExNTMzYTU5MmU0MzJiZDAzNzUzZGMzNGM5NiJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L309-L311",
+          "version": "repo-lines-v1:sha256:79ac303bedddf2fc3ef30e4bbf9e3e6319504c9e80a686e9a65cc6429c7a3753:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRjOTRjNDgwZjAxODA3MmIwZDg1ZjEyYTI1M2U2ZDBjYjFmOTNlNDhkNTJiNWI2YWQwYTczZGNmZWUxYTE0NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGYzMWQzMTlhMDQ2MzlmMTViMTFkYTI2ZWE2YTNhYWNmM2RhMDNiYWE0Mzk0NmFhODVlN2QwMGEwNTAzZWQ4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQ4ZjBlNGI0ODYyZjgyMzViNGYwODY2ZTgzM2ViNGM1ODliNDQ4MmRmYjA5ODkyZDNjZjc3MzljMzkyNTA3ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWVjMDNmMzE5YWM1MDE3NTFiNWRmZjYzNmJmYmYyMzMwY2E2NjUwN2U0YTVjZTJkZWJhYTU5ZDBlYTJmZTEyZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2167a6adfc0340b6b738fa40235339b9",
+      "statement": "Kilder peger på en strid mellem Harald og Svend. De tre målbyer er en del af kampagnereglen.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L15-L21",
+          "version": "repo-lines-v1:sha256:643b89bf650745deccc0f9a3423a5a3352c663b31b9e69a944e471cda8521ed4:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2VjMzgzZmYyYjUxNTU2ZmMxODg1OTUyNjQ1OWIzMDQ0Njk1Mjk3OGY1M2YzOGY4MWQ5NTg2ZmRhNjc1YjM3MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDYzODRiMThlZmEwOWUzOTU5MTRhZjJmODE4MjY5MzdkZDM0ZWUwYzhjNGI4YzAyNTEzNTFkZDhhMWQ5ZmI1NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTAxYmNmZGQxMGYyNDIxNGFkYTU3YjNiY2RhZjcwOGI0ZTUxY2MwNjhkOWQ0YjQ1MmE0NWYwNTMyM2Q1OWQ4YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM3OGE2NmRiYmY3Y2ZkZjk5ZWM2NWI5MzQzMDgyM2FlMmZhYmI0ZDQ2ZTA2ZGJlYWVmZWZiOTM2ODY0NjQ4YyJ9"
+        },
+        {
+          "resource": "repo://regler/spilleregler.md#L309-L311",
+          "version": "repo-lines-v1:sha256:79ac303bedddf2fc3ef30e4bbf9e3e6319504c9e80a686e9a65cc6429c7a3753:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRjOTRjNDgwZjAxODA3MmIwZDg1ZjEyYTI1M2U2ZDBjYjFmOTNlNDhkNTJiNWI2YWQwYTczZGNmZWUxYTE0NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGYzMWQzMTlhMDQ2MzlmMTViMTFkYTI2ZWE2YTNhYWNmM2RhMDNiYWE0Mzk0NmFhODVlN2QwMGEwNTAzZWQ4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQ4ZjBlNGI0ODYyZjgyMzViNGYwODY2ZTgzM2ViNGM1ODliNDQ4MmRmYjA5ODkyZDNjZjc3MzljMzkyNTA3ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWVjMDNmMzE5YWM1MDE3NTFiNWRmZjYzNmJmYmYyMzMwY2E2NjUwN2U0YTVjZTJkZWJhYTU5ZDBlYTJmZTEyZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0b99607e5b604f82933f55d89b075e40",
+      "statement": "De nyere undersøgelser af domkirken peger på Peder Sunesen omkring 1200. Det præcise tidspunkt er usikkert.",
+      "evidence": [
+        {
+          "resource": "repo://kilder/historie/personer.md#L31-L37",
+          "version": "repo-lines-v1:sha256:7aca426ca157fecec71078e518c52fabd1fae0799f506b35b3d9df3957625137:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTZmZTczMWMzNjc1NGI3ZmQyYzAyMzFiMDc0ZDk0MjhiN2NhMjExOWI4ZDhhOWRjYWU0MDRmMTY3ZDgzMzdiOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U4YjEwYjZiMzczZmQxZDJhNjI0MTIzMzhmODlkNTdiZjEzMjk5ZDdlMTc4Yzk3NDIwNzkwZmYxYzQ2ZmExYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2NmNzU0MGZjODA0MDAyMmIyMzQ1OTRmNzdiMWQ5N2Q4NmIzMjEyZTY2ZjFkMzA1YjU3OTZhMWIzYzFkZmZhMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDlkODlmNWMxNTRjMDRlZWFiOTM5MWUxODY2YmUzMDU2MjBhOGMyNThkMTdmNmQzZmFjZDdiNzkzMDA1MWE4NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-24T17:17:58.121Z"
+  }
+}

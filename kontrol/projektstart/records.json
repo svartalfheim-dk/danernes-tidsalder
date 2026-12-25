@@ -1,0 +1,24 @@
+{
+  "format": "gdd-records/0.2",
+  "project_id": "project.danernes-tidsalder",
+  "records": {
+    "check.wiki-heading": {
+      "kind": "check",
+      "spec_revision": "sha256:33f5685eda3b9ca90a95c6432ac757c294929fb3dbe82c517c5ef465baf685d3",
+      "description": "Find afsnittet om projektnavnet. Udskift derefter kun henvisningen i en kopi og kontrollér, at den markeres som brudt.",
+      "scope": [
+        "rule.reference",
+        "scenario.project-name",
+        "scenario.missing-heading"
+      ],
+      "method": "wiki_heading",
+      "required_environment": [
+        "gdd",
+        "python3"
+      ],
+      "negative_controls": [
+        "missing-heading"
+      ]
+    }
+  }
+}
