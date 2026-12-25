@@ -93,9 +93,9 @@ async function kanAabne(b, valg) {
   console.log('Genoprettet eller spilbar med', valg);
   await p.close();
 }
-function afvigelse(navn, foer, efter, forventet) {
+function afvigelse(navn, foer, efter, forventet, test = 'spilstart.cjs') {
   kopi(foer, efter);
-  const a = spawnSync(process.execPath, [path.join(__dirname, 'spilstart.cjs'), fil], {
+  const a = spawnSync(process.execPath, [path.join(__dirname, test), fil], {
     env: { ...process.env, BREDDE: '568', BROWSER: 'chromium', BILLEDER: '' },
     encoding: 'utf8',
     timeout: 85000,
@@ -129,10 +129,23 @@ function afvigelse(navn, foer, efter, forventet) {
     'En andens levering må ikke tælle',
   );
   afvigelse(
-    'Dobbelt betaling',
+    'Dobbelt betaling under pause',
+    /uddanner\s*=\s*d\.tid;/,
+    'uddanner=d.tid;if(delB)d.lager[0]-=2;',
+    'Præcis én betaling',
+  );
+  afvigelse(
+    'Dobbelt betaling ved direkte ordre',
     /uddanner\s*=\s*d\.tid;/,
     'uddanner=d.tid;d.lager[0]-=2;',
-    'Præcis én betaling',
+    'Direkte betaling',
+  );
+  afvigelse(
+    'Kyst i landsbyen',
+    /vad6\.data\.m7\.maal \? null : 'gaard'/,
+    "vad6.data.m7.maal ? null : 'kyst'",
+    'Forkert miljø',
+    'brug.cjs',
   );
   afvigelse(
     'Sejr på klik',

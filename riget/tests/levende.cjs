@@ -64,8 +64,8 @@ async function proeve(b, w, h) {
       };
     });
   const afkod = async () => {
-    for (let i = 0; i < 60 && (await p.evaluate(() => liv85.klar)) !== 12; i++) await p.waitForTimeout(100);
-    assert.equal(await p.evaluate(() => liv85.klar), 12, 'Alle tolv indlejrede lydklip skal afkodes');
+    for (let i = 0; i < 60 && (await p.evaluate(() => liv85.klar)) !== 13; i++) await p.waitForTimeout(100);
+    assert.equal(await p.evaluate(() => liv85.klar), 13, 'Alle tretten indlejrede lydklip skal afkodes');
   };
   await maal();
   await klik('#rivalspil');
@@ -295,7 +295,7 @@ async function proeve(b, w, h) {
   console.log(
     w,
     h,
-    '12 lydklip, pause og rækkefølge, mad, varsel, gammel og ny pil, afbrudt hug, indstillinger, 3 ens logforløb til 187',
+    '13 lydklip, pause og rækkefølge, mad, varsel, gammel og ny pil, afbrudt hug, indstillinger, 3 ens logforløb til 187',
   );
 }
 (async () => {

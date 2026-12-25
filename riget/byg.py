@@ -75,7 +75,7 @@ def byg(maal, offline, bindgen):
                         "--out-dir", d, wasm], check=True)
         html = (WEB / "spil.html").read_text(encoding="utf-8")
         html = html.replace("@@CSS@@", "\n".join((WEB / sti).read_text(encoding="utf-8")
-                                                 for sti in ("spil.css", "magt.css", "krone.css", "vad.css", "fyn.css", "rivaler.css", "liv.css", "start.css")))
+                                                 for sti in ("spil.css", "magt.css", "krone.css", "vad.css", "fyn.css", "rivaler.css", "liv.css", "start.css", "oplevelse.css")))
         intro = ROD / "intro"
         html = html.replace("@@baelte@@", kod(intro / "baeltet.webp"))
         html = html.replace("@@cinzel@@", kod(intro / "cinzel.woff2"))
@@ -90,10 +90,10 @@ def byg(maal, offline, bindgen):
         for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler", "lydvalg", "liv", "figurer", "skaerm", "start", "film", "oevelser"):
             html = html.replace("@@" + modul + "@@", (WEB / (modul + ".js")).read_text(encoding="utf-8"))
         lyd = ROD / "assets" / "lyd"
-        klip = ["kyst", "aarer", "horn", "hug1", "hug2", "ja", "nej", "jern", "pil"]
+        klip = ["kyst", "gaard", "aarer", "horn", "hug1", "hug2", "ja", "nej", "jern", "pil"]
         klip.extend(["raad", "holdt", "tabt"])
         html = html.replace("@@lyd@@", ",".join(f"{n}:'{kod(lyd / (n + '.mp3'))}'" for n in klip))
-        for navn in ("kyst", "byer"):
+        for navn in ("kyst", "byer", "kurver"):
             html = html.replace("@@" + navn + "@@", (ROD / "assets" / (navn + ".json")).read_text())
         kamp = ROD.parent / "helsingoer"
         with TemporaryDirectory() as bane:

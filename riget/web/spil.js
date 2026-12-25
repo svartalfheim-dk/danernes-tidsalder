@@ -13,6 +13,20 @@ let motor,
   ventende = false,
   besked = '';
 const modal = el('modal');
+// Flyt kun fokus til den nye opgave efter tastaturbetjening.
+// Berøring og mus skal lade spilleren undersøge skærmen i fred.
+let tastatur87 = false;
+document.addEventListener(
+  'keydown',
+  (e) => {
+    if (['Tab', 'Enter', ' '].includes(e.key)) tastatur87 = true;
+  },
+  true,
+);
+document.addEventListener('pointerdown', () => (tastatur87 = false), true);
+function fokus87(knap) {
+  if (tastatur87 && bred() && !modal.open) knap?.focus({ preventScroll: true });
+}
 const bred = () => innerWidth > innerHeight,
   kamp = () => !el('slag').hidden;
 const skriv = (id, t) => {
@@ -144,10 +158,11 @@ function klokke(t) {
   }
   const vent = oevelse86.aktiv && oevelse86.trin();
   liv85.ramme();
-  const dt = vent ? 0 : hold((t - sidst) / 1000, 0, 1);
+  const billedtid = hold((t - sidst) / 1000, 0, 1);
+  const dt = vent ? 0 : billedtid;
   sidst = t;
   if (vad6.aaben) {
-    vad6.ur(dt);
+    vad6.ur(dt, billedtid);
     requestAnimationFrame(klokke);
     return;
   }
@@ -552,7 +567,8 @@ function menu() {
   if (dyst) return dystMenu();
   vis(
     'Danernes Tidsalder',
-    '<p>Du er i gang med Saml Danmark. Kortet venter, mens du spiller Hold Helsingør. Slaget slutter, når du går tilbage til Danmarkskortet. Lukker du filen, forsvinder den igangværende kamp.</p>' + skaerm86.knap(),
+    '<p>Du er i gang med Saml Danmark. Kortet venter, mens du spiller Hold Helsingør. Slaget slutter, når du går tilbage til Danmarkskortet. Lukker du filen, forsvinder den igangværende kamp.</p>' +
+      skaerm86.knap(),
     [
       ['Fortsæt på Danmarkskortet', null, visning.antal + '/18 byer', 'guld'],
       ['Ny kamp · Vælg hersker', vaelgStart, '10 hjemsteder'],

@@ -98,6 +98,29 @@ async function proeve(browser, variant) {
     await p.waitForSelector('[data-vad=skov]');
     await fri('#greb6', '[data-vad=skov]');
     await foto('sikker-landsby');
+    // Reelt ur på den lille skærm, også med sikkerhedsafstand og drejning.
+    await p.tap('#slut86');
+    await p.tap('#oev2');
+    await p.waitForSelector('#hus87');
+    await fri('#hus87', '#forfra86', '#slut86');
+    await foto('sikker-vagt');
+    await p.tap('#hus87');
+    await fri('[data-vad=okse]');
+    await p.tap('[data-vad=okse]');
+    await p.locator('#indhold button:has-text("Prøv med pause")').tap({ timeout: 30000 });
+    await p.tap('#hus87');
+    await p.tap('#ur6 [data-vad=pause]');
+    await p.tap('[data-vad=okse]');
+    await fri('#slet87', '#fort6');
+    await foto('sikker-plan');
+    await drej(390, 844);
+    await drej(844, 390);
+    await p.waitForSelector('#fort6');
+    assert.deepEqual(await p.evaluate(() => [plan85.antal, ...vad6.data.lager]), [1, 36, 48, 8]);
+    await p.tap('#fort6');
+    await p.waitForSelector('#modal[open]', { timeout: 30000 });
+    assert.equal(await p.textContent('#modalnavn'), 'En ny øksekriger');
+    assert.deepEqual(await p.evaluate(() => [plan85.antal, ...vad6.data.lager]), [0, 34, 42, 8]);
     assert.deepEqual(await log(), []);
   } else if (['afvist', 'uden API'].includes(variant)) {
     await p.tap(knap);

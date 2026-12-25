@@ -3,11 +3,21 @@
 // dybderækkefølge og behold våbnet i samme hånd ved retningsskift.
 const figurer85 = (() => {
   const tau = Math.PI * 2;
-  const hug = [-0.9, -1.3, -1.75, -1.92, -1.35, -0.52, 0.47, 0.42, 0.18, -0.34];
-  const kamp = [-1.08, -1.66, -1.9, -1, 0.12, 0.43, -0.1, -0.8];
-  const traek = [0, 0.28, 0.84, 1, 0.04, 0, 0, 0];
+  // De fire handlinger er samplet ved 60 Hz. Den sidste prøve glider over i
+  // den første. Arbejde og angreb følger spilsekundet, hvile følger tiden.
+  function kurve(navn, tid) {
+    const k = kurver87[navn];
+    const pos = (tid % k.seconds) * 60;
+    const i = Math.min(Math.floor(pos), Math.round(k.seconds * 60) - 1);
+    return (kanal) => {
+      const v = k.channels[kanal];
+      return v[i] + (v[(i + 1) % v.length] - v[i]) * (pos - i);
+    };
+  }
+  function takt(t, kontakt, sek, slut, varighed) {
+    return t < kontakt ? (t / kontakt) * sek : sek + ((t - kontakt) / (slut - kontakt)) * (varighed - sek);
+  }
   const gang = [0, 0.7, 1, 0.7, 0, -0.7, -1, -0.7];
-  const aande = [0, 1, 1.8, 1.6, 0.6, 0];
   const retning = (dx, dy) => (Math.round((Math.atan2(dx, -dy) * 8) / tau) + 8) % 8;
   function positur(a, b, slag, ramt, del, ro) {
     const gaar = b && !samme6(a.p, b) && del < 0.75;
@@ -27,7 +37,7 @@ const figurer85 = (() => {
     if (job) return ['arbejde', Math.floor(del * 10), ret];
     return ['hvile', (Math.floor(6 * del) + a.id) % 6, ret];
   }
-  function mal(g, a, x, y, u, klip, i, ret) {
+  function mal(g, a, x, y, u, klip, i, ret, tid) {
     const dx = Math.sin((ret * tau) / 8),
       dy = -Math.cos((ret * tau) / 8),
       side = dx < -0.01 ? -1 : 1;
@@ -41,14 +51,22 @@ const figurer85 = (() => {
     const skridt = gaar ? gang[i] : 0,
       faldtid = fald ? i / 7 : 0;
     const stoed = klip === 'ramt' ? [0.86, 1, 0.35][i] : 0;
-    const vaegt = arbejde
-      ? [0, 0, 0, 0, 0.2, 0.6, 1, 0.93, 0.6, 0.25][i]
-      : slaar
-        ? [0, 0, -0.1, 0.55, 1, 0.8, 0.42, 0][i]
-        : 0;
-    const laen = vaegt * (arbejde ? 12 : 9) - stoed * 8;
-    const hofte = -31 + 2 * Math.abs(skridt) + 5 * vaegt + faldtid * 14;
-    const skulder = hofte - 30 + vaegt * 4 + stoed * 4 - (klip === 'hvile' ? aande[i] : 0);
+    const t = tid?.del ?? i / (arbejde ? 10 : 8 / 0.75);
+    const hvile =
+      klip === 'hvile' && tid
+        ? kurve('Hvile', (tid.nu / 1000) * (0.95 + (a.id % 7) * 0.017) + a.id * 1.77)
+        : () => 0;
+    const hug = arbejde
+      ? kurve('Hug', takt(t, 0.6, 0.98, 1, 1.65))
+      : slaar && !bue
+        ? kurve('Udfald', takt(t, 0.38, 0.8, 0.75, 1.56))
+        : null;
+    const skud = slaar && bue ? kurve('Bueskud', takt(t, 0.25, 1.52, 0.75, 2.8)) : null;
+    const spaend = skud ? skud('traek') : 0;
+    const knae = hug ? hug('knae') : 0;
+    const laen = (hug ? hug('frem') : skud ? skud('frem') : 0) - stoed * 8;
+    const hofte = -31 + 2 * Math.abs(skridt) + knae + faldtid * 14;
+    const skulder = hofte - 30 + stoed * 4 - hvile('bryst');
     const kant = '#261b17',
       hud = '#f4bf80',
       skygge = '#9b4c29',
@@ -100,7 +118,14 @@ const figurer85 = (() => {
         loft = gaar ? Math.max(0, gang[(i + 2) % 8] * k) * 7 : 0;
       const fod = k * (6 + Math.abs(dy) * 5) + dx * frem,
         bund = dy * frem * 0.33 - k * dx * 2 - loft - 4;
-      const led = [k * 7, hofte, fod * 0.7 + dx * (4 + loft), hofte * 0.5 - loft, fod, bund];
+      const led = [
+        k * 7 + hvile('hofte'),
+        hofte,
+        fod * 0.7 + dx * (4 + loft + knae * 0.65),
+        hofte * 0.5 - loft,
+        fod,
+        bund,
+      ];
       streg(led, kant, 13);
       streg(led, k < 0 ? '#61452e' : '#96633e', 8);
       streg([fod, bund - 6, fod, bund, fod + dx * 6, bund], kant, 9);
@@ -109,29 +134,28 @@ const figurer85 = (() => {
     ben(-side);
     ben(side);
     g.save();
-    g.translate(dx * laen, skulder + dy * laen * 0.22);
+    g.translate(dx * laen + hvile('skulder'), skulder + dy * laen * 0.22);
     function arm(k) {
       const v = k === 1,
         venstre = !v;
       const sx = -k * dy * 14,
         sy = dx * k * 3;
-      const frem = 14 + (gaar ? -skridt * k * 16 : 0) + vaegt * 17;
+      const frem = hug && v ? hug('arm_x') : 14 + (gaar ? -skridt * k * 16 : 0);
       let haand = sx + dx * frem,
         hy = sy + 17 + dy * frem * 0.38;
-      if (arbejde || slaar) {
-        hy = sy + (-12 + vaegt * 30) + dy * 9;
-      }
+      if (hug && v) hy = sy + hug('arm_y') + dy * 9;
+      if (venstre && soldat) hy += slaar ? hug('skjold') : -stoed * 12;
       if (bue) {
-        const spaend = slaar ? traek[i] : 0;
-        haand = (venstre ? 32 : 23 - 21 * spaend) * dx + sx * 0.62;
-        hy = sy + (slaar ? 1 : 12) + dy * (venstre ? 16 : 6);
+        const rekyl = skud ? skud('rekyl') : 0;
+        haand = (venstre ? 32 : 23 - 21 * spaend - 9 * rekyl) * dx + sx * 0.62;
+        hy = sy + 12 - (skud ? 11 * skud('loeft') : 0) + dy * (venstre ? 16 : 6);
       }
       const albue = [sx, sy, (sx + haand) / 2 - k * dy * 6, Math.max(8, hy * 0.6) + 6, haand, hy];
       streg(albue, kant, 13);
       streg(albue, bonde ? '#e4be80' : farve, 9);
       streg(albue.slice(2), skygge, 6);
       if (v && !bue) {
-        const h = arbejde ? hug[i] : slaar ? kamp[i] : -1.29 + 0.17 * skridt;
+        const h = hug ? hug('vinkel') : -1.29 + 0.17 * skridt + hvile('vaaben');
         g.save();
         g.translate(haand, hy);
         g.rotate(side * h);
@@ -150,7 +174,6 @@ const figurer85 = (() => {
         g.restore();
       }
       if (venstre && bue) {
-        const spaend = slaar ? traek[i] : 0;
         const boej = side * (8 + 3 * spaend);
         g.save();
         g.translate(haand, hy);
@@ -190,7 +213,7 @@ const figurer85 = (() => {
         streg([-(18 + j * 2) * side, -9, -(18 + j * 3) * side, -20 + j * 2], lys, 2);
     }
     if (dy > 0.8) arm(-forrest);
-    const cx = dx * 4,
+    const cx = dx * 4 + hvile('blik') * 2,
       cy = -14 + dy * 2;
     oval(cx, cy, 14, 15, bonde ? '#84402a' : bue ? moerk : '#687984', 3.7);
     if (dy > -0.8) {
@@ -200,8 +223,8 @@ const figurer85 = (() => {
         [tx - 10, cy + 5, tx + 9, cy + 6, tx + 6, cy + 13, tx + dx * 3, cy + 17, tx - 9, cy + 10],
         bonde ? '#74371a' : kant,
       );
-      oval(tx + dx * 6 - 1, cy + 1, 2.1, 2.1, kant);
-      if (Math.abs(dx) < 0.3) oval(tx + 5, cy + 1, 2.1, 2.1, kant);
+      oval(tx + dx * 6 - 1, cy + 1, 2.1, 2.1 - 1.9 * hvile('blink'), kant);
+      if (Math.abs(dx) < 0.3) oval(tx + 5, cy + 1, 2.1, 2.1 - 1.9 * hvile('blink'), kant);
     }
     if (soldat) {
       form(

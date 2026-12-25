@@ -65,7 +65,19 @@ const vad6 = (() => {
     a.proviant ? 'Bærer 4 mad' : a.vej.length ? 'På vej · ' + a.vej.length + ' felter' : job[a.job];
   const knap = (n, t, l = '', stil = '', hint = '') =>
     `<button data-vad="${n}" class="${stil}" ${hint ? 'aria-label="' + hint + '" title="' + hint + '"' : ''}><span>${t}${l ? '<small>' + l + '</small>' : ''}</span></button>`;
-  const bygn = (n) => knap(n, navne6[n], pris[n]);
+  const bygn = (n) => {
+    if (n === 'okse' && d.m8)
+      return knap(n, s.pause ? 'Planlæg' : 'Hverv nu', 'Øksekriger · ' + pris[n], 'guld');
+    return knap(n, n === 'vagtstue' ? 'Byg vagtstue' : navne6[n], pris[n]);
+  };
+  const vagt = () => d.huse.find((h) => h.slags === 'vagtstue' && !h.rest && !h.fjende);
+  function visHus(h) {
+    if (!h) return;
+    if (oevelse86.nr === 2) kort.fokus(h.p);
+    else kort.centrer(h.p);
+    vaelg([], h.id);
+    if (!oevelse86.aktiv) fokus87(el('felt6').querySelector('[data-vad=okse]'));
+  }
   const ikon = (n, i, t) => knap(n, svg(i), '', 'ikon6', t);
   const raekke = (a, b) => `<div class="par6"><b>${a}</b><span>${b}</span></div>`;
   function gemt() {
@@ -106,14 +118,16 @@ const vad6 = (() => {
   function send(n, f = {}) {
     const data = JSON.stringify({ n, v: s.valgte, ...f });
     if (oevelse86.aktiv && !oevelse86.tilladt(JSON.parse(data), s.pause, d)) {
-      svar('Følg øvelsen øverst på skærmen.');
+      svar(el('raad86').textContent);
       return false;
     }
     if (s.pause) {
       s.ko = false;
       fortryd();
+      const besked = plan85.tilfoej(() => udfoer(data), n === 'okse');
       panel();
-      svar(plan85.tilfoej(() => udfoer(data)));
+      if ((!oevelse86.aktiv && n !== 'okse') || plan85.antal === 32) svar(besked);
+      else el('svar6').hidden = true;
       return true;
     }
     return udfoer(data) === true;
@@ -131,12 +145,20 @@ const vad6 = (() => {
     fortryd();
     laes();
     panel();
-    svar(res.Ok);
-    if (oevelse86.aktiv) oevelse86.ordre(JSON.parse(data), d);
+    if (oevelse86.aktiv) {
+      el('svar6').hidden = true;
+      oevelse86.ordre(JSON.parse(data), d);
+    } else svar(res.Ok);
     return true;
   }
   function peg({ o, p, højre, skift, valgte }) {
     if (!k || d.slut || modal.open || !bred()) return;
+    if (oevelse86.nr === 2) {
+      if (oevelse86.traener || plan85.antal) return;
+      if (o?.slags === 'vagtstue' && !o.fjende) return visHus(o);
+      kort.fokus(vagt().p);
+      return svar(valgtHus() ? el('raad86').textContent : 'Vælg huset med skiltet Vagtstue.');
+    }
     const plus = skift || s.plus;
     if (valgte) {
       vaelg(valgte, 0, plus);
@@ -182,6 +204,30 @@ const vad6 = (() => {
     let b = '',
       top = '',
       type = '';
+    if (oevelse86.aktiv) {
+      let ordrer = '';
+      if (oevelse86.nr === 1 && !s.pause) {
+        if (antal === 1 && a.slags === 'bonde') {
+          ordrer = a.job === 'skov' ? knap('stop', 'Stop') : knap('skov', 'Hug træ', '+2 træ', 'guld');
+        }
+      } else if (
+        oevelse86.nr === 2 &&
+        h?.slags === 'vagtstue' &&
+        !plan85.antal &&
+        !h.ko.length &&
+        s.pause === oevelse86.plan
+      )
+        ordrer = bygn('okse');
+      else if (d.forsvar && !oevelse86.forsvarer && antal && v.every((f) => f.slags !== 'bonde') && !s.pause)
+        ordrer = knap('beskyt', 'Forsvar torvet', 'Ved langhuset', 'guld');
+      const navn = d.forsvar
+        ? 'Kolding · Forsvar torvet'
+        : oevelse86.nr === 1
+          ? 'Fredericia · Hent træ'
+          : 'Fredericia · Hverv en øksekriger';
+      skriv('navn87', navn);
+      return [ordrer];
+    }
     if (d.slut) return [titelblok(null, d.slut, 'Slaget er afgjort') + knap('slut', 'Se udfald', '', 'guld')];
     if (s.ordre) {
       type = s.grunde ? s.ordre : h?.slags || a?.slags;
@@ -215,11 +261,16 @@ const vad6 = (() => {
       );
       if (h.rest) b = knap('bygger', 'Vælg bygger');
       else if (type === 'langhus' || type === 'vagtstue') {
-        b += `<div class="liste6">${type === 'langhus' ? bygn('bonde') : bygn('okse') + bygn('bue')}</div>`;
-        b += raekke(
-          'Kø ' + h.ko.length + '/4',
-          h.ko.length ? navne6[h.ko[0].slags] + ' · ' + h.ko[0].tid + ' s' : 'Ledig',
-        );
+        if (plan85.antal)
+          b += '<b class="planlagt87" role="status">' + plan85.antal + ' planlagt · Intet betalt</b>';
+        if (type === 'vagtstue' && d.m8) b += bygn('okse') + bygn('bue');
+        else
+          b += `<div class="liste6">${type === 'langhus' ? bygn('bonde') : bygn('okse') + bygn('bue')}</div>`;
+        if (!plan85.antal || h.ko.length)
+          b += raekke(
+            'Kø ' + h.ko.length + '/4',
+            h.ko.length ? navne6[h.ko[0].slags] + ' · ' + h.ko[0].tid + ' s' : 'Ledig',
+          );
         if (h.ko.length > 1)
           b +=
             '<small>' +
@@ -347,7 +398,8 @@ const vad6 = (() => {
       'valg6',
       knap('ledig', 'Ledig · ' + frie.length) +
         knap('haer', svg('sværd') + ' Hær · ' + troep.length) +
-        knap('folk', 'Folk'),
+        knap('folk', 'Folk') +
+        (d.m8 && !d.m7.maal && vagt() && !s.ordre && !oevelse86.aktiv ? knap('hus', 'Vagtstue') : ''),
     );
     tegning(
       'greb6',
@@ -363,9 +415,31 @@ const vad6 = (() => {
     tegning(
       'ur6',
       knap('tempo', s.tempo + '×', '', 'ikon6', 'Skift hastighed') +
-        ikon('pause', s.pause || !s.aktiv ? 'play' : 'pause', s.pause || !s.aktiv ? 'Start uret' : 'Pause'),
+        (oevelse86.aktiv
+          ? knap('pause', s.pause ? 'Fortsæt' : 'Pause')
+          : ikon(
+              'pause',
+              s.pause || !s.aktiv ? 'play' : 'pause',
+              s.pause || !s.aktiv ? 'Start uret' : 'Pause',
+            )),
     );
     el('fort6').hidden = !s.pause || !!d.slut;
+    el('plan87').hidden = el('fort6').hidden;
+    rod.classList.toggle('venter87', s.pause);
+    rod.classList.toggle('plan87', !!plan85.antal);
+    if (oevelse86.aktiv) {
+      const folk = mine(),
+        hus = valgtHus();
+      rod.classList.toggle(
+        'samlet87',
+        d.forsvar && folk.length > 0 && folk.every((a) => a.slags !== 'bonde'),
+      );
+      rod.classList.toggle('bonde87', folk.length === 1 && folk[0].slags === 'bonde');
+      rod.classList.toggle(
+        'bestiller87',
+        oevelse86.plan && hus?.slags === 'vagtstue' && !s.pause && !hus.ko.length,
+      );
+    }
     if (d.m7) tegning('maal6', fyn7.overskrift(d));
     else
       tegning(
@@ -375,7 +449,9 @@ const vad6 = (() => {
     const [tekst, type] = handlinger();
     // Et nyt sekund må ikke fjerne en knap mellem nedtryk og klik.
     if (el('felt6')._tekst !== tekst && !(fraUr && el('felt6').querySelector('button:active'))) {
+      const valgt = el('felt6').contains(document.activeElement) && document.activeElement.dataset.vad;
       tegning('felt6', tekst);
+      if (valgt && d.m8) fokus87(el('felt6').querySelector('[data-vad="' + valgt + '"]'));
       const c = el('portraet6');
       if (c) malBrik6(c.getContext('2d'), type, 68, 132, 129);
     }
@@ -480,7 +556,8 @@ const vad6 = (() => {
     opslag(
       'Slaget ved vadet',
       '<p>Klokken er standset. Kun udførte ordrer gemmes.</p><div class="starter">' +
-        plan85.menu + skaerm86.knap() +
+        plan85.menu +
+        skaerm86.knap() +
         knap('gem', 'Gem slag', 'På denne enhed', 'guld') +
         knap('download', 'Hent kopi', 'Gem som fil') +
         (gemt() ? knap('hent', 'Fortsæt gemt slag') : '') +
@@ -495,7 +572,8 @@ const vad6 = (() => {
   }
   function ord(n) {
     if (!k || !bred()) return;
-    if (oevelse86.aktiv && ['gem','download','hent','igen','ud'].includes(n)) return;
+    if (n === 'slet' && !plan85.antal) return;
+    if (oevelse86.aktiv && ['gem', 'download', 'hent', 'igen', 'ud'].includes(n)) return;
     if (modal.open) modal.close();
     if (d.m7 && n === 'menu') return fyn7.menu();
     if (d.forsvar && n === 'beskyt') return send('gaa', { p: d.hjem });
@@ -539,8 +617,15 @@ const vad6 = (() => {
     const v = mine(),
       h = valgtHus();
     if (n === 'folk') return oversigt();
+    if (n === 'hus') return visHus(vagt());
+    if (n === 'slet') {
+      plan85.ryd();
+      el('svar6').hidden = true;
+      return panel();
+    }
     if (n.startsWith('find-')) {
       const id = Number(n.slice(5));
+      if (oevelse86.nr === 2 && id === vagt().id) return visHus(vagt());
       return d.huse.some((h) => h.id === id) ? vaelg([], id) : vaelg([id], 0, s.plus);
     }
     if (n === 'ledig') {
@@ -595,6 +680,7 @@ const vad6 = (() => {
 
   function tast(e) {
     if (!bred() || modal.open || e.altKey || e.metaKey) return;
+    if (e.key === ' ' && e.target.closest?.('button:focus-visible')) return;
     const t = e.key.toLowerCase(),
       pil = { arrowleft: [-1, 0], arrowright: [1, 0], arrowup: [0, -1], arrowdown: [0, 1] }[t];
     if (/^[1-9]$/.test(t)) {
@@ -620,6 +706,13 @@ const vad6 = (() => {
   }
   function luk() {
     plan85.ryd();
+    if (el('top6').parentNode !== rod) {
+      rod.prepend(el('top6'));
+      el('mark6').append(el('plan87'));
+      el('trin86').after(el('raad86'));
+      el('vej87').hidden = true;
+    }
+    el('hus87').hidden = true;
     el('spil').inert = !bred();
     if (!d?.m7) k?.free();
     k = d = null;
@@ -660,11 +753,30 @@ const vad6 = (() => {
           .map((a) => a.id);
     }
     kort.glem();
+    if (oevelse86.aktiv) {
+      el('slut86').before(el('top6'));
+      el('vej87').append(el('raad86'));
+      el('vej87').hidden = false;
+      el('side6').append(el('plan87'));
+      if (oevelse86.nr === 2) {
+        s.valgte = [];
+        kort.fokus(vagt().p);
+      } else if (d.forsvar) kort.centrer([10, d.hjem[1]]);
+      else kort.centrer([8, 9]);
+    }
     rod.hidden = false;
     el('signal').hidden = true;
+    const sted = d.m7 ? (d.m7.maal ? 'Slaget om ' + d.m7.maal : d.m7.by) : 'Slaget ved vadet';
+    rod.setAttribute('aria-label', sted);
+    el('flade6').setAttribute(
+      'aria-label',
+      oevelse86.aktiv
+        ? sted + '. Brug knapperne til den viste opgave.'
+        : sted + '. Træk en ramme om egne folk. Højreklik giver en ordre.',
+    );
     tegning(
       'top6',
-      `<strong>${svg('sværd')}${d.m7 ? (d.m7.maal ? 'Slaget om ' + d.m7.maal : d.m7.by) : 'Slaget ved vadet'}</strong><div id="varer6">${varer
+      `<strong>${svg('sværd')}${sted}</strong><div id="varer6">${varer
         .slice(0, 3)
         .map(
           (a, i) =>
@@ -682,12 +794,14 @@ const vad6 = (() => {
     );
     panel();
     kortformat();
+    if (d.m8 && !oevelse86.aktiv) fokus87(s.pause ? el('fort6') : el('flade6'));
     sidst = performance.now();
     if (d.slut) slut();
   }
-  function frem(dt) {
+  function frem(dt, billedtid = dt) {
     if (!bred() || modal.open || document.hidden) return;
-    if (!s.pause && !d.slut) s.nu += dt * 1000;
+    // Lad kun omgivelser og vejrtrækning leve under en læsepause.
+    if (!s.pause && !d.slut) s.nu += billedtid * 1000;
     if (s.aktiv && !s.pause && !d.slut) {
       s.del += dt * s.tempo;
       if (s.del >= 1 - 1e-8) {
@@ -714,8 +828,10 @@ const vad6 = (() => {
         }
         liv85.slag(d, s);
         panel(true);
+        // Vis den nye køtid i både guiden og verden på samme billede.
+        if (oevelse86.aktiv) oevelse86.trin();
         if (d.slut) return slut();
-        if (d.log[0]?.[0] > t) svar(d.log[0][1]);
+        if (!oevelse86.aktiv && d.log[0]?.[0] > t) svar(d.log[0][1]);
         return;
       }
     }
@@ -738,6 +854,10 @@ const vad6 = (() => {
       return s.valgte.length === 1 ? s.valgte[0] : null;
     },
     svar,
+    opfrisk: () => panel(),
+    get vagt() {
+      return valgtHus()?.slags === 'vagtstue';
+    },
     hjaelp,
     luk,
     format,

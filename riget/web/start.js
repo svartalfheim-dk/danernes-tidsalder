@@ -37,7 +37,7 @@ const start86 = (() => {
       <h2>Lær at spille</h2>
       <p class="motto86">Tre øvelser · Dit felttog er i sikkerhed</p>
       ${knap('oev1', 'leaf', '1. Hent træ', 'hoved86', 'Giv din første ordre')}
-      ${knap('oev2', 'skjold', '2. Hverv en kriger', '', 'Planlæg under pause')}
+      ${knap('oev2', 'skjold', '2. Hverv en kriger', '', 'Først direkte, så med pause')}
       ${knap('oev3', 'flag', '3. Forsvar Kolding', '', 'Før hæren til torvet')}
       ${knap('hjem86', 'returikon', 'Tilbage', 'let86')}`
       : `
@@ -56,7 +56,7 @@ const start86 = (() => {
       <div class="felttekst86"><span>Opdigtet felttog</span><h2>Striden om Lillebælt</h2>
         <p>Hold alle fire byer inden en time. Mister du både Kolding og Fredericia, taber du.</p>
         ${knap('filmvalg86', 'play', 'Se intro og begynd', 'let86')}</div>
-      <div class="udgave86">M8.6 &nbsp; ◆ &nbsp; Vejen til kronen</div>`;
+      <div class="udgave86">M8.7 &nbsp; ◆ &nbsp; Fra første ordre til frit spil</div>`;
     el('forside86').hidden = false;
     el('film86').hidden = true;
     sidst = -1;

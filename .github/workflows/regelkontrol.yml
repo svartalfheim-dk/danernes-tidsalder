@@ -84,3 +84,7 @@ jobs:
           NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/spilstart.cjs
           NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/startfejl.cjs
           NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/mobil.cjs
+      - name: Fra første ordre til frit spil og figurernes bevægelser
+        run: |
+          NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/brug.cjs
+          NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/bevaegelse.cjs

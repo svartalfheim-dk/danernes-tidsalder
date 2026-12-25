@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Danernes Tidsalder">
-<title>Danernes Tidsalder · Vejen til kronen</title>
+<title>Danernes Tidsalder · Fra første ordre til frit spil</title>
 <link rel="icon" sizes="32x32" href="@@png-fane@@">
 <link rel="apple-touch-icon" sizes="180x180" href="@@png-beroring@@">
 <script>
@@ -187,11 +187,12 @@ if (location.protocol === 'https:' || location.protocol === 'http:') {
  <div id="mark6">
   <canvas id="flade6" tabindex="0" aria-label="Slagmark. Træk en ramme om egne folk. Højreklik giver en ordre."></canvas>
   <canvas id="mini6" hidden width="330" height="190" aria-label="Minikort. Tryk for at flytte udsnittet."></canvas>
+  <button id="hus87" class="guld" data-vad="hus" hidden>Vagtstue</button>
   <div id="valg6"></div><button id="trussel6" data-vad="trussel"></button>
   <div id="greb6"></div><div id="svar6" role="status" hidden></div>
-  <button id="fort6" class="guld" data-vad="pause" hidden>Fortsæt spillet</button>
+  <div id="plan87"><button id="slet87" data-vad="slet" hidden>Fortryd</button><button id="fort6" class="guld" data-vad="pause" hidden>Fortsæt spillet</button></div>
  </div>
- <div id="side6"><div id="maal6"></div><div id="felt6"></div><div id="raad6"></div></div>
+ <div id="side6"><div id="vej87" hidden><b id="navn87"></b></div><div id="maal6"></div><div id="felt6"></div><div id="raad6"></div></div>
 </section>
 <dialog id="modal" aria-labelledby="modalnavn">
  <form method="dialog"><button id="luk" aria-label="Luk"><svg><use href="#close"/></svg></button></form>
@@ -247,6 +248,7 @@ const kyst=@@kyst@@,byer=@@byer@@;
 const lydklip = {@@lyd@@};
 @@lydvalg@@
 @@liv@@
+const kurver87 = @@kurver@@;
 @@figurer@@
 @@eng@@
 @@vad@@

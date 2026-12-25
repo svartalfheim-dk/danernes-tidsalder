@@ -2,9 +2,13 @@
 // Motoren er også ved genoptagelse den eneste, der kan trække varer og ændre verden.
 const plan85 = (() => {
   const liste = [];
+  let hverver = false;
   function visAntal() {
     const n = liste.length;
-    skriv('fort6', n ? `Fortsæt · ${n} planlagt` : 'Fortsæt spillet');
+    const betaling = n === 1 && hverver;
+    skriv('fort6', betaling ? 'Fortsæt og betal' : n ? `Fortsæt · ${n} planlagt` : 'Fortsæt spillet');
+    el('slet87').hidden = !n;
+    skriv('slet87', n === 1 ? 'Fortryd' : 'Ryd plan');
     skriv('fortsaet', n ? `▶ Fortsæt · ${n} planlagt` : '▶ Fortsæt spillet');
   }
   function ryd() {
@@ -21,8 +25,9 @@ const plan85 = (() => {
         ? `<button data-ryd85><span>Ryd plan · ${liste.length}<small>Kun udførte ordrer gemmes</small></span></button>`
         : '';
     },
-    tilfoej(fn) {
+    tilfoej(fn, kriger = false) {
       if (liste.length >= 32) return 'Planen er fuld. Ryd den i Menu, eller fortsæt.';
+      hverver = kriger;
       liste.push(fn);
       visAntal();
       return `Planlagt · ${liste.length}. Fortsæt for at udføre. Ryd i Menu.`;
@@ -199,7 +204,9 @@ const liv85 = (() => {
       stop();
       return;
     }
-    spil('kyst', 'miljoe', felt ? 0.79 : 1, 1, 0, 'kyst', true);
+    const sted = !felt ? 'kyst' : vad6.data.m7.maal ? null : 'gaard';
+    stop((s, k) => (k === 'kyst' || k === 'gaard') && k !== sted);
+    if (sted) spil(sted, 'miljoe', 1, 1, 0, sted, true);
     if (!felt && (r.tur?.ben.so || fyn7.data.m8?.trussel?.tur?.ben.so))
       spil('aarer', 'miljoe', 1, 1, 0, 'aarer', true);
     else stop((s, k) => k === 'aarer');
@@ -215,7 +222,7 @@ const liv85 = (() => {
       'Lyd og bevægelse',
       `<div id="lyd85">
     ${knap('til', 'Spillyd')}${knap('ro', 'Reduceret bevægelse')}
-    ${felt('miljoe', 'Vind og vand')}${felt('effekt', 'Arbejde og kamp')}${felt('varsel', 'Varsler')}${lydklip.raad ? felt('tale', forside ? 'Fortæller og rådgiver' : 'Rådgiver') : ''}
+    ${felt('miljoe', 'Omgivelser')}${felt('effekt', 'Arbejde og kamp')}${felt('varsel', 'Varsler')}${lydklip.raad ? felt('tale', forside ? 'Fortæller og rådgiver' : 'Rådgiver') : ''}
     <p>${fejl ? 'Nogle lyde er utilgængelige i denne browser. ' : ''}Du kan altid læse alle varsler. Dine valg gælder på denne enhed.</p></div>`,
       [
         ['Prøv hornet', null],
@@ -263,6 +270,7 @@ const liv85 = (() => {
     if (e.target.closest('[data-ryd85]')) {
       plan85.ryd();
       el('modal').close();
+      if (vad6.aaben) vad6.opfrisk();
     }
   });
   return {

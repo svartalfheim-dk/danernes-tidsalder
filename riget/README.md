@@ -1,6 +1,6 @@
 # Saml Danmark
 
-[Aktuel åbning og øvelser i M8.6](vejen-til-kronen.md)
+[M8.7 · Første ordre og frit spil](fra-foerste-ordre.md) · [M8.6 · Vejen til kronen](vejen-til-kronen.md)
 
 Åbn `Danernes-Tidsalder.html` i en browser i bredformat og vælg **Andre spil → Saml Danmark** for at begynde i Jelling med Harald Blåtand. Se også [Viden på kysten og Rivaliserende kongeriger](viden-og-magt.md). Alt til selve spillet er i filen. Du vinder, når din fane står over alle 18 byer. Der er ingen tidsfrist.
 
@@ -66,3 +66,5 @@ NODE_PATH=sydhavn/target/klienttest/node_modules node riget/tests/browser.cjs
 ```
 
 Browserprøven bruger Chromium som standard. Brug `BROWSER=firefox` eller `BROWSER=webkit` sammen med den pågældende Playwright-browser og dens systembiblioteker. `BILLEDER` kan angive en mappe til billeder fra prøveforløbet.
+
+Se [prøver af de tre øvelser og frit spil](../kontrol/m87/README.md) for kommandoerne til de tre browsere, telefonprøverne og [figurernes bevægelser](../grafik/bevaegelse/README.md).

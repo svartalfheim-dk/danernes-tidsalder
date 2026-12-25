@@ -1,0 +1,635 @@
+/* Samme ordreknapper bruges med og uden guide. På små skærme får
+   selve handlingen plads foran genveje og supplerende oplysninger. */
+.m8,
+.traener86 {
+  --maal87: clamp(44px, 5.2dvh, 60px);
+}
+#port86 .startvalg86 button,
+#port86 #filmvalg86,
+.m8 #indhold .svar button,
+.m8 #indhold .liste button,
+.m8 #landsby7,
+.m8 #angrib7,
+.m8 #vad6 button,
+.m8 #menu,
+.m8 #fortsaet {
+  min-height: max(44px, var(--maal87, 0px));
+}
+#port86 #oev2 small {
+  display: block;
+  line-height: 1.15;
+  margin-top: 2px;
+}
+@media (max-height: 399px) {
+  #port86 .startvalg86 {
+    top: 50%;
+    gap: 4px;
+  }
+  #port86 .startvalg86 > .segl86,
+  #port86 .motto86 {
+    display: none;
+  }
+  #port86 .startvalg86 h1 {
+    font-size: min(5.2vw, 8.6dvh);
+  }
+}
+@media (max-height: 349px) {
+  #port86 .startvalg86 h1 {
+    font-size: 7.5dvh;
+  }
+  #port86 .startvalg86 h2 {
+    font-size: 1.42em;
+  }
+}
+.traener86 {
+  --guide: clamp(54px, 7.4dvh, 76px);
+}
+#guide86 {
+  background: linear-gradient(160deg, #17363e, #071c25 75%);
+  border-bottom: 2px solid #d5ab60;
+  padding-inline: max(8px, var(--side));
+}
+#guide86 button,
+#guide86 #forfra86 {
+  min-width: 44px;
+  min-height: 44px;
+  background: linear-gradient(#1c3e49, #102531);
+}
+#guide86 #forfra86 {
+  padding: 0;
+  width: var(--maal87);
+}
+#guide86 #trin86 {
+  white-space: nowrap;
+  font: bold clamp(16px, 2.1vw, 25px) var(--serif);
+  color: #ffda92;
+}
+#guide86 #top6 {
+  display: flex;
+  padding: 0;
+  background: none;
+  border: none;
+  box-shadow: none;
+  flex: 1;
+  gap: 6px;
+}
+#guide86 #top6 strong,
+#guide86 #klok6,
+#guide86 [data-vad='hjaelp'],
+#guide86 [data-vad='tempo'],
+#guide86 #varer6 span:nth-child(n + 3) {
+  display: none;
+}
+#guide86 #varer6 span {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+#guide86 #varer6 span:nth-child(1)::after {
+  content: 'træ';
+}
+#guide86 #varer6 span:nth-child(2)::after {
+  content: 'mad';
+}
+#guide86 #varer6 {
+  margin: auto;
+  font-size: 1em;
+}
+#guide86 #ur6 {
+  display: flex;
+}
+#guide86:has(~ #vad6.venter87) #ur6 {
+  display: none;
+}
+#guide86:has(~ #vad6.bestiller87) [data-vad='pause'] {
+  color: #291d0b;
+  background: linear-gradient(#ffe69e, #e9ad53);
+  font-weight: bold;
+}
+#guide86 [data-vad='menu'] span span {
+  display: none;
+}
+#guide86 #slut86 {
+  margin-left: auto;
+}
+@media (max-width: 680px) {
+  #guide86 {
+    gap: 4px;
+    font-size: 13px;
+  }
+  #guide86 #top6 {
+    gap: 4px;
+  }
+  #guide86 #varer6 span {
+    padding-inline: 4px;
+    border: 0;
+  }
+}
+.traener86 #vad6 {
+  grid-template-rows: minmax(0, 1fr) clamp(70px, 10.2dvh, 108px);
+  grid-template-columns: minmax(0, 1fr);
+  padding-bottom: var(--bund);
+  font-size: clamp(14px, 1.28vw, 19px);
+}
+.traener86 #flade6 {
+  touch-action: none;
+}
+.traener86 #side6 {
+  border: none;
+  border-top: 2px solid #ce9c57;
+  background:
+    repeating-linear-gradient(45deg, #fbd48703 0 1px, transparent 1px 10px),
+    linear-gradient(110deg, #13363b, #061a23 78%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1em;
+  padding: 4px clamp(10px, 2.5vw, 36px);
+}
+.traener86 #vej87 {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.24;
+}
+#navn87 {
+  display: block;
+  font: bold 1.25em var(--serif);
+  color: #ffedc8;
+  margin-bottom: 3px;
+}
+#vej87 #raad86 {
+  color: #f9e3ac;
+}
+.traener86 #felt6 {
+  padding: 0;
+  overflow: visible;
+  flex-shrink: 0;
+}
+.traener86 #felt6 button {
+  min-width: clamp(128px, 19vw, 225px);
+  padding: 5px 12px;
+  font-size: 1.06em;
+}
+.traener86 #felt6 small {
+  font-size: 0.82em;
+}
+.traener86 #maal6,
+.traener86 #raad6,
+.traener86 #trussel6,
+.traener86 #mini6,
+.traener86 [data-vad='ramme'],
+.traener86 [data-vad='tilvalg'],
+.traener86 #valg6 [data-vad='haer'],
+.traener86 #valg6 [data-vad='ledig'],
+[data-oevelse='2'] #greb6,
+[data-oevelse='3'] #valg6 [data-vad='folk'] {
+  display: none;
+}
+[data-oevelse='3'] #vad6:not(.samlet87) #valg6 [data-vad='haer'],
+[data-oevelse='1'] #vad6:not(.bonde87) #valg6 [data-vad='ledig'] {
+  display: flex;
+}
+.traener86 #valg6 {
+  left: auto;
+  right: 8px;
+  top: 8px;
+}
+.traener86 #greb6 {
+  left: 8px;
+  bottom: 8px;
+}
+.traener86 #valg6 button {
+  font-size: 14px;
+}
+.traener86 #svar6 {
+  bottom: 8px;
+  max-width: 55%;
+}
+#mark6 #hus87 {
+  position: absolute;
+  min-width: 120px;
+  font: bold clamp(17px, 2vw, 25px) var(--serif);
+  color: #342005;
+  background: linear-gradient(#fff0b0, #f0b753);
+  transform: translateX(-50%);
+  box-shadow:
+    0 3px 8px #170e02c9,
+    inset 0 0 0 2px #b17535;
+  border: 1px solid #ffe6af;
+  outline: none !important;
+  z-index: 1;
+}
+#mark6 #hus87:focus-visible {
+  outline: 3px dashed white !important;
+}
+#hus87::after {
+  content: '';
+  position: absolute;
+  top: calc(100% - 2px);
+  left: calc(50% - 10px);
+  border: 10px solid transparent;
+  border-top: 13px solid #f1b553;
+  filter: drop-shadow(0 3px 2px #140b00aa);
+}
+#plan87 {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-end;
+}
+#mark6 #plan87 {
+  position: absolute;
+  right: var(--afstand);
+  bottom: max(var(--bund), var(--afstand));
+}
+#plan87 #fort6 {
+  position: static;
+  max-width: none;
+  padding-inline: 0.8em;
+  font-weight: bold;
+}
+.planlagt87 {
+  color: #ffe2ae;
+}
+.m8 #vad6 {
+  --str: var(--maal87);
+}
+.m8:not(.traener86) #vad6 #ur6 button {
+  min-width: 44px;
+}
+.m8 #vad6.venter87 #mini6 {
+  display: none;
+}
+.m8 #vad6:not(.venter87) #plan87 {
+  display: none;
+}
+.m8:not(.traener86) #vad6.venter87 #greb6 {
+  display: none;
+}
+.m8 #felt6 [data-vad='okse'] {
+  font-size: 1.08em;
+}
+.m8 #felt6 [data-vad='okse'] small {
+  font-size: 0.82em;
+}
+.m8 #felt6 button:focus-visible,
+.m8 #mark6 button:focus-visible {
+  outline-offset: -3px;
+}
+@media (max-height: 605px), (max-width: 900px) {
+  .m8:not(.traener86) #vad6 {
+    grid-template-rows: 50px minmax(0, 1fr);
+  }
+  .m8 #mark6 button,
+  .m8 #ur6 button {
+    min-width: 44px;
+  }
+  .m8:not(.traener86) #greb6 button,
+  .m8:not(.traener86) #valg6 button {
+    padding: 0 6px;
+    font-size: 12px;
+  }
+  .m8:not(.traener86) #greb6 .ikon6 {
+    font-size: 17px;
+  }
+  .m8 #trussel6.guld {
+    font-size: 12px;
+  }
+  .m8 #maal6 {
+    padding-block: 0;
+  }
+  .m8 #maal6 .rad7 {
+    padding-bottom: 4px;
+  }
+  .m8 #side6 #felt6 {
+    scrollbar-width: thin;
+  }
+  .m8 #felt6 [data-vad='vagtstue'] {
+    font-size: 0.92em;
+  }
+}
+@media (max-width: 680px) {
+  .m8 #klok6 {
+    display: none;
+  }
+  .traener86 #side6 {
+    gap: 4px;
+    padding-inline: 9px;
+  }
+  .traener86 #felt6 button {
+    padding-inline: 7px;
+  }
+  .traener86 #navn87 {
+    font-size: 1.12em;
+  }
+  .traener86 #raad86 {
+    font-size: 13px;
+  }
+  .m8 #plan87 #fort6 {
+    padding-inline: 0.55em;
+  }
+}
+.m8 #fyn7.start87 #landsby7,
+[data-oevelse='1'] #landsby7 {
+  background: linear-gradient(135deg, #ffe6ab, #d79f50);
+  color: #281a0b;
+  text-shadow: none;
+}
+.m8 #fyn7.start87 #landsby7 small,
+[data-oevelse='1'] #landsby7 small {
+  color: #4b3316;
+}
+.traener86 #ledere8,
+.traener86 #tropper7,
+.traener86 #styrke7,
+.traener86 #lag,
+.traener86 #kamera,
+.traener86 #saeson,
+.traener86 #faner7 .over,
+.traener86 #lejr7 .over,
+.traener86 #maal7 .over,
+[data-oevelse='1'] #maal7,
+[data-oevelse='1'] #send7,
+[data-oevelse='1'] .byvalg7,
+[data-oevelse='3'] #lejr7,
+[data-oevelse='3'] #raad7 {
+  display: none;
+}
+.traener86 #fyn7 {
+  justify-content: center;
+  gap: 10px;
+}
+.traener86 #faner7 h1 {
+  display: block;
+  font: bold 1.25em var(--serif);
+  margin: 0 0 8px;
+}
+.traener86 #landsby7 {
+  min-height: 74px;
+}
+.traener86 #landsby7 b {
+  font-size: 1.44em;
+}
+.traener86 #landsby7 small {
+  font-size: 1.05em;
+}
+.traener86 #hus7 {
+  max-height: 64px;
+  width: auto;
+}
+[data-oevelse='3'] .byvalg7 button {
+  min-height: 44px;
+}
+[data-oevelse='3'] #angrib7 {
+  min-height: 48px;
+  font-size: 1.15em;
+}
+@media (max-height: 500px) {
+  [data-oevelse='3'] #faner7 h1,
+  [data-oevelse='3'] #rute7 {
+    display: none;
+  }
+  .traener86 #fyn7 {
+    gap: 5px;
+  }
+  [data-oevelse='3'] #sted7 {
+    min-height: 40px;
+  }
+}
+@media (max-height: 590px), (max-width: 800px) {
+  .m8:not(.traener86) #fyn7.start87 #raad7 {
+    display: block;
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.18;
+  }
+  .m8 #fyn7.start87 #raad7 {
+    order: -1;
+  }
+  .m8:not(.traener86) #fyn7 {
+    gap: 4px;
+    padding-block: 4px;
+  }
+  .m8:not(.traener86) #faner7 h1 {
+    display: none;
+  }
+  .m8:not(.traener86) #ledere8 {
+    order: 2;
+  }
+  .m8:not(.traener86) #ledere8 button {
+    min-height: 44px;
+  }
+  .m8:not(.traener86) #lejr7 {
+    grid-template-columns: minmax(0, 1fr) 32%;
+  }
+  .m8:not(.traener86) #styrke7 {
+    justify-content: center;
+    min-height: 44px;
+    padding: 0;
+    font-size: 12px;
+  }
+  .m8:not(.traener86) #styrke7 span,
+  .m8:not(.traener86) #styrke7 svg,
+  .m8:not(.traener86) #hus7 {
+    display: none;
+  }
+  .m8:not(.traener86) #landsby7 {
+    padding-left: 6px;
+  }
+  .m8:not(.traener86) #maal7 {
+    grid-template-columns: minmax(0, 1fr) 38%;
+    align-items: center;
+  }
+  .m8:not(.traener86) #raad7 {
+    grid-column: span 2;
+  }
+  .m8:not(.traener86) #sted7,
+  .m8:not(.traener86) #rute7 {
+    min-height: 44px;
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .m8:not(.traener86) #rute7 {
+    font-size: 11px;
+    padding: 1px;
+  }
+  .m8:not(.traener86) #sted7 b {
+    font-size: 14px;
+  }
+  .m8:not(.traener86) #motiv7 {
+    display: none;
+  }
+  .m8:not(.traener86) #sted7 {
+    padding: 2px;
+  }
+  .m8:not(.traener86) #sted7::after {
+    display: none;
+  }
+  .m8:not(.traener86) #angrib7 {
+    font-size: 14px;
+  }
+  .m8:not(.traener86) #send7 {
+    order: 1;
+  }
+  .m8:not(.traener86) .byvalg7 button {
+    min-height: 44px;
+    font-size: 11px;
+    padding: 1px 3px;
+  }
+  .m8:not(.traener86) #fyn7.start87 #raad7 {
+    font-size: 12px;
+  }
+  .m8:not(.traener86) #fyn7.start87 #raad7::first-line {
+    color: #ffd791;
+  }
+}
+
+.m8 {
+  --h: max(48px, 7.3dvh);
+  --knap: var(--maal87);
+}
+.m8 header button,
+.m8 #kamera button,
+.m8 #lag button,
+.m8 .byvalg7 button,
+.m8 #ledere8 button,
+.m8 #rute7,
+.m8 #styrke7,
+.m8 #sted7,
+.m8 #top6 button,
+.m8 #mark6 button {
+  min-width: 44px;
+  min-height: 44px;
+}
+.m8 #landsby7.guld span,
+[data-oevelse='1'] #landsby7 span {
+  text-shadow: none;
+}
+.m8 #indhold .svar {
+  gap: 6px;
+}
+.traener86 #vad6.venter87:not(.plan87) #fort6 {
+  background: #102932;
+  color: #ffdfaa;
+  font-weight: normal;
+}
+.traener86 #vad6.venter87:not(.plan87) #fort6.tip86 {
+  background: linear-gradient(#ffe69e, #e9ad53);
+  color: #291d0b;
+}
+@media (max-height: 350px) {
+  .m8:not(.traener86) #fyn7 {
+    gap: 3px;
+    padding-block: 2px max(2px, var(--bund));
+  }
+  .m8:not(.traener86) #fyn7.start87 #raad7 {
+    line-height: 1.04;
+  }
+  .m8 #lag button,
+  .m8 #kamera button {
+    min-height: 44px;
+  }
+}
+@media (max-height: 290px) {
+  #port86 .startvalg86 h1 {
+    font-size: 7.2dvh;
+  }
+  #port86 .startvalg86 h2 {
+    margin-bottom: 0;
+  }
+  .traener86 #vad6 {
+    grid-template-rows: minmax(0, 1fr) 63px;
+  }
+  .traener86 #fyn7 {
+    justify-content: flex-start;
+  }
+}
+
+#port86 .titelvalg86 button,
+#port86 #afspil86 button,
+#lyd85 button,
+#lyd85 + .svar button {
+  min-height: 44px;
+  min-width: 44px;
+}
+@media (max-height: 430px) {
+  #modal:has(#lyd85) {
+    padding: 10px 14px;
+    width: min(94vw, 630px);
+  }
+  #modal:has(#lyd85) h2 {
+    margin: 0 0 5px;
+  }
+  #modal:has(#lyd85) .over {
+    display: none;
+  }
+  #modal:has(#lyd85) #indhold {
+    gap: 4px;
+  }
+  #lyd85 {
+    gap: 3px 12px;
+    font-size: 12px;
+  }
+  #lyd85 label {
+    grid-column: auto;
+    grid-template-columns: 1fr 4em;
+    grid-template-areas: 'titel tal' 'styrke styrke';
+    gap: 0;
+    line-height: 1;
+    border-bottom: none;
+  }
+  #lyd85 input {
+    grid-area: styrke;
+    padding: 0;
+    height: 26px;
+  }
+  #lyd85 output {
+    grid-area: tal;
+  }
+  #lyd85 p {
+    margin: 0;
+    line-height: 1.15;
+  }
+  .traener86 #indhold .svar {
+    grid-template-columns: 1fr 1fr;
+  }
+  .traener86 #indhold .svar button:only-child,
+  .traener86 #indhold .svar button:first-child:nth-last-child(3) {
+    grid-column: span 2;
+  }
+}
+
+@media (max-height: 299px) {
+  /* Browserens værktøjslinjer kan efterlade under 250 px i bredformat. */
+  .traener86 #modal {
+    padding: 8px 14px;
+    max-height: calc(100dvh - var(--top) - var(--bund) - 6px);
+  }
+  .traener86 #modal > .over {
+    display: none;
+  }
+  .traener86 #indhold {
+    gap: 4px;
+  }
+  .traener86 #modal h2 {
+    margin: 0 0 3px;
+  }
+  .traener86 #indhold .top7 {
+    padding-block: 4px;
+  }
+  [data-oevelse='3'] #fyn7:has(#send7:not([hidden])) #faner7 {
+    display: none;
+  }
+  .m8:not(.traener86) #faner7 {
+    order: 2;
+  }
+  .m8:not(.traener86) #ledere8 {
+    order: 3;
+  }
+  .m8:not(.traener86) #maal6 .rad7 {
+    display: none;
+  }
+  .m8:not(.traener86) #vad6 .navn6 canvas {
+    height: 29px;
+  }
+}

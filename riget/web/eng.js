@@ -262,7 +262,7 @@ function slagmark6(kald) {
       );
     else if (a.rest) skilt('Bygger · ' + a.rest + ' s', x, tekstY, '', true);
     else if (a.ko?.length) skilt('Kø ' + a.ko.length + ' · ' + a.ko[0].tid + ' s', x, tekstY, 'blaa', true);
-    else if (port || (a.slags === 'langhus' && f > 25 && !folkVedHus)) {
+    else if (port || (!oevelse86.aktiv && a.slags === 'langhus' && f > 25 && !folkVedHus)) {
       let titel = port
         ? d.ur
           ? 'Overtagelse ' + d.ur + '/45'
@@ -305,7 +305,7 @@ function slagmark6(kald) {
     if (d.m8) {
       const ramt = s.slag.some((t) => t[5] === a.id);
       const pose = figurer85.positur(a, b, slag, ramt, s.del, ro);
-      figurer85.mal(g, a, x, y, u, ...pose);
+      figurer85.mal(g, a, x, y, u, ...pose, ro ? null : s);
     } else malBrik6(g, a.slags, x + skub, y + u * 0.06 - hop, u, a.slags === 'bue' ? !vender : vender);
     if (job && aktiv) {
       const t = d.m8 ? Math.max(0, (s.del - 0.6) / 0.4) : (nu / 1250 + a.id / 3) % 1;
@@ -364,6 +364,16 @@ function slagmark6(kald) {
     nu = ro ? 0 : s.nu;
     s.slag = d.tid === s.indlaest || ro ? [] : d.traef;
     f = Math.max(15, Math.min(w / 33, h / 18) * 1.02) * z;
+    if (oevelse86.nr === 2) {
+      const hus = d.huse.find((a) => a.slags === 'vagtstue');
+      const skilt = el('hus87');
+      skilt.hidden = hus.id === s.hus || !!plan85.antal || oevelse86.traener;
+      if (!skilt.hidden) {
+        const [x, y] = punkt(hus.p);
+        skilt.style.left = hold(x, 66, w - 66) + 'px';
+        skilt.style.top = hold(y - 2.25 * f - 54, 6, h - 54) + 'px';
+      }
+    }
     if (ny) bane(d);
     g.drawImage(bag, 0, 0, w, h);
     rammer = [];
@@ -396,7 +406,7 @@ function slagmark6(kald) {
           u,
         );
       }
-      skilt((i ? 'Sten · ' : 'Skov · ') + d.rest[i], x, y + f * 0.61, '', true);
+      if (oevelse86.nr !== 2) skilt((i ? 'Sten · ' : 'Skov · ') + d.rest[i], x, y + f * 0.61, '', true);
       objekt({ ress: i, p }, x, y, 2.4 * f, 2.4 * f);
     }
     const bygninger = [...d.huse];
@@ -552,6 +562,7 @@ function slagmark6(kald) {
     format,
     billede,
     centrer,
+    fokus: ([x, y]) => kamera((x + 0.5) / 33, (y + 0.5) / 19 - 0.09, 2.2),
     punkt,
     zoom: (n) => zoom(z + n),
     nul: () => kamera(0.5, 0.5, 1),

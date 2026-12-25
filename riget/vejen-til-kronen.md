@@ -1,5 +1,7 @@
 # Vejen til kronen · M8.6
 
+Spiller du den lokale M8.7, så brug [Fra første ordre til frit spil](fra-foerste-ordre.md). Denne side beskriver den udgivne M8.6.
+
 Åbn **Danernes-Tidsalder.html** i en browser. Brug bredformat på pc, tablet og telefon. Vælg **Se intro og begynd** for at tage turen fra anløbsbroen over Lillebælt til din første ordre i Fredericia. Du kan spille uden internet. Hvis din filapp kun viser en forhåndsvisning, så åbn filen i en browser med JavaScript og WebAssembly.
 
 ## Spil i fuldskærm på telefonen

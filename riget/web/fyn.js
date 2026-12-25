@@ -28,6 +28,7 @@ const fyn7 = (() => {
     k.free();
     k = v = null;
     el('fyn7').hidden = true;
+    el('send7').hidden = false;
     el('enkelt').hidden = false;
     document.body.classList.remove('m7', 'm8');
     el('alarm8').hidden = el('ledere8').hidden = true;
@@ -45,6 +46,7 @@ const fyn7 = (() => {
     document.body.classList.add('m7');
     el('enkelt').hidden = true;
     el('fyn7').hidden = false;
+    el('fyn7').scrollTop = 0;
     el('lager').title = 'Din hær og den aktive by';
     el('lager').setAttribute('aria-label', el('lager').title);
     el('signal').hidden = true;
@@ -72,6 +74,7 @@ const fyn7 = (() => {
     sidst = performance.now();
     if (v.fase === 'landsby' || v.fase === 'slag') return landsby(false, true);
     if (v.rapport || v.slut) return rapport();
+    if (v.m8 && !oevelse86.aktiv) fokus87(el(ny ? 'landsby7' : 'fortsaet'));
     if (f && !ny) sig('Felttoget er indlæst. Vælg Fortsæt spillet.');
   }
   function landsby(hus = false, gemt = false) {
@@ -113,6 +116,7 @@ const fyn7 = (() => {
     opdater();
     kortformat();
     tegn();
+    if (v.m8 && !oevelse86.aktiv) fokus87(el('landsby7'));
   }
   function udfald() {
     kortTilbage();
@@ -127,8 +131,7 @@ const fyn7 = (() => {
   }
   function ordre(n, hus = false, by = maal, rute = valg) {
     const besked = vad6.aaben ? vad6.svar : sig;
-    if (oevelse86.aktiv && !oevelse86.kort(n, by))
-      return besked('Følg øvelsen øverst på skærmen.');
+    if (oevelse86.aktiv && !oevelse86.kort(n, by)) return besked(el('raad86').textContent);
     if (vad6.aaben ? vad6.pause : pause) {
       if (n === 'rejse' || n === 'tilbagetog' || n === 'stop') {
         return besked(plan85.tilfoej(() => ordre(n, hus, by, rute)));
@@ -353,11 +356,16 @@ const fyn7 = (() => {
         else if (a.afgang <= r.tid || (maal === a.til && (r.tid + p.ny > a.afgang || valgt.mangler)))
           raad = 'Hæren kan ikke nå til ' + by + '. Hverv lokalt, når slaget begynder.';
         else raad = 'Forsvar ' + by + '. Flyt hæren før fjendens afgang, eller hverv lokalt.';
-      } else if (r.tid < 30) raad = 'Hverv i vagtstuen. Hold begge startbyer og tag Jelling og Middelfart.';
+      } else if (r.tid < 30) raad = 'Hverv i vagtstuen.';
     }
     skriv('rute7', tekst);
     skriv('raad7', raad);
     skriv('angrib7', knaptekst);
+    const start = !!v.m8 && !oevelse86.aktiv && r.tid < 30 && !nu && !bestilt && !v.rapport && !v.slut;
+    el('fyn7').classList.toggle('start87', start);
+    el('angrib7').classList.toggle('guld', !start);
+    el('landsby7').classList.toggle('guld', start);
+    el('send7').hidden = oevelse86.nr === 3 && !nu && maal !== 4;
     el('rute7').disabled = eget && !nu;
     el('rute7').title = 'Ruter og rejsetid';
     el('tid').title = 'Forløbet tid · ' + ur(v.frist - r.tid) + ' tilbage';
@@ -508,10 +516,12 @@ const fyn7 = (() => {
       v.m8 ? rival8.titel : 'Felttoget om Fyn',
       rad(sted, v.m8 ? v.m8.antal + ' af 4 byer' : v.fyn + ' af 3 byer') +
         '<p>Uret står stille. Gemmer du nu, følger kun udførte ordrer med. Du har én lokal gemmeplads.</p><div class="starter">' +
-        plan85.menu + skaerm86.knap() +
+        plan85.menu +
+        skaerm86.knap() +
         (v.m8 ? knap('lyd', 'Lyd og bevægelse', 'Styr lyde og animationer') : '') +
         (v.m8 && !plan85.antal && !v.slut && !v.rapport
-          ? knap('oev', 'Lær at spille', 'Dit felttog venter her') : '') +
+          ? knap('oev', 'Lær at spille', 'Dit felttog venter her')
+          : '') +
         (k.forsvar()
           ? knap('raad8', 'Krigsråd')
           : slag
@@ -540,7 +550,7 @@ const fyn7 = (() => {
   function klik7(n) {
     if (!k || !bred()) return;
     if (modal.open) modal.close();
-    if (oevelse86.aktiv && ['oev','hent','download','gem','ny','ud'].includes(n)) return;
+    if (oevelse86.aktiv && ['oev', 'hent', 'download', 'gem', 'ny', 'ud'].includes(n)) return;
     if (n === 'oev') return oevelse86.vaelg();
     if (n.startsWith('by')) return vaelg(Number(n.slice(2)));
     if (n === 'send') return afgang();

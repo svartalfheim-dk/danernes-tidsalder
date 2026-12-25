@@ -53,3 +53,11 @@ Skal direkte hvervning være et selvstændigt første trin? Hvor meget hjælp sk
 [Øvelse 2 kræver fortsat planlægning under pause](../regler/vejen-til-kronen.md#første-ordre-og-øvelser). Ved en senere ændring skal [Lær at spille](../regler/handlinger.md#lær-at-spille) og [Afslut øvelsen](../regler/handlinger.md#afslut-øvelsen) stadig kunne efterprøves. En slettet plan må hverken koste varer eller give en kriger. En godkendt ordre skal kun betales én gang. Øvelser må ikke påvirke et gemt felttog.
 
 Se også [den første mobilprøve om fuldskærm og intro](mobil-og-intro.md).
+
+## Afgrænsning af M8.7 den 25. december 2026
+
+Mikkels svar i projektets samtale på spørgsmålet om den menneskelige prøve skulle være et krav for at afslutte M8.7 lokalt, gengivet ordret.
+
+> kom så langt du kan selv. menneskelig test laver vi når du ikke længere kan komme videre
+
+**Beslutning om arbejdet.** Gennemfør [den lokale prøve](../udvikling/m87/README.md) først. I M8.7 prøver spilleren direkte hvervning før planlægning. Det tidligere afsnit om åbne spørgsmål beskriver situationen i M8.6. Om spilleren kan gentage opgaven på egen hånd og forklare betalingen er stadig åbent. Se [lokale resultater](../kontrol/m87/README.md) og [protokol til nye spillere](../udvikling/m87/android.md).

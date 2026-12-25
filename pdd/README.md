@@ -4,7 +4,9 @@ Start med [spillereglerne](../regler/spilleregler.md), [handlingen og dens modpr
 
 ## Spilstart og øvelser
 
-[M8.6](../udvikling/m86/README.md) binder 133 kontrolplaner til den aktuelle model. Fem nye handlinger har 18 scenarier for åbning, menu, film, undervisning og retur. Lydkravene fra M8.5 indgår nu i modellen. De faste svar for spillet og Krøniken er uændrede. Se [den første ordre i to opstillinger](../regler/vejen-til-kronen.md) og [modprøverne](../kontrol/vejen-til-kronen.md).
+[M8.7](../udvikling/m87/README.md) har 134 kontrolplaner. I [den aktuelle model](version.json) binder `rule.experience` den nye kontrol `play_tasks` til ti eksisterende handlinger. [Ti scenarier](../gdd/oplevelse.json) dækker betjening, betaling, retur til eget felttog, lyd og bevægelse. Fem er modprøver. Se [den lokale afprøvning](../kontrol/m87/README.md) og [den særskilte prøve med nye spillere](../udvikling/m87/android.md). Lokale resultater ændrer ikke grafens formelle evidensstatus.
+
+[M8.6](../udvikling/m86/README.md) bandt 133 kontrolplaner til [den tidligere model](../kontrol/foer-m87/pdd/version.json). Fem nye handlinger har 18 scenarier for åbning, menu, film, undervisning og retur. Lydkravene fra M8.5 indgår nu i modellen. De faste svar for spillet og Krøniken er uændrede. Se [den første ordre i to opstillinger](../regler/vejen-til-kronen.md) og [modprøverne](../kontrol/vejen-til-kronen.md).
 
 ## Før ændring
 

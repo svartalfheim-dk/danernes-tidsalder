@@ -197,7 +197,16 @@ async function proeve(b, w, h) {
     assert.equal(await tid(), 0);
     await klik('#slut86');
     await klik('#oev2');
-    await klik('#landsby7');
+    await trin();
+    await klik('#hus87');
+    await vad('okse');
+    assert.deepEqual((await landsby()).lager, [34, 42, 8], 'Direkte betaling');
+    await frem(9);
+    assert.equal(await modal(), '');
+    await frem();
+    assert.equal(await modal(), 'En ny øksekriger');
+    assert.equal((await landsby()).folk.filter((a) => a.slags === 'okse').length, 4);
+    await knap('Prøv med pause');
     await trin();
     await vad('folk');
     await trin();
@@ -279,6 +288,13 @@ async function proeve(b, w, h) {
     await klik('#landsby7');
     await vad('skov');
     await frem(3);
+    // Drej midt i øvelsen med både en ældre gemning og en nyere kamp i baggrunden.
+    const underOevelse = await stil();
+    await vend(false);
+    await frem(3);
+    await vend();
+    assert.equal(await stil(), underOevelse, 'Øvelsen står stille i højformat');
+    assert.equal(await gemt(), slot5, 'Ingen skrivning under træning eller drejning');
     await klik('#slut86');
     await frem(2);
     assert.equal(await stil(), fra, 'Uændret igangværende kamp');
@@ -324,7 +340,7 @@ async function proeve(b, w, h) {
     console.log(
       w,
       h,
-      'titel, film, stop, anden bonde, 36→38, plan, 34/42, Kolding 81/117/142, retur og M8/M8.5',
+      'titel, film, stop, anden bonde, 36→38, plan, 34/42, Kolding 81/117/142, drejning før retur og M8/M8.5',
     );
   } catch (e) {
     await foto('Fejl');

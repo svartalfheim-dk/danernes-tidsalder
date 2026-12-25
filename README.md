@@ -20,6 +20,14 @@
 
 [![Startskærm med langskibet på Lillebælt. Tryk for at spille.](.github/spilstart.png)](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/)
 
+## Lokal prøve · M8.7 · Fra første ordre til frit spil
+
+Vælg **Lær at spille → 2. Hverv en kriger**. I Fredericia kan du nu vælge vagtstuen ved åen, se prisen og prøve både at hverve straks og at planlægge under pause. Prøv derefter samme opgave i dit eget felttog.
+
+[Byg den lokale spilfil](riget/README.md#byg-fra-projektroden) · [Spillevejledning](riget/fra-foerste-ordre.md) · [Mål og PDD](udvikling/m87/README.md) · [Animation Bible](regler/animation-bible.md) · [Prøver og billeder](kontrol/m87/README.md) · [Prøve med nye spillere](udvikling/m87/android.md)
+
+Links til hjemmesiden og udgivelserne ovenfor fører fortsat til M8.6. M8.7 afprøves lokalt.
+
 ## Vejen til kronen · M8.6
 
 Du har Fredericia og Kolding. På den anden side af Lillebælt ligger Middelfart. Hvis du sender hæren til Fyn, hvem skal så forsvare Kolding?
