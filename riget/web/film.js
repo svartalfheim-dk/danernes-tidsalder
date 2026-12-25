@@ -123,7 +123,7 @@ function afspiller86({ billeder, indstillinger, kanSpille, hentLyd, hentBro }) {
   }
   function ramme(t) {
     if (!aktiv || stoppet) return;
-    if (foer) tid += Math.max(0, (t - foer) / 1000);
+    tid += Math.max(0, (t - foer) / 1000);
     foer = t;
     if (tid >= 18) return videre();
     opdaterLyd();

@@ -67,7 +67,18 @@ async function kanAabne(b, valg) {
     }
     await p.keyboard.press('Enter');
     await p.waitForSelector('#oev1');
-    await p.locator('#filmvalg86').press('Enter');
+    if (valg === 'start ved nul') {
+      // Et gyldigt starttidspunkt kan være nul. Spring direkte til første replik.
+      await p.evaluate(() => {
+        const nu = performance.now;
+        try {
+          performance.now = () => 0;
+          document.getElementById('filmvalg86').click();
+        } finally {
+          performance.now = nu;
+        }
+      });
+    } else await p.locator('#filmvalg86').press('Enter');
     await p.clock.fastForward(3730);
     assert.match(await p.innerText('#tekst86'), /Fyn/);
     await p.clock.fastForward(15000);
@@ -97,6 +108,7 @@ function afvigelse(navn, foer, efter, forventet) {
   const b = await chromium.launch();
   try {
     for (const n of [
+      'start ved nul',
       'grafik',
       'motor',
       'ingen lyd',
