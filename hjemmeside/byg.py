@@ -7,8 +7,8 @@ from zipfile import ZipFile
 
 SIDE = Path(__file__).resolve().parent
 ROD = SIDE.parent
-SPIL = "Danernes-Tidsalder-M86-spil.zip"
-KONTROLSUM = "d0bb253d16c933f57a1eb96108d51eeef06e8ceef8940093cbf55c5488fc34bc"
+SPIL = "Danernes-Tidsalder-M87-spil.zip"
+KONTROLSUM = "1e81f3f1e28414fde57e209d7bd532c0617e0b962557e2eada8bd165c04da685"
 
 
 def byg(filer, ud):

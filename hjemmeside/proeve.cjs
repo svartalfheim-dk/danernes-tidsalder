@@ -34,6 +34,14 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     const svar = await p.goto(url);
     assert.equal(svar.status(), 200);
     await p.evaluate(() => document.fonts.ready);
+    assert.match(await p.innerText('.udgave'), /M8\.7/);
+    assert.match(await p.getAttribute('.udgave', 'href'), /releases\/tag\/m8\.7$/);
+    const pakker = await p.locator('.filer a').evaluateAll((as) => as.map((a) => new URL(a.href).pathname));
+    assert.deepEqual(pakker, [
+      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87-spil.zip',
+      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87.zip',
+      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-spilikon.zip',
+    ]);
     for (const [width, height] of [
       [320, 568],
       [360, 780],
@@ -78,7 +86,7 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
       [1, 'bonde'],
     ]) {
       await p.tap('details:nth-child(' + i + ') summary');
-      await p.waitForFunction((f) => document.querySelector('#scene').src.endsWith(f + '.webp'), file);
+      await p.waitForFunction((f) => new URL(document.querySelector('#scene').src).pathname.endsWith('/' + f + '.webp'), file);
       await p.tap('#forstoer-billede');
       await p.waitForFunction(() => document.querySelector('dialog img').naturalWidth === 1440);
       await p.tap('dialog button[autofocus]');
@@ -121,7 +129,8 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     await p.setViewportSize({ width: 844, height: 390 });
     await p.click('.roed');
     await p.waitForSelector('#laer86');
-    assert.equal(p.url(), url + 'spil/');
+    assert.equal(p.url(), url + 'spil/?v=m8.7');
+    assert.match(await p.textContent('.udgave86'), /M8\.7/);
     const manifest = await p.evaluate(async () => {
       const svar = await fetch(document.querySelector('[rel=manifest]').href);
       const data = await svar.json();
@@ -159,6 +168,33 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     const traelager = await p.evaluate(() => vad6.data.lager[0]);
     assert.equal(traelager, 38);
     console.log('Første ordre fuldført på', name, traelager, 'træ');
+    // Gå videre fra træet via den rigtige startmenu og spil begge dele af øvelse 2.
+    const valg = (t) => p.locator('#indhold button:has-text("' + t + '")').tap();
+    const lager = () => p.evaluate(() => [
+      ...vad6.data.lager.slice(0, 2),
+      vad6.data.folk.filter((a) => a.slags === 'okse').length,
+      plan85.antal,
+    ]);
+    await p.setViewportSize({ width: 800, height: 360 });
+    await valg('Næste øvelse');
+    await p.tap('#hus87');
+    await p.tap('[data-vad=okse]');
+    assert.deepEqual(await lager(), [34, 42, 3, 0]);
+    await p.waitForSelector('#modal[open] #modalnavn:has-text("En ny øksekriger")');
+    assert.deepEqual(await lager(), [34, 42, 4, 0]);
+    await valg('Prøv med pause');
+    await p.tap('#hus87');
+    await p.tap('#ur6 [data-vad=pause]');
+    await p.tap('[data-vad=okse]');
+    assert.deepEqual(await lager(), [36, 48, 3, 1]);
+    await p.tap('#slet87');
+    assert.deepEqual(await lager(), [36, 48, 3, 0]);
+    await p.tap('[data-vad=okse]');
+    await p.tap('#fort6');
+    assert.deepEqual(await lager(), [34, 42, 3, 0]);
+    await p.waitForSelector('#modal[open] #modalnavn:has-text("En ny øksekriger")');
+    assert.deepEqual(await lager(), [34, 42, 4, 0]);
+    console.log('M8.7 · direkte hvervning, fortrydelse og hvervning på pause gennemført');
     assert.deepEqual(fejl, []);
   } finally {
     await b.close();

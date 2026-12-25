@@ -30,8 +30,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download m8.6 --repo "$GITHUB_REPOSITORY" --dir filer \
-            --pattern 'Danernes-Tidsalder-M86-spil.zip'
+          gh release download m8.7 --repo "$GITHUB_REPOSITORY" --dir filer \
+            --pattern 'Danernes-Tidsalder-M87-spil.zip'
           python3 hjemmeside/byg.py filer _site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:

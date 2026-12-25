@@ -6,51 +6,49 @@
 <p align="center"><em>Ét land. Mange herskere. Én krone.</em></p>
 
 <p align="center">
-  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/spil/"><img src=".github/spil.svg" alt="Spil i browseren" width="221" height="50"></a>
+  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7"><img src=".github/spil.svg" alt="Spil i browseren" width="221" height="50"></a>
   &nbsp;
-  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip"><img src=".github/hent.svg" alt="Hent spillet som ZIP på 25 MB" width="221" height="50"></a>
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87-spil.zip"><img src=".github/hent.svg" alt="Hent spillet som ZIP på 26 MB" width="221" height="50"></a>
 </p>
 
 <p align="center">
   <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/">Spillets hjemmeside</a> ·
   <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/#spilguide">Spilguide</a> ·
-  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.6">Alle downloads</a> ·
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.7">Alle downloads</a> ·
   <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/issues/new">Meld en fejl</a>
 </p>
 
-[![Startskærm med langskibet på Lillebælt. Tryk for at spille.](.github/spilstart.png)](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/)
+[![Startskærm med langskibet på Lillebælt. Tryk for at spille.](.github/spilstart.png)](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7)
 
-## Lokal prøve · M8.7 · Fra første ordre til frit spil
+## M8.7 · Fra første ordre til frit spil
 
-Vælg **Lær at spille → 2. Hverv en kriger**. I Fredericia kan du nu vælge vagtstuen ved åen, se prisen og prøve både at hverve straks og at planlægge under pause. Prøv derefter samme opgave i dit eget felttog.
+På Android kan du [åbne spillet direkte](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7) og dreje telefonen på langs. Vælg **Lær at spille → 2. Hverv en kriger**. Vælg huset ved åen, og prøv både at hverve straks og at planlægge under pause. I landsbyen hører du nu løv og fugle. På slagmarken kan du se krigerne løfte øksen og bueskytterne spænde buen.
 
-[Byg den lokale spilfil](riget/README.md#byg-fra-projektroden) · [Spillevejledning](riget/fra-foerste-ordre.md) · [Mål og PDD](udvikling/m87/README.md) · [Animation Bible](regler/animation-bible.md) · [Prøver og billeder](kontrol/m87/README.md) · [Prøve med nye spillere](udvikling/m87/android.md)
+[Spillevejledning](riget/fra-foerste-ordre.md) · [Mål og PDD](udvikling/m87/README.md) · [Animation Bible](regler/animation-bible.md) · [Prøver og billeder](kontrol/m87/README.md) · [Prøve med nye spillere](udvikling/m87/android.md)
 
-Links til hjemmesiden og udgivelserne ovenfor fører fortsat til M8.6. M8.7 afprøves lokalt.
-
-## Vejen til kronen · M8.6
+### Striden om Lillebælt
 
 Du har Fredericia og Kolding. På den anden side af Lillebælt ligger Middelfart. Hvis du sender hæren til Fyn, hvem skal så forsvare Kolding?
 
 **Danernes Tidsalder** er et dansk strategispil i realtid. Vælg **Se intro og begynd** for at give din første ordre i Fredericia. **Lær at spille** giver dig tre øvelser. I det frie felttog har du en time til at holde alle fire byer. Felttoget er opdigtet. Byernes historie finder du i Danernes Krønike.
 
-| [Opbyg Fredericia](riget/slaget-ved-vadet.md) | [Hverv en hær](riget/vejen-til-kronen.md#tre-øvelser) | [Red Kolding](riget/striden-om-lillebaelt.md) |
+| [Opbyg Fredericia](riget/slaget-ved-vadet.md) | [Hverv en hær](riget/fra-foerste-ordre.md#2-hverv-en-kriger) | [Red Kolding](riget/striden-om-lillebaelt.md) |
 | :---: | :---: | :---: |
-| ![En bonde går til skoven](hjemmeside/billeder/bonde.webp) | ![En kriger bestilles på pause](hjemmeside/billeder/plan.webp) | ![Et angreb truer Kolding](hjemmeside/billeder/kolding.webp) |
+| ![En bonde går til skoven](hjemmeside/billeder/bonde.webp) | ![En ubetalt plan kan fortrydes](hjemmeside/billeder/plan.webp) | ![Et angreb truer Kolding](hjemmeside/billeder/kolding.webp) |
 
 ### På telefonen
 
-Drej skærmen på langs. Hvis bjælkerne bliver stående, kan du trykke på **Fuldskærm**. På iPhone kan du åbne [spillet](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/) i Safari og vælge **Del → Føj til hjemmeskærm → Åbn som webapp**. [Læs om fuldskærm og gemte spil](riget/vejen-til-kronen.md#spil-i-fuldskærm-på-telefonen).
+Hvis browserens bjælker bliver stående i bredformat, kan du trykke på **Fuldskærm** på titelskærmen eller i menuen. På iPhone kan du åbne [spillet](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7) i Safari og vælge **Del → Føj til hjemmeskærm → Åbn som webapp**. [Læs om fuldskærm og gemte spil](riget/vejen-til-kronen.md#spil-i-fuldskærm-på-telefonen).
 
 Spillet og hjemmesiden tegner nu [introen i kode](riget/intro/README.md) med dansk tale, undertekster og anløbsbroen i 3D.
 
 ### Spil offline på Mac, pc, tablet eller telefon
 
-Pak [spillet med ikoner (25 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren i bredformat. På Mac kan du bruge **Åbn med → Safari** i Finder. [Hele pakken (62 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip) indeholder også syv gemte stillinger, to selvstændige baner og introfilmen.
+Pak [spillet med ikoner (26 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren i bredformat. På Mac kan du bruge **Åbn med → Safari** i Finder. [Hele pakken (70 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87.zip) indeholder også syv gemte stillinger, to selvstændige baner, introfilmen og rapporten om de lokale prøver.
 
 Gem et felttog i browseren, eller vælg **Menu → Hent kopi** for at flytte en kamp. Brug **Åbn spilfil** på den nye enhed.
 
-[Den oprindelige intro som MP4](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Vejen-til-kronen.mp4) · [Spilikon til Mac, Windows og Linux](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-spilikon.zip) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
+[Den oprindelige intro som MP4](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Vejen-til-kronen.mp4) · [Spilikon til Mac, Windows og Linux](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-spilikon.zip) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
 
 ### Udforsk spillet
 

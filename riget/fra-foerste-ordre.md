@@ -1,6 +1,6 @@
 # Fra første ordre til frit spil · M8.7
 
-Pak spillet ud, og åbn **Danernes-Tidsalder.html** i browseren. På Mac kan du bruge **Åbn med → Safari** i Finder. Hele spillet ligger i filen. Hold telefonen på langs. Bliver browserens bjælker stående, så brug **Fuldskærm** på titelskærmen eller i menuen, hvis din browser tilbyder det.
+[Spil M8.7 direkte i browseren](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/?v=m8.7). Vil du spille offline, så pak [spilpakken](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7/Danernes-Tidsalder-M87-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren. På Mac kan du bruge **Åbn med → Safari** i Finder. Hele spillet ligger i filen. Hold telefonen på langs. Bliver browserens bjælker stående, så brug **Fuldskærm** på titelskærmen eller i menuen, hvis din browser tilbyder det.
 
 Vælg **Lær at spille**. Du kan vælge øvelse 2 med det samme. Nederst kan du se, hvad du skal gøre, og øverst kan du følge med i, hvad det koster. Et tryk på **☰** giver adgang til at begynde forfra eller gå ud. På tastatur kan du gå frem og tilbage med Tab og Skift+Tab og vælge med Enter.
 

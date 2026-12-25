@@ -2,17 +2,26 @@
 
 ## Krav og afgrænsning
 
-Fra forsiden kan spilleren åbne M8.6 i browseren, se introen og hente spilpakkerne eller ikonet. Siden kan læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil følger med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
+Fra forsiden kan spilleren åbne M8.7 i browseren, se introen og hente spilpakkerne eller ikonet. Siden kan læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil følger med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
 
 [Ønsket fra mobilprøven](../kilder/mobil-og-intro.md) beskriver, hvornår browseren behøver et tryk. Det er **spillets adresse** under `spil/`, man føjer til hjemmeskærmen. [Manifestet](manifest.webmanifest) åbner direkte i spillet og beder om fuldskærm og bredformat. Der er ingen tjeneste i baggrunden, som gemmer hele siden til offlinebrug. Brug den selvstændige HTML-fil til spil uden net.
 
+## Udgivelse af M8.7
+
+Efter den lokale milepæl bad Mikkel om at få M8.7 på GitHub og hjemmesiden til afprøvning på Android. [De lokale målinger](../kontrol/m87/README.md) er fra før offentliggørelsen. [Prøver med mennesker](../udvikling/m87/android.md) står stadig åbne.
+
+- **Krav.** Brug den afprøvede spilfil i begge ZIP-filer og på Pages. Bevar adressen under `spil/`, manifestets identitet, ikoner, gemninger, lydvalg og M8.6 som tidligere udgivelse. Spilknappen bruger `?v=m8.7` for at undgå en gammel kopi i browseren.
+- **Afprøvning.** Følg [klargøring, valg og øvelser](../regler/vejen-til-kronen.md) fra forsiden. Sammenlign SHA-256 for den publicerede HTML med den lokale. Drej skærmen og spil helt frem til den nye kriger, herunder den ubetalte plan og fortrydelse.
+- **Modprøve.** En forkert pakke skal afvises ved bygning. En gammel spilfil eller henvisning til M8.6 skal opdages i sideprøven. En fortrudt plan må ikke trække varer.
+- **Afgrænsning.** Udgivelsen ændrer hverken spillets regler eller den lokalt afprøvede HTML. Ingen ændring af historiske udgivelser.
+
 ## Byg fra projektroden
 
-Hent M8.6 med GitHub CLI. Byg i en ny mappe, så tidligere filer ikke kan komme med ved en fejl.
+Hent M8.7 med GitHub CLI. Byg i en ny mappe, så tidligere filer ikke kan komme med ved en fejl.
 
 ```sh
 mappe=$(mktemp -d)
-gh release download m8.6 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M86-spil.zip'
+gh release download m8.7 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M87-spil.zip'
 python3 hjemmeside/byg.py "$mappe/filer" "$mappe/web/danernes-tidsalder"
 python3 -m http.server 8786 --bind 127.0.0.1 --directory "$mappe/web"
 ```
@@ -21,13 +30,13 @@ python3 -m http.server 8786 --bind 127.0.0.1 --directory "$mappe/web"
 
 ## Afprøvning
 
-Kør i en ny terminal med Node, Playwright Core og tilhørende browsere. [Prøven](proeve.cjs) åbner spillet fra undermappen og kontrollerer blandt andet billeder, intro, lydstop, undertekster, reduceret bevægelse, skærmskift, ikoner og første levering. Kald efter videofiler tæller som fejl. [Mobilprøven](../riget/tests/mobil.cjs) bruger Chromium med emuleret skærm. Kør også den [fysiske prøve](../kilder/mobil-og-intro.md#på-en-telefon) ved adgang til en telefon.
+Kør i en ny terminal med Node, Playwright Core og tilhørende browsere. [Prøven](proeve.cjs) åbner spillet fra undermappen og kontrollerer blandt andet billeder, intro, lydstop, undertekster, reduceret bevægelse, skærmskift, ikoner og første levering. Den gennemfører også begge dele af hvervningen i øvelse 2. Kald efter videofiler tæller som fejl. [Mobilprøven](../riget/tests/mobil.cjs) bruger Chromium med emuleret skærm. Kør også den [fysiske prøve](../kilder/mobil-og-intro.md#på-en-telefon) ved adgang til en telefon.
 
 ```sh
 node hjemmeside/proeve.cjs
 BROWSER=firefox node hjemmeside/proeve.cjs
 BROWSER=webkit node hjemmeside/proeve.cjs
-node riget/tests/mobil.cjs http://127.0.0.1:8786/danernes-tidsalder/spil/
+node riget/tests/mobil.cjs http://127.0.0.1:8786/danernes-tidsalder/spil/?v=m8.7
 ```
 
 ## Billedkilder

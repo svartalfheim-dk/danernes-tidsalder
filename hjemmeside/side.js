@@ -48,7 +48,7 @@ hav.addEventListener('click', () => {
 
 const scener = [
   ['bonde', 'Fredericia', 'Ved skovbrynet', 'Bonden ved skoven i Fredericia'],
-  ['plan', 'Fredericia', 'Ved vagtstuen', 'En øksekriger er bestilt under pause'],
+  ['plan', 'Fredericia', 'En ubetalt plan', 'Ved vagtstuen kan du fortryde eller fortsætte og betale for træningen'],
   ['kolding', 'Lillebælt', 'Kolding er truet', 'Rivalen rykker frem mod Kolding på Danmarkskortet'],
 ];
 const oversigt = ['fredericia', 'Lillebælt', 'Fredericia og Kolding', 'Danmarkskortet med Fredericia valgt'];
@@ -56,7 +56,7 @@ const ordrer = [...document.querySelectorAll('details')];
 ordrer.forEach((valg) => {
   valg.addEventListener('toggle', () => {
     const [fil, by, tekst, alt] = scener[ordrer.findIndex((ordre) => ordre.open)] ?? oversigt;
-    scene.src = billede.href = 'billeder/' + fil + '.webp';
+    scene.src = billede.href = 'billeder/' + fil + '.webp?v=87';
     scene.alt = alt;
     find('#sted').replaceChildren(by + ' ', document.createElement('i'), ' ' + tekst);
   });

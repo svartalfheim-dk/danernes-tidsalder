@@ -117,13 +117,13 @@ Krav og modprøver blev gemt før klientændringerne i `83f9a1e`. Projektets gra
 - Model, navigation og grafvisning bestod lokal kontrol. Med den eksisterende beslutning om første ordre gav den afgrænsede PDD-gennemgang **Model PASS, Readiness PASS, Required checks UNKNOWN, Evidence gate UNKNOWN**. Der er ingen ny formel godkendelse.
 - 54 Python-prøver, to ikonprøver og Rust-prøverne bestod. Rust havde 65 i Riget, 16 i Helsingør, 4 i Sydhavn og 9 i den tidligere simulation. Formatering og Clippy bestod i alle fire.
 - Versionskontrollen omfatter 353 eksempler. Den separate Bevy-prøve kørte 32 af dem, som alle bestod. De øvrige 321 lå uden for den prøve. Krøniken gav 64 af 64 lokale referencesvar. Grafikkontrollen omfattede 210 motivfamilier og 122 handlinger. M8.5-kontrollen dækker de oprindelige 12 lydfiler. Klientprøven kontrollerede alle 13 med gården.
-- HTML-filen kunne bygges igen med samme indhold. ZIP-filen blev pakket ud og indholdet sammenlignet. Intet blev offentliggjort.
+- HTML-filen kunne bygges igen med samme indhold. ZIP-filen blev pakket ud og indholdet sammenlignet. På prøvetidspunktet var pakken lokal. Den lille ZIP-fil er efterfølgende udgivet uændret med endelsen `-spil.zip`. [Udgivelsen](../../hjemmeside/README.md) har sin egen kontrol.
 
 | Grundlag | SHA-256 |
 |---|---|
 | GDD og PDD | `16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44` |
 | Danernes-Tidsalder.html | `5802de48a2c4c152b1850f7d5b06dafc98f077bd727239804d5c1add89e98559` |
-| Danernes-Tidsalder-M87.zip | `1e81f3f1e28414fde57e209d7bd532c0617e0b962557e2eada8bd165c04da685` |
+| Danernes-Tidsalder-M87-spil.zip | `1e81f3f1e28414fde57e209d7bd532c0617e0b962557e2eada8bd165c04da685` |
 
 ### Gentag lokalt
 
