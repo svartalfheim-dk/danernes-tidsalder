@@ -23,7 +23,9 @@ async function kontroller(browser) {
     await p.clock.install({ time: new Date('2026-01-02T03:04:00Z') });
     await p.clock.pauseAt(new Date('2026-01-02T03:04:05Z'));
     await p.goto(pathToFileURL(fil).href);
-    await p.waitForSelector('#venter', { state: 'hidden' });
+    // I højformat skjuler CSS ventebeskeden, allerede mens billederne indlæses.
+    // Først efter start() sætter spillet selv attributten hidden.
+    await p.waitForSelector('#venter[hidden]', { state: 'attached' });
     assert.deepEqual(fejl, []);
     return p;
   }
