@@ -1,0 +1,454 @@
+@font-face {
+  font-family: Cinzel;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cinzel.woff2) format("woff2");
+}
+:root {
+  color-scheme: dark;
+  --hav: #081720;
+  --guld: #ecc481;
+  --elfenben: #fff1d2;
+  --rand: #d7ae6a55;
+  --lys: #cad3d6;
+  --titel: Cinzel, Georgia, serif;
+  --top: clamp(75px, 6vw, 94px);
+  --bred: min(89%, 1480px);
+}
+* { box-sizing: border-box }
+body, figure, h1, h2, p { margin: 0 }
+body {
+  background: var(--hav);
+  font: 16px/1.6 system-ui, sans-serif;
+  color: var(--lys);
+}
+[hidden] { display: none !important }
+.bred { width: var(--bred); margin: auto }
+.symboler, .spring { position: absolute }
+.spring { top: -90px; z-index: 4; background: var(--hav); padding: 1em }
+.spring:focus { top: 5px }
+a, button { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent }
+button { font: inherit; cursor: pointer; border: 0; background: none; padding: 0 }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #fff4b4;
+  outline-offset: 5px;
+}
+a:hover, button:hover, strong { color: var(--elfenben) }
+svg {
+  width: 1.4em;
+  height: 1.4em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+i {
+  display: inline-block;
+  vertical-align: middle;
+  width: 6px;
+  height: 6px;
+  margin: 0 .76em .16em;
+  background: var(--guld);
+  transform: rotate(45deg);
+}
+header {
+  position: absolute;
+  z-index: 3;
+  width: 100%;
+  border-bottom: 1px solid var(--rand);
+  background: linear-gradient(180deg, #04111cf5, #06131de6);
+}
+.bjælke, .navn, nav, nav a, .bund, .vandlinje, .valg, .knap, .pakkeinfo, .mere, .filer a {
+  display: flex;
+  align-items: center;
+}
+.bjælke { height: var(--top); justify-content: space-between }
+.navn {
+  font: 600 clamp(17px, 1.5vw, 24px)/1.2 var(--titel);
+  color: var(--elfenben);
+  gap: 15px;
+  letter-spacing: .025em;
+}
+.navn img, .pakkeinfo img {
+  border-radius: 22%;
+  box-shadow: 0 0 0 1px #b58b51bd, 0 5px 20px #0006;
+}
+nav { gap: clamp(24px, 3.2vw, 58px); color: #f1e7d5; font-size: .96rem }
+nav a { position: relative; min-height: 46px; gap: .55em }
+nav a:hover, nav a:first-child, .mere, .git:hover { color: var(--guld) }
+nav a:first-child::after {
+  content: "";
+  position: absolute;
+  top: calc(50% + var(--top)/2 - 3px);
+  left: 47%;
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: var(--guld);
+}
+.git::before { content: ""; height: 21px; width: 1px; background: var(--rand); margin-right: 1.5vw }
+.git svg:last-child, .mere svg { width: 15px; height: 15px }
+#menu { display: none }
+
+.kyst {
+  position: relative;
+  isolation: isolate;
+  background: #04111c;
+}
+.kyst::before, .kyst::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.kyst::before {
+  background: url(baeltet.webp) 63% 35% / cover no-repeat;
+}
+.kyst::after {
+  background:
+    linear-gradient(0deg,#04121ef7,transparent 23%),
+    linear-gradient(90deg, #03101aab 0%, #06142194 32%, transparent 65%),
+    radial-gradient(ellipse 42% 60% at 24% 53%, #06132280 8%, transparent);
+}
+.forside {
+  min-height: clamp(665px, min(56vw, 82svh), 950px);
+  padding-block: calc(var(--top) + 60px) 112px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.ord { width: 47%; text-align: center; margin-inline-start: 1.5% }
+.segl {
+  width: clamp(172px, 15vw, 254px);
+  height: auto;
+  color: var(--guld);
+  filter: drop-shadow(0 2px 6px #000c);
+  margin-bottom: clamp(2px, .7vw, 14px);
+}
+h1 {
+  text-transform: uppercase;
+  font: 600 clamp(64px, 6.32vw, 106px)/1.05 var(--titel);
+  letter-spacing: .012em;
+  color: var(--elfenben);
+  filter: drop-shadow(0 4px 8px #0008);
+}
+h1 span { display: block }
+@supports (background-clip: text) {
+  h1 {
+    background: linear-gradient(#fff9e9 5%, #ffebbf 24%, #eabe7b 48%, #fff8e0 55%, #ffe1a6 79%, #d29d57 100%);
+    background-clip: text;
+    color: transparent;
+  }
+}
+.motto {
+  color: #fbe8c7;
+  margin: clamp(15px, 1.5vw, 28px) auto clamp(32px, 3vw, 50px);
+  font: italic clamp(21px, 1.8vw, 31px)/1.2 Georgia, serif;
+  text-shadow: 0 1px 5px #000;
+}
+.valg { justify-content: center; gap: 18px }
+.knap {
+  position: relative;
+  justify-content: center;
+  border: 1px solid #e8c588bd;
+  background: linear-gradient(#122b37eb, #071621ea);
+  color: var(--elfenben);
+  gap: .7em;
+  min-height: clamp(56px, 4.3vw, 72px);
+  padding: .8em clamp(18px, 1.9vw, 38px);
+  border-radius: 4px;
+  font: 600 clamp(15px, 1.25vw, 21px)/1.15 var(--titel);
+  white-space: nowrap;
+  box-shadow: 0 5px 12px #02091173, inset 0 1px 3px #f7dd9c24;
+  transition: filter .2s, transform .2s;
+}
+.knap::after {
+  content: "";
+  inset: 4px;
+  position: absolute;
+  border: 1px solid #ffdc9338;
+  pointer-events: none;
+}
+.roed {
+  background: linear-gradient(#a94332, #76251d);
+  border-color: var(--guld);
+  text-shadow: 0 1px 4px #54140c;
+}
+.roed::after { border-color: #ffcd7d78 }
+.knap svg { color: #ffdc9c }
+.roed svg { width: 1.6em; height: 1.6em }
+.knap:hover { filter: brightness(1.2); transform: translateY(-2px) }
+.knap:active { transform: none }
+.vandlinje {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+.udgave, .overlinje, figcaption, .filer b {
+  font: 600 .75rem/1.5 system-ui, sans-serif;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--guld);
+}
+.udgave { padding: .8em 0; font-size: .72rem; color: #edd7b0 }
+#hav, #menu, dialog button {
+  border: 1px solid #dcb5779c;
+  border-radius: 50%;
+  color: var(--guld);
+  width: 46px;
+  height: 46px;
+  background: #07151eca;
+  place-items: center;
+}
+#hav, dialog button { display: grid }
+#hav:hover, #hav[aria-pressed=true], #menu:hover, dialog button:hover { color: #fff6d7; background: #29444f }
+.deling {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(90deg,#93734188,#fbda8bbb 45%,#fbda8bbb 55%,#93734188);
+  display: grid;
+  place-items: center;
+}
+.deling i {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: #eabe74;
+  border: 4px solid #091821;
+  outline: 1px solid #d5ab69;
+  box-shadow: 0 0 0 4px #081720;
+  margin: 0;
+}
+.egenskaber {
+  background: linear-gradient(#102633, #091b26);
+  border-bottom: 1px solid #cfa56833;
+}
+.træk { display: grid; grid-template-columns: repeat(3, 1fr); padding: clamp(32px, 3.1vw, 60px) 0 }
+article {
+  display: flex;
+  gap: clamp(12px, 1.6vw, 32px);
+  align-items: center;
+  padding-inline: clamp(15px, 2.4vw, 48px);
+  position: relative;
+}
+article:first-child { padding-left: 0 }
+article:last-child { padding-right: 0 }
+article + article::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 1px;
+  background: linear-gradient(transparent, var(--rand) 20% 80%, transparent);
+}
+.brik {
+  display: block;
+  width: clamp(80px, 7.3vw, 129px);
+  aspect-ratio: 1;
+  flex: none;
+  background: url(billeder/steder.webp) 0 0 / 300% 300%;
+  filter: drop-shadow(0 8px 8px #0006);
+}
+.gaard { background-position: 0 50% }
+.skib { background: url(billeder/skibe.webp) 100% 100% / 200% 200% }
+h2 { font: 600 clamp(34px, 3.1vw, 53px)/1.18 var(--titel); color: var(--elfenben) }
+article h2 { font-size: clamp(18px, 1.42vw, 24px); color: var(--guld); margin-bottom: .45em }
+article p { font-size: clamp(14px, 1.06vw, 17px); line-height: 1.55 }
+.guide {
+  padding: clamp(64px, 7vw, 128px) 0;
+  display: grid;
+  grid-template-columns: 39fr 53fr;
+  gap: 8%;
+  align-items: center;
+}
+.overlinje { margin-bottom: 12px }
+.guide h2, .pakkeinfo { margin-bottom: 20px }
+.raad { margin: 32px 0 24px; border-bottom: 1px solid var(--rand) }
+details { border-top: 1px solid var(--rand) }
+summary {
+  color: var(--elfenben);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 17px 0;
+  list-style: none;
+  font: 600 19px/1.4 var(--titel);
+}
+summary::-webkit-details-marker { display: none }
+summary span { color: var(--guld); margin-right: 18px; font-size: .85em }
+summary::after {
+  content: "";
+  margin: 0 .45em 0 auto;
+  width: .45em;
+  height: .45em;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  transform: rotate(45deg);
+  color: var(--guld);
+}
+summary:hover, details[open] summary { color: var(--guld) }
+details[open] summary::after { transform: rotate(225deg) }
+details p { padding: 0 1em 24px 2.38em }
+.mere { width: fit-content; gap: .5em; font-weight: 600 }
+.ramme {
+  border: 1px solid #b79661;
+  box-shadow: 0 0 0 4px var(--hav), 0 0 0 5px var(--rand), 0 16px 50px #0007;
+  display: block;
+  position: relative;
+  cursor: zoom-in;
+}
+.ramme img { width: 100%; height: auto; display: block }
+.ramme svg {
+  background: var(--hav);
+  color: var(--guld);
+  padding: 9px;
+  border: 1px solid var(--rand);
+  width: 42px;
+  height: 42px;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+figcaption { margin-top: 26px; text-align: center }
+.download {
+  border-block: 1px solid var(--rand);
+  background: linear-gradient(115deg,#0d2935ed,#0b1924ef), url(baeltet.webp) center 92% / cover;
+}
+.pakker {
+  display: grid;
+  grid-template-columns: 40fr 52fr;
+  column-gap: 8%;
+  align-content: center;
+  align-items: start;
+  padding-block: clamp(54px, 6vw, 110px);
+}
+.pakkeinfo { gap: 22px; align-self: end }
+.pakkeinfo img { width: clamp(76px, 6vw, 100px); height: auto }
+.pakkeinfo .overlinje { margin-bottom: 7px }
+.filer { grid-area: 1 / 2 / span 3; border-top: 1px solid var(--rand) }
+.filer a { gap: 1.3em; padding-block: 1.35em; border-bottom: 1px solid var(--rand); color: var(--elfenben) }
+.filer a:hover { color: var(--guld); background: #ffffff06 }
+.filer svg { color: var(--guld); margin-left: .4em }
+.filer span { font: 600 21px/1.3 var(--titel) }
+.filer small { display: block; color: var(--lys); margin-top: .25em; font: 400 .9rem/1.45 system-ui, sans-serif }
+.filer b { margin-left: auto; white-space: nowrap; letter-spacing: .08em }
+.gem { margin-top: 15px; font-size: .9rem }
+.bund { gap: 2.2em; font-size: .91rem; padding: 2.5em 0 }
+.bund .navn { margin-right: auto; font-size: 16px }
+dialog { background: transparent; padding: 0; border: 0; overflow: visible; max-width: 94%; max-height: 100% }
+dialog::backdrop { background: #010a10f0 }
+.indhold { width: fit-content; display: grid; justify-items: end; gap: 10px; padding-block: 6px }
+.indhold img, video {
+  display: block;
+  max-width: 92vw;
+  max-height: calc(100dvh - 112px);
+  border: 1px solid var(--rand);
+  box-shadow: 0 0 55px #0009;
+}
+video { width: min(1160px, 92vw); aspect-ratio: 16/9; background: #03101b }
+body:has(dialog[open]) { overflow: hidden }
+@media (max-width: 1160px) {
+  :root { --bred: 92% }
+  .forside { min-height: 650px }
+  .ord { width: 52%; margin: 0 }
+  .træk { padding-block: 32px }
+  article { gap: 14px; padding-inline: 16px }
+  .guide, .pakker { column-gap: 5% }
+  .filer a { gap: 15px }
+}
+@media (max-width: 960px) {
+  nav { gap: 22px; font-size: .91rem }
+  .navn { gap: 10px; font-size: 16px }
+  .navn img { width: 42px; height: 42px }
+  h1 { font-size: 6.9vw }
+  .motto { font-size: 2.4vw }
+  .knap { padding-inline: 1em; font-size: 14px; min-height: 52px }
+  .valg { gap: 10px }
+  .forside { min-height: 560px }
+  .kyst::before { background-position: 55% 52% }
+  .træk article { flex-direction: column; text-align: center }
+  .guide { grid-template-columns: 1fr 1fr; gap: 45px }
+  .filer b { font-size: .67rem }
+}
+@media (max-width: 760px) {
+  :root { --bred: 89%; --top: 66px }
+  .bjælke { flex-wrap: wrap }
+  #menu { display: grid; border: 0; background: none }
+  nav { width: 100%; justify-content: space-between; gap: 10px }
+  .bjælke:has(#menu[hidden]) { height: auto; padding-top: 10px }
+  #menu[aria-expanded=false]:not([hidden]) + nav { display: none }
+  #menu[aria-expanded=true] + nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #071722;
+    padding: 10px 5.5vw 22px;
+    box-shadow: 0 10px 25px #020c17a6;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+  }
+  nav a:first-child::after, .git::before { display: none }
+  .guide, .pakker { grid-template-columns: 1fr; gap: 0 }
+  .filer { grid-area: auto; margin-block: 26px 8px }
+  .guide { row-gap: 42px }
+  .bund { flex-wrap: wrap; justify-content: center; gap: 1.35em }
+  .bund .navn { width: 100%; margin: auto; justify-content: center }
+  .forside { min-height: 520px; padding: 120px 0 100px }
+  .ord { width: 58% }
+  .valg { flex-wrap: wrap }
+  .motto { font-size: 18px }
+  .træk article { padding-inline: 12px }
+  article h2 { font-size: 16px }
+}
+@media (max-width: 660px) and (orientation: portrait), (max-width: 540px) {
+  .forside { display: block; padding-block: calc(var(--top) + clamp(178px, 52vw, 306px)) 92px }
+  .kyst::before { background-position: 91% top; background-size: auto clamp(346px, 92vw, 600px); top: 28px }
+  .kyst::after {
+    background: linear-gradient(0deg, #061420 0%, #061420 41%, transparent 66%),
+      linear-gradient(180deg, #04101e, transparent 20%);
+  }
+  .ord { width: 100% }
+  .segl { width: 155px; margin-bottom: 2px }
+  h1 { font-size: 12.35vw }
+  .motto { font-size: 5.1vw; margin-block: 15px 26px }
+  .vandlinje { bottom: 19px }
+  .udgave { font-size: .64rem }
+  .knap { min-height: 52px; font-size: 14px; padding-inline: 13px }
+  .træk { display: block; padding-block: 12px }
+  .træk article { flex-direction: row; text-align: left; padding: 20px 0; gap: 5vw }
+  article + article::before { inset: 0 0 auto; width: auto; height: 1px; background: var(--rand) }
+  article h2 { font-size: 18px }
+  .brik { width: 21vw }
+  .filer span { font-size: 18px }
+  .filer b { letter-spacing: .04em }
+  .filer svg { margin-left: 0 }
+}
+@media (orientation: landscape) and (max-height: 560px) and (min-width: 541px) {
+  :root { --top: 54px }
+  .navn img { width: 36px; height: 36px }
+  .forside { padding-block: 70px 58px; min-height: max(100svh, 310px) }
+  .kyst::before { background-position: 55% 18% }
+  .ord { width: 53% }
+  .segl { width: 112px; margin: 0 }
+  h1 { font-size: min(6.7vw, 12vh) }
+  .motto { margin-block: 8px 17px; font-size: min(2.4vw, 5vh) }
+  .knap { font-size: clamp(12px, 1.7vw, 16px); min-height: 44px; padding: .7em .92em }
+  .vandlinje { bottom: 6px }
+  .udgave { font-size: .62rem }
+  #hav { width: 42px; height: 42px }
+}
+@media (orientation: landscape) and (min-width: 541px) and (max-width: 660px) {
+  .ord { width: 57% }
+  .knap { padding-inline: .62em }
+  .valg { gap: 7px }
+}
+@media (max-width: 388px) {
+  .valg { flex-direction: column }
+  .knap { width: min(250px, 100%) }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } }
+@media (prefers-reduced-motion: reduce) { .knap { transition: none } }

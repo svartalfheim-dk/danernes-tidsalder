@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081821">
+  <title>Danernes Tidsalder · Dansk strategispil i realtid</title>
+  <meta name="description" content="Før dine folk fra Fredericia over Lillebælt i et dansk strategispil i realtid. Spil direkte i browseren, eller hent hele felttoget til offlinebrug.">
+  <meta property="og:title" content="Danernes Tidsalder · Vejen til kronen">
+  <meta property="og:description" content="Ét land. Mange herskere. Én krone. Spil gratis i browseren.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="da_DK">
+  <meta property="og:url" content="https://svartalfheim-dk.github.io/danernes-tidsalder/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/svartalfheim-dk/danernes-tidsalder/main/.github/spilstart.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="180.png">
+  <link rel="preload" href="cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="baeltet.webp" as="image">
+  <link rel="stylesheet" href="side.css">
+  <script defer src="side.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" class="symboler" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="pil" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="hent" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="kryds" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="svaerd" viewBox="0 0 32 32"><path d="m3 3 6 1 16 17-4 4L4 9zM18 27l9-9m-4 5 6 6M29 3l-6 1-5 5 5 5 5-5zM9 18l-3 3 5 5 3-3M5 18l9 9m-5-4-6 6M27 29l2-2m-26 0 2 2"/></symbol>
+    <symbol id="lyd" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/></symbol>
+    <symbol id="lukket" viewBox="0 0 24 24"><path d="m16 10 5 5m0-5-5 5"/></symbol>
+    <symbol id="aaben" viewBox="0 0 24 24"><path d="M16 8q3.5 4 0 8m3-11q6 7 0 14"/></symbol>
+    <symbol id="forstoer" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="github" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+  </svg>
+
+  <a class="spring" href="#spillet">Gå til spillet</a>
+  <header id="top">
+    <div class="bred bjælke">
+      <a class="navn" href="#top"><img src="180.png" alt="" width="50" height="50">Danernes Tidsalder</a>
+      <button id="menu" hidden aria-controls="navigation" aria-expanded="false" aria-label="Menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+      </button>
+      <nav id="navigation" aria-label="Hovedmenu">
+        <a href="#spillet">Spillet</a>
+        <a href="#spilguide">Spilguide</a>
+        <a href="#download">Hent spillet</a>
+        <a class="git" href="https://github.com/svartalfheim-dk/danernes-tidsalder">
+          <svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg aria-hidden="true"><use href="#pil"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="kyst" id="spillet" aria-labelledby="titel">
+      <div class="bred forside">
+        <div class="ord">
+          <svg class="segl" aria-hidden="true" viewBox="0 0 246 46">
+            <g stroke-width="1"><path d="M0 24h87m72 0h87M38 27h42m86 0h42"/>
+            <path d="m84 24 6-4 6 4-6 4zm66 0 6-4 6 4-6 4z" fill="currentColor"/></g>
+            <path d="m103 12 11 9 9-17 9 17 11-9-5 19h-30zM109 36h28m-23 5h18" stroke-width="2.1"/>
+            <path d="m123 16 3 7-3 4-3-4z" fill="currentColor"/>
+            <circle cx="102" cy="10" r="1.7"/><circle cx="144" cy="10" r="1.7"/>
+          </svg>
+          <h1 id="titel">Danernes <span>Tidsalder</span></h1>
+          <p class="motto">Ét land. Mange herskere. Én krone.</p>
+          <div class="valg">
+            <a class="knap roed" href="spil/"><svg aria-hidden="true"><use href="#svaerd"/></svg>Spil i browseren</a>
+            <a class="knap film" id="intro" href="Vejen-til-kronen.mp4">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="m10 7.5 7 4.5-7 4.5z"/></svg>Se introfilm
+            </a>
+          </div>
+        </div>
+        <div class="vandlinje">
+          <a class="udgave" href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.6">M8.6 <i></i> Vejen til kronen</a>
+          <button hidden id="hav" aria-pressed="false" aria-label="Havlyd" title="Slå havlyd til">
+            <svg aria-hidden="true"><use href="#lyd"/><use id="toner" href="#lukket"/></svg>
+          </button>
+          <audio id="boelger" preload="none" loop src="kyst.mp3"></audio>
+        </div>
+      </div>
+    </section>
+
+    <div class="deling" aria-hidden="true"><i></i></div>
+    <section class="egenskaber" aria-label="I spillet">
+      <div class="bred træk">
+        <article>
+          <span class="brik gaard" aria-hidden="true"></span>
+          <div><h2>Byg din landsby</h2><p>Send bønder i skoven, dyrk jorden og rejs en vagtstue.</p></div>
+        </article>
+        <article>
+          <span class="brik skib" aria-hidden="true"></span>
+          <div><h2>Kryds Lillebælt</h2><p>Sæt kurs mod Fyn. Hvem vogter Kolding imens?</p></div>
+        </article>
+        <article>
+          <span class="brik borg" aria-hidden="true"></span>
+          <div><h2>Saml Danmark</h2><p>Begynd i Jelling, og læg alle 18 byer under din krone.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="bred guide" id="spilguide" aria-labelledby="guide-titel">
+      <div>
+        <p class="overlinje">Spilguide <i></i> Striden om Lillebælt</p>
+        <h2 id="guide-titel">Dine første ordrer</h2>
+        <p>Vælg <strong>Lær at spille</strong> i spillets hovedmenu. Tre korte øvelser fører dig fra skoven ved Fredericia til forsvaret af Kolding.</p>
+        <div class="raad">
+          <details name="ordre" open>
+            <summary><span>01</span>Hent træ</summary>
+            <p>Åbn Fredericia, og vælg <strong>Hug træ</strong>. Følg bonden tilbage. Først når han har leveret sit læs, stiger lageret fra 36 til 38.</p>
+          </details>
+          <details name="ordre">
+            <summary><span>02</span>Hverv en kriger</summary>
+            <p>Vælg <strong>Folk → Vagtstue</strong> i Fredericia. Sæt tiden på pause og bestil en øksekriger. Når du fortsætter, betaler du to træ og seks mad.</p>
+          </details>
+          <details name="ordre">
+            <summary><span>03</span>Forsvar Kolding</summary>
+            <p>Åbn varslet, og vælg <strong>Flyt til Kolding → Marchér</strong>. Før forsvaret, og hold fjenden væk fra torvet ved langhuset.</p>
+          </details>
+        </div>
+        <a class="mere" href="https://github.com/svartalfheim-dk/danernes-tidsalder/blob/main/riget/vejen-til-kronen.md">Læs hele spilguiden <svg aria-hidden="true"><use href="#pil"/></svg></a>
+      </div>
+      <figure>
+        <a class="ramme" href="billeder/bonde.webp" id="forstoer-billede" aria-label="Vis spilbilledet i stor størrelse">
+          <img id="scene" width="1440" height="900" loading="lazy" src="billeder/bonde.webp" alt="Bonden ved skoven i Fredericia">
+          <svg aria-hidden="true"><use href="#forstoer"/></svg>
+        </a>
+        <figcaption id="sted">Fredericia <i></i> Ved skovbrynet</figcaption>
+      </figure>
+    </section>
+
+    <section class="download" id="download" aria-labelledby="hent-titel">
+      <div class="bred pakker">
+        <div class="pakkeinfo">
+          <img src="Danernes-Tidsalder.png" width="100" height="100" alt="" loading="lazy">
+          <div>
+            <p class="overlinje">M8.6 <i></i> Vejen til kronen</p>
+            <h2 id="hent-titel">Hent spillet</h2>
+          </div>
+        </div>
+        <p>Pak filen ud og åbn <strong>Danernes-Tidsalder.html</strong> i din browser. Spil offline i bredformat på Mac, pc, tablet eller telefon.</p>
+        <div class="filer">
+          <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip">
+            <svg aria-hidden="true"><use href="#hent"/></svg>
+            <span>Spillet <small>Dansk intro, tre øvelser og spilikon</small></span><b>ZIP · 26 MB</b>
+          </a>
+          <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip">
+            <svg aria-hidden="true"><use href="#hent"/></svg>
+            <span>Hele pakken <small>Også to selvstændige baner, syv gemte stillinger og filmen</small></span><b>ZIP · 62 MB</b>
+          </a>
+          <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-spilikon.zip">
+            <svg aria-hidden="true"><use href="#hent"/></svg>
+            <span>Spilikonet <small>Mac, Windows og PNG i original størrelse</small></span><b>ZIP · 6,7 MB</b>
+          </a>
+        </div>
+        <p class="gem">Vil du flytte en kamp fra browseren? Vælg <strong>Menu → Hent kopi</strong> i spillet og brug <strong>Åbn spilfil</strong> i den nye udgave.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="bred bund">
+      <a class="navn" href="#top"><img src="32.png" alt="" width="32" height="32">Danernes Tidsalder</a>
+      <a href="https://github.com/svartalfheim-dk/danernes-tidsalder">Kildekode</a>
+      <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.6">Udgivelse</a>
+      <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/issues/new">Meld en fejl</a>
+    </div>
+  </footer>
+
+  <dialog id="fremviser" aria-label="Introfilm">
+    <div class="indhold">
+      <button aria-label="Luk" autofocus><svg aria-hidden="true"><use href="#kryds"/></svg></button>
+      <video hidden preload="none" playsinline controls aria-label="Vejen til kronen. 18 sekunder med dansk tale og indbrændte undertekster.">
+        <source src="intro.webm" type="video/webm">
+        <source src="Vejen-til-kronen.mp4" type="video/mp4">
+      </video>
+      <img hidden alt="">
+      <a class="mere" href="Vejen-til-kronen.mp4" download>Hent introfilm · MP4 <svg aria-hidden="true"><use href="#hent"/></svg></a>
+    </div>
+  </dialog>
+</body>
+</html>

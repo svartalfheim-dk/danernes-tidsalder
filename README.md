@@ -1,18 +1,52 @@
-<img src="grafik/spilikon/180.png" alt="" width="80" align="right">
+<p align="center">
+  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/"><img src="grafik/spilikon/180.png" width="92" height="92" alt="Danernes Tidsalder"></a>
+</p>
 
-# Danernes Tidsalder
+<h1 align="center">Danernes Tidsalder</h1>
+<p align="center"><em>Ét land. Mange herskere. Én krone.</em></p>
 
-**[Hent spillet til Mac og pc (ZIP, 21 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip)** · [Hele spilpakken med syv gemte stillinger](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip) · [Hent introfilmen](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Vejen-til-kronen.mp4)
+<p align="center">
+  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/spil/"><img src=".github/spil.svg" alt="Spil i browseren" width="221" height="50"></a>
+  &nbsp;
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip"><img src=".github/hent.svg" alt="Hent spillet som ZIP på 26 MB" width="221" height="50"></a>
+</p>
 
-**[M8.6 · Vejen til kronen](riget/vejen-til-kronen.md)** kan spilles offline. Pak ZIP-filen ud, og åbn `Danernes-Tidsalder.html` i en browser i bredformat. Vælg **Se intro og begynd** for at give din første ordre i Fredericia, eller **Spil nu** for at gå direkte til felttoget.
+<p align="center">
+  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/">Spillets hjemmeside</a> ·
+  <a href="https://svartalfheim-dk.github.io/danernes-tidsalder/#spilguide">Spilguide</a> ·
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.6">Alle downloads</a> ·
+  <a href="https://github.com/svartalfheim-dk/danernes-tidsalder/issues/new">Meld en fejl</a>
+</p>
 
-**[Spilikon til Mac](grafik/spilikon/Danernes-Tidsalder.icns)** · [Windows](grafik/spilikon/Danernes-Tidsalder.ico) · [PNG](grafik/spilikon/Danernes-Tidsalder.png) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
+[![Startskærm med langskibet på Lillebælt. Tryk for at spille.](.github/spilstart.png)](https://svartalfheim-dk.github.io/danernes-tidsalder/spil/)
 
-Ikonet er tilføjet efter udgivelsen af M8.6. [Byg fra kildekoden](riget/README.md#byg-fra-projektroden) for at få den samlede ZIP med ikonet i browserfanen, på indlæsningsskærmen og som separate filer.
+## Vejen til kronen · M8.6
 
-![Startskærmen med skibet på Lillebælt og valgene Lær at spille og Spil nu](.github/spilstart.png)
+Du har Fredericia og Kolding. På den anden side af Lillebælt ligger Middelfart. Hvis du sender hæren til Fyn, hvem skal så forsvare Kolding?
 
-[Spil Striden om Lillebælt](riget/striden-om-lillebaelt.md) · [Spil Felttoget om Fyn](riget/felttoget-om-fyn.md) · [Spil Slaget ved vadet](riget/slaget-ved-vadet.md) · [Spil Kampen om kronen](riget/kampen-om-kronen.md) · [Spil Viden på kysten og Rivaliserende kongeriger](riget/viden-og-magt.md) · [Spil Saml Danmark](riget/README.md) · [Spil Hold Helsingør](helsingoer/README.md) · [Spil Fra skov til skib](sydhavn/README.md) · [Udvikling](#begynd-udviklingen-i-sydhavn) · [Læs spilleregler 1](regler/spilleregler.md) · [Slå en handling og dens modprøve op](regler/handlinger.md) · [Åbn OpenWiki](openwiki/quickstart.md) · [Se beslutningerne](openwiki/projekt/beslutninger.md) · [Udforsk GDD-grafen](gdd-graph.md)
+**Danernes Tidsalder** er et dansk strategispil i realtid. Vælg **Se intro og begynd** for at give din første ordre i Fredericia. **Lær at spille** giver dig tre øvelser. I det frie felttog har du en time til at holde alle fire byer. Felttoget er opdigtet. Byernes historie finder du i Danernes Krønike.
+
+| [Opbyg Fredericia](riget/slaget-ved-vadet.md) | [Hverv en hær](riget/vejen-til-kronen.md#tre-øvelser) | [Red Kolding](riget/striden-om-lillebaelt.md) |
+| :---: | :---: | :---: |
+| ![En bonde går til skoven](hjemmeside/billeder/bonde.webp) | ![En kriger bestilles på pause](hjemmeside/billeder/plan.webp) | ![Et angreb truer Kolding](hjemmeside/billeder/kolding.webp) |
+
+### Spil offline på Mac, pc, tablet eller telefon
+
+Pak [spillet med ikoner (26 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86-spil.zip) ud og åbn **Danernes-Tidsalder.html** i browseren i bredformat. På Mac kan du bruge **Åbn med → Safari** i Finder. [Hele pakken (62 MB)](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-M86.zip) indeholder også syv gemte stillinger, to selvstændige baner og introfilmen.
+
+Gem et felttog i browseren, eller vælg **Menu → Hent kopi** for at flytte en kamp. Brug **Åbn spilfil** på den nye enhed.
+
+[Introfilm med dansk tale](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Vejen-til-kronen.mp4) · [Spilikon til Mac, Windows og Linux](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/download/m8.6/Danernes-Tidsalder-spilikon.zip) · [Brug ikonet i Finder](grafik/spilikon/Brug-ikonet.md)
+
+### Udforsk spillet
+
+- **På Danmarkskortet** kan du [samle landet](riget/README.md), [forske og møde rivaler](riget/viden-og-magt.md) eller [kæmpe om kronen](riget/kampen-om-kronen.md).
+- **På slagmarken** kan du [tage vadestedet](riget/slaget-ved-vadet.md), [føre hæren til Fyn](riget/felttoget-om-fyn.md) og [kæmpe om Lillebælt](riget/striden-om-lillebaelt.md).
+- **I de første baner** kan du [bygge en færge](sydhavn/README.md) eller [holde Helsingør](helsingoer/README.md).
+
+## Bag spillet
+
+[Byg spillet i Rust](riget/README.md#byg-fra-projektroden) · [Byg hjemmesiden](hjemmeside/README.md) · [GDD-graf](gdd-graph.md) · [Handlinger og modprøver](regler/handlinger.md) · [OpenWiki](openwiki/quickstart.md) · [Beslutninger](openwiki/projekt/beslutninger.md)
 
 **Danernes Tidsalder** er et isometrisk strategispil i realtid om at samle Danmark. [Rust og Bevy](openwiki/projekt/rust-og-bevy.md) er det valgte fundament. [Projektets første beskeder](kilder/projektstart.md) fastlægger navnet og arbejdsformen. [Danmarks Herredømme](openwiki/spil/vision.md) er det oprindelige oplæg. [Spilleregler 1](regler/spilleregler.md) er den faste arbejdsversion for udvikling og kontrol.
 

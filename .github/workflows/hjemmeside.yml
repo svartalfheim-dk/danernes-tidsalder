@@ -1,0 +1,49 @@
+name: Udgiv spillesiden
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'hjemmeside/**'
+      - '.github/workflows/hjemmeside.yml'
+      - 'grafik/spilikon/*.png'
+      - 'riget/intro/baeltet.webp'
+      - 'riget/intro/cinzel.woff2'
+      - 'riget/intro/OFL.md'
+      - 'riget/assets/lyd/kyst.mp3'
+
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  byg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Hent og kontrollér spilfilen og introfilmen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download m8.6 --repo "$GITHUB_REPOSITORY" --dir filer \
+            --pattern 'Danernes-Tidsalder-M86-spil.zip' --pattern 'Vejen-til-kronen.mp4'
+          python3 hjemmeside/byg.py filer _site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+  udgiv:
+    needs: byg
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.side.outputs.page_url }}
+    steps:
+      - id: side
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
