@@ -1,4 +1,4 @@
-<!-- gdd-navigation/0.1 project=project.danernes-tidsalder sha256=d2b5671a46c08569797d42234f2287de0764b89a399c7c746014b4cdb850f8ee -->
+<!-- gdd-navigation/0.1 project=project.danernes-tidsalder sha256=809a540b7395f82b136b38af40ce67b4c57ce43544c0d1bc530a30067564f1ba -->
 # Danernes Tidsalder
 
 Graph navigation for `project.danernes-tidsalder`.
@@ -1900,6 +1900,12 @@ rule · Ét aktivt togt pr. rige. Normalt 90 sekunder, med Trelleborg 70. Vent p
 - [Danernes Tidsalder · Spilleregler 1 · Danernes Tidsalder · Spilleregler 1 / 07 · Leding, skatter og hændelser](<./regler/spilleregler.md>) · contract (pinned)
 - [Tre spil og kampen om Danmark · Tre spil og kampen om Danmark / En kamp om Helsingør](<./kilder/tre-spil.md>) · provenance (pinned)
 
+<a name="gdd-node-rule.experience"></a>
+
+### `rule.experience`
+
+rule · En synlig vej til første ordre og gentagelse i fri kamp. Bevægelse og lyd forklarer handlingen uden at ændre udfaldet.
+
 <a name="gdd-node-rule.export"></a>
 
 ### `rule.export`
@@ -3390,6 +3396,66 @@ scenario · Et almindeligt togt har været væk i 90 sekunder og en havn er åbe
 ### `scenario.expedition.normal`
 
 scenario · Et almindeligt togt har været væk i 90 sekunder og en havn er åben. Gennemfør retur. Tolv sølv til en almindelig profil og skibet tilbage.
+
+<a name="gdd-node-scenario.experience.defend"></a>
+
+### `scenario.experience.defend`
+
+scenario · Ny hær nær første varsel. Vis byen, flyt hæren, bekræft og forsvar torvet. Først et vundet forsvar giver sejr.
+
+<a name="gdd-node-scenario.experience.landscape"></a>
+
+### `scenario.experience.landscape`
+
+scenario · Bredformat fra lille telefon til pc. Åbn og følg alle tre øvelser. Hovedhandlinger har frie midtpunkter og måler mindst 44 × 44 CSS-pixel.
+
+<a name="gdd-node-scenario.experience.place"></a>
+
+### `scenario.experience.place`
+
+scenario · Kysten spiller. Gå ind i landsbyen, sæt på pause og fortsæt. Kysten stopper og kun gårdens miljø vender tilbage.
+
+<a name="gdd-node-scenario.experience.recruit"></a>
+
+### `scenario.experience.recruit`
+
+scenario · Ledig vagtstue. Tryk på huset eller skiltet og hverv direkte. Der betales én gang. En ny øksekriger efter ti spilsekunder.
+
+<a name="gdd-node-scenario.experience.repeat"></a>
+
+### `scenario.experience.repeat`
+
+scenario · Frit felttog i Fredericia. Find det eksisterende hus og hverv. Samme pris og resultat uden en ny bygning.
+
+<a name="gdd-node-scenario.experience.return"></a>
+
+### `scenario.experience.return`
+
+scenario · Øvelse åbnet fra eget felttog. Drej enheden og afslut øvelsen. Kampens tid og log er bevaret på pause.
+
+<a name="gdd-node-scenario.experience.still"></a>
+
+### `scenario.experience.still`
+
+scenario · Forsvar med reduceret bevægelse og slukket lyd. Gennemfør slaget. Uændret udfald og læselig melding uden bevægelse eller lyd.
+
+<a name="gdd-node-scenario.experience.stroke"></a>
+
+### `scenario.experience.stroke`
+
+scenario · Synligt skovarbejde. Følg hugget frem til levering. Hvile og arbejde kan skelnes. Kun levering tæller.
+
+<a name="gdd-node-scenario.experience.undo"></a>
+
+### `scenario.experience.undo`
+
+scenario · Spillet er sat på pause. Planlæg, fortryd, planlæg igen og fortsæt. Kun den sidste ordre koster 2 træ og 6 mad.
+
+<a name="gdd-node-scenario.experience.wood"></a>
+
+### `scenario.experience.wood`
+
+scenario · Fredericia med 36 træ. Hug træ og afbryd før levering. Kun den første bondes virkelige levering giver fremdrift.
 
 <a name="gdd-node-scenario.export.control"></a>
 
@@ -12912,6 +12978,186 @@ scenario · To arbejdere er klar til at tage skovens sidste enhed. Fordel i begg
 ### `edge.action.tutorial-return.depends_on.action.tick`
 
 [`action.tutorial-return`](#gdd-node-action.tutorial-return) → [`action.tick`](#gdd-node-action.tick) · depends\_on
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.start-menu"></a>
+
+### `edge.rule.experience.constrains.action.start-menu`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.start-menu`](#gdd-node-action.start-menu) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.tutorial"></a>
+
+### `edge.rule.experience.constrains.action.tutorial`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.tutorial`](#gdd-node-action.tutorial) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.tutorial-return"></a>
+
+### `edge.rule.experience.constrains.action.tutorial-return`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.tutorial-return`](#gdd-node-action.tutorial-return) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.first-action"></a>
+
+### `edge.rule.experience.constrains.action.first-action`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.first-action`](#gdd-node-action.first-action) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.alerts"></a>
+
+### `edge.rule.experience.constrains.action.alerts`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.alerts`](#gdd-node-action.alerts) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.commands"></a>
+
+### `edge.rule.experience.constrains.action.commands`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.commands`](#gdd-node-action.commands) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.queue"></a>
+
+### `edge.rule.experience.constrains.action.queue`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.queue`](#gdd-node-action.queue) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.replay"></a>
+
+### `edge.rule.experience.constrains.action.replay`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.replay`](#gdd-node-action.replay) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.gather"></a>
+
+### `edge.rule.experience.constrains.action.gather`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.gather`](#gdd-node-action.gather) · constrains
+
+<a name="gdd-edge-edge.rule.experience.constrains.action.damage"></a>
+
+### `edge.rule.experience.constrains.action.damage`
+
+[`rule.experience`](#gdd-node-rule.experience) → [`action.damage`](#gdd-node-action.damage) · constrains
+
+<a name="gdd-edge-edge.scenario.experience.landscape.exercises.action.start-menu"></a>
+
+### `edge.scenario.experience.landscape.exercises.action.start-menu`
+
+[`scenario.experience.landscape`](#gdd-node-scenario.experience.landscape) → [`action.start-menu`](#gdd-node-action.start-menu) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.landscape.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.landscape.verifies.rule.experience`
+
+[`scenario.experience.landscape`](#gdd-node-scenario.experience.landscape) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.wood.exercises.action.first-action"></a>
+
+### `edge.scenario.experience.wood.exercises.action.first-action`
+
+[`scenario.experience.wood`](#gdd-node-scenario.experience.wood) → [`action.first-action`](#gdd-node-action.first-action) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.wood.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.wood.verifies.rule.experience`
+
+[`scenario.experience.wood`](#gdd-node-scenario.experience.wood) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.recruit.exercises.action.tutorial"></a>
+
+### `edge.scenario.experience.recruit.exercises.action.tutorial`
+
+[`scenario.experience.recruit`](#gdd-node-scenario.experience.recruit) → [`action.tutorial`](#gdd-node-action.tutorial) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.recruit.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.recruit.verifies.rule.experience`
+
+[`scenario.experience.recruit`](#gdd-node-scenario.experience.recruit) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.undo.exercises.action.queue"></a>
+
+### `edge.scenario.experience.undo.exercises.action.queue`
+
+[`scenario.experience.undo`](#gdd-node-scenario.experience.undo) → [`action.queue`](#gdd-node-action.queue) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.undo.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.undo.verifies.rule.experience`
+
+[`scenario.experience.undo`](#gdd-node-scenario.experience.undo) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.repeat.exercises.action.commands"></a>
+
+### `edge.scenario.experience.repeat.exercises.action.commands`
+
+[`scenario.experience.repeat`](#gdd-node-scenario.experience.repeat) → [`action.commands`](#gdd-node-action.commands) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.repeat.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.repeat.verifies.rule.experience`
+
+[`scenario.experience.repeat`](#gdd-node-scenario.experience.repeat) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.defend.exercises.action.alerts"></a>
+
+### `edge.scenario.experience.defend.exercises.action.alerts`
+
+[`scenario.experience.defend`](#gdd-node-scenario.experience.defend) → [`action.alerts`](#gdd-node-action.alerts) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.defend.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.defend.verifies.rule.experience`
+
+[`scenario.experience.defend`](#gdd-node-scenario.experience.defend) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.return.exercises.action.tutorial-return"></a>
+
+### `edge.scenario.experience.return.exercises.action.tutorial-return`
+
+[`scenario.experience.return`](#gdd-node-scenario.experience.return) → [`action.tutorial-return`](#gdd-node-action.tutorial-return) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.return.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.return.verifies.rule.experience`
+
+[`scenario.experience.return`](#gdd-node-scenario.experience.return) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.place.exercises.action.replay"></a>
+
+### `edge.scenario.experience.place.exercises.action.replay`
+
+[`scenario.experience.place`](#gdd-node-scenario.experience.place) → [`action.replay`](#gdd-node-action.replay) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.place.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.place.verifies.rule.experience`
+
+[`scenario.experience.place`](#gdd-node-scenario.experience.place) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.stroke.exercises.action.gather"></a>
+
+### `edge.scenario.experience.stroke.exercises.action.gather`
+
+[`scenario.experience.stroke`](#gdd-node-scenario.experience.stroke) → [`action.gather`](#gdd-node-action.gather) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.stroke.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.stroke.verifies.rule.experience`
+
+[`scenario.experience.stroke`](#gdd-node-scenario.experience.stroke) → [`rule.experience`](#gdd-node-rule.experience) · verifies
+
+<a name="gdd-edge-edge.scenario.experience.still.exercises.action.damage"></a>
+
+### `edge.scenario.experience.still.exercises.action.damage`
+
+[`scenario.experience.still`](#gdd-node-scenario.experience.still) → [`action.damage`](#gdd-node-action.damage) · exercises
+
+<a name="gdd-edge-edge.scenario.experience.still.verifies.rule.experience"></a>
+
+### `edge.scenario.experience.still.verifies.rule.experience`
+
+[`scenario.experience.still`](#gdd-node-scenario.experience.still) → [`rule.experience`](#gdd-node-rule.experience) · verifies
 
 ## Questions
 

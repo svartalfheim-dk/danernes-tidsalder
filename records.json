@@ -18,7 +18,7 @@
       "negative_controls": [
         "missing-heading"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.map-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -37,7 +37,7 @@
       "negative_controls": [
         "defect-map"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.choose-ruler-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -56,7 +56,7 @@
       "negative_controls": [
         "defect-choose-ruler"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.first-action-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -75,7 +75,7 @@
       "negative_controls": [
         "defect-first-action"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.gather-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -94,7 +94,7 @@
       "negative_controls": [
         "defect-gather"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.production-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -113,7 +113,7 @@
       "negative_controls": [
         "defect-production"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.fleet-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -132,7 +132,7 @@
       "negative_controls": [
         "defect-fleet"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.ai-order-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -151,7 +151,7 @@
       "negative_controls": [
         "defect-ai-order"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.visibility-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -170,7 +170,7 @@
       "negative_controls": [
         "defect-visibility"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.camera-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -189,7 +189,7 @@
       "negative_controls": [
         "defect-camera"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.capture-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -208,7 +208,7 @@
       "negative_controls": [
         "defect-capture"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.toll-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -227,7 +227,7 @@
       "negative_controls": [
         "defect-toll"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.levy-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -246,7 +246,7 @@
       "negative_controls": [
         "defect-levy"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.ice-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -265,7 +265,7 @@
       "negative_controls": [
         "defect-ice"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.raid-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -284,7 +284,7 @@
       "negative_controls": [
         "defect-raid"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.revolt-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -303,7 +303,7 @@
       "negative_controls": [
         "defect-revolt"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.election-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -322,7 +322,7 @@
       "negative_controls": [
         "defect-election"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.dannebrog-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -341,7 +341,7 @@
       "negative_controls": [
         "defect-dannebrog"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.age-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -360,7 +360,7 @@
       "negative_controls": [
         "defect-age"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.wonder-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -379,7 +379,7 @@
       "negative_controls": [
         "defect-wonder"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.victory-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -398,7 +398,7 @@
       "negative_controls": [
         "defect-victory"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.research-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -417,7 +417,7 @@
       "negative_controls": [
         "defect-research"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.upgrade-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -436,7 +436,7 @@
       "negative_controls": [
         "defect-upgrade"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.progress-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -455,7 +455,7 @@
       "negative_controls": [
         "defect-progress"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.tick-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -474,7 +474,7 @@
       "negative_controls": [
         "defect-tick"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.order-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -493,7 +493,7 @@
       "negative_controls": [
         "defect-order"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.priority-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -513,7 +513,7 @@
       "negative_controls": [
         "defect-priority"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.setup-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -532,7 +532,7 @@
       "negative_controls": [
         "defect-setup"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.mission-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -551,7 +551,7 @@
       "negative_controls": [
         "defect-mission"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.waypoint-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -570,7 +570,7 @@
       "negative_controls": [
         "defect-waypoint"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.commands-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -589,7 +589,7 @@
       "negative_controls": [
         "defect-commands"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.sight-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -608,7 +608,7 @@
       "negative_controls": [
         "defect-sight"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.alerts-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -627,7 +627,7 @@
       "negative_controls": [
         "defect-alerts"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.work-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -647,7 +647,7 @@
       "negative_controls": [
         "defect-work"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.harvest-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -667,7 +667,7 @@
       "negative_controls": [
         "defect-harvest"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.upkeep-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -686,7 +686,7 @@
       "negative_controls": [
         "defect-upkeep"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.population-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -705,7 +705,7 @@
       "negative_controls": [
         "defect-population"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.site-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -725,7 +725,7 @@
       "negative_controls": [
         "defect-site"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.queue-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -744,7 +744,7 @@
       "negative_controls": [
         "defect-queue"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.train-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -763,7 +763,7 @@
       "negative_controls": [
         "defect-train"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.quay-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -782,7 +782,7 @@
       "negative_controls": [
         "defect-quay"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.exchange-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -801,7 +801,7 @@
       "negative_controls": [
         "defect-exchange"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.target-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -820,7 +820,7 @@
       "negative_controls": [
         "defect-target"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.damage-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -839,7 +839,7 @@
       "negative_controls": [
         "defect-damage"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.volley-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -859,7 +859,7 @@
       "negative_controls": [
         "defect-volley"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.repair-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -878,7 +878,7 @@
       "negative_controls": [
         "defect-repair"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.return-home-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -897,7 +897,7 @@
       "negative_controls": [
         "defect-return-home"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.tax-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -916,7 +916,7 @@
       "negative_controls": [
         "defect-tax"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.festival-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -935,7 +935,7 @@
       "negative_controls": [
         "defect-festival"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.rebels-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -954,7 +954,7 @@
       "negative_controls": [
         "defect-rebels"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.season-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -973,7 +973,7 @@
       "negative_controls": [
         "defect-season"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.expedition-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -992,7 +992,7 @@
       "negative_controls": [
         "defect-expedition"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.banner-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1011,7 +1011,7 @@
       "negative_controls": [
         "defect-banner"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.load-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1031,7 +1031,7 @@
       "negative_controls": [
         "defect-load"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.blockade-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1051,7 +1051,7 @@
       "negative_controls": [
         "defect-blockade"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.voyage-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1071,7 +1071,7 @@
       "negative_controls": [
         "defect-voyage"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.delivery-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1090,7 +1090,7 @@
       "negative_controls": [
         "defect-delivery"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.export-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1109,7 +1109,7 @@
       "negative_controls": [
         "defect-export"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.settle-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1129,7 +1129,7 @@
       "negative_controls": [
         "defect-settle"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.supply-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1148,7 +1148,7 @@
       "negative_controls": [
         "defect-supply"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.majority-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1167,7 +1167,7 @@
       "negative_controls": [
         "defect-majority"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.siege-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1187,7 +1187,7 @@
       "negative_controls": [
         "defect-siege"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.pause-siege-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1206,7 +1206,7 @@
       "negative_controls": [
         "defect-pause-siege"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.transfer-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1225,7 +1225,7 @@
       "negative_controls": [
         "defect-transfer"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.study-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1245,7 +1245,7 @@
       "negative_controls": [
         "defect-study"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.breakthrough-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1265,7 +1265,7 @@
       "negative_controls": [
         "defect-breakthrough"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.scholar-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1284,7 +1284,7 @@
       "negative_controls": [
         "defect-scholar"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.advance-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1303,7 +1303,7 @@
       "negative_controls": [
         "defect-advance"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.council-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1322,7 +1322,7 @@
       "negative_controls": [
         "defect-council"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.treaty-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1341,7 +1341,7 @@
       "negative_controls": [
         "defect-treaty"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.mandate-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1361,7 +1361,7 @@
       "negative_controls": [
         "defect-mandate"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.promise-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1381,7 +1381,7 @@
       "negative_controls": [
         "defect-promise"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.spy-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1400,7 +1400,7 @@
       "negative_controls": [
         "defect-spy"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.perk-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1419,7 +1419,7 @@
       "negative_controls": [
         "defect-perk"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.monument-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1438,7 +1438,7 @@
       "negative_controls": [
         "defect-monument"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.wonder-effect-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1457,7 +1457,7 @@
       "negative_controls": [
         "defect-wonder-effect"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.unite-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1476,7 +1476,7 @@
       "negative_controls": [
         "defect-unite"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.military-win-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1495,7 +1495,7 @@
       "negative_controls": [
         "defect-military-win"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.pledge-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1514,7 +1514,7 @@
       "negative_controls": [
         "defect-pledge"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.trade-win-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1534,7 +1534,7 @@
       "negative_controls": [
         "defect-trade-win"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.vote-win-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1553,7 +1553,7 @@
       "negative_controls": [
         "defect-vote-win"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.result-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1573,7 +1573,7 @@
       "negative_controls": [
         "defect-result"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.exit-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1592,7 +1592,7 @@
       "negative_controls": [
         "defect-exit"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.campaign-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1611,7 +1611,7 @@
       "negative_controls": [
         "defect-campaign"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.ai-plan-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1630,7 +1630,7 @@
       "negative_controls": [
         "defect-ai-plan"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.session-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1649,7 +1649,7 @@
       "negative_controls": [
         "defect-session"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.replay-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1668,7 +1668,7 @@
       "negative_controls": [
         "defect-replay"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.stats-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1687,7 +1687,7 @@
       "negative_controls": [
         "defect-stats"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.guard-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1706,7 +1706,7 @@
       "negative_controls": [
         "defect-guard"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.upgrade-buy-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1725,7 +1725,7 @@
       "negative_controls": [
         "defect-upgrade-buy"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.cooldown-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1744,7 +1744,7 @@
       "negative_controls": [
         "defect-cooldown"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.port-lease-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1763,7 +1763,7 @@
       "negative_controls": [
         "defect-port-lease"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.courier-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1782,7 +1782,7 @@
       "negative_controls": [
         "defect-courier"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.power-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1801,7 +1801,7 @@
       "negative_controls": [
         "defect-power"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.economy-view-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1820,7 +1820,7 @@
       "negative_controls": [
         "defect-economy-view"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.carry-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1839,7 +1839,7 @@
       "negative_controls": [
         "defect-carry"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-k1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1859,7 +1859,7 @@
       "negative_controls": [
         "defect-project-k1"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-t1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1879,7 +1879,7 @@
       "negative_controls": [
         "defect-project-t1"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-s1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1899,7 +1899,7 @@
       "negative_controls": [
         "defect-project-s1"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-l1-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1919,7 +1919,7 @@
       "negative_controls": [
         "defect-project-l1"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-k2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1939,7 +1939,7 @@
       "negative_controls": [
         "defect-project-k2"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-t2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1959,7 +1959,7 @@
       "negative_controls": [
         "defect-project-t2"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-s2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1979,7 +1979,7 @@
       "negative_controls": [
         "defect-project-s2"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-l2-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -1999,7 +1999,7 @@
       "negative_controls": [
         "defect-project-l2"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-k3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2019,7 +2019,7 @@
       "negative_controls": [
         "defect-project-k3"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-t3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2039,7 +2039,7 @@
       "negative_controls": [
         "defect-project-t3"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-s3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2059,7 +2059,7 @@
       "negative_controls": [
         "defect-project-s3"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-l3-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2079,7 +2079,7 @@
       "negative_controls": [
         "defect-project-l3"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-k4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2099,7 +2099,7 @@
       "negative_controls": [
         "defect-project-k4"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-t4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2119,7 +2119,7 @@
       "negative_controls": [
         "defect-project-t4"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-s4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2139,7 +2139,7 @@
       "negative_controls": [
         "defect-project-s4"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.project-l4-v1-bevy-kroenike-art-m86": {
       "kind": "check",
@@ -2159,7 +2159,7 @@
       "negative_controls": [
         "defect-project-l4"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.bevy-core-v1-kroenike-art-m86": {
       "kind": "check",
@@ -2186,7 +2186,7 @@
         "replay-double-payment",
         "missing-result"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "decision.platform-bevy-kroenike-art-m86": {
       "kind": "decision",
@@ -2194,7 +2194,7 @@
       "scope": [
         "component.game"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd",
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44",
       "policy_revision": "sha256:816b3ebf75fcd178543611adcf291033c2e65496abfcb5c51eca074acddc2498",
       "actor": {
         "id": "mikkel",
@@ -2218,7 +2218,7 @@
       "outcome": "accepted",
       "description": "Den 24. december 2026 valgte Mikkel Danernes Krønike.",
       "rationale": "Valget gælder den frivillige historiebog og arbejdet med de seks emner. Teknisk udformning, læsealder, faglig godkendelse og klientens udførelse er ikke accepteret hermed.",
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.chronicle-frame-v1-art-m86": {
       "kind": "check",
@@ -2239,7 +2239,7 @@
       "negative_controls": [
         "defect-chronicle-frame"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.chronicle-discover-v1-art-m86": {
       "kind": "check",
@@ -2262,7 +2262,7 @@
       "negative_controls": [
         "defect-chronicle-discover"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.chronicle-index-v1-art-m86": {
       "kind": "check",
@@ -2283,7 +2283,7 @@
       "negative_controls": [
         "defect-chronicle-index"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.chronicle-read-v1-art-m86": {
       "kind": "check",
@@ -2304,7 +2304,7 @@
       "negative_controls": [
         "defect-chronicle-read"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.chronicle-source-v1-art-m86": {
       "kind": "check",
@@ -2325,7 +2325,7 @@
       "negative_controls": [
         "defect-chronicle-source"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.chronicle-report-v1-art-m86": {
       "kind": "check",
@@ -2346,7 +2346,7 @@
       "negative_controls": [
         "defect-chronicle-report"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-catalog-v1-m86": {
       "kind": "check",
@@ -2366,7 +2366,7 @@
       "negative_controls": [
         "scenario.art-catalog.kilde"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-camera-v1-m86": {
       "kind": "check",
@@ -2386,7 +2386,7 @@
       "negative_controls": [
         "scenario.art-camera.vej"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-orders-v1-m86": {
       "kind": "check",
@@ -2406,7 +2406,7 @@
       "negative_controls": [
         "scenario.art-orders.tidlig"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-motion-v1-m86": {
       "kind": "check",
@@ -2426,7 +2426,7 @@
       "negative_controls": [
         "scenario.art-motion.rest"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-sight-v1-m86": {
       "kind": "check",
@@ -2446,7 +2446,7 @@
       "negative_controls": [
         "scenario.art-sight.skum"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-interface-v1-m86": {
       "kind": "check",
@@ -2466,7 +2466,7 @@
       "negative_controls": [
         "scenario.art-interface.last"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-history-v1-m86": {
       "kind": "check",
@@ -2486,7 +2486,7 @@
       "negative_controls": [
         "scenario.art-history.tekst"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.art-delivery-v1-m86": {
       "kind": "check",
@@ -2506,7 +2506,7 @@
       "negative_controls": [
         "scenario.art-delivery.mangel"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "decision.art-v1-m86": {
       "kind": "decision",
@@ -2522,7 +2522,7 @@
       "outcome": "accepted",
       "description": "Den 24. december 2026 bad Mikkel om en fælles Art Bible, et aktivkatalog og en beskrivelse af arbejdsgangen i OpenWiki og GDD med PDD.",
       "rationale": "Valget gælder håndbogen og dens sammenhæng med spillet. Billedstil, produktionstal, eksportvej og faktiske klientresultater kræver særskilt afprøvning.",
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "decision.first-action-m86": {
       "kind": "decision",
@@ -2538,7 +2538,7 @@
       "outcome": "accepted",
       "description": "Mikkel valgte M8.6 med første øvelse i træindsamling.",
       "rationale": "Vælg en ledig egen bonde og en skov i introduktionen. Kvittering og levering kan skelnes. Den frie kamp beholder sin åbning.",
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.audio-m85-m86": {
       "kind": "check",
@@ -2564,7 +2564,7 @@
         "scenario.audio.skjult",
         "scenario.audio.gem"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.boot-m86": {
       "kind": "check",
@@ -2584,7 +2584,7 @@
       "negative_controls": [
         "scenario.boot.control"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.start-menu-m86": {
       "kind": "check",
@@ -2605,7 +2605,7 @@
       "negative_controls": [
         "scenario.start-menu.control"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.intro-m86": {
       "kind": "check",
@@ -2626,7 +2626,7 @@
       "negative_controls": [
         "scenario.intro.control"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.tutorial-m86": {
       "kind": "check",
@@ -2647,7 +2647,7 @@
       "negative_controls": [
         "scenario.tutorial.control"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     },
     "check.tutorial-return-m86": {
       "kind": "check",
@@ -2667,7 +2667,38 @@
       "negative_controls": [
         "scenario.tutorial-return.control"
       ],
-      "spec_revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd"
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
+    },
+    "check.experience-m87": {
+      "kind": "check",
+      "description": "Kør riget/tests/brug.cjs og spilstart.cjs. Undersøg skærmbilleder og kør en kopi med forkert miljø. Hold feltprøven særskilt.",
+      "scope": [
+        "rule.experience",
+        "scenario.experience.landscape",
+        "scenario.experience.wood",
+        "scenario.experience.recruit",
+        "scenario.experience.undo",
+        "scenario.experience.repeat",
+        "scenario.experience.defend",
+        "scenario.experience.return",
+        "scenario.experience.place",
+        "scenario.experience.stroke",
+        "scenario.experience.still"
+      ],
+      "method": "play_tasks",
+      "required_environment": [
+        "rust",
+        "bevy_ecs",
+        "client"
+      ],
+      "negative_controls": [
+        "scenario.experience.wood",
+        "scenario.experience.undo",
+        "scenario.experience.return",
+        "scenario.experience.place",
+        "scenario.experience.still"
+      ],
+      "spec_revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44"
     }
   }
 }

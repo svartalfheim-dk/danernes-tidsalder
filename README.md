@@ -199,3 +199,5 @@ Vælg **Spil nu** i `Danernes-Tidsalder.html`. Asger i Jelling og Sigrid i Midde
 På startskærmen kan du vælge **Lær at spille** og øve dig i at hente træ, hverve en øksekriger eller forsvare Kolding. Brug **Åbn spilfil** til de syv gemte stillinger i [spilpakken](https://github.com/svartalfheim-dk/danernes-tidsalder/releases/tag/m8.6).
 
 [Spillevejledning](riget/vejen-til-kronen.md) · [Mål og PDD](udvikling/m86/README.md) · [Krav](regler/vejen-til-kronen.md) · [Film og ElevenLabs v4](riget/intro/README.md) · [Afprøvning](kontrol/vejen-til-kronen.md)
+
+[Åbne noter fra spilprøver på Android](kilder/spiloplevelse-paa-android.md) samler erfaringer med betjeningen, øvelserne og lyden i landsbyen.

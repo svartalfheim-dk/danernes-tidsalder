@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": "sha256:595abcc8c4b27b18728cbc618cda062d9ef1ea5eb74ecc339684ac8bcca27afd",
+  "revision": "sha256:16eded04014ecb860cef7c41d7aa55f4a400ea2071dadc6e6c67a45856294c44",
   "filer": {
-    "records.json": "352ca4aa1faf50373d7e6dbbeccdcfca82d0250a65f26d85e20107e82a13a5ac",
+    "records.json": "6290635d1402b3a78384048d928f7ba883638a14e8a6cb6345ecf6f130a4bfdc",
     "pdd/kontrol.py": "27b2e506a8b921ad850db6e33c425d0976efea392e87f031ec871fe1ac3ed209",
     "pdd/katalog.py": "0bbca8562d155b00812ce56404527196903d01a742e3727d2cc8544d93001248",
     "regler/handlinger.md": "40336d24358ac4bd4557a5329bc5124de033b7fecbe0d165e0c1859afbdea45c",
@@ -67,6 +67,10 @@
     "kontrol/foer-m86/pdd/katalog.py": "0023a54d0f1bb0f104f2c3c4838c278993de2df2f9846a51571f1ecc40525632",
     "kontrol/foer-m86/pdd/kontrol.py": "27b2e506a8b921ad850db6e33c425d0976efea392e87f031ec871fe1ac3ed209",
     "udvikling/m86/intro.json": "31c5df87858d89deac4987c3e8102346619f6810fc8810149f459d4e38f9fc30",
-    "riget/tests/M85-Arbejde.json": "b409f4b7b2315bd29feea7fd053b475485fe7a2719b5e3106150dcd98bbd8161"
+    "riget/tests/M85-Arbejde.json": "b409f4b7b2315bd29feea7fd053b475485fe7a2719b5e3106150dcd98bbd8161",
+    "kontrol/foer-m87/gdd.json": "ae7450fb527251e6505e82aeb528c4a92bdc0a8db3f966a06a4a94b73aaada3d",
+    "kontrol/foer-m87/pdd/version.json": "bc11d60634e7bd9e6c381ea8a9d9fd7fe527e9571ba296c476e7d3a279a8b2f2",
+    "kontrol/foer-m87/records.json": "352ca4aa1faf50373d7e6dbbeccdcfca82d0250a65f26d85e20107e82a13a5ac",
+    "kontrol/foer-m87/regler/vejen-til-kronen.md": "94dbc77bbea2f305c29c5d6a3aee397fab9082409c995d6c2568b259048e8935"
   }
 }

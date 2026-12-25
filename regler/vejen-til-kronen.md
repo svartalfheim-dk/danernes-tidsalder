@@ -19,7 +19,7 @@ Indtal ny fortælling med ElevenLabs v4 og Audio Tags. Bevar version, instruktio
 Brug hver gang en særskilt øvestilling i den sædvanlige kampmotor. Lad spilleren vælge eller genstarte hver lektion. Brug filtrerede afsluttede tilstande til at afgøre fremdrift. Vis næste konkrete handling med tekst og markering, der kan følges med mus, tastatur og berøring. Vent på resultatet, når spilleren læser. Tid må kun løbe i den aktive stilling.
 
 1. Åbn Fredericia. En ledig egen bonde må være valgt ved indgangen. Send denne bonde i skoven. Kvittér straks ved accept. Lageret er stadig 36. Efter fire felter og fem arbejdssekunder leverer bonden to træ. En afbrudt handling, en anden persons levering eller en kladde tæller ikke. Bevar grundprøven 3 → 5 i Sydhavn.
-2. Vælg vagtstuen i Fredericia. Bestil en øksekriger under pause og vis den ubetalte plan. Først når tiden fortsætter og ordren godkendes, går lageret fra 36 træ og 48 mad til 34 og 42. Træningen tager ti spilsekunder. En ryddet plan giver ingen kriger.
+2. Vælg vagtstuen i Fredericia. Hverv først en øksekriger direkte. Efter ti spilsekunder skal han være klar. Begynd derpå i en frisk øvestilling. Bestil en øksekriger under pause og vis den ubetalte plan. Først når tiden fortsætter og ordren godkendes, går lageret fra 36 træ og 48 mad til 34 og 42. Træningen tager ti spilsekunder. En ryddet plan giver ingen kriger.
 3. Start før det offentlige varsel ved sekund 81. Lad spilleren finde Kolding, flytte hæren og forsvare torvet. Træf en beslutning på hvert trin. En marchordre skal faktisk føre hæren til byen. Kræv et holdt forsvar for at melde sejr. Giv en ny chance ved nederlag.
 
 ## Tilbage til kamp

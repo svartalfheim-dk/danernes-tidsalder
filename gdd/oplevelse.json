@@ -1,0 +1,501 @@
+{
+  "format": "gdd-fragment/0.3",
+  "nodes": {
+    "rule.experience": {
+      "kind": "rule",
+      "maturity": "specified",
+      "description": "En synlig vej til første ordre og gentagelse i fri kamp. Bevægelse og lyd forklarer handlingen uden at ændre udfaldet.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Kontrakt for betjening"
+          }
+        },
+        {
+          "source": "source.animation",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Animation Bible for Danernes Tidsalder / Bevægelse ved Lillebælt"
+          }
+        },
+        {
+          "source": "source.animation",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Animation Bible for Danernes Tidsalder / Stedets lyd"
+          }
+        },
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Hvornår er den lokale udgave færdig"
+          }
+        }
+      ],
+      "label": "Fra første ordre til frit spil",
+      "rule": {
+        "category": "architecture",
+        "scope": "targeted",
+        "statement": "En synlig vej til første ordre og gentagelse i fri kamp. Bevægelse og lyd forklarer handlingen uden at ændre udfaldet.",
+        "blocking": true,
+        "verification": [
+          "play_tasks"
+        ]
+      },
+      "annotations": {
+        "gdd.pdd": {
+          "play_tasks": {
+            "kind": "test",
+            "claims": {
+              "action.start-menu": [
+                0
+              ],
+              "action.tutorial": [
+                0
+              ],
+              "action.tutorial-return": [
+                0
+              ],
+              "action.first-action": [
+                0
+              ],
+              "action.alerts": [
+                0
+              ],
+              "action.commands": [
+                0
+              ],
+              "action.queue": [
+                0
+              ],
+              "action.replay": [
+                0
+              ],
+              "action.gather": [
+                0
+              ],
+              "action.damage": [
+                0
+              ]
+            },
+            "assumptions": [
+              "Lokal offlinefil med berøring, tastatur og de seks fastlagte skærmstørrelser i Chromium, Firefox og WebKit."
+            ],
+            "outside": [
+              "Fysisk Android og forståelse hos nye spillere kræver selvstændig undersøgelse. Ingen netkamp."
+            ]
+          }
+        }
+      }
+    },
+    "scenario.experience.landscape": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Bredformat fra lille telefon til pc. Åbn og følg alle tre øvelser. Hovedhandlinger har frie midtpunkter og måler mindst 44 × 44 CSS-pixel.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Hvornår er den lokale udgave færdig"
+          }
+        }
+      ],
+      "label": "Størrelser og tryk",
+      "scenario": {
+        "category": "normal",
+        "given": "Bredformat fra lille telefon til pc.",
+        "when": "Åbn og følg alle tre øvelser.",
+        "then": "Hovedhandlinger har frie midtpunkter og måler mindst 44 × 44 CSS-pixel."
+      }
+    },
+    "scenario.experience.wood": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Fredericia med 36 træ. Hug træ og afbryd før levering. Kun den første bondes virkelige levering giver fremdrift.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Kontrakt for betjening"
+          }
+        }
+      ],
+      "label": "Den valgte bonde",
+      "scenario": {
+        "category": "negative",
+        "given": "Fredericia med 36 træ.",
+        "when": "Hug træ og afbryd før levering.",
+        "then": "Kun den første bondes virkelige levering giver fremdrift."
+      }
+    },
+    "scenario.experience.recruit": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ledig vagtstue. Tryk på huset eller skiltet og hverv direkte. Der betales én gang. En ny øksekriger efter ti spilsekunder.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Kontrakt for betjening"
+          }
+        }
+      ],
+      "label": "Hverv nu",
+      "scenario": {
+        "category": "normal",
+        "given": "Ledig vagtstue.",
+        "when": "Tryk på huset eller skiltet og hverv direkte.",
+        "then": "Der betales én gang. En ny øksekriger efter ti spilsekunder."
+      }
+    },
+    "scenario.experience.undo": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Spillet er sat på pause. Planlæg, fortryd, planlæg igen og fortsæt. Kun den sidste ordre koster 2 træ og 6 mad.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Kontrakt for betjening"
+          }
+        }
+      ],
+      "label": "Slet den ubetalte plan",
+      "scenario": {
+        "category": "negative",
+        "given": "Spillet er sat på pause.",
+        "when": "Planlæg, fortryd, planlæg igen og fortsæt.",
+        "then": "Kun den sidste ordre koster 2 træ og 6 mad."
+      }
+    },
+    "scenario.experience.repeat": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Frit felttog i Fredericia. Find det eksisterende hus og hverv. Samme pris og resultat uden en ny bygning.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Kontrakt for betjening"
+          }
+        }
+      ],
+      "label": "Gentag uden guide",
+      "scenario": {
+        "category": "normal",
+        "given": "Frit felttog i Fredericia.",
+        "when": "Find det eksisterende hus og hverv.",
+        "then": "Samme pris og resultat uden en ny bygning."
+      }
+    },
+    "scenario.experience.defend": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Ny hær nær første varsel. Vis byen, flyt hæren, bekræft og forsvar torvet. Først et vundet forsvar giver sejr.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Kontrakt for betjening"
+          }
+        }
+      ],
+      "label": "Forsvar Kolding",
+      "scenario": {
+        "category": "normal",
+        "given": "Ny hær nær første varsel.",
+        "when": "Vis byen, flyt hæren, bekræft og forsvar torvet.",
+        "then": "Først et vundet forsvar giver sejr."
+      }
+    },
+    "scenario.experience.return": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Øvelse åbnet fra eget felttog. Drej enheden og afslut øvelsen. Kampens tid og log er bevaret på pause.",
+      "source_refs": [
+        {
+          "source": "source.experience",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "M8.7 · Fra første ordre til frit spil / Kontrakt for betjening"
+          }
+        }
+      ],
+      "label": "Tilbage til kampen",
+      "scenario": {
+        "category": "negative",
+        "given": "Øvelse åbnet fra eget felttog.",
+        "when": "Drej enheden og afslut øvelsen.",
+        "then": "Kampens tid og log er bevaret på pause."
+      }
+    },
+    "scenario.experience.place": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Kysten spiller. Gå ind i landsbyen, sæt på pause og fortsæt. Kysten stopper og kun gårdens miljø vender tilbage.",
+      "source_refs": [
+        {
+          "source": "source.animation",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Animation Bible for Danernes Tidsalder / Stedets lyd"
+          }
+        }
+      ],
+      "label": "Stedets lyd",
+      "scenario": {
+        "category": "negative",
+        "given": "Kysten spiller.",
+        "when": "Gå ind i landsbyen, sæt på pause og fortsæt.",
+        "then": "Kysten stopper og kun gårdens miljø vender tilbage."
+      }
+    },
+    "scenario.experience.stroke": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Synligt skovarbejde. Følg hugget frem til levering. Hvile og arbejde kan skelnes. Kun levering tæller.",
+      "source_refs": [
+        {
+          "source": "source.animation",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Animation Bible for Danernes Tidsalder / Bevægelse ved Lillebælt"
+          }
+        }
+      ],
+      "label": "Hugget",
+      "scenario": {
+        "category": "normal",
+        "given": "Synligt skovarbejde.",
+        "when": "Følg hugget frem til levering.",
+        "then": "Hvile og arbejde kan skelnes. Kun levering tæller."
+      }
+    },
+    "scenario.experience.still": {
+      "kind": "scenario",
+      "maturity": "specified",
+      "description": "Forsvar med reduceret bevægelse og slukket lyd. Gennemfør slaget. Uændret udfald og læselig melding uden bevægelse eller lyd.",
+      "source_refs": [
+        {
+          "source": "source.animation",
+          "purpose": "contract",
+          "selector": {
+            "kind": "markdown-heading",
+            "value": "Animation Bible for Danernes Tidsalder / Bevægelse ved Lillebælt"
+          }
+        }
+      ],
+      "label": "Slag uden bevægelse",
+      "scenario": {
+        "category": "negative",
+        "given": "Forsvar med reduceret bevægelse og slukket lyd.",
+        "when": "Gennemfør slaget.",
+        "then": "Uændret udfald og læselig melding uden bevægelse eller lyd."
+      }
+    }
+  },
+  "edges": [
+    {
+      "id": "edge.rule.experience.constrains.action.start-menu",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.tutorial",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.tutorial-return",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.tutorial-return"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.first-action",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.first-action"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.alerts",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.alerts"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.commands",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.queue",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.queue"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.replay",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.gather",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.rule.experience.constrains.action.damage",
+      "from": "rule.experience",
+      "relation": "constrains",
+      "to": "action.damage"
+    },
+    {
+      "id": "edge.scenario.experience.landscape.exercises.action.start-menu",
+      "from": "scenario.experience.landscape",
+      "relation": "exercises",
+      "to": "action.start-menu"
+    },
+    {
+      "id": "edge.scenario.experience.landscape.verifies.rule.experience",
+      "from": "scenario.experience.landscape",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.wood.exercises.action.first-action",
+      "from": "scenario.experience.wood",
+      "relation": "exercises",
+      "to": "action.first-action"
+    },
+    {
+      "id": "edge.scenario.experience.wood.verifies.rule.experience",
+      "from": "scenario.experience.wood",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.recruit.exercises.action.tutorial",
+      "from": "scenario.experience.recruit",
+      "relation": "exercises",
+      "to": "action.tutorial"
+    },
+    {
+      "id": "edge.scenario.experience.recruit.verifies.rule.experience",
+      "from": "scenario.experience.recruit",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.undo.exercises.action.queue",
+      "from": "scenario.experience.undo",
+      "relation": "exercises",
+      "to": "action.queue"
+    },
+    {
+      "id": "edge.scenario.experience.undo.verifies.rule.experience",
+      "from": "scenario.experience.undo",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.repeat.exercises.action.commands",
+      "from": "scenario.experience.repeat",
+      "relation": "exercises",
+      "to": "action.commands"
+    },
+    {
+      "id": "edge.scenario.experience.repeat.verifies.rule.experience",
+      "from": "scenario.experience.repeat",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.defend.exercises.action.alerts",
+      "from": "scenario.experience.defend",
+      "relation": "exercises",
+      "to": "action.alerts"
+    },
+    {
+      "id": "edge.scenario.experience.defend.verifies.rule.experience",
+      "from": "scenario.experience.defend",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.return.exercises.action.tutorial-return",
+      "from": "scenario.experience.return",
+      "relation": "exercises",
+      "to": "action.tutorial-return"
+    },
+    {
+      "id": "edge.scenario.experience.return.verifies.rule.experience",
+      "from": "scenario.experience.return",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.place.exercises.action.replay",
+      "from": "scenario.experience.place",
+      "relation": "exercises",
+      "to": "action.replay"
+    },
+    {
+      "id": "edge.scenario.experience.place.verifies.rule.experience",
+      "from": "scenario.experience.place",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.stroke.exercises.action.gather",
+      "from": "scenario.experience.stroke",
+      "relation": "exercises",
+      "to": "action.gather"
+    },
+    {
+      "id": "edge.scenario.experience.stroke.verifies.rule.experience",
+      "from": "scenario.experience.stroke",
+      "relation": "verifies",
+      "to": "rule.experience"
+    },
+    {
+      "id": "edge.scenario.experience.still.exercises.action.damage",
+      "from": "scenario.experience.still",
+      "relation": "exercises",
+      "to": "action.damage"
+    },
+    {
+      "id": "edge.scenario.experience.still.verifies.rule.experience",
+      "from": "scenario.experience.still",
+      "relation": "verifies",
+      "to": "rule.experience"
+    }
+  ]
+}

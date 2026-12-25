@@ -2,7 +2,7 @@
 import re
 import unittest
 
-from pdd.kontrol import ROOT, baseline, digest, read
+from pdd.kontrol import ROOT, digest, read
 
 
 class Spilstart(unittest.TestCase):
@@ -12,12 +12,13 @@ class Spilstart(unittest.TestCase):
         self.assertEqual(snapshot["revision"], "sha256:47df97887cfb89dbf64c1a681ff6be88491c7da6effb48d28f02d18f5ba30a24")
         for item in snapshot["assets"]:
             self.assertEqual(digest(old + item["path"]), item["sha256"], item["path"])
-        model = read("gdd.json")
+        arch = "kontrol/foer-m87/"
+        model = read(arch + "gdd.json")
         self.assertEqual(model["includes"], read(old + "gdd.json")["includes"] +
                          ["udvikling/m85/lyd.json", "gdd/spilstart.json"])
-        before, now = read(old + "records.json")["records"], read("records.json")["records"]
+        before, now = read(old + "records.json")["records"], read(arch + "records.json")["records"]
         self.assertFalse(before.keys() & now.keys())
-        rev = baseline()
+        rev = read(arch + "pdd/version.json")["revision"]
         for key, record in before.items():
             if key != "decision.sydhavn-m1a":
                 self.assertEqual({**record, "spec_revision": rev}, now[key + "-m86"], key)

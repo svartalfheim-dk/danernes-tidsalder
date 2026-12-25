@@ -204,7 +204,9 @@
     {"id":"edge.game","from":"action.first-action","relation":"owned_by","to":"component.game"}
   ],
   "sources": {
-    "source.opening": {"role": "design", "title": "Vejen til kronen · Spilstart", "uri": "regler/vejen-til-kronen.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "94dbc77bbea2f305c29c5d6a3aee397fab9082409c995d6c2568b259048e8935"}},
+    "source.experience": {"role": "design", "title": "M8.7 · Fra første ordre til frit spil", "uri": "udvikling/m87/README.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "2b83621843cdf97a86352cce416300d07c076aaa7ac29897ec651db6b01de73f"}},
+    "source.animation": {"role": "design", "title": "Animation Bible for Danernes Tidsalder", "uri": "regler/animation-bible.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "e216a48bd1162b34df3200df342838a9e6cfc4270f9c0bd65fc156aa6e8f1ff8"}},
+    "source.opening": {"role": "design", "title": "Vejen til kronen · Spilstart", "uri": "regler/vejen-til-kronen.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "cfcd9233ae7e4622e13f13278d150c0b0de41ad92435834bbf008a91f80de236"}},
     "source.opening-brief": {"role": "input", "title": "Vejen til kronen", "uri": "kilder/spilstart.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "fe6c077d0a1dcf316a3117da690103cc9c1d50390f11e53cb0665015002256b8"}},
     "source.audio": {"role": "design", "title": "Audio Bible for Danernes Tidsalder", "uri": "regler/audio-bible.md", "format": "text/markdown", "normative": true, "revision": {"sha256": "edf0a14cc988b8ea283861608e49510bd660f968288e87bcd18ecb967b85bd3d"}},
     "source.brief": {
@@ -697,6 +699,7 @@
     "gdd/kroenike.json",
     "gdd/grafik.json",
     "udvikling/m85/lyd.json",
-    "gdd/spilstart.json"
+    "gdd/spilstart.json",
+    "gdd/oplevelse.json"
   ]
 }
