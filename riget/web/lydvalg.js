@@ -1,7 +1,7 @@
 // Den samme lydstyrke og bevægelse i spillet og i forsidens introduktion.
 function laesLydvalg() {
   const system = matchMedia('(prefers-reduced-motion: reduce)');
-  const valg = { til: true, miljoe: 36, effekt: 65, varsel: 72, tale: 80, ro: system.matches };
+  const valg = { til: true, miljoe: 36, effekt: 65, varsel: 72, tale: 80, ro: system.matches, vejledning: true };
   const noegle = 'danernes-tidsalder.lyd.1';
   try {
     const fil = JSON.parse(localStorage.getItem(noegle));

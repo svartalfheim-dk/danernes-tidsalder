@@ -39,6 +39,8 @@ function afspiller86({ billeder, indstillinger, kanSpille, hentLyd, hentBro }) {
     for (const [fra, til, id, offset, styrke] of baelt86.spor) {
       const buffer = spor[id];
       if (!buffer || tid < fra || tid >= til || kilder.has(fra)) continue;
+      // Årerne afkodes tit først. Giv kysten tid til at begynde, også på en langsom telefon.
+      if (id === 'aarer' && spor.kyst === undefined && tid < 1.35) continue;
       const kilde = ctx.createBufferSource(),
         gain = ctx.createGain();
       const valg = indstillinger.valg;
@@ -63,6 +65,7 @@ function afspiller86({ billeder, indstillinger, kanSpille, hentLyd, hentBro }) {
               spor[id] = data;
             })
             .catch(() => {
+              spor[id] = null;
               tekster = true;
             });
         }

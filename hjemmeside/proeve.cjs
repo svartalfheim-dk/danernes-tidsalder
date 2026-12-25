@@ -36,13 +36,13 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     const svar = await p.goto(url);
     assert.equal(svar.status(), 200);
     await p.evaluate(() => document.fonts.ready);
-    assert.match(await p.innerText('.udgave'), /M8\.7\.1/);
-    assert.match(await p.getAttribute('.udgave', 'href'), /releases\/tag\/m8\.7\.1$/);
+    assert.match(await p.innerText('.udgave'), /M8\.7\.2/);
+    assert.match(await p.getAttribute('.udgave', 'href'), /releases\/tag\/m8\.7\.2$/);
     const pakker = await p.locator('.filer a').evaluateAll((as) => as.map((a) => new URL(a.href).pathname));
     assert.deepEqual(pakker, [
-      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Danernes-Tidsalder-M871-spil.zip',
-      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Danernes-Tidsalder-M871.zip',
-      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.1/Danernes-Tidsalder-spilikon.zip',
+      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.2/Danernes-Tidsalder-M872-spil.zip',
+      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.2/Danernes-Tidsalder-M872.zip',
+      '/svartalfheim-dk/danernes-tidsalder/releases/download/m8.7.2/Danernes-Tidsalder-spilikon.zip',
     ]);
     for (const [width, height] of [
       [320, 568],
@@ -97,7 +97,7 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     await p.setViewportSize({ width: 1024, height: 768 });
     assert.deepEqual(await p.evaluate(() => baelt86.spor.slice(2)), lyd.intro);
     for (const id of ['fortaeller', 'kyst', 'aarer']) {
-      const optagelse = await p.request.get(url + id + '.mp3?v=871');
+      const optagelse = await p.request.get(url + id + '.mp3?v=872');
       assert.equal(optagelse.status(), 200);
       assert.equal(createHash('sha256').update(await optagelse.body()).digest('hex'), lyd.klip[id].sha256);
     }
@@ -137,8 +137,8 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     await p.setViewportSize({ width: 844, height: 390 });
     await p.click('.roed');
     await p.waitForSelector('#laer86');
-    assert.equal(p.url(), url + 'spil/?v=m8.7.1');
-    assert.match(await p.textContent('.udgave86'), /M8\.7\.1/);
+    assert.equal(p.url(), url + 'spil/?v=m8.7.2');
+    assert.match(await p.textContent('.udgave86'), /M8\.7\.2/);
     const manifest = await p.evaluate(async () => {
       const svar = await fetch(document.querySelector('[rel=manifest]').href);
       const data = await svar.json();
@@ -154,7 +154,7 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     assert.deepEqual(manifest, [
       'fullscreen',
       'landscape',
-      url + 'spil/?v=m8.7.1',
+      url + 'spil/?v=m8.7.2',
       url + 'spil/',
       [
         [192, 192],
@@ -166,7 +166,10 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     await p.setViewportSize({ width: 1024, height: 768 });
     await p.waitForSelector('#laer86');
     await p.tap('#laer86');
+    assert.equal(await p.getAttribute('#taltHjaelp', 'aria-pressed'), 'true');
     await p.tap('#oev1');
+    await p.waitForSelector('#gentag.taler');
+    await p.tap('#gentag');
     await p.waitForSelector('#landsby7');
     await p.tap('#landsby7');
     await p.waitForSelector('[data-vad=skov]');
@@ -186,6 +189,8 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     ]);
     await p.setViewportSize({ width: 800, height: 360 });
     await valg('Næste øvelse');
+    await p.waitForSelector('#gentag.taler');
+    assert.match(await p.innerText('#raad86'), /Vagtstue/);
     await p.tap('#hus87');
     await p.tap('[data-vad=okse]');
     assert.deepEqual(await lager(), [34, 42, 3, 0]);
@@ -203,7 +208,7 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/danernes-tidsalder/';
     assert.deepEqual(await lager(), [34, 42, 3, 0]);
     await p.waitForSelector('#modal[open] #modalnavn:has-text("En ny øksekriger")');
     assert.deepEqual(await lager(), [34, 42, 4, 0]);
-    console.log('M8.7.1 · direkte hvervning, fortrydelse og hvervning på pause gennemført');
+    console.log('M8.7.2 · direkte hvervning, fortrydelse og hvervning på pause gennemført');
     assert.deepEqual(fejl, []);
   } finally {
     await b.close();

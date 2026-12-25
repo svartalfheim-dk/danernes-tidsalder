@@ -67,6 +67,7 @@ function vis(t, html = '', knapper = [], liste = false) {
   if (!modal.open) modal.showModal();
   modal.scrollTop = 0;
   el('luk').focus({ preventScroll: true });
+  if (oevelse86.aktiv) oevelse86.trin();
 }
 function laes() {
   if (fyn7.aaben) return fyn7.laes();

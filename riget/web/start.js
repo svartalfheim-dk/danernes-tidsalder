@@ -53,10 +53,17 @@ const start86 = (() => {
         <button id="sprog86" aria-pressed="${film86.tekster}" aria-label="Undertekster" title="Undertekster">CC</button>
         <button id="indstil86"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7m4 0h7M3 12h1m4 0h13M3 18h11m4 0h3"/><circle cx="12" cy="6" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg>Lyd og bevægelse</button>
       </div>
-      <div class="felttekst86"><span>Opdigtet felttog</span><h2>Striden om Lillebælt</h2>
+      ${laer ? `<div class="felttekst86 laer">
+        <span>Din vejleder</span><h2>Marsken viser vej</h2>
+        <p id="raadStart"></p>
+        <div class="laervalg">
+          ${knap('filmvalg86', 'play', 'Se intro', 'let86')}
+          <button id="taltHjaelp" type="button"></button>
+        </div>
+      </div>` : `<div class="felttekst86"><span>Opdigtet felttog</span><h2>Striden om Lillebælt</h2>
         <p>Hold alle fire byer inden en time. Mister du både Kolding og Fredericia, taber du.</p>
-        ${knap('filmvalg86', 'play', 'Se intro og begynd', 'let86')}</div>
-      <div class="udgave86">M8.7.1 &nbsp; ◆ &nbsp; Stemmer fra Lillebælt</div>`;
+        ${knap('filmvalg86', 'play', 'Se intro og begynd', 'let86')}</div>`}
+      <div class="udgave86">M8.7.2 &nbsp; ◆ &nbsp; Lær at spille med Marsken</div>`;
     el('forside86').hidden = false;
     el('film86').hidden = true;
     sidst = -1;
@@ -66,6 +73,22 @@ const start86 = (() => {
       if (b) b.onclick = fn;
     };
     bind('sprog86', () => film86.skiftTekst());
+    function visValg() {
+      if (!el('taltHjaelp')) return;
+      const { til, tale, vejledning } = liv85.valg;
+      const lyd = til && tale > 0;
+      el('taltHjaelp').setAttribute('aria-pressed', String(lyd && vejledning));
+      skriv('taltHjaelp', lyd ? 'Talt hjælp · ' + (vejledning ? 'Til' : 'Fra') : 'Indstil lyd');
+      skriv('raadStart', lyd && vejledning
+        ? 'Følg den gyldne markering. Tryk på højttaleren for at høre et trin igen.'
+        : 'Følg den gyldne markering. Du kan læse hvert trin på skærmen.');
+    }
+    bind('taltHjaelp', () => {
+      if (!liv85.valg.til || !liv85.valg.tale) return el('indstil86').click();
+      liv85.skiftVejledning();
+      visValg();
+    });
+    visValg();
     bind('indstil86', () => {
       liv85.begynd({});
       liv85.indstil(true);
@@ -73,6 +96,7 @@ const start86 = (() => {
         'close',
         () => {
           if (aktiv) liv85.slut();
+          visValg();
           sidst = -1;
         },
         { once: true },

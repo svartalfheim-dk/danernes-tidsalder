@@ -381,6 +381,14 @@ const fyn7 = (() => {
       angreb = !r.by[til].egen,
       byg = valgt.mangler;
     const vej = p.indtil.map((e) => navn(e.til)).join(' → ');
+    if (oevelse86.nr === 3 && til === 4 && !angreb && !e.so) {
+      return vis(
+        'Flyt til Kolding',
+        '<p data-hjaelp="march"><b>Fredericia → Kolding</b> · ' + p.ny + ' s</p>' +
+          '<p>Vælg <b>Marchér</b> for at sende hæren af sted. Bønderne bliver i Fredericia.</p>',
+        [['Fortryd'], ['Marchér', () => ordre('rejse'), null, 'guld']],
+      );
+    }
     vis(
       (angreb ? 'Angrib ' : 'Flyt til ') + navn(til),
       '<p>' +

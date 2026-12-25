@@ -2,9 +2,17 @@
 
 ## Krav og afgrænsning
 
-Fra forsiden kan spilleren åbne M8.7.1 i browseren, se introen og hente spilpakkerne eller ikonet. Siden kan læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil følger med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
+Fra forsiden kan spilleren åbne M8.7.2 i browseren, se introen og hente spilpakkerne eller ikonet. Siden kan læses i højformat. Selve spillet følger [klargøringen i action.boot](../regler/vejen-til-kronen.md#klargøring) og kræver bredformat. Samme HTML-fil følger med i ZIP og på Pages. Siden ændrer ingen spilleregler eller gemninger.
 
 [Ønsket fra mobilprøven](../kilder/mobil-og-intro.md) beskriver, hvornår browseren behøver et tryk. Det er **spillets adresse** under `spil/`, man føjer til hjemmeskærmen. [Manifestet](manifest.webmanifest) åbner direkte i spillet og beder om fuldskærm og bredformat. Der er ingen tjeneste i baggrunden, som gemmer hele siden til offlinebrug. Brug den selvstændige HTML-fil til spil uden net.
+
+## M8.7.2 · Lær at spille med Marsken
+
+Mikkel har bedt om at få [øvelserne med talt hjælp](../riget/vejledning/README.md) på GitHub efter den lokale prøve. Den nye spilpakke skal komme på Pages og i begge ZIP-filer. M8.7.1 bevares som selvstændig udgivelse.
+
+- Følg samme GDD 2.5.0 og [PDD-version](../pdd/version.json) for spilstart, valg, intro, varsler, øvelser, retur og genoptagelse. Bevar gemninger, lydvalg og manifestets identitet. Brug versionsadressen `spil/?v=m8.7.2` på Android.
+- Kontrollér, at alle 29 replikker i spillet svarer til optagelserne, at højttaleren gentager det aktuelle trin, og at de to dele af hvervningen fortsat har samme pris. Den almindelige spilfil og udgaven på Pages skal være identiske.
+- Afvis en gammel ZIP eller et uvedkommende lydklip. En fortrudt ordre må ikke trække varer. Kontrollér både med og uden talt hjælp. Ingen ændring af regler, priser eller formel evidens.
 
 ## M8.7.1 · Stemmer fra Lillebælt
 
@@ -26,11 +34,11 @@ Efter den lokale milepæl bad Mikkel om at få M8.7 på GitHub og hjemmesiden ti
 
 ## Byg fra projektroden
 
-Hent M8.7.1 med GitHub CLI. Byg i en ny mappe, så tidligere filer ikke kan komme med ved en fejl.
+Hent M8.7.2 med GitHub CLI. Byg i en ny mappe, så tidligere filer ikke kan komme med ved en fejl.
 
 ```sh
 mappe=$(mktemp -d)
-gh release download m8.7.1 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M871-spil.zip'
+gh release download m8.7.2 --dir "$mappe/filer" --pattern 'Danernes-Tidsalder-M872-spil.zip'
 python3 hjemmeside/byg.py "$mappe/filer" "$mappe/web/danernes-tidsalder"
 python3 -m http.server 8786 --bind 127.0.0.1 --directory "$mappe/web"
 ```
@@ -45,11 +53,11 @@ Kør i en ny terminal med Node, Playwright Core og tilhørende browsere. [Prøve
 node hjemmeside/proeve.cjs
 BROWSER=firefox node hjemmeside/proeve.cjs
 BROWSER=webkit node hjemmeside/proeve.cjs
-node riget/tests/mobil.cjs http://127.0.0.1:8786/danernes-tidsalder/spil/?v=m8.7.1
+node riget/tests/mobil.cjs http://127.0.0.1:8786/danernes-tidsalder/spil/?v=m8.7.2
 ```
 
 ## Billedkilder
 
 **Se intro** åbner spillets [afspiller](../riget/web/film.js) og [scene](../riget/intro/scene.js). Kun dette valg henter model, kort og tale. En MP4 med Krønikeskriverens stemme kan hentes i udgivelsen. Ingen videofil indgår i webstedet.
 
-Kortet i `billeder/kort.webp` kommer fra spillets eget terræn uden hære og felttogsdata. Når terrænet ændres, kan du gendanne det med `node hjemmeside/kort.cjs` efter et lokalt spilbyg. Bygninger og skibe er brikker fra `riget/assets/steder.png` og `helsingoer/assets/skibe.png`. Skærmbillederne i guiden er fra [spilstartprøven](../riget/tests/spilstart.cjs) i Chromium ved 1440 × 900. Motiverne viser Fredericia, planen ved vagtstuen og varslet fra Kolding. [Ikonet](../kilder/grafik/spilikon.md) følger med i størrelser til fanen og hjemmeskærmen.
+Kortet i `billeder/kort.webp` kommer fra spillets eget terræn uden hære og felttogsdata. Når terrænet ændres, kan du gendanne det med `node hjemmeside/kort.cjs` efter et lokalt spilbyg. Bygninger og skibe er brikker fra `riget/assets/steder.png` og `helsingoer/assets/skibe.png`. Skærmbillederne i guiden er fra [opgaveprøven](../riget/tests/brug.cjs) og [spilstartprøven](../riget/tests/spilstart.cjs) i Chromium ved 1440 × 900. Motiverne viser Fredericia, planen ved vagtstuen og varslet fra Kolding. [Ikonet](../kilder/grafik/spilikon.md) følger med i størrelser til fanen og hjemmeskærmen.

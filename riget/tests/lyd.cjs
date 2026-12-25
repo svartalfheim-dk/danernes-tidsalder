@@ -13,7 +13,7 @@ async function proeve(b) {
   p.on('pageerror', (e) => fejl.push(e.message));
   const url = /^https?:/.test(fil) ? fil : pathToFileURL(path.resolve(fil)).href;
   // Firefox og WebKit kan hente webappens ikon og manifest på egen hånd.
-  const webapp = ['manifest.webmanifest?v=m8.7.1', '180.png', '192.png', '512.png']
+  const webapp = ['manifest.webmanifest?v=m8.7.2', '180.png', '192.png', '512.png']
     .map((sti) => new URL(sti, url).href);
   await p.route(/^https?:/, (r) => {
     const kald = r.request();
@@ -23,7 +23,7 @@ async function proeve(b) {
   });
   await p.goto(url);
   await p.waitForSelector('#port86[open]');
-  assert.match(await p.textContent('.udgave86'), /M8[.]7[.]1/);
+  assert.match(await p.textContent('.udgave86'), /M8[.]7[.]2/);
   assert.deepEqual(await p.evaluate(() => baelt86.spor.slice(2)), ark.intro);
   const filer = await p.evaluate(() => ({ ...lydklip, fortaeller: stemme86 }));
   assert.deepEqual(Object.keys(filer).sort(), Object.keys(ark.klip).sort());

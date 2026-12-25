@@ -1,0 +1,1241 @@
+{
+  "udbyder": "ElevenLabs",
+  "model": "eleven_v4",
+  "rolle": "Marsken",
+  "sprog": "da",
+  "klip": {
+    "landsby": {
+      "manuskript": "[guiding] Tryk på Åbn landsby i Fredericia.",
+      "sekunder": 2.96,
+      "ord": [
+        [
+          "Tryk",
+          0.08,
+          0.32
+        ],
+        [
+          "på",
+          0.4,
+          0.56
+        ],
+        [
+          "Åbn",
+          0.8,
+          1.12
+        ],
+        [
+          "landsby",
+          1.2,
+          1.76
+        ],
+        [
+          "i",
+          1.92,
+          1.96
+        ],
+        [
+          "Fredericia.",
+          2.0,
+          2.96
+        ]
+      ],
+      "sha256": "a90ea00a9f8df375fba863bbeba07d9c3d6cd69cb29bffa8728c3853255dce61"
+    },
+    "hug": {
+      "manuskript": "[warmly] Bonden er valgt. Tryk på Hug træ.",
+      "sekunder": 3.28,
+      "ord": [
+        [
+          "Bonden",
+          0.16,
+          0.56
+        ],
+        [
+          "er",
+          0.64,
+          0.72
+        ],
+        [
+          "valgt.",
+          0.8,
+          1.44
+        ],
+        [
+          "Tryk",
+          1.68,
+          1.92
+        ],
+        [
+          "på",
+          1.96,
+          2.16
+        ],
+        [
+          "Hug",
+          2.4,
+          2.56
+        ],
+        [
+          "træ.",
+          2.64,
+          3.28
+        ]
+      ],
+      "sha256": "ad12451bdf76cd1e5a61f9e03adce9b7033cd4292106346ddd4315e9752ffc8d"
+    },
+    "henter": {
+      "manuskript": "[encouraging] Godt. Se på lageret, når bonden kommer hjem.",
+      "sekunder": 2.96,
+      "ord": [
+        [
+          "Godt.",
+          0.28,
+          0.64
+        ],
+        [
+          "Se",
+          0.88,
+          1.04
+        ],
+        [
+          "på",
+          1.12,
+          1.2
+        ],
+        [
+          "lageret,",
+          1.28,
+          1.707
+        ],
+        [
+          "når",
+          1.733,
+          1.84
+        ],
+        [
+          "bonden",
+          1.96,
+          2.16
+        ],
+        [
+          "kommer",
+          2.2,
+          2.4
+        ],
+        [
+          "hjem.",
+          2.48,
+          2.96
+        ]
+      ],
+      "sha256": "ba0b6f7bfb4c2b34376c0050f416a5893b0e2d42709f816da177ec9f7072801f"
+    },
+    "ledig": {
+      "manuskript": "[guiding] Vælg Ledig for at finde en bonde.",
+      "sekunder": 2.56,
+      "ord": [
+        [
+          "Vælg",
+          0.16,
+          0.48
+        ],
+        [
+          "Ledig",
+          0.56,
+          1.04
+        ],
+        [
+          "for",
+          1.12,
+          1.28
+        ],
+        [
+          "at",
+          1.32,
+          1.36
+        ],
+        [
+          "finde",
+          1.44,
+          1.68
+        ],
+        [
+          "en",
+          1.76,
+          1.84
+        ],
+        [
+          "bonde.",
+          1.92,
+          2.56
+        ]
+      ],
+      "sha256": "6740b2121c6160b8f024a5a98d46566d67181ae72a549636e50b2737ad98c3a4"
+    },
+    "igen": {
+      "manuskript": "[guiding] Tryk på Hug træ igen.",
+      "sekunder": 2.4,
+      "ord": [
+        [
+          "Tryk",
+          0.16,
+          0.4
+        ],
+        [
+          "på",
+          0.48,
+          0.64
+        ],
+        [
+          "Hug",
+          0.88,
+          1.12
+        ],
+        [
+          "træ",
+          1.2,
+          1.52
+        ],
+        [
+          "igen.",
+          1.68,
+          2.4
+        ]
+      ],
+      "sha256": "0b9ccffef0eba296887367059a52046cc52e4fb8187427a0da561b724bb75326"
+    },
+    "folk": {
+      "manuskript": "[calmly] Vælg Folk, og find din første bonde igen.",
+      "sekunder": 3.28,
+      "ord": [
+        [
+          "Vælg",
+          0.16,
+          0.4
+        ],
+        [
+          "Folk,",
+          0.48,
+          1.2
+        ],
+        [
+          "og",
+          1.28,
+          1.36
+        ],
+        [
+          "find",
+          1.44,
+          1.6
+        ],
+        [
+          "din",
+          1.68,
+          1.84
+        ],
+        [
+          "første",
+          1.92,
+          2.24
+        ],
+        [
+          "bonde",
+          2.32,
+          2.56
+        ],
+        [
+          "igen.",
+          2.64,
+          3.28
+        ]
+      ],
+      "sha256": "ecc09ca582174a0f52d898cecce815b8d943b61656da948ee162233c60db7f95"
+    },
+    "leveret": {
+      "manuskript": "[pleased] Så er træet i hus. Nu skal vi hverve en kriger.",
+      "sekunder": 3.92,
+      "ord": [
+        [
+          "Så",
+          0.24,
+          0.4
+        ],
+        [
+          "er",
+          0.56,
+          0.64
+        ],
+        [
+          "træet",
+          0.72,
+          1.12
+        ],
+        [
+          "i",
+          1.16,
+          1.2
+        ],
+        [
+          "hus.",
+          1.28,
+          1.92
+        ],
+        [
+          "Nu",
+          2.16,
+          2.24
+        ],
+        [
+          "skal",
+          2.32,
+          2.48
+        ],
+        [
+          "vi",
+          2.52,
+          2.56
+        ],
+        [
+          "hverve",
+          2.64,
+          2.96
+        ],
+        [
+          "en",
+          3.04,
+          3.12
+        ],
+        [
+          "kriger.",
+          3.2,
+          3.92
+        ]
+      ],
+      "sha256": "67a4cd8a0bea4465abdcc645954f027249700f8031151eb62041962b787a257c"
+    },
+    "vagt": {
+      "manuskript": "[guiding] Ved åen står vagtstuen. Tryk på det gyldne skilt.",
+      "sekunder": 3.6,
+      "ord": [
+        [
+          "Ved",
+          0.08,
+          0.24
+        ],
+        [
+          "åen",
+          0.32,
+          0.64
+        ],
+        [
+          "står",
+          0.68,
+          0.88
+        ],
+        [
+          "vagtstuen.",
+          0.96,
+          2.0
+        ],
+        [
+          "Tryk",
+          2.08,
+          2.32
+        ],
+        [
+          "på",
+          2.4,
+          2.533
+        ],
+        [
+          "det",
+          2.587,
+          2.64
+        ],
+        [
+          "gyldne",
+          2.68,
+          2.96
+        ],
+        [
+          "skilt.",
+          3.04,
+          3.6
+        ]
+      ],
+      "sha256": "238e05c01e8679d32c9ffeda86164a1f45941c025761ef3e93f6e024d3e8bed6"
+    },
+    "hverv": {
+      "manuskript": "[guiding] Vælg Hverv nu. Du betaler to træ og seks mad.",
+      "sekunder": 3.92,
+      "ord": [
+        [
+          "Vælg",
+          0.16,
+          0.4
+        ],
+        [
+          "Hverv",
+          0.48,
+          0.8
+        ],
+        [
+          "nu.",
+          0.88,
+          1.2
+        ],
+        [
+          "Du",
+          1.68,
+          1.76
+        ],
+        [
+          "betaler",
+          1.84,
+          2.24
+        ],
+        [
+          "to",
+          2.32,
+          2.48
+        ],
+        [
+          "træ",
+          2.56,
+          2.96
+        ],
+        [
+          "og",
+          3.04,
+          3.12
+        ],
+        [
+          "seks",
+          3.2,
+          3.44
+        ],
+        [
+          "mad.",
+          3.52,
+          3.92
+        ]
+      ],
+      "sha256": "5060dfa8e626d42556a8fc2c2a20de6345a058227bf33abc58999dd66b58f31b"
+    },
+    "traener": {
+      "manuskript": "[calmly] Så er der betalt. Følg nedtællingen, mens krigeren træner.",
+      "sekunder": 3.76,
+      "ord": [
+        [
+          "Så",
+          0.16,
+          0.267
+        ],
+        [
+          "er",
+          0.293,
+          0.32
+        ],
+        [
+          "der",
+          0.4,
+          0.48
+        ],
+        [
+          "betalt.",
+          0.56,
+          1.24
+        ],
+        [
+          "Følg",
+          1.52,
+          1.68
+        ],
+        [
+          "nedtællingen,",
+          1.8,
+          2.48
+        ],
+        [
+          "mens",
+          2.6,
+          2.72
+        ],
+        [
+          "krigeren",
+          2.76,
+          3.12
+        ],
+        [
+          "træner.",
+          3.2,
+          3.76
+        ]
+      ],
+      "sha256": "9ac82bf029a181cf8ae3d079f62dfe0efa1435aca4712c682b87e13b20d8ceb7"
+    },
+    "nyplan": {
+      "manuskript": "[encouraging] Nu skal du prøve at planlægge. Vælg Prøv med pause.",
+      "sekunder": 4.0,
+      "ord": [
+        [
+          "Nu",
+          0.16,
+          0.24
+        ],
+        [
+          "skal",
+          0.28,
+          0.4
+        ],
+        [
+          "du",
+          0.48,
+          0.56
+        ],
+        [
+          "prøve",
+          0.6,
+          0.88
+        ],
+        [
+          "at",
+          0.96,
+          1.04
+        ],
+        [
+          "planlægge.",
+          1.24,
+          2.16
+        ],
+        [
+          "Vælg",
+          2.2,
+          2.4
+        ],
+        [
+          "Prøv",
+          2.8,
+          3.04
+        ],
+        [
+          "med",
+          3.2,
+          3.28
+        ],
+        [
+          "pause.",
+          3.36,
+          4.0
+        ]
+      ],
+      "sha256": "fc2682c2d6a861f5aeb4dcf74266d2d20c2dfc1669ab7a0553734f09623c23e4"
+    },
+    "vagtplan": {
+      "manuskript": "[guiding] Denne gang skal vi planlægge. Vælg Vagtstue igen.",
+      "sekunder": 3.6,
+      "ord": [
+        [
+          "Denne",
+          0.08,
+          0.32
+        ],
+        [
+          "gang",
+          0.44,
+          0.56
+        ],
+        [
+          "skal",
+          0.64,
+          0.76
+        ],
+        [
+          "vi",
+          0.8,
+          0.88
+        ],
+        [
+          "planlægge.",
+          0.96,
+          1.84
+        ],
+        [
+          "Vælg",
+          2.08,
+          2.32
+        ],
+        [
+          "Vagtstue",
+          2.48,
+          3.04
+        ],
+        [
+          "igen.",
+          3.12,
+          3.6
+        ]
+      ],
+      "sha256": "4bc0ff9a14a7c1b15b4c36025f4fa813ec23c9808852886931767039ed08927b"
+    },
+    "pause": {
+      "manuskript": "[guiding] Tryk på Pause øverst på skærmen.",
+      "sekunder": 2.48,
+      "ord": [
+        [
+          "Tryk",
+          0.08,
+          0.32
+        ],
+        [
+          "på",
+          0.4,
+          0.48
+        ],
+        [
+          "Pause",
+          0.56,
+          1.04
+        ],
+        [
+          "øverst",
+          1.2,
+          1.6
+        ],
+        [
+          "på",
+          1.68,
+          1.76
+        ],
+        [
+          "skærmen.",
+          1.84,
+          2.48
+        ]
+      ],
+      "sha256": "e7d2a38215e1f0bc5993c2fae0bec9af82acbc4afaf76b08c95eba2c58a4ea71"
+    },
+    "plan": {
+      "manuskript": "[calmly] Tiden står stille. Tryk på Planlæg.",
+      "sekunder": 2.96,
+      "ord": [
+        [
+          "Tiden",
+          0.16,
+          0.48
+        ],
+        [
+          "står",
+          0.56,
+          0.72
+        ],
+        [
+          "stille.",
+          0.8,
+          1.52
+        ],
+        [
+          "Tryk",
+          1.84,
+          2.08
+        ],
+        [
+          "på",
+          2.12,
+          2.24
+        ],
+        [
+          "Planlæg.",
+          2.32,
+          2.96
+        ]
+      ],
+      "sha256": "e493824d8d6692f23d54d98b7f85639e546a966bfc50b2e254b05701ae624e22"
+    },
+    "betal": {
+      "manuskript": "[guiding] Intet er betalt endnu. Vælg Fortsæt og betal.",
+      "sekunder": 3.6,
+      "ord": [
+        [
+          "Intet",
+          0.08,
+          0.4
+        ],
+        [
+          "er",
+          0.48,
+          0.56
+        ],
+        [
+          "betalt",
+          0.68,
+          0.96
+        ],
+        [
+          "endnu.",
+          1.04,
+          1.68
+        ],
+        [
+          "Vælg",
+          1.76,
+          2.0
+        ],
+        [
+          "Fortsæt",
+          2.24,
+          2.72
+        ],
+        [
+          "og",
+          2.88,
+          2.96
+        ],
+        [
+          "betal.",
+          3.0,
+          3.6
+        ]
+      ],
+      "sha256": "45b469b59d01838181162b341c86d83e66dc913a133ea8d3f2d939445377d04f"
+    },
+    "omvalg": {
+      "manuskript": "[reassuring] Du har beholdt dine varer. Vælg Planlæg igen.",
+      "sekunder": 3.44,
+      "ord": [
+        [
+          "Du",
+          0.08,
+          0.16
+        ],
+        [
+          "har",
+          0.24,
+          0.32
+        ],
+        [
+          "beholdt",
+          0.4,
+          0.8
+        ],
+        [
+          "dine",
+          0.853,
+          0.96
+        ],
+        [
+          "varer.",
+          1.04,
+          1.84
+        ],
+        [
+          "Vælg",
+          1.92,
+          2.16
+        ],
+        [
+          "Planlæg",
+          2.32,
+          2.88
+        ],
+        [
+          "igen.",
+          2.96,
+          3.44
+        ]
+      ],
+      "sha256": "1bce42849177809d36aa6bd5209fc714971ee8f6cfbf738704d93a8a7cd0a54b"
+    },
+    "klar": {
+      "manuskript": "[pleased] Krigeren er klar. Nu skal vi forsvare Kolding.",
+      "sekunder": 3.36,
+      "ord": [
+        [
+          "Krigeren",
+          0.08,
+          0.56
+        ],
+        [
+          "er",
+          0.64,
+          0.72
+        ],
+        [
+          "klar.",
+          0.76,
+          1.28
+        ],
+        [
+          "Nu",
+          1.52,
+          1.68
+        ],
+        [
+          "skal",
+          1.76,
+          1.92
+        ],
+        [
+          "vi",
+          2.0,
+          2.08
+        ],
+        [
+          "forsvare",
+          2.16,
+          2.64
+        ],
+        [
+          "Kolding.",
+          2.72,
+          3.36
+        ]
+      ],
+      "sha256": "48c08b8f777044545c57d160e6437d8b33159bcdcb9dc8c8da1da2d3563e1dd9"
+    },
+    "vis": {
+      "manuskript": "[firmly] Tryk på Vis Kolding.",
+      "sekunder": 2.16,
+      "ord": [
+        [
+          "Tryk",
+          0.08,
+          0.32
+        ],
+        [
+          "på",
+          0.4,
+          0.56
+        ],
+        [
+          "Vis",
+          0.88,
+          1.2
+        ],
+        [
+          "Kolding.",
+          1.36,
+          2.0
+        ]
+      ],
+      "sha256": "df6c652347d38f9ab138d17a4fb9306cdd2320f79312500f09113d30d6e9e6c0"
+    },
+    "by": {
+      "manuskript": "[guiding] Vælg Kolding i listen over byer.",
+      "sekunder": 2.56,
+      "ord": [
+        [
+          "Vælg",
+          0.16,
+          0.4
+        ],
+        [
+          "Kolding",
+          0.48,
+          0.96
+        ],
+        [
+          "i",
+          1.04,
+          1.12
+        ],
+        [
+          "listen",
+          1.32,
+          1.52
+        ],
+        [
+          "over",
+          1.6,
+          1.84
+        ],
+        [
+          "byer.",
+          1.96,
+          2.56
+        ]
+      ],
+      "sha256": "dc276f824cbdda9e30f5f385714f39782982ff70a2706babe5d2583f84fbc718"
+    },
+    "flyt": {
+      "manuskript": "[guiding] Vælg Flyt til Kolding.",
+      "sekunder": 2.0,
+      "ord": [
+        [
+          "Vælg",
+          0.24,
+          0.56
+        ],
+        [
+          "Flyt",
+          0.8,
+          1.04
+        ],
+        [
+          "til",
+          1.2,
+          1.28
+        ],
+        [
+          "Kolding.",
+          1.36,
+          2.0
+        ]
+      ],
+      "sha256": "eec0607bf3ac60a8049e4e2f8ae0f5472a6d65437c8bf8cda33bb5d505a3b90a"
+    },
+    "march": {
+      "manuskript": "[firmly] Send hæren af sted. Tryk på Marchér.",
+      "sekunder": 2.96,
+      "ord": [
+        [
+          "Send",
+          0.08,
+          0.24
+        ],
+        [
+          "hæren",
+          0.32,
+          0.64
+        ],
+        [
+          "af",
+          0.68,
+          0.72
+        ],
+        [
+          "sted.",
+          0.88,
+          1.24
+        ],
+        [
+          "Tryk",
+          1.44,
+          1.68
+        ],
+        [
+          "på",
+          1.72,
+          1.84
+        ],
+        [
+          "Marchér.",
+          2.08,
+          2.96
+        ]
+      ],
+      "sha256": "c2bd35f2ae3da43393b82c60976545e0a484424c7b8dd198cab5e43cc17316a7"
+    },
+    "vej": {
+      "manuskript": "[confidently] Hæren er på vej. Følg ruten til Kolding.",
+      "sekunder": 2.88,
+      "ord": [
+        [
+          "Hæren",
+          0.08,
+          0.4
+        ],
+        [
+          "er",
+          0.48,
+          0.56
+        ],
+        [
+          "på",
+          0.587,
+          0.64
+        ],
+        [
+          "vej.",
+          0.72,
+          1.36
+        ],
+        [
+          "Følg",
+          1.44,
+          1.68
+        ],
+        [
+          "ruten",
+          1.72,
+          2.08
+        ],
+        [
+          "til",
+          2.16,
+          2.24
+        ],
+        [
+          "Kolding.",
+          2.28,
+          2.88
+        ]
+      ],
+      "sha256": "1fc8fd207b9d6d127124694831c3767d7c501af1a6e0536b0e4f8265b1858b4a"
+    },
+    "forsvar": {
+      "manuskript": "[serious] Fjenden er her. Tryk på Før forsvaret.",
+      "sekunder": 3.12,
+      "ord": [
+        [
+          "Fjenden",
+          0.16,
+          0.56
+        ],
+        [
+          "er",
+          0.64,
+          0.72
+        ],
+        [
+          "her.",
+          0.84,
+          1.44
+        ],
+        [
+          "Tryk",
+          1.52,
+          1.68
+        ],
+        [
+          "på",
+          1.72,
+          1.84
+        ],
+        [
+          "Før",
+          2.08,
+          2.24
+        ],
+        [
+          "forsvaret.",
+          2.32,
+          3.12
+        ]
+      ],
+      "sha256": "9a299d530476ad9c1d4de174d9b41dcf77a2ad1cde2130d23939e3e981cc7cde"
+    },
+    "haer": {
+      "manuskript": "[firmly] Tryk på Hær for at samle soldaterne.",
+      "sekunder": 2.4,
+      "ord": [
+        [
+          "Tryk",
+          0.08,
+          0.32
+        ],
+        [
+          "på",
+          0.36,
+          0.48
+        ],
+        [
+          "Hær",
+          0.56,
+          0.88
+        ],
+        [
+          "for",
+          1.04,
+          1.12
+        ],
+        [
+          "at",
+          1.2,
+          1.28
+        ],
+        [
+          "samle",
+          1.36,
+          1.6
+        ],
+        [
+          "soldaterne.",
+          1.72,
+          2.4
+        ]
+      ],
+      "sha256": "e244502a094d8b8cb2bae639b4e6e9d1ad148a4cfb2f3b870442b5b5c8dc4566"
+    },
+    "torv": {
+      "manuskript": "[urgent] Tryk på Forsvar torvet ved langhuset.",
+      "sekunder": 2.4,
+      "ord": [
+        [
+          "Tryk",
+          0.08,
+          0.32
+        ],
+        [
+          "på",
+          0.36,
+          0.48
+        ],
+        [
+          "Forsvar",
+          0.56,
+          0.96
+        ],
+        [
+          "torvet",
+          1.04,
+          1.36
+        ],
+        [
+          "ved",
+          1.44,
+          1.52
+        ],
+        [
+          "langhuset.",
+          1.64,
+          2.4
+        ]
+      ],
+      "sha256": "75c8c2c499f6bbbc42bf7839f4d0d5e5ff0fe6ea9d3b71ebfba3371d522b45dd"
+    },
+    "hold": {
+      "manuskript": "[encouraging] Hold stand. Følg slaget ved langhuset.",
+      "sekunder": 2.88,
+      "ord": [
+        [
+          "Hold",
+          0.08,
+          0.24
+        ],
+        [
+          "stand.",
+          0.44,
+          0.88
+        ],
+        [
+          "Følg",
+          1.12,
+          1.36
+        ],
+        [
+          "slaget",
+          1.44,
+          1.84
+        ],
+        [
+          "ved",
+          1.92,
+          2.0
+        ],
+        [
+          "langhuset.",
+          2.08,
+          2.88
+        ]
+      ],
+      "sha256": "40203d30d36e9f3a08ec6d2e77442f70307be2795efd6715242b1dd4fdadf769"
+    },
+    "find": {
+      "manuskript": "[guiding] Vælg den markerede bonde.",
+      "sekunder": 2.0,
+      "ord": [
+        [
+          "Vælg",
+          0.16,
+          0.4
+        ],
+        [
+          "den",
+          0.48,
+          0.64
+        ],
+        [
+          "markerede",
+          0.8,
+          1.28
+        ],
+        [
+          "bonde.",
+          1.4,
+          2.0
+        ]
+      ],
+      "sha256": "ba2eb8471ed40661befde1fb45f1c9146e7b7a467fe6c3e2c33201fbd552ca0e"
+    },
+    "vagtfoer": {
+      "manuskript": "[guiding] Vælg vagtstuen ved åen.",
+      "sekunder": 2.0,
+      "ord": [
+        [
+          "Vælg",
+          0.16,
+          0.4
+        ],
+        [
+          "vagtstuen",
+          0.48,
+          1.12
+        ],
+        [
+          "ved",
+          1.2,
+          1.36
+        ],
+        [
+          "åen.",
+          1.44,
+          2.0
+        ]
+      ],
+      "sha256": "924c3ec0f46e9e85de3abb64a2b1bcd03aa84e3191b3597e22c2394b4f2b3fac"
+    },
+    "fremme": {
+      "manuskript": "[serious] Din hær er fremme i Kolding. Vent på angrebet.",
+      "sekunder": 3.6,
+      "ord": [
+        [
+          "Din",
+          0.08,
+          0.24
+        ],
+        [
+          "hær",
+          0.32,
+          0.56
+        ],
+        [
+          "er",
+          0.64,
+          0.8
+        ],
+        [
+          "fremme",
+          0.84,
+          1.12
+        ],
+        [
+          "i",
+          1.2,
+          1.28
+        ],
+        [
+          "Kolding.",
+          1.32,
+          2.24
+        ],
+        [
+          "Vent",
+          2.32,
+          2.56
+        ],
+        [
+          "på",
+          2.72,
+          2.8
+        ],
+        [
+          "angrebet.",
+          2.88,
+          3.6
+        ]
+      ],
+      "sha256": "32299fc0f3f4b394dfa478135b5f1e6f88a3766a1a8a9eced55693c0604820e0"
+    }
+  }
+}

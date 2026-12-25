@@ -15,7 +15,7 @@
 if (location.protocol === 'https:' || location.protocol === 'http:') {
   const link = document.createElement('link');
   link.rel = 'manifest';
-  link.href = './manifest.webmanifest?v=m8.7.1';
+  link.href = './manifest.webmanifest?v=m8.7.2';
   document.head.append(link);
   document.querySelector('[rel="apple-touch-icon"]').href = './180.png';
 }
@@ -37,7 +37,12 @@ if (location.protocol === 'https:' || location.protocol === 'http:') {
 </dialog>
 <section id="guide86" hidden aria-label="Lær at spille">
   <button id="forfra86" aria-label="Begynd øvelsen forfra"><svg><use href="#repeat"/></svg></button>
-  <b id="trin86"></b><span role="status" id="raad86"></span>
+  <div id="fremskridt"><b id="trin86"></b><span id="skridt"></span></div>
+  <button id="gentag" type="button" aria-label="Hør vejledningen igen" title="Hør vejledningen igen">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>
+    <span>Hør igen</span>
+  </button>
+  <span role="status" id="raad86"></span>
   <button id="slut86">Afslut øvelse</button>
 </section>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -247,6 +252,8 @@ const kyst=@@kyst@@,byer=@@byer@@;
 @@krone@@
 const lydklip = {@@lyd@@};
 @@lydvalg@@
+const replikker = @@replikker@@;
+@@vejleder@@
 @@liv@@
 const kurver87 = @@kurver@@;
 @@figurer@@

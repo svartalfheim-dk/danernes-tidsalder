@@ -224,7 +224,9 @@ const vad6 = (() => {
         ? 'Kolding · Forsvar torvet'
         : oevelse86.nr === 1
           ? 'Fredericia · Hent træ'
-          : 'Fredericia · Hverv en øksekriger';
+          : oevelse86.traener ? 'Fredericia · Krigeren træner'
+          : plan85.antal ? 'Fredericia · Din plan'
+          : oevelse86.plan ? 'Fredericia · Hverv med pause' : 'Fredericia · Hverv straks';
       skriv('navn87', navn);
       return [ordrer];
     }
@@ -709,7 +711,7 @@ const vad6 = (() => {
     if (el('top6').parentNode !== rod) {
       rod.prepend(el('top6'));
       el('mark6').append(el('plan87'));
-      el('trin86').after(el('raad86'));
+      el('slut86').before(el('raad86'));
       el('vej87').hidden = true;
     }
     el('hus87').hidden = true;

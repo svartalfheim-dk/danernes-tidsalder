@@ -95,6 +95,14 @@ const rival8 = (() => {
       vaelg(a.til);
       center(a.til);
     };
+    if (oevelse86.nr === 3 && a.til === 4) {
+      return vis(
+        'Kolding er truet',
+        `<p data-hjaelp="vis"><b>Marsken</b> · »${liv85.raad}«</p>
+        <p>Din hær står i Fredericia. Vælg <b>Vis Kolding</b> for at finde den truede by. Tiden står stille.</p>`,
+        [['Bliv på kortet'], ['Vis Kolding', oversigt, null, 'guld']],
+      );
+    }
     vis(
       h + ' er truet',
       `<div class="top7"><strong>${a.navn} fra ${navn(a.fra)}</strong><span>${a.folk} soldater</span></div>
@@ -107,6 +115,14 @@ const rival8 = (() => {
   function forsvar(v) {
     const a = v.front,
       h = navn(a.til);
+    if (oevelse86.nr === 3 && a.til === 4 && a.folk) {
+      return vis(
+        'Forsvar Kolding',
+        '<p data-hjaelp="forsvar">Hæren er fremme. Dit torv ligger ved langhuset til venstre.</p>' +
+          '<p>Vælg <b>Før forsvaret</b> for at give soldaterne en ordre.</p>',
+        [['Før forsvaret', null, null, 'guld'], ['Spilleregler', hjaelp]],
+      );
+    }
     vis(
       'Forsvar ' + h,
       `<div class="top7"><strong>${v.m8.modstander} angriber</strong><span>${a.folk} egne soldater</span></div>

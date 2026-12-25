@@ -11,6 +11,8 @@ on:
       - 'riget/web/film.js'
       - 'riget/web/lydvalg.js'
       - 'riget/lyd/**'
+      - 'riget/vejledning/klip.json'
+      - 'riget/vejledning/klip/**'
 
 permissions:
   contents: read
@@ -29,8 +31,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download m8.7.1 --repo "$GITHUB_REPOSITORY" --dir filer \
-            --pattern 'Danernes-Tidsalder-M871-spil.zip'
+          gh release download m8.7.2 --repo "$GITHUB_REPOSITORY" --dir filer \
+            --pattern 'Danernes-Tidsalder-M872-spil.zip'
           python3 hjemmeside/byg.py filer _site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:

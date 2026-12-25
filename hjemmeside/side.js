@@ -56,7 +56,7 @@ const ordrer = [...document.querySelectorAll('details')];
 ordrer.forEach((valg) => {
   valg.addEventListener('toggle', () => {
     const [fil, by, tekst, alt] = scener[ordrer.findIndex((ordre) => ordre.open)] ?? oversigt;
-    scene.src = billede.href = 'billeder/' + fil + '.webp?v=87';
+    scene.src = billede.href = 'billeder/' + fil + '.webp?v=872';
     scene.alt = alt;
     find('#sted').replaceChildren(by + ' ', document.createElement('i'), ' ' + tekst);
   });
@@ -89,7 +89,7 @@ const intro = afspiller86({
   billeder,
   kanSpille: () => vindue.open,
   indstillinger,
-  hentLyd: (id) => hent((id === 'tale' ? 'fortaeller' : id) + '.mp3?v=871'),
+  hentLyd: (id) => hent((id === 'tale' ? 'fortaeller' : id) + '.mp3?v=872'),
   hentBro: () => bro,
 });
 function tegn(t) {

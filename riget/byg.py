@@ -93,6 +93,21 @@ def kontroller_lyd(mappe):
             raise ValueError(f"Afskåret eller gentaget ord i introen · {ordet}")
 
 
+def vejledning(mappe):
+    """Pak kun de registrerede replikker. Ord og Audio Tags bliver i manuskriptet."""
+    ark = json.loads((mappe / "klip.json").read_text(encoding="utf-8"))
+    if (ark["udbyder"], ark["model"], ark["sprog"], ark["rolle"]) != (
+            "ElevenLabs", "eleven_v4", "da", "Marsken"):
+        raise ValueError("Forkert indtaling til øvelserne")
+    klip = {}
+    for navn, info in ark["klip"].items():
+        data = (mappe / "klip" / (navn + ".mp3")).read_bytes()
+        if hashlib.sha256(data).hexdigest() != info["sha256"]:
+            raise ValueError(f"Forkert vejledning i {navn}.mp3")
+        klip[navn] = b64encode(data).decode("ascii")
+    return json.dumps(klip)
+
+
 def byg(maal, offline, bindgen):
     intro = ROD / "intro"
     lyd = ROD / "lyd" / "klip"
@@ -122,6 +137,8 @@ def byg(maal, offline, bindgen):
         for modul in ("kort", "spil", "magt", "faner", "krone", "eng", "vad", "fyn", "rivaler", "lydvalg", "liv", "figurer", "skaerm", "start", "film", "oevelser"):
             html = html.replace("@@" + modul + "@@", (WEB / (modul + ".js")).read_text(encoding="utf-8"))
         html = html.replace("@@lyd@@", ",".join(f"{n}:'{kod(lyd / (n + '.mp3'))}'" for n in LYDKLIP))
+        html = html.replace("@@vejleder@@", (WEB / "vejleder.js").read_text())
+        html = html.replace("@@replikker@@", vejledning(ROD / "vejledning"))
         for navn in ("kyst", "byer", "kurver"):
             html = html.replace("@@" + navn + "@@", (ROD / "assets" / (navn + ".json")).read_text())
         kamp = ROD.parent / "helsingoer"

@@ -2,14 +2,15 @@
 import argparse
 from base64 import b64encode
 from hashlib import sha256
+import json
 from pathlib import Path
 from shutil import copyfile, copytree
 from zipfile import ZipFile
 
 SIDE = Path(__file__).resolve().parent
 ROD = SIDE.parent
-SPIL = "Danernes-Tidsalder-M871-spil.zip"
-KONTROLSUM = "1a1585d60db21c91b7b6e3a3a21e979a3d26ba83b8875a67365359d493a26742"
+SPIL = "Danernes-Tidsalder-M872-spil.zip"
+KONTROLSUM = "c59104c48cf4f54a54c8ce9e766a861df5b2de889cc3454b6b6549d36b314b44"
 
 
 def byg(filer, ud):
@@ -46,6 +47,17 @@ def byg(filer, ud):
             if b64encode(optagelse) not in spilfil:
                 raise SystemExit(f"{navn} afviger fra spilpakken.")
             (ud / navn).write_bytes(optagelse)
+        ark = json.loads((ROD / "riget/vejledning/klip.json").read_text())
+        linje = next((s for s in spilfil.splitlines() if s.startswith(b"const replikker = ")), b"")
+        if not linje:
+            raise SystemExit("Spilpakken mangler Marskens vejledning.")
+        lyd = json.loads(linje.removeprefix(b"const replikker = ").removesuffix(b";"))
+        if lyd.keys() != ark["klip"].keys():
+            raise SystemExit("Forkert sæt replikker til øvelserne.")
+        for navn, klip in ark["klip"].items():
+            data = (ROD / "riget/vejledning/klip" / (navn + ".mp3")).read_bytes()
+            if sha256(data).hexdigest() != klip["sha256"] or b64encode(data).decode() != lyd[navn]:
+                raise SystemExit(f"Marskens replik {navn} afviger fra spilpakken.")
         (spil / "index.html").write_bytes(spilfil)
 
 

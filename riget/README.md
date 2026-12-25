@@ -51,6 +51,8 @@ Byggeren lægger den selvstændige fil i `riget/dist/Danernes-Tidsalder.html`. M
 
 [Krønikeskriveren, Marsken og alle ti lydeffekter](lyd/README.md) følger med i spilfilen fra M8.7.1. Brug **Se intro og begynd** og **Lær at spille → 3. Forsvar Kolding** for at høre begge stemmer.
 
+Fra M8.7.2 forklarer [Marsken hvert trin i Lær at spille](vejledning/README.md). Vælg **Talt hjælp** i øvelsesmenuen for at slå vejledningen til eller fra. Højttaleren gentager det aktuelle trin.
+
 `riget/dist/Danernes-Tidsalder.zip` indeholder samme spilfil og [ikoner til Mac, Windows og Linux](../grafik/spilikon/Brug-ikonet.md). Ikonerne til fanen og indlæsningen ligger inde i HTML-filen. Med `--ud FIL` får du kun den selvstændige spilfil. [Motiv og eksport](../kilder/grafik/spilikon.md) beskriver, hvordan billedfilerne er lavet.
 
 ## Gentag prøverne

@@ -134,6 +134,7 @@ const liv85 = (() => {
     kilde.start(ctx.currentTime + pause);
   }
   function slut() {
+    vejleder.vaelg('');
     stop();
     aktivt = false;
     alarm = 0;
@@ -191,6 +192,12 @@ const liv85 = (() => {
     if (!aktivt) return;
     const felt = vad6.aaben;
     const afproever = modal.open && boks === 'proeve' && el('lyd85');
+    if (oevelse86.aktiv) {
+      // Lad Marsken tale ud i varslet. Lukker spilleren det, gælder næste ordre straks.
+      if (boks === 'varsel' && !modal.open)
+        stop((s) => s.gruppe === 'varsel' || s.gruppe === 'tale');
+      vejleder.ramme(ctx, spor.get('tale'), valg, aktive.has('raad') || aktive.has('horn'));
+    }
     if (document.hidden || !bred() || !valg.til || (!afproever && (felt ? vad6.pause : pause))) {
       stop();
       return;
@@ -211,6 +218,11 @@ const liv85 = (() => {
       spil('aarer', 'miljoe', 1, 1, 0, 'aarer', true);
     else stop((s, k) => k === 'aarer');
   }
+  function gemValg() {
+    try {
+      localStorage.setItem(noegle, JSON.stringify(valg));
+    } catch {}
+  }
   function indstil(forside = false) {
     function felt(id, navn) {
       return `<label>${navn}<input aria-label="${navn}" type="range" min="0" max="100" data-lyd="${id}" value="${valg[id]}"><output>${valg[id]} %</output></label>`;
@@ -221,7 +233,7 @@ const liv85 = (() => {
     vis(
       'Lyd og bevægelse',
       `<div id="lyd85">
-    ${knap('til', 'Spillyd')}${knap('ro', 'Reduceret bevægelse')}
+    <div class="lydknapper">${knap('til', 'Spillyd')}${knap('vejledning', 'Talt hjælp')}${knap('ro', 'Reduceret bevægelse')}</div>
     ${felt('miljoe', 'Omgivelser')}${felt('effekt', 'Arbejde og kamp')}${felt('varsel', 'Varsler')}${lydklip.raad ? felt('tale', forside ? 'Fortæller og rådgiver' : 'Rådgiver') : ''}
     <p>${fejl ? 'Nogle lyde er utilgængelige i denne browser. ' : ''}Du kan altid læse alle varsler. Dine valg gælder på denne enhed.</p></div>`,
       [
@@ -237,9 +249,7 @@ const liv85 = (() => {
       spil('horn', 'varsel', 0.86, 0.8);
     };
     function gem() {
-      try {
-        localStorage.setItem(noegle, JSON.stringify(valg));
-      } catch {}
+      gemValg();
       if (!valg.til) stop();
       vaek();
       styrke();
@@ -282,6 +292,10 @@ const liv85 = (() => {
     slag,
     ramme,
     indstil,
+    skiftVejledning() {
+      valg.vejledning = !valg.vejledning;
+      gemValg();
+    },
     get valg() {
       return { ...valg };
     },

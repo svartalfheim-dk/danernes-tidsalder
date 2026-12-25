@@ -3,7 +3,7 @@
   "name": "Danernes Tidsalder",
   "short_name": "Danerne",
   "lang": "da",
-  "start_url": "./?v=m8.7.1",
+  "start_url": "./?v=m8.7.2",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "landscape",
